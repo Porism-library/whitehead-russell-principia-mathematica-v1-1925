@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Alfred North Whitehead, Bertrand Russell, Principia Mathematica, Volume I, Cambridge, Cambridge University Press, 1925. -->
+<!-- Catalog record: books/whitehead-russell-principia-mathematica-v1-1925.yml.  Scan: internet-archive principia-mathematica_202509. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-whitehead-russell-principia-mathematica-v1-1925">
+        <title>Principia Mathematica, Volume I</title>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>Alfred North Whitehead</personname></author>
+                <author><personname>Bertrand Russell</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Preface, printed pages v-viii -->
+            <xi:include href="entries/preface.ptx"/>
+            <!-- Original: Alphabetical List of Propositions Referred to by Names, printed pages xii -->
+            <xi:include href="entries/alphabetical-list.ptx"/>
+            <!-- Original: Introduction to the Second Edition, printed pages xiii-xlvi -->
+            <xi:include href="entries/introduction-second-edition.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Introduction -->
+        <part xml:id="introduction">
+            <title>Introduction</title>
+            <!-- Original: I. Preliminary Explanations of Ideas and Notations, printed pages 4-36 -->
+            <xi:include href="entries/intro-ch1.ptx"/>
+            <!-- Original: II. The Theory of Logical Types, printed pages 37-65 -->
+            <xi:include href="entries/intro-ch2.ptx"/>
+            <!-- Original: III. Incomplete Symbols, printed pages 66-84 -->
+            <xi:include href="entries/intro-ch3.ptx"/>
+        </part>
+        <!-- Original: I. Mathematical Logic -->
+        <part xml:id="part-1">
+            <title>Mathematical Logic</title>
+        </part>
+        <!-- Original: A. The Theory of Deduction -->
+        <part xml:id="part-1-section-a">
+            <title>The Theory of Deduction</title>
+            <!-- Original: *1. Primitive Ideas and Propositions, printed pages 91-97 -->
+            <xi:include href="entries/star-1.ptx"/>
+            <!-- Original: *2. Immediate Consequences of the Primitive Propositions, printed pages 98-108 -->
+            <xi:include href="entries/star-2.ptx"/>
+            <!-- Original: *3. The Logical Product of Two Propositions, printed pages 109-114 -->
+            <xi:include href="entries/star-3.ptx"/>
+            <!-- Original: *4. Equivalence and Formal Rules, printed pages 115-122 -->
+            <xi:include href="entries/star-4.ptx"/>
+            <!-- Original: *5. Miscellaneous Propositions, printed pages 123-126 -->
+            <xi:include href="entries/star-5.ptx"/>
+            <!-- Original: *9. Extension of the Theory of Deduction from Lower to Higher Types of Propositions, printed pages 127-137 -->
+            <xi:include href="entries/star-9.ptx"/>
+            <!-- Original: *10. Theory of Propositions Containing One Apparent Variable, printed pages 138-150 -->
+            <xi:include href="entries/star-10.ptx"/>
+            <!-- Original: *11. Theory of Two Apparent Variables, printed pages 151-160 -->
+            <xi:include href="entries/star-11.ptx"/>
+            <!-- Original: *12. The Hierarchy of Types and the Axiom of Reducibility, printed pages 161-167 -->
+            <xi:include href="entries/star-12.ptx"/>
+            <!-- Original: *13. Identity, printed pages 168-172 -->
+            <xi:include href="entries/star-13.ptx"/>
+            <!-- Original: *14. Descriptions, printed pages 173-186 -->
+            <xi:include href="entries/star-14.ptx"/>
+            <!-- Original: *20. General Theory of Classes, printed pages 187-199 -->
+            <xi:include href="entries/star-20.ptx"/>
+            <!-- Original: *21. General Theory of Relations, printed pages 200-204 -->
+            <xi:include href="entries/star-21.ptx"/>
+            <!-- Original: *22. Calculus of Classes, printed pages 205-212 -->
+            <xi:include href="entries/star-22.ptx"/>
+            <!-- Original: *23. Calculus of Relations, printed pages 213-215 -->
+            <xi:include href="entries/star-23.ptx"/>
+            <!-- Original: *24. The Universal Class, the Null Class, and the Existence of Classes, printed pages 216-227 -->
+            <xi:include href="entries/star-24.ptx"/>
+            <!-- Original: *25. The Universal Relation, the Null Relation, and the Existence of Relations, printed pages 228-230 -->
+            <xi:include href="entries/star-25.ptx"/>
+        </part>
+        <!-- Original: D. Logic of Relations -->
+        <part xml:id="part-1-section-d">
+            <title>Logic of Relations</title>
+            <!-- Original: *30. Descriptive Functions, printed pages 232-237 -->
+            <xi:include href="entries/star-30.ptx"/>
+            <!-- Original: *31. Converses of Relations, printed pages 238-241 -->
+            <xi:include href="entries/star-31.ptx"/>
+            <!-- Original: *32. Referents and Relata of a Given Term with Respect to a Given Relation, printed pages 242-246 -->
+            <xi:include href="entries/star-32.ptx"/>
+            <!-- Original: *33. Domains, Converse Domains, and Fields of Relations, printed pages 247-255 -->
+            <xi:include href="entries/star-33.ptx"/>
+            <!-- Original: *34. The Relative Product of Two Relations, printed pages 256-264 -->
+            <xi:include href="entries/star-34.ptx"/>
+            <!-- Original: *35. Relations with Limited Domains and Converse Domains, printed pages 265-276 -->
+            <xi:include href="entries/star-35.ptx"/>
+            <!-- Original: *36. Relations with Limited Fields, printed pages 277-278 -->
+            <xi:include href="entries/star-36.ptx"/>
+            <!-- Original: *37. Plural Descriptive Functions, printed pages 279-295 -->
+            <xi:include href="entries/star-37.ptx"/>
+            <!-- Original: *38. Relations and Classes Derived from a Double Descriptive Function, printed pages 296-298 -->
+            <xi:include href="entries/star-38.ptx"/>
+            <!-- Original: Note to Section D, printed pages 299-301 -->
+            <xi:include href="entries/note-section-d.ptx"/>
+        </part>
+        <!-- Original: E. Products and Sums of Classes -->
+        <part xml:id="part-1-section-e">
+            <title>Products and Sums of Classes</title>
+            <!-- Original: *40. Products and Sums of Classes of Classes, printed pages 304-314 -->
+            <xi:include href="entries/star-40.ptx"/>
+            <!-- Original: *41. The Product and Sum of a Class of Relations, printed pages 315-319 -->
+            <xi:include href="entries/star-41.ptx"/>
+            <!-- Original: *42. Miscellaneous Propositions, printed pages 320-323 -->
+            <xi:include href="entries/star-42.ptx"/>
+            <!-- Original: *43. The Relations of a Relative Product to its Factors, printed pages 324-326 -->
+            <xi:include href="entries/star-43.ptx"/>
+        </part>
+        <!-- Original: II. Prolegomena to Cardinal Arithmetic -->
+        <part xml:id="part-2">
+            <title>Prolegomena to Cardinal Arithmetic</title>
+        </part>
+        <!-- Original: A. Unit Classes and Couples -->
+        <part xml:id="part-2-section-a">
+            <title>Unit Classes and Couples</title>
+            <!-- Original: *50. Identity and Diversity as Relations, printed pages 333-339 -->
+            <xi:include href="entries/star-50.ptx"/>
+            <!-- Original: *51. Unit Classes, printed pages 340-346 -->
+            <xi:include href="entries/star-51.ptx"/>
+            <!-- Original: *52. The Cardinal Number 1, printed pages 347-351 -->
+            <xi:include href="entries/star-52.ptx"/>
+            <!-- Original: *53. Miscellaneous Propositions Involving Unit Classes, printed pages 352-358 -->
+            <xi:include href="entries/star-53.ptx"/>
+            <!-- Original: *54. Cardinal Couples, printed pages 359-365 -->
+            <xi:include href="entries/star-54.ptx"/>
+            <!-- Original: *55. Ordinal Couples, printed pages 366-376 -->
+            <xi:include href="entries/star-55.ptx"/>
+            <!-- Original: *56. The Ordinal Number 2r, printed pages 377-385 -->
+            <xi:include href="entries/star-56.ptx"/>
+        </part>
+        <!-- Original: B. Sub-Classes, Sub-Relations, and Relative Types -->
+        <part xml:id="part-2-section-b">
+            <title>Sub-Classes, Sub-Relations, and Relative Types</title>
+            <!-- Original: *60. The Sub-Classes of a Given Class, printed pages 388-392 -->
+            <xi:include href="entries/star-60.ptx"/>
+            <!-- Original: *61. The Sub-Relations of a Given Relation, printed pages 393-394 -->
+            <xi:include href="entries/star-61.ptx"/>
+            <!-- Original: *62. The Relation of Membership of a Class, printed pages 395-399 -->
+            <xi:include href="entries/star-62.ptx"/>
+            <!-- Original: *63. Relative Types of Classes, printed pages 400-409 -->
+            <xi:include href="entries/star-63.ptx"/>
+            <!-- Original: *64. Relative Types of Relations, printed pages 410-414 -->
+            <xi:include href="entries/star-64.ptx"/>
+            <!-- Original: *65. On the Typical Definition of Ambiguous Symbols, printed pages 415-417 -->
+            <xi:include href="entries/star-65.ptx"/>
+        </part>
+        <!-- Original: C. One-Many, Many-One, and One-One Relations -->
+        <part xml:id="part-2-section-c">
+            <title>One-Many, Many-One, and One-One Relations</title>
+            <!-- Original: *70. Relations whose Classes of Referents and of Relata Belong to Given Classes, printed pages 420-425 -->
+            <xi:include href="entries/star-70.ptx"/>
+            <!-- Original: *71. One-Many, Many-One, and One-One Relations, printed pages 426-440 -->
+            <xi:include href="entries/star-71.ptx"/>
+            <!-- Original: *72. Miscellaneous Propositions Concerning One-Many, Many-One, and One-One Relations, printed pages 441-454 -->
+            <xi:include href="entries/star-72.ptx"/>
+            <!-- Original: *73. Similarity of Classes, printed pages 455-467 -->
+            <xi:include href="entries/star-73.ptx"/>
+            <!-- Original: *74. On One-Many and Many-One Relations with Limited Fields, printed pages 468-477 -->
+            <xi:include href="entries/star-74.ptx"/>
+        </part>
+        <!-- Original: D. Selections -->
+        <part xml:id="part-2-section-d">
+            <title>Selections</title>
+            <!-- Original: *80. Elementary Properties of Selections, printed pages 483-495 -->
+            <xi:include href="entries/star-80.ptx"/>
+            <!-- Original: *81. Selections from Many-One Relations, printed pages 496-500 -->
+            <xi:include href="entries/star-81.ptx"/>
+            <!-- Original: *82. Selections from Relative Products, printed pages 501-507 -->
+            <xi:include href="entries/star-82.ptx"/>
+            <!-- Original: *83. Selections from Classes of Classes, printed pages 508-516 -->
+            <xi:include href="entries/star-83.ptx"/>
+            <!-- Original: *84. Classes of Mutually Exclusive Classes, printed pages 517-524 -->
+            <xi:include href="entries/star-84.ptx"/>
+            <!-- Original: *85. Miscellaneous Propositions, printed pages 525-535 -->
+            <xi:include href="entries/star-85.ptx"/>
+            <!-- Original: *88. Conditions for the Existence of Selections, printed pages 536-542 -->
+            <xi:include href="entries/star-88.ptx"/>
+        </part>
+        <!-- Original: E. Inductive Relations -->
+        <part xml:id="part-2-section-e">
+            <title>Inductive Relations</title>
+            <!-- Original: *90. On the Ancestral Relation, printed pages 549-557 -->
+            <xi:include href="entries/star-90.ptx"/>
+            <!-- Original: *91. On Powers of a Relation, printed pages 558-572 -->
+            <xi:include href="entries/star-91.ptx"/>
+            <!-- Original: *92. Powers of One-Many and Many-One Relations, printed pages 573-578 -->
+            <xi:include href="entries/star-92.ptx"/>
+            <!-- Original: *93. Inductive Analysis of the Field of a Relation, printed pages 579-587 -->
+            <xi:include href="entries/star-93.ptx"/>
+            <!-- Original: *94. On Powers of Relative Products, printed pages 588-595 -->
+            <xi:include href="entries/star-94.ptx"/>
+            <!-- Original: *95. On the Equi-factor Relation, printed pages 596-606 -->
+            <xi:include href="entries/star-95.ptx"/>
+            <!-- Original: *96. On the Posterity of a Term, printed pages 607-622 -->
+            <xi:include href="entries/star-96.ptx"/>
+            <!-- Original: *97. Analysis of the Field of a Relation into Families, printed pages 623-634 -->
+            <xi:include href="entries/star-97.ptx"/>
+        </part>
+
+        <backmatter>
+            <!-- Original: A. *8. The Theory of Deduction for Propositions Containing Apparent Variables, printed pages 635-649 -->
+            <xi:include href="entries/appendix-a.ptx"/>
+            <!-- Original: B. *89. Mathematical Induction, printed pages 650-658 -->
+            <xi:include href="entries/appendix-b.ptx"/>
+            <!-- Original: C. Truth-Functions and Others, printed pages 659-666 -->
+            <xi:include href="entries/appendix-c.ptx"/>
+            <!-- Original: List of Definitions, printed pages 667-674 -->
+            <xi:include href="entries/list-of-definitions.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
