@@ -8,7 +8,20 @@
         <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
+            \newcommand{\convdom}{\text{ꓷ}}
+            \newcommand{\fsign}{\text{♀}}
+            \newcommand{\fieldlim}{\mathbin{\text{⥏}}}
         </macros>
+        <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
+        <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->
+        <!-- these lines draw them in print.  The three volumes share these definitions.       -->
+        <latex-image-preamble>
+            \usepackage[nointegrals]{wasysym}
+            \usepackage{newunicodechar}
+            \newunicodechar{ꓷ}{\reflectbox{\textup{D}}}
+            \newunicodechar{♀}{\female}
+            \newunicodechar{⥏}{\ensuremath{{\ooalign{$\upharpoonright$\cr$\downharpoonright$\cr}}}}
+        </latex-image-preamble>
     </docinfo>
 
     <book xml:id="book-whitehead-russell-principia-mathematica-v1-1925">
@@ -33,6 +46,8 @@
         <!-- Original: Introduction -->
         <part xml:id="introduction">
             <title>Introduction</title>
+            <!-- Original: Introduction, printed pages 1-3 -->
+            <xi:include href="entries/intro-opening.ptx"/>
             <!-- Original: I. Preliminary Explanations of Ideas and Notations, printed pages 4-36 -->
             <xi:include href="entries/intro-ch1.ptx"/>
             <!-- Original: II. The Theory of Logical Types, printed pages 37-65 -->
@@ -43,10 +58,10 @@
         <!-- Original: I. Mathematical Logic -->
         <part xml:id="part-1">
             <title>Mathematical Logic</title>
-        </part>
-        <!-- Original: A. The Theory of Deduction -->
-        <part xml:id="part-1-section-a">
-            <title>The Theory of Deduction</title>
+            <!-- Original: Summary of Part I, printed pages 87-89 -->
+            <xi:include href="entries/part-1-summary.ptx"/>
+            <!-- Original: Section A: The Theory of Deduction, printed pages 90 -->
+            <xi:include href="entries/part-1-section-a.ptx"/>
             <!-- Original: *1. Primitive Ideas and Propositions, printed pages 91-97 -->
             <xi:include href="entries/star-1.ptx"/>
             <!-- Original: *2. Immediate Consequences of the Primitive Propositions, printed pages 98-108 -->
@@ -81,10 +96,8 @@
             <xi:include href="entries/star-24.ptx"/>
             <!-- Original: *25. The Universal Relation, the Null Relation, and the Existence of Relations, printed pages 228-230 -->
             <xi:include href="entries/star-25.ptx"/>
-        </part>
-        <!-- Original: D. Logic of Relations -->
-        <part xml:id="part-1-section-d">
-            <title>Logic of Relations</title>
+            <!-- Original: Section D: Logic of Relations, printed pages 231 -->
+            <xi:include href="entries/part-1-section-d.ptx"/>
             <!-- Original: *30. Descriptive Functions, printed pages 232-237 -->
             <xi:include href="entries/star-30.ptx"/>
             <!-- Original: *31. Converses of Relations, printed pages 238-241 -->
@@ -105,10 +118,8 @@
             <xi:include href="entries/star-38.ptx"/>
             <!-- Original: Note to Section D, printed pages 299-301 -->
             <xi:include href="entries/note-section-d.ptx"/>
-        </part>
-        <!-- Original: E. Products and Sums of Classes -->
-        <part xml:id="part-1-section-e">
-            <title>Products and Sums of Classes</title>
+            <!-- Original: Section E: Products and Sums of Classes, printed pages 302-303 -->
+            <xi:include href="entries/part-1-section-e.ptx"/>
             <!-- Original: *40. Products and Sums of Classes of Classes, printed pages 304-314 -->
             <xi:include href="entries/star-40.ptx"/>
             <!-- Original: *41. The Product and Sum of a Class of Relations, printed pages 315-319 -->
@@ -121,10 +132,10 @@
         <!-- Original: II. Prolegomena to Cardinal Arithmetic -->
         <part xml:id="part-2">
             <title>Prolegomena to Cardinal Arithmetic</title>
-        </part>
-        <!-- Original: A. Unit Classes and Couples -->
-        <part xml:id="part-2-section-a">
-            <title>Unit Classes and Couples</title>
+            <!-- Original: Summary of Part II, printed pages 329-330 -->
+            <xi:include href="entries/part-2-summary.ptx"/>
+            <!-- Original: Section A: Unit Classes and Couples, printed pages 331-332 -->
+            <xi:include href="entries/part-2-section-a.ptx"/>
             <!-- Original: *50. Identity and Diversity as Relations, printed pages 333-339 -->
             <xi:include href="entries/star-50.ptx"/>
             <!-- Original: *51. Unit Classes, printed pages 340-346 -->
@@ -139,10 +150,8 @@
             <xi:include href="entries/star-55.ptx"/>
             <!-- Original: *56. The Ordinal Number 2r, printed pages 377-385 -->
             <xi:include href="entries/star-56.ptx"/>
-        </part>
-        <!-- Original: B. Sub-Classes, Sub-Relations, and Relative Types -->
-        <part xml:id="part-2-section-b">
-            <title>Sub-Classes, Sub-Relations, and Relative Types</title>
+            <!-- Original: Section B: Sub-Classes, Sub-Relations, and Relative Types, printed pages 386-387 -->
+            <xi:include href="entries/part-2-section-b.ptx"/>
             <!-- Original: *60. The Sub-Classes of a Given Class, printed pages 388-392 -->
             <xi:include href="entries/star-60.ptx"/>
             <!-- Original: *61. The Sub-Relations of a Given Relation, printed pages 393-394 -->
@@ -155,10 +164,8 @@
             <xi:include href="entries/star-64.ptx"/>
             <!-- Original: *65. On the Typical Definition of Ambiguous Symbols, printed pages 415-417 -->
             <xi:include href="entries/star-65.ptx"/>
-        </part>
-        <!-- Original: C. One-Many, Many-One, and One-One Relations -->
-        <part xml:id="part-2-section-c">
-            <title>One-Many, Many-One, and One-One Relations</title>
+            <!-- Original: Section C: One-Many, Many-One, and One-One Relations, printed pages 418-419 -->
+            <xi:include href="entries/part-2-section-c.ptx"/>
             <!-- Original: *70. Relations whose Classes of Referents and of Relata Belong to Given Classes, printed pages 420-425 -->
             <xi:include href="entries/star-70.ptx"/>
             <!-- Original: *71. One-Many, Many-One, and One-One Relations, printed pages 426-440 -->
@@ -169,10 +176,8 @@
             <xi:include href="entries/star-73.ptx"/>
             <!-- Original: *74. On One-Many and Many-One Relations with Limited Fields, printed pages 468-477 -->
             <xi:include href="entries/star-74.ptx"/>
-        </part>
-        <!-- Original: D. Selections -->
-        <part xml:id="part-2-section-d">
-            <title>Selections</title>
+            <!-- Original: Section D: Selections, printed pages 478-482 -->
+            <xi:include href="entries/part-2-section-d.ptx"/>
             <!-- Original: *80. Elementary Properties of Selections, printed pages 483-495 -->
             <xi:include href="entries/star-80.ptx"/>
             <!-- Original: *81. Selections from Many-One Relations, printed pages 496-500 -->
@@ -187,10 +192,8 @@
             <xi:include href="entries/star-85.ptx"/>
             <!-- Original: *88. Conditions for the Existence of Selections, printed pages 536-542 -->
             <xi:include href="entries/star-88.ptx"/>
-        </part>
-        <!-- Original: E. Inductive Relations -->
-        <part xml:id="part-2-section-e">
-            <title>Inductive Relations</title>
+            <!-- Original: Section E: Inductive Relations, printed pages 543-548 -->
+            <xi:include href="entries/part-2-section-e.ptx"/>
             <!-- Original: *90. On the Ancestral Relation, printed pages 549-557 -->
             <xi:include href="entries/star-90.ptx"/>
             <!-- Original: *91. On Powers of a Relation, printed pages 558-572 -->
