@@ -1,8 +1,1025 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *11. Theory of Two Apparent Variables -->
 <chapter xml:id="star-11" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*11. THEORY OF TWO APPARENT VARIABLES"; the star number is the chapter's label. -->
     <title>Theory of Two Apparent Variables</title>
+
+    <!-- page 151 (PDF 203) -->
+    <!-- Original: unnumbered italic heading "Summary of *11.", running to the rule on page 152 -->
+    <paragraphs xml:id="star-11-summary">
+        <title>Summary of *11</title>
+        <p>
+            In this number, the propositions proved for one variable in <xref ref="star-10" text="custom">*10</xref> are to be
+            extended to two variables, with the addition of a few propositions having no
+            analogues for one variable, such as <xref ref="star-11-prop-11-2" text="custom">*11·2</xref><xref ref="star-11-prop-11-21" text="custom">·21</xref><xref ref="star-11-prop-11-23" text="custom">·23</xref><xref ref="star-11-prop-11-24" text="custom">·24</xref> and <xref ref="star-11-prop-11-53" text="custom">*11·53</xref><xref ref="star-11-prop-11-55" text="custom">·55</xref><xref ref="star-11-prop-11-6" text="custom">·6</xref><xref ref="star-11-prop-11-7" text="custom">·7</xref>. <q><m>\phi(x,y)</m></q>
+            stands for a proposition containing <m>x</m> and containing <m>y</m>; when <m>x</m> and <m>y</m> are
+            unassigned, <m>\phi(x,y)</m> is a propositional function of <m>x</m> and <m>y</m>. The definition <xref ref="star-11-prop-11-01" text="custom">*11·01</xref>
+            shows that <q>the truth of all values of <m>\phi(x,y)</m></q> does not need to be taken as a
+            new primitive idea, but is definable in terms of <q>the truth of all values of <m>\psi x</m>.</q>
+            The reason is that, when <m>x</m> is assigned, <m>\phi(x,y)</m> becomes a function of one
+            variable, namely <m>y</m>, whence it follows that, for every possible value of <m>x</m>,
+            <q><m>(y) \mathpunct{.} \phi(x,y)</m></q> embodies merely the primitive idea introduced in <xref ref="star-9" text="custom">*9</xref>. But
+            <q><m>(y) \mathpunct{.} \phi(x,y)</m></q> is again only a function of one variable, namely <m>x</m>, since <m>y</m> has
+            here become an apparent variable. Hence the definition <xref ref="star-11-prop-11-01" text="custom">*11·01</xref> below is
+            legitimate. We put:
+        </p>
+        <!-- Original: *11·01 to *11·06, restated in the summary; the definitions themselves follow the rule on page 152 -->
+        <p>
+            *11·01. <m>(x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} = : (x) : (y) \mathpunct{.} \phi(x,y) \qquad \text{Df}</m>
+        </p>
+        <p>
+            *11·02. <m>(x,y,z) \mathpunct{.} \phi(x,y,z) \mathpunct{.} = : (x) : (y,z) \mathpunct{.} \phi(x,y,z) \qquad \text{Df}</m>
+        </p>
+        <p>
+            *11·03. <m>(\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} = : (\exists x) : (\exists y) \mathpunct{.} \phi(x,y) \qquad \text{Df}</m>
+        </p>
+        <p>
+            *11·04. <m>(\exists x,y,z) \mathpunct{.} \phi(x,y,z) \mathpunct{.} = : (\exists x) : (\exists y,z) \mathpunct{.} \phi(x,y,z) \qquad \text{Df}</m>
+        </p>
+        <p>
+            <!-- PDF 203: a hairline crosses the y of "ψ(x, y)" on the left, and a short stroke follows the colon after it; both read as print damage (the same definition on page 152 has a plain y and colon). -->
+            *11·05. <m>\phi(x,y) \mathpunct{.} \supset_{x,y} \mathpunct{.} \psi(x,y) : = : (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) \qquad \text{Df}</m>
+        </p>
+        <p>
+            *11·06. <m>\phi(x,y) \mathpunct{.} \equiv_{x,y} \mathpunct{.} \psi(x,y) : = : (x,y) : \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} \psi(x,y) \qquad \text{Df}</m>
+        </p>
+        <p>
+            All the above definitions are supposed extended to any number of variables
+            that may occur.
+        </p>
+        <p>
+            The propositions of this section can all be extended to any finite number
+            of variables; as the analogy is exact, it is not necessary to carry the process
+            beyond two variables in our proofs.
+        </p>
+        <p>
+            In addition to the definition <xref ref="star-11-prop-11-01" text="custom">*11·01</xref>, we need the primitive proposition
+            that <q>whatever possible argument <m>x</m> may be, <m>\phi(x,y)</m> is true whatever possible
+            argument <m>y</m> may be</q> implies the corresponding statement with <m>x</m> and <m>y</m>
+            interchanged except in <q><m>\phi(x,y)</m></q>. Either may be taken as the meaning of
+            <q><m>\phi(x,y)</m> is true whatever possible arguments <m>x</m> and <m>y</m> may be.</q>
+        </p>
+        <p>
+            The propositions of the present number are somewhat less used than those
+            of <xref ref="star-10" text="custom">*10</xref>, but some of them are used frequently. Such are the following:
+        </p>
+        <!-- Original: *11·1 and *11·11, restated in the summary -->
+        <p>
+            *11·1. <m>\vdash : (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \phi(z,w)</m>
+        </p>
+        <p>
+            *11·11. If <m>\phi(z,w)</m> is true whatever possible arguments <m>z</m> and <m>w</m> may be, then
+            <m>(x,y) \mathpunct{.} \phi(x,y)</m> is true
+        </p>
+        <p>
+            These two propositions are the analogues of *10·1·11.<!-- XREF: *10·1 and *10·11, in star-10 -->
+        </p>
+        <!-- page 152 (PDF 204) -->
+        <!-- Original: *11·2 to *11·62, restated in the summary -->
+        <p>
+            *11·2. <m>\vdash : (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} (y,x) \mathpunct{.} \phi(x,y)</m>
+        </p>
+        <p>
+            <em>I.e.</em> to say that <q>for all possible values of <m>x</m>, <m>\phi(x,y)</m> is true for all possible
+            values of <m>y</m></q> is equivalent to saying <q>for all possible values of <m>y</m>, <m>\phi(x,y)</m> is
+            true for all possible values of <m>x</m>.</q>
+        </p>
+        <p>
+            *11·3. <m>\vdash :. p \mathpunct{.} \supset \mathpunct{.} (x,y) \mathpunct{.} \phi(x,y) : \equiv : (x,y) : p \mathpunct{.} \supset \mathpunct{.} \phi(x,y)</m>
+        </p>
+        <p>
+            This is the analogue of *10·21.<!-- XREF: *10·21, in star-10 -->
+        </p>
+        <p>
+            *11·32. <m>\vdash :. (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) : \supset : (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset \mathpunct{.} (x,y) \mathpunct{.} \psi(x,y)</m>
+        </p>
+        <p>
+            <em>I.e.</em> <q>if <m>\phi(x,y)</m> always implies <m>\psi(x,y)</m>, then <sq><m>\phi(x,y)</m> always</sq> implies
+            <sq><m>\psi(x,y)</m> always.</sq></q> This is the analogue of *10·27.<!-- XREF: *10·27, in star-10 --> <xref ref="star-11-prop-11-33" text="custom">*11·33</xref><xref ref="star-11-prop-11-34" text="custom">·34</xref><xref ref="star-11-prop-11-341" text="custom">·341</xref> are
+            respectively the analogues of *10·271·28·281,<!-- XREF: *10·271, *10·28 and *10·281, in star-10 --> and are also much used.
+        </p>
+        <p>
+            *11·35. <m>\vdash :. (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} p : \equiv : (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset \mathpunct{.} p</m>
+        </p>
+        <p>
+            <em>I.e.</em> if <m>\phi(x,y)</m> always implies <m>p</m>, then if <m>\phi(x,y)</m> is ever true, <m>p</m> is true, and
+            vice versa. This is the analogue of *10·23.<!-- XREF: *10·23, in star-10 -->
+        </p>
+        <p>
+            *11·45. <m>\vdash :. (\exists x,y) : p \mathpunct{.} \phi(x,y) : \equiv : p : (\exists x,y) \mathpunct{.} \phi(x,y)</m>
+        </p>
+        <p>
+            This is the analogue of *10·35.<!-- XREF: *10·35, in star-10 -->
+        </p>
+        <p>
+            *11·54. <m>\vdash :. (\exists x,y) \mathpunct{.} \phi x \mathpunct{.} \psi y \mathpunct{.} \equiv : (\exists x) \mathpunct{.} \phi x : (\exists y) \mathpunct{.} \psi y</m>
+        </p>
+        <p>
+            This proposition is useful because it analyses a proposition containing
+            two apparent variables into two propositions which each contain only one.
+            <q><m>\phi x \mathpunct{.} \psi y</m></q> is a function of two variables, but is compounded of two functions
+            of one variable each. Such a function is like a conic which is two straight
+            lines: it may be called an <q>analysable</q> function.
+        </p>
+        <p>
+            *11·55. <m>\vdash :. (\exists x,y) \mathpunct{.} \phi x \mathpunct{.} \psi(x,y) \mathpunct{.} \equiv : (\exists x) : \phi x : (\exists y) \mathpunct{.} \psi(x,y)</m>
+        </p>
+        <p>
+            <em>I.e.</em> to say <q>there are values of <m>x</m> and <m>y</m> for which <m>\phi x \mathpunct{.} \psi(x,y)</m> is true</q> is
+            equivalent to saying <q>there is a value of <m>x</m> for which <m>\phi x</m> is true and for which
+            there is a value of <m>y</m> such that <m>\psi(x,y)</m> is true.</q>
+        </p>
+        <p>
+            *11·6. <m>\vdash :: (\exists x) :. (\exists y) \mathpunct{.} \phi(x,y) \mathpunct{.} \psi y : \chi x :. \equiv :. (\exists y) :. (\exists x) \mathpunct{.} \phi(x,y) \mathpunct{.} \chi x : \psi y</m>
+        </p>
+        <p>
+            This gives a transformation which is useful in many proofs.
+        </p>
+        <p>
+            *11·62. <m>\vdash :: \phi x \mathpunct{.} \psi(x,y) \mathpunct{.} \supset_{x,y} \mathpunct{.} \chi(x,y) : \equiv :. \phi x \mathpunct{.} \supset_x : \psi(x,y) \mathpunct{.} \supset_y \mathpunct{.} \chi(x,y)</m>
+        </p>
+        <p>
+            This transformation also is often useful.
+        </p>
+    </paragraphs>
+
+    <!-- A short centred rule on page 152 separates the summary from the definitions. -->
+    <!-- Original: *11·01 (definition) -->
+    <paragraphs xml:id="star-11-prop-11-01">
+        <title>*11·01</title>
+        <p>
+            <m>(x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} = : (x) : (y) \mathpunct{.} \phi(x,y) \qquad \text{Df}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·02 (definition) -->
+    <paragraphs xml:id="star-11-prop-11-02">
+        <title>*11·02</title>
+        <p>
+            <m>(x,y,z) \mathpunct{.} \phi(x,y,z) \mathpunct{.} = : (x) : (y,z) \mathpunct{.} \phi(x,y,z) \qquad \text{Df}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·03 (definition) -->
+    <paragraphs xml:id="star-11-prop-11-03">
+        <title>*11·03</title>
+        <p>
+            <m>(\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} = : (\exists x) : (\exists y) \mathpunct{.} \phi(x,y) \qquad \text{Df}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·04 (definition) -->
+    <paragraphs xml:id="star-11-prop-11-04">
+        <title>*11·04</title>
+        <p>
+            <m>(\exists x,y,z) \mathpunct{.} \phi(x,y,z) \mathpunct{.} = : (\exists x) : (\exists y,z) \mathpunct{.} \phi(x,y,z) \qquad \text{Df}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·05 (definition) -->
+    <paragraphs xml:id="star-11-prop-11-05">
+        <title>*11·05</title>
+        <p>
+            <m>\phi(x,y) \mathpunct{.} \supset_{x,y} \mathpunct{.} \psi(x,y) : = : (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) \qquad \text{Df}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·06 (definition) -->
+    <paragraphs xml:id="star-11-prop-11-06">
+        <title>*11·06</title>
+        <p>
+            <m>\phi(x,y) \mathpunct{.} \equiv_{x,y} \mathpunct{.} \psi(x,y) : = : (x,y) : \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} \psi(x,y) \qquad \text{Df}</m>
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 151-160).
+        with similar definitions for any number of variables.
     </p>
+    <!-- Original: *11·07 (primitive proposition) -->
+    <paragraphs xml:id="star-11-prop-11-07">
+        <title>*11·07</title>
+        <p>
+            <q>Whatever possible argument <m>x</m> may be, <m>\phi(x,y)</m> is true whatever
+            possible argument <m>y</m> may be</q> implies the corresponding statement with <m>x</m> and
+            <m>y</m> interchanged except in <q><m>\phi(x,y)</m></q>. Pp.
+        </p>
+    </paragraphs>
+
+    <!-- page 153 (PDF 205) -->
+    <!-- Original: *11·1 -->
+    <paragraphs xml:id="star-11-prop-11-1">
+        <title>*11·1</title>
+        <p>
+            <m>\vdash : (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \phi(z,w)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \amp \supset \mathpunct{.} (y) \mathpunct{.} \phi(z,y) \mathpunct{.}</mrow>
+                <mrow>\text{[*10·1]} \qquad \amp \supset \mathpunct{.} \phi(z,w) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·11 -->
+    <paragraphs xml:id="star-11-prop-11-11">
+        <title>*11·11</title>
+        <p>
+            If <m>\phi(z,w)</m> is true whatever possible arguments <m>z</m> and <m>w</m> may be, then
+            <m>(x,y) \mathpunct{.} \phi(x,y)</m> is true.
+        </p>
+        <p>
+            <em>Dem.</em>
+        </p>
+        <p>
+            By *10·11,<!-- XREF: *10·11, in star-10 --> the hypothesis implies that <m>(y) \mathpunct{.} \phi(z,y)</m> is true whatever
+            possible argument <m>z</m> may be; and this, by *10·11,<!-- XREF: *10·11, in star-10 --> implies <m>(x,y) \mathpunct{.} \phi(x,y)</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *11·12 -->
+    <paragraphs xml:id="star-11-prop-11-12">
+        <title>*11·12</title>
+        <p>
+            <m>\vdash :. (x,y) \mathpunct{.} p \vee \phi(x,y) \mathpunct{.} \supset : p \mathpunct{.} \vee \mathpunct{.} (x,y) \mathpunct{.} \phi(x,y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·12} \mathpunct{.} \supset \vdash :. (y) \mathpunct{.} p \vee \phi(x,y) \mathpunct{.} \amp \supset : p \mathpunct{.} \vee \mathpunct{.} (y) \mathpunct{.} \phi(x,y) :.</mrow>
+                <mrow>\text{[*10·11·27]} \supset \vdash :. (x,y) \mathpunct{.} p \vee \phi(x,y) \mathpunct{.} \amp \supset : (x) : p \mathpunct{.} \vee \mathpunct{.} (y) \mathpunct{.} \phi(x,y) :</mrow>
+                <mrow>\text{[*10·12]} \qquad \amp \supset : p \mathpunct{.} \vee \mathpunct{.} (x,y) \mathpunct{.} \phi(x,y) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition is only used for proving <xref ref="star-11-prop-11-2" text="custom">*11·2</xref>.
+    </p>
+    <!-- Original: *11·13 -->
+    <paragraphs xml:id="star-11-prop-11-13">
+        <title>*11·13</title>
+        <p>
+            If <m>\phi(\hat{x},\hat{y})</m>, <m>\psi(\hat{x},\hat{y})</m> take their first and second arguments respectively
+            of the same type, and we have <q><m>\vdash \mathpunct{.} \phi(x,y)</m></q> and <q><m>\vdash \mathpunct{.} \psi(x,y)</m>,</q> we shall have
+            <q><m>\vdash \mathpunct{.} \phi(x,y) \mathpunct{.} \psi(x,y)</m>.</q> [Proof as in *10·13<!-- XREF: *10·13, in star-10 -->]
+        </p>
+    </paragraphs>
+    <!-- Original: *11·14 -->
+    <paragraphs xml:id="star-11-prop-11-14">
+        <title>*11·14</title>
+        <p>
+            <m>\vdash :. (x,y) \mathpunct{.} \phi(x,y) : (x,y) \mathpunct{.} \psi(x,y) : \supset : \phi(z,w) \mathpunct{.} \psi(z,w)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·14} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \amp \supset : (y) \mathpunct{.} \phi(z,y) : (y) \mathpunct{.} \psi(z,y)</mrow>
+                <mrow>\text{[*10·14]} \qquad \amp \supset : \phi(z,w) \mathpunct{.} \psi(z,w) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition, like *10·14,<!-- XREF: *10·14, in star-10 --> is not always significant when its hypothesis
+        is true. <xref ref="star-11-prop-11-13" text="custom">*11·13</xref>, on the contrary, is always significant when its hypothesis is
+        true. For this reason, <xref ref="star-11-prop-11-13" text="custom">*11·13</xref> may always be safely used in <em>inference</em>, whereas
+        <xref ref="star-11-prop-11-14" text="custom">*11·14</xref> can only be used in <em>inference</em> (<em>i.e.</em> for the actual assertion of the
+        conclusion when the hypothesis is asserted) if it is known that the conclusion is
+        significant.
+    </p>
+    <!-- Original: *11·2 -->
+    <paragraphs xml:id="star-11-prop-11-2">
+        <title>*11·2</title>
+        <p>
+            <m>\vdash : (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} (y,x) \mathpunct{.} \phi(x,y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·1} \mathpunct{.} \amp \supset \vdash : (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \phi(z,w) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·07·11} \mathpunct{.} \amp \supset \vdash :. (w,z) : (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \phi(z,w) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*11·12} \frac{\sim \{(x,y) \mathpunct{.} \phi(x,y)\}}{p} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\amp \vdash :. (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset \mathpunct{.} (w,z) \mathpunct{.} \phi(z,w) \tag{3}</mrow>
+                <mrow>\text{Similarly} \qquad \amp \vdash :. (w,z) \mathpunct{.} \phi(z,w) \mathpunct{.} \supset \mathpunct{.} (x,y) \mathpunct{.} \phi(x,y) \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        Note that <q><m>(w,z) \mathpunct{.} \phi(z,w)</m></q> is the same proposition as <q><m>(y,x) \mathpunct{.} \phi(x,y)</m></q>;
+        a proposition is not a function of any apparent variable which occurs in it.
+    </p>
+
+    <!-- page 154 (PDF 206) -->
+    <!-- Original: *11·21 -->
+    <paragraphs xml:id="star-11-prop-11-21">
+        <title>*11·21</title>
+        <p>
+            <m>\vdash : (x,y,z) \mathpunct{.} \phi(x,y,z) \mathpunct{.} \equiv \mathpunct{.} (y,z,x) \mathpunct{.} \phi(x,y,z)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\text{[(*11·01·02)]} \vdash :: (x,y,z) \mathpunct{.} \phi(x,y,z) \mathpunct{.} \amp \equiv :. (x) :. (y) : (z) \mathpunct{.} \phi(x,y,z) :.</mrow>
+                <mrow>\text{[*11·2]} \qquad \amp \equiv :. (y) :. (x) : (z) \mathpunct{.} \phi(x,y,z) :.</mrow>
+                <mrow>\text{[*11·2.*10·271]} \qquad \amp \equiv :. (y) :. (z) : (x) \mathpunct{.} \phi(x,y,z) :.</mrow>
+                <mrow>\text{[(*11·01·02)]} \qquad \amp \equiv :. (y,z,x) \mathpunct{.} \phi(x,y,z) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·22 -->
+    <paragraphs xml:id="star-11-prop-11-22">
+        <title>*11·22</title>
+        <p>
+            <m>\vdash : (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} \sim \{(x,y) \mathpunct{.} \sim \phi(x,y)\}</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·252} \mathpunct{.} \text{Transp} \mathpunct{.} \text{(*11·03)} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \qquad \amp \equiv \mathpunct{.} \sim \{(x) : \sim (\exists y) \mathpunct{.} \phi(x,y)\} \mathpunct{.}</mrow>
+                <mrow>\text{[*10·252·271]} \qquad \amp \equiv \mathpunct{.} \sim \{(x) : (y) \mathpunct{.} \sim \phi(x,y)\} \mathpunct{.}</mrow>
+                <mrow>\text{[(*11·01)]} \qquad \amp \equiv \mathpunct{.} \sim \{(x,y) \mathpunct{.} \sim \phi(x,y)\} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·23 -->
+    <paragraphs xml:id="star-11-prop-11-23">
+        <title>*11·23</title>
+        <p>
+            <m>\vdash : (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} (\exists y,x) \mathpunct{.} \phi(x,y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·22} \mathpunct{.} \supset \vdash : (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \amp \equiv \mathpunct{.} \sim \{(x,y) \mathpunct{.} \sim \phi(x,y)\} \mathpunct{.}</mrow>
+                <mrow>\text{[*11·2.Transp]} \qquad \amp \equiv \mathpunct{.} \sim \{(y,x) \mathpunct{.} \sim \phi(x,y)\} \mathpunct{.}</mrow>
+                <mrow>\text{[*11·22]} \qquad \amp \equiv \mathpunct{.} (\exists y,x) \mathpunct{.} \phi(x,y) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·24 -->
+    <paragraphs xml:id="star-11-prop-11-24">
+        <title>*11·24</title>
+        <p>
+            <m>\vdash : (\exists x,y,z) \mathpunct{.} \phi(x,y,z) \mathpunct{.} \equiv \mathpunct{.} (\exists y,z,x) \mathpunct{.} \phi(x,y,z)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\text{[(*11·03·04)]} \vdash :: (\exists x,y,z) \mathpunct{.} \phi(x,y,z) \mathpunct{.} \amp \equiv :. (\exists x) :. (\exists y) : (\exists z) \mathpunct{.} \phi(x,y,z) :.</mrow>
+                <mrow>\text{[*11·23]} \qquad \amp \equiv :. (\exists y) :. (\exists x) : (\exists z) \mathpunct{.} \phi(x,y,z) :.</mrow>
+                <mrow>\text{[*11·23.*10·281]} \qquad \amp \equiv :. (\exists y) :. (\exists z) : (\exists x) \mathpunct{.} \phi(x,y,z) :.</mrow>
+                <mrow>\text{[(*11·03·04)]} \qquad \amp \equiv :. (\exists y,z,x) \mathpunct{.} \phi(x,y,z) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·25 -->
+    <paragraphs xml:id="star-11-prop-11-25">
+        <title>*11·25</title>
+        <p>
+            <m>\vdash : \sim \{(\exists x,y) \mathpunct{.} \phi(x,y)\} \mathpunct{.} \equiv \mathpunct{.} (x,y) \mathpunct{.} \sim \phi(x,y) \qquad \text{[*11·22 . Transp]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·26 -->
+    <paragraphs xml:id="star-11-prop-11-26">
+        <title>*11·26</title>
+        <p>
+            <m>\vdash :. (\exists x) : (y) \mathpunct{.} \phi(x,y) : \supset : (y) : (\exists x) \mathpunct{.} \phi(x,y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·1·28} \mathpunct{.} \supset \vdash :. (\exists x) : (y) \mathpunct{.} \phi(x,y) : \supset : (\exists x) \mathpunct{.} \phi(x,y) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        Note that the converse of this proposition is false. <em>E.g.</em> let <m>\phi(x,y)</m> be the
+        propositional function <q>if <m>y</m> is a proper fraction, then <m>x</m> is a proper fraction
+        greater than <m>y</m>.</q> Then for all values of <m>y</m> we have <m>(\exists x) \mathpunct{.} \phi(x,y)</m>, so that
+        <m>(y) : (\exists x) \mathpunct{.} \phi(x,y)</m> is satisfied. In fact <q><m>(y) : (\exists x) \mathpunct{.} \phi(x,y)</m></q> expresses the
+        proposition: <q>If <m>y</m> is a proper fraction, then there is always a proper fraction
+        greater than <m>y</m>.</q> But <q><m>(\exists x) : (y) \mathpunct{.} \phi(x,y)</m></q> expresses the proposition: <q>There
+        is a proper fraction which is greater than any proper fraction,</q> which is
+        false.
+    </p>
+    <!-- Original: *11·27 -->
+    <paragraphs xml:id="star-11-prop-11-27">
+        <title>*11·27</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (\exists x,y) : (\exists z) \mathpunct{.} \phi(x,y,z) : \amp \equiv : (\exists x) : (\exists y,z) \mathpunct{.} \phi(x,y,z) :</mrow>
+                <mrow>\amp \equiv : (\exists x,y,z) \mathpunct{.} \phi(x,y,z)</mrow>
+            </md>
+        </p>
+        <!-- page 155 (PDF 207) -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·2} \mathpunct{.} \text{(*11·03)} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :: (\exists x,y) : (\exists z) \mathpunct{.} \phi(x,y,z) : \equiv :. (\exists x) :. (\exists y) : (\exists z) \mathpunct{.} \phi(x,y,z) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*4·2} \mathpunct{.} \text{(*11·03)} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. (\exists y) : (\exists z) \mathpunct{.} \phi(x,y,z) : \equiv : (\exists y,z) \mathpunct{.} \phi(x,y,z) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·281} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :: (\exists x) :. (\exists y) : (\exists z) \mathpunct{.} \phi(x,y,z) :. \equiv :. (\exists x) : (\exists y,z) \mathpunct{.} \phi(x,y,z) \tag{3}</mrow>
+                <!-- PDF 207: the dot before "Prop" is printed low, like a comma; read as the usual dot. -->
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \text{(*11·04)} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        All the propositions of <xref ref="star-10" text="custom">*10</xref> have analogues which hold for two or more
+        variables. The more important of these are proved in what follows.
+    </p>
+    <!-- Original: *11·3 -->
+    <paragraphs xml:id="star-11-prop-11-3">
+        <title>*11·3</title>
+        <p>
+            <m>\vdash :. p \mathpunct{.} \supset \mathpunct{.} (x,y) \mathpunct{.} \phi(x,y) : \equiv : (x,y) : p \mathpunct{.} \supset \mathpunct{.} \phi(x,y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·21} \mathpunct{.} \supset \vdash :. p \mathpunct{.} \supset \mathpunct{.} (x,y) \mathpunct{.} \phi(x,y) : \amp \equiv : (x) : p \mathpunct{.} \supset \mathpunct{.} (y) \mathpunct{.} \phi(x,y) :</mrow>
+                <mrow>\text{[*10·21·271]} \qquad \amp \equiv : (x,y) : p \mathpunct{.} \supset \mathpunct{.} \phi(x,y) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·31 -->
+    <paragraphs xml:id="star-11-prop-11-31">
+        <title>*11·31</title>
+        <p>
+            <m>\vdash :. (x,y) \mathpunct{.} \phi(x,y) : (x,y) \mathpunct{.} \psi(x,y) : \equiv : (x,y) : \phi(x,y) \mathpunct{.} \psi(x,y)</m>
+        </p>
+        <p>
+            Here the conditions of significance on the right-hand side require that
+            <m>\phi</m> and <m>\psi</m> should take arguments of the same types.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·22} \mathpunct{.} \supset \vdash :: (x,y) \mathpunct{.} \phi(x,y) : (x,y) \mathpunct{.} \psi(x,y) : \amp</mrow>
+                <mrow>\amp \equiv :. (x) :. (y) \mathpunct{.} \phi(x,y) : (y) \mathpunct{.} \psi(x,y) :.</mrow>
+                <mrow>\text{[*10·22·271]} \qquad \amp \equiv :. (x,y) : \phi(x,y) \mathpunct{.} \psi(x,y) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The proofs of most of the following propositions are conducted exactly as
+        those of <xref ref="star-11-prop-11-3" text="custom">*11·3</xref><xref ref="star-11-prop-11-31" text="custom">·31</xref> are conducted: the analogous proposition in <xref ref="star-10" text="custom">*10</xref> is used
+        twice, together with *10·27 or *10·271 or *10·28 or *10·281<!-- XREF: *10·27, *10·271, *10·28, *10·281, in star-10 --> as the case may
+        be. When proofs conform to this pattern we shall merely give references to
+        the propositions used.<!-- PDF 207: a second, fainter dot follows the full stop ("used.."); read as a speck. -->
+    </p>
+    <!-- Original: *11·311 -->
+    <paragraphs xml:id="star-11-prop-11-311">
+        <title>*11·311</title>
+        <p>
+            If <m>\phi(\hat{x},\hat{y})</m>, <m>\psi(\hat{x},\hat{y})</m> take arguments of the same type, and we have
+            <q><m>\vdash \mathpunct{.} \phi(x,y)</m></q> and <q><m>\vdash \mathpunct{.} \psi(x,y)</m>,</q> we shall have <q><m>\vdash \mathpunct{.} \phi(x,y) \mathpunct{.} \psi(x,y)</m>.</q> [Proof
+            as in *10·13.<!-- XREF: *10·13, in star-10 -->]
+        </p>
+    </paragraphs>
+    <!-- Original: *11·32 -->
+    <paragraphs xml:id="star-11-prop-11-32">
+        <title>*11·32</title>
+        <!-- The reference is printed at the right of the next line, for want of room. -->
+        <p>
+            <m>\vdash :. (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) : \supset : (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset \mathpunct{.} (x,y) \mathpunct{.} \psi(x,y) \qquad \text{[*10·27]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·33 -->
+    <paragraphs xml:id="star-11-prop-11-33">
+        <title>*11·33</title>
+        <!-- The reference is printed at the right of the next line, for want of room. -->
+        <p>
+            <m>\vdash :. (x,y) : \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} \psi(x,y) : \supset : (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} (x,y) \mathpunct{.} \psi(x,y) \qquad \text{[*10·271]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·34 -->
+    <paragraphs xml:id="star-11-prop-11-34">
+        <title>*11·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) : \supset :</mrow>
+                <mrow>(\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset \mathpunct{.} (\exists x,y) \mathpunct{.} \psi(x,y) \qquad \text{[*10·27·28]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·341 -->
+    <paragraphs xml:id="star-11-prop-11-341">
+        <title>*11·341</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (x,y) : \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} \psi(x,y) : \supset :</mrow>
+                <mrow>(\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} (\exists x,y) \mathpunct{.} \psi(x,y) \qquad \text{[*10·271·281]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·35 -->
+    <paragraphs xml:id="star-11-prop-11-35">
+        <title>*11·35</title>
+        <p>
+            <m>\vdash :. (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} p : \equiv : (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset \mathpunct{.} p \qquad \text{[*10·23·271]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·36 -->
+    <paragraphs xml:id="star-11-prop-11-36">
+        <title>*11·36</title>
+        <p>
+            <m>\vdash : \phi(z,w) \mathpunct{.} \supset \mathpunct{.} (\exists x,y) \mathpunct{.} \phi(x,y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·1} \mathpunct{.} \supset \vdash : (x,y) \mathpunct{.} \sim \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \sim \phi(z,w) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 156 (PDF 208) -->
+    <!-- Original: *11·37 -->
+    <paragraphs xml:id="star-11-prop-11-37">
+        <title>*11·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :: (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) :. (x,y) : \psi(x,y) \mathpunct{.} \supset \mathpunct{.} \chi(x,y) :.</mrow>
+                <mrow>\supset : (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \chi(x,y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+        </p>
+        <p>
+            In the following demonstration, <q>Hp</q> means the hypothesis of the
+            proposition to be proved. We shall employ this abbreviation, whenever convenient,
+            in all cases where the proposition to be proved is a hypothetical, <em>i.e.</em> is of the
+            form <q><m>p \supset q</m>.</q> Similarly <q>Hp (1)</q> will mean <q>the hypothesis of (1),</q> and
+            so on.
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·31} \mathpunct{.} \supset \vdash :: \text{Hp} \mathpunct{.} \amp \supset :. (x,y) :. \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) : \psi(x,y) \mathpunct{.} \supset \mathpunct{.} \chi(x,y) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{Syll} \mathpunct{.} \text{*11·11} \mathpunct{.} \amp \supset \vdash :. (x,y) :. \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) : \psi(x,y) \mathpunct{.} \supset \mathpunct{.} \chi(x,y) :</mrow>
+                <mrow>\amp \qquad \qquad \supset : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \chi(x,y) :.</mrow>
+                <mrow>\text{[*11·32]} \qquad \amp \supset \vdash :. (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) : \psi(x,y) \mathpunct{.} \supset \mathpunct{.} \chi(x,y) :</mrow>
+                <mrow>\amp \qquad \qquad \supset : (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \chi(x,y) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{Syll} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The above is a type of proof which recurs frequently in what follows.
+        Proofs conforming to this pattern will be indicated only by the numbers of
+        the propositions used.
+    </p>
+    <!-- Original: *11·371 -->
+    <paragraphs xml:id="star-11-prop-11-371">
+        <title>*11·371</title>
+        <p>
+            <md>
+                <mrow>\vdash :: (x,y) : \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} \psi(x,y) :. (x,y) : \psi(x,y) \mathpunct{.} \equiv \mathpunct{.} \chi(x,y) :.</mrow>
+                <mrow>\supset :. (x,y) : \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} \chi(x,y) \qquad \text{[*11·31·11·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·38 -->
+    <paragraphs xml:id="star-11-prop-11-38">
+        <title>*11·38</title>
+        <p>
+            <md>
+                <mrow>\vdash :: (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) :. \supset :.</mrow>
+                <mrow>(x,y) : \phi(x,y) \mathpunct{.} \chi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) \mathpunct{.} \chi(x,y) \qquad \text{[Fact . *11·11·32]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·39 -->
+    <paragraphs xml:id="star-11-prop-11-39">
+        <title>*11·39</title>
+        <p>
+            <md>
+                <mrow>\vdash :: (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) :. (x,y) : \chi(x,y) \mathpunct{.} \supset \mathpunct{.} \theta(x,y) :. \supset :.</mrow>
+                <mrow>(x,y) : \phi(x,y) \mathpunct{.} \chi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) \mathpunct{.} \theta(x,y) \qquad \text{[*3·47 . *11·11·32]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·391 -->
+    <paragraphs xml:id="star-11-prop-11-391">
+        <title>*11·391</title>
+        <p>
+            <md>
+                <mrow>\vdash :: (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) :. (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \chi(x,y) :.</mrow>
+                <mrow>\equiv : (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) \mathpunct{.} \chi(x,y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·76} \mathpunct{.} \qquad \amp \supset \vdash :. \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \chi(x,y) :</mrow>
+                <mrow>\amp \qquad \qquad \equiv : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) \mathpunct{.} \chi(x,y) :.</mrow>
+                <mrow>\text{[*11·11·33]} \qquad \amp \supset \vdash :. (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \chi(x,y) :</mrow>
+                <mrow>\amp \qquad \qquad \equiv : (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) \mathpunct{.} \chi(x,y) ::</mrow>
+                <mrow>\text{[*11·31]} \qquad \amp \supset \vdash :: (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) :. (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \chi(x,y) :.</mrow>
+                <mrow>\amp \qquad \qquad \equiv : (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) \mathpunct{.} \chi(x,y) ::</mrow>
+                <mrow>\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·4 -->
+    <paragraphs xml:id="star-11-prop-11-4">
+        <title>*11·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :: (x,y) : \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} \psi(x,y) :. (x,y) : \chi(x,y) \mathpunct{.} \equiv \mathpunct{.} \theta(x,y) :. \supset :.</mrow>
+                <mrow>(x,y) : \phi(x,y) \mathpunct{.} \chi(x,y) \mathpunct{.} \equiv \mathpunct{.} \psi(x,y) \mathpunct{.} \theta(x,y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·31} \mathpunct{.} \supset \vdash :: \text{Hp} \mathpunct{.} \amp \supset :. (x,y) :. \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} \psi(x,y) : \chi(x,y) \mathpunct{.} \equiv \mathpunct{.} \theta(x,y) :.</mrow>
+                <mrow>\text{[*4·38.*11·11·32]} \qquad \amp \supset :. (x,y) : \phi(x,y) \mathpunct{.} \chi(x,y) \mathpunct{.} \equiv \mathpunct{.} \psi(x,y) \mathpunct{.} \theta(x,y) ::</mrow>
+                <mrow>\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 157 (PDF 209) -->
+    <!-- Original: *11·401 -->
+    <paragraphs xml:id="star-11-prop-11-401">
+        <title>*11·401</title>
+        <p>
+            <md>
+                <mrow>\vdash :: (x,y) : \phi(x,y) \mathpunct{.} \equiv \mathpunct{.} \psi(x,y) : \supset :.</mrow>
+                <mrow>(x,y) : \phi(x,y) \mathpunct{.} \chi(x,y) \mathpunct{.} \equiv \mathpunct{.} \psi(x,y) \mathpunct{.} \chi(x,y) \qquad \left[\text{*11·4} \, \frac{\chi}{\theta} \mathpunct{.} \text{Id}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·41 -->
+    <paragraphs xml:id="star-11-prop-11-41">
+        <title>*11·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (\exists x,y) \mathpunct{.} \phi(x,y) : \vee : (\exists x,y) \mathpunct{.} \psi(x,y) :</mrow>
+                <mrow>\equiv : (\exists x,y) : \phi(x,y) \mathpunct{.} \vee \mathpunct{.} \psi(x,y) \qquad \text{[*10·42·281]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·42 -->
+    <paragraphs xml:id="star-11-prop-11-42">
+        <title>*11·42</title>
+        <!-- The reference is printed at the right of the next line, for want of room. -->
+        <p>
+            <m>\vdash :. (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \psi(x,y) \mathpunct{.} \supset : (\exists x,y) \mathpunct{.} \phi(x,y) : (\exists x,y) \mathpunct{.} \psi(x,y) \qquad \text{[*10·5]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·421 -->
+    <paragraphs xml:id="star-11-prop-11-421">
+        <title>*11·421</title>
+        <!-- The reference is printed at the right of the next line, for want of room. -->
+        <p>
+            <md>
+                <mrow>\vdash :. (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \vee \mathpunct{.} (x,y) \mathpunct{.} \psi(x,y) : \supset : (x,y) : \phi(x,y) \mathpunct{.} \vee \mathpunct{.} \psi(x,y)</mrow>
+                <mrow>\left[\text{*11·42} \, \frac{\sim \phi, \ \sim \psi}{\phi, \ \psi} \mathpunct{.} \text{Transp} \mathpunct{.} \text{*4·56}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·43 -->
+    <paragraphs xml:id="star-11-prop-11-43">
+        <title>*11·43</title>
+        <p>
+            <m>\vdash :. (\exists x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} p : \equiv : (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset \mathpunct{.} p \qquad \text{[*10·34·281]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·44 -->
+    <paragraphs xml:id="star-11-prop-11-44">
+        <title>*11·44</title>
+        <p>
+            <m>\vdash :. (x,y) : \phi(x,y) \mathpunct{.} \vee \mathpunct{.} p : \equiv : (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \vee \mathpunct{.} p \qquad \text{[*10·2·271]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·45 -->
+    <paragraphs xml:id="star-11-prop-11-45">
+        <title>*11·45</title>
+        <p>
+            <m>\vdash :. (\exists x,y) : p \mathpunct{.} \phi(x,y) : \equiv : p : (\exists x,y) \mathpunct{.} \phi(x,y) \qquad \text{[*10·35·281]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·46 -->
+    <paragraphs xml:id="star-11-prop-11-46">
+        <title>*11·46</title>
+        <p>
+            <m>\vdash :. (\exists x,y) : p \mathpunct{.} \supset \mathpunct{.} \phi(x,y) : \equiv : p \mathpunct{.} \supset \mathpunct{.} (\exists x,y) \mathpunct{.} \phi(x,y) \qquad \text{[*10·37·281]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·47 -->
+    <paragraphs xml:id="star-11-prop-11-47">
+        <title>*11·47</title>
+        <p>
+            <m>\vdash :. (x,y) : p \mathpunct{.} \phi(x,y) : \equiv : p : (x,y) \mathpunct{.} \phi(x,y) \qquad \text{[*10·33·271]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·5 -->
+    <paragraphs xml:id="star-11-prop-11-5">
+        <title>*11·5</title>
+        <p>
+            <m>\vdash :. (\exists x) : \sim \{(y) \mathpunct{.} \phi(x,y)\} : \equiv : \sim \{(x,y) \mathpunct{.} \phi(x,y)\} : \equiv : (\exists x,y) \mathpunct{.} \sim \phi(x,y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·253} \mathpunct{.} \supset \vdash :. (\exists x) : \sim \{(y) \mathpunct{.} \phi(x,y)\} : \amp \equiv : \sim \{(x) : (y) \mathpunct{.} \phi(x,y)\} :</mrow>
+                <mrow>\text{[(*11·01)]} \qquad \amp \equiv : \sim \{(x,y) \mathpunct{.} \phi(x,y)\} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·253} \mathpunct{.} \supset \vdash : \sim \{(y) \mathpunct{.} \phi(x,y)\} \mathpunct{.} \qquad \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} \sim \phi(x,y) :</mrow>
+                <mrow>\text{[*10·11·281]} \supset \vdash :. (\exists x) : \sim \{(y) \mathpunct{.} \phi(x,y)\} : \amp \equiv : (\exists x) : (\exists y) \mathpunct{.} \sim \phi(x,y) :</mrow>
+                <mrow>\text{[(*11·03)]} \qquad \amp \equiv : (\exists x,y) \mathpunct{.} \sim \phi(x,y) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·51 -->
+    <paragraphs xml:id="star-11-prop-11-51">
+        <title>*11·51</title>
+        <p>
+            <m>\vdash :. (\exists x) : (y) \mathpunct{.} \phi(x,y) : \equiv : \sim \{(x) : (\exists y) \mathpunct{.} \sim \phi(x,y)\}</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·252} \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash :. (\exists x) : (y) \mathpunct{.} \phi(x,y) : \amp \equiv : \sim [(x) : \sim (y) \mathpunct{.} \phi(x,y)] \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·253} \mathpunct{.} \supset \vdash :. \sim (y) \mathpunct{.} \phi(x,y) \mathpunct{.} \qquad \amp \equiv : (\exists y) \mathpunct{.} \sim \phi(x,y) :.</mrow>
+                <mrow>\text{[*10·11·271]} \supset \vdash :. (x) : \sim (y) \mathpunct{.} \phi(x,y) : \qquad \amp \equiv : (x) : (\exists y) \mathpunct{.} \sim \phi(x,y) :.</mrow>
+                <mrow>\text{[Transp]} \qquad \supset \vdash :. \sim [(x) : \sim \{(y) \mathpunct{.} \phi(x,y)\}] \mathpunct{.} \qquad \amp \equiv : \sim \{(x) : (\exists y) \mathpunct{.} \sim \phi(x,y)\} \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·52 -->
+    <paragraphs xml:id="star-11-prop-11-52">
+        <title>*11·52</title>
+        <p>
+            <m>\vdash :. (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \psi(x,y) \mathpunct{.} \equiv \mathpunct{.} \sim \{(x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \sim \psi(x,y)\}</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·51·62} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \sim \{\phi(x,y) \mathpunct{.} \psi(x,y)\} \mathpunct{.} \qquad \amp \equiv : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \sim \psi(x,y) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·33} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. (x,y) \mathpunct{.} \sim \{\phi(x,y) \mathpunct{.} \psi(x,y)\} : \amp \equiv : (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \sim \psi(x,y) \tag{2}</mrow>
+                <!-- PDF 209: the page prints a colon after the assertion sign here ("⊢ : (2)"), where the other final lines have a dot. -->
+                <mrow>\vdash : (2) \mathpunct{.} \text{Transp} \mathpunct{.} \text{*11·22} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·521 -->
+    <paragraphs xml:id="star-11-prop-11-521">
+        <title>*11·521</title>
+        <!-- The reference is printed at the right of the next line, for want of room. -->
+        <p>
+            <md>
+                <mrow>\vdash :. \sim (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \sim \psi(x,y) \mathpunct{.} \equiv : (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y)</mrow>
+                <mrow>\left[\text{*11·52} \mathpunct{.} \text{Transp} \mathpunct{.} \frac{\sim \psi(x,y)}{\psi(x,y)}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 158 (PDF 210) -->
+    <!-- Original: *11·53 -->
+    <paragraphs xml:id="star-11-prop-11-53">
+        <title>*11·53</title>
+        <p>
+            <m>\vdash :. (x,y) \mathpunct{.} \phi x \supset \psi y \mathpunct{.} \equiv : (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (y) \mathpunct{.} \psi y</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·21·271} \mathpunct{.} \supset \vdash :. (x,y) \mathpunct{.} \phi x \supset \psi y \mathpunct{.} \amp \equiv : (x) : \phi x \mathpunct{.} \supset \mathpunct{.} (y) \mathpunct{.} \psi y :</mrow>
+                <mrow>\text{[*10·23]} \qquad \amp \equiv : (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (y) \mathpunct{.} \psi y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·54 -->
+    <paragraphs xml:id="star-11-prop-11-54">
+        <title>*11·54</title>
+        <p>
+            <m>\vdash :. (\exists x,y) \mathpunct{.} \phi x \mathpunct{.} \psi y \mathpunct{.} \equiv : (\exists x) \mathpunct{.} \phi x : (\exists y) \mathpunct{.} \psi y</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·35} \mathpunct{.} \supset \vdash :. (\exists y) \mathpunct{.} \phi x \mathpunct{.} \psi y \mathpunct{.} \qquad \amp \equiv : \phi x : (\exists y) \mathpunct{.} \psi y :.</mrow>
+                <mrow>\text{[*10·11·281]} \supset \vdash :. (\exists x,y) \mathpunct{.} \phi x \mathpunct{.} \psi y \mathpunct{.} \amp \equiv : (\exists x) : \phi x : (\exists y) \mathpunct{.} \psi y :</mrow>
+                <mrow>\text{[*10·35]} \qquad \amp \equiv : (\exists x) \mathpunct{.} \phi x : (\exists y) \mathpunct{.} \psi y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition is very often used.
+    </p>
+    <!-- Original: *11·55 -->
+    <paragraphs xml:id="star-11-prop-11-55">
+        <title>*11·55</title>
+        <p>
+            <m>\vdash :. (\exists x,y) \mathpunct{.} \phi x \mathpunct{.} \psi(x,y) \mathpunct{.} \equiv : (\exists x) : \phi x : (\exists y) \mathpunct{.} \psi(x,y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·35} \mathpunct{.} \supset \vdash :. (\exists y) \mathpunct{.} \phi x \mathpunct{.} \psi(x,y) \mathpunct{.} \qquad \amp \equiv : \phi x : (\exists y) \mathpunct{.} \psi(x,y) :.</mrow>
+                <mrow>\text{[*10·11]} \qquad \supset \vdash :. (x) :. (\exists y) \mathpunct{.} \phi x \mathpunct{.} \psi(x,y) \mathpunct{.} \amp \equiv : \phi x : (\exists y) \mathpunct{.} \psi(x,y) :.</mrow>
+                <mrow>\text{[*10·281]} \supset \vdash :. (\exists x) : (\exists y) \mathpunct{.} \phi x \mathpunct{.} \psi(x,y) \mathpunct{.} \amp \equiv : (\exists x) : \phi x : (\exists y) \mathpunct{.} \psi(x,y) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition is very often used.
+    </p>
+    <!-- Original: *11·56 -->
+    <paragraphs xml:id="star-11-prop-11-56">
+        <title>*11·56</title>
+        <!-- PDF 210: the dots after the assertion sign are worn (an upper dot doubled); read as ":." -->
+        <p>
+            <m>\vdash :. (x) \mathpunct{.} \phi x : (y) \mathpunct{.} \psi y : \equiv : (x,y) \mathpunct{.} \phi x \mathpunct{.} \psi y</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·33} \mathpunct{.} \supset \vdash :: (x) \mathpunct{.} \phi x : (y) \mathpunct{.} \psi y : \amp \equiv :. (x) :. \phi x : (y) \mathpunct{.} \psi y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·33} \mathpunct{.} \supset \vdash :. \qquad \phi x : (y) \mathpunct{.} \psi y : \amp \equiv : (y) \mathpunct{.} \phi x \mathpunct{.} \psi y :.</mrow>
+                <mrow>\text{[*10·11]} \qquad \supset \vdash :. (x) :. \phi x : (y) \mathpunct{.} \psi y : \amp \equiv : (y) \mathpunct{.} \phi x \mathpunct{.} \psi y :.</mrow>
+                <mrow>\text{[*10·271]} \qquad \supset \vdash :: (x) :. \phi x : (y) \mathpunct{.} \psi y :. \amp \equiv : (x) : (y) \mathpunct{.} \phi x \mathpunct{.} \psi y :</mrow>
+                <mrow>\text{[(*11·01)]} \qquad \amp \equiv : (x,y) \mathpunct{.} \phi x \mathpunct{.} \psi y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·57 -->
+    <paragraphs xml:id="star-11-prop-11-57">
+        <title>*11·57</title>
+        <p>
+            <m>\vdash : (x) \mathpunct{.} \phi x \mathpunct{.} \equiv \mathpunct{.} (x,y) \mathpunct{.} \phi x \mathpunct{.} \phi y \qquad \text{[*11·56 . *4·24]}</m>
+        </p>
+    </paragraphs>
+    <p>
+        The use of *4·24<!-- XREF: *4·24, in star-4 --> here depends upon the fact that <m>(x) \mathpunct{.} \phi x</m> and <m>(y) \mathpunct{.} \phi y</m> are
+        the same proposition.
+    </p>
+    <!-- Original: *11·58 -->
+    <paragraphs xml:id="star-11-prop-11-58">
+        <title>*11·58</title>
+        <p>
+            <m>\vdash : (\exists x) \mathpunct{.} \phi x \mathpunct{.} \equiv \mathpunct{.} (\exists x,y) \mathpunct{.} \phi x \mathpunct{.} \phi y \qquad \text{[*11·54 . *4·24]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·59 -->
+    <paragraphs xml:id="star-11-prop-11-59">
+        <title>*11·59</title>
+        <p>
+            <m>\vdash :. \phi x \mathpunct{.} \supset_x \mathpunct{.} \psi x : \equiv : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset_{x,y} \mathpunct{.} \psi x \mathpunct{.} \psi y</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·57} \mathpunct{.} \supset \vdash :. \phi x \mathpunct{.} \supset_x \mathpunct{.} \psi x : \amp \equiv : (x,y) : \phi x \mathpunct{.} \supset \mathpunct{.} \psi x : \phi y \mathpunct{.} \supset \mathpunct{.} \psi y :</mrow>
+                <mrow>\text{[*3·47.*11·32]} \qquad \amp \supset : (x,y) : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset \mathpunct{.} \psi x \mathpunct{.} \psi y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*11·1} \mathpunct{.} \supset \vdash :. \amp (x,y) : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset \mathpunct{.} \psi x \mathpunct{.} \psi y : \supset : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset \mathpunct{.} \psi x \mathpunct{.} \psi y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \frac{x}{y} \mathpunct{.} \text{*4·24} \mathpunct{.} \supset \vdash :. \amp \text{Hp} \, (2) \mathpunct{.} \supset : \phi x \mathpunct{.} \supset \mathpunct{.} \psi x \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\amp \vdash :. (x,y) : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset \mathpunct{.} \psi x \mathpunct{.} \psi y : \supset : \phi x \mathpunct{.} \supset_x \mathpunct{.} \psi x \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 159 (PDF 211) -->
+    <!-- Original: *11·6 -->
+    <paragraphs xml:id="star-11-prop-11-6">
+        <title>*11·6</title>
+        <p>
+            <m>\vdash :: (\exists x) :. (\exists y) \mathpunct{.} \phi(x,y) \mathpunct{.} \psi y : \chi x :. \equiv :. (\exists y) :. (\exists x) \mathpunct{.} \phi(x,y) \mathpunct{.} \chi x : \psi y</m>
+        </p>
+        <p>
+            This proposition is very frequently employed in subsequent proofs.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·35} \mathpunct{.} \supset \vdash :. (\exists y) \mathpunct{.} \phi(x,y) \mathpunct{.} \psi y : \chi x : \amp \equiv : (\exists y) : \phi(x,y) \mathpunct{.} \psi y \mathpunct{.} \chi x :.</mrow>
+                <mrow>\text{[*10·11·281]} \supset \vdash :: (\exists x) :. (\exists y) \mathpunct{.} \phi(x,y) \mathpunct{.} \psi y : \chi x : \amp</mrow>
+                <mrow>\amp \equiv :. (\exists x) :. (\exists y) \mathpunct{.} \phi(x,y) \mathpunct{.} \psi y \mathpunct{.} \chi x :.</mrow>
+                <mrow>\text{[*11·23]} \qquad \amp \equiv :. (\exists y) :. (\exists x) \mathpunct{.} \phi(x,y) \mathpunct{.} \psi y \mathpunct{.} \chi x :.</mrow>
+                <mrow>\text{[*11·341.Perm]} \qquad \amp \equiv :. (\exists y) :. (\exists x) \mathpunct{.} \phi(x,y) \mathpunct{.} \chi x \mathpunct{.} \psi y :.</mrow>
+                <!-- PDF 211: the lower dot of the ":." after "(∃y)" is printed as a comma; read as ":." -->
+                <mrow>\text{[*10·35·281]} \qquad \amp \equiv :. (\exists y) :. (\exists x) \mathpunct{.} \phi(x,y) \mathpunct{.} \chi x : \psi y :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·61 -->
+    <paragraphs xml:id="star-11-prop-11-61">
+        <title>*11·61</title>
+        <p>
+            <m>\vdash :. (\exists y) : \phi x \mathpunct{.} \supset_x \mathpunct{.} \psi(x,y) : \supset : \phi x \mathpunct{.} \supset_x \mathpunct{.} (\exists y) \mathpunct{.} \psi(x,y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·26} \mathpunct{.} \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. (x) :. (\exists y) : \phi x \mathpunct{.} \supset \mathpunct{.} \psi(x,y) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·37} \mathpunct{.} \supset \vdash :. (\exists y) : \phi x \mathpunct{.} \supset \mathpunct{.} \psi(x,y) : \supset : \phi x \mathpunct{.} \supset \mathpunct{.} (\exists y) \mathpunct{.} \psi(x,y) :.</mrow>
+                <mrow>\text{[*10·11·27]} \supset \vdash :: (x) :. (\exists y) : \phi x \mathpunct{.} \supset \mathpunct{.} \psi(x,y) :. \supset :. (x) : \phi x \mathpunct{.} \supset \mathpunct{.} (\exists y) \mathpunct{.} \psi(x,y) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·62 -->
+    <paragraphs xml:id="star-11-prop-11-62">
+        <title>*11·62</title>
+        <p>
+            <m>\vdash :: \phi x \mathpunct{.} \psi(x,y) \mathpunct{.} \supset_{x,y} \mathpunct{.} \chi(x,y) : \equiv :. \phi x \mathpunct{.} \supset_x : \psi(x,y) \mathpunct{.} \supset_y \mathpunct{.} \chi(x,y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·87} \mathpunct{.} \text{*11·11·33} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \phi x \mathpunct{.} \psi(x,y) \mathpunct{.} \supset_{x,y} \mathpunct{.} \chi(x,y) : \amp \equiv :. (x,y) :. \phi x \mathpunct{.} \supset : \psi(x,y) \mathpunct{.} \supset \mathpunct{.} \chi(x,y)</mrow>
+                <mrow>\text{[*10·21·11·271]} \qquad \amp \equiv :. (x) :. \phi x \mathpunct{.} \supset : (y) : \psi(x,y) \mathpunct{.} \supset \mathpunct{.} \chi(x,y) ::</mrow>
+                <mrow>\amp \qquad \qquad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·63 -->
+    <paragraphs xml:id="star-11-prop-11-63">
+        <title>*11·63</title>
+        <p>
+            <m>\vdash :. \sim (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset : \phi(x,y) \mathpunct{.} \supset_{x,y} \mathpunct{.} \psi(x,y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*2·21} \mathpunct{.} \text{*11·11} \mathpunct{.} \amp \supset \vdash :. (x,y) :. \sim \phi(x,y) \mathpunct{.} \supset : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) :.</mrow>
+                <mrow>\text{[*11·32]} \qquad \amp \supset \vdash :. (x,y) \mathpunct{.} \sim \phi(x,y) \mathpunct{.} \supset : (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) :.</mrow>
+                <mrow>\text{[*11·25]} \qquad \amp \supset \vdash :. \sim (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset : (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) :.</mrow>
+                <mrow>\amp \qquad \qquad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *11·7 -->
+    <paragraphs xml:id="star-11-prop-11-7">
+        <title>*11·7</title>
+        <p>
+            <m>\vdash :. (\exists x,y) : \phi(x,y) \mathpunct{.} \vee \mathpunct{.} \phi(y,x) : \equiv \mathpunct{.} (\exists x,y) \mathpunct{.} \phi(x,y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·41} \mathpunct{.} \supset \vdash :. (\exists x,y) : \phi(x,y) \mathpunct{.} \vee \mathpunct{.} \phi(y,x) : \amp</mrow>
+                <mrow>\amp \equiv : (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \vee \mathpunct{.} (\exists x,y) \mathpunct{.} \phi(y,x) :</mrow>
+                <!-- PDF 211: specks beside the dot after "(∃x, y)" and over the y of "φ(x, y)" in this line; not part of the print. -->
+                <mrow>\text{[*11·23]} \qquad \amp \equiv : (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \vee \mathpunct{.} (\exists y,x) \mathpunct{.} \phi(y,x) :</mrow>
+                <mrow>\text{[*4·25]} \qquad \amp \equiv : (\exists x,y) \mathpunct{.} \phi(x,y) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        In the last line of the above proof, use is made of the fact that
+        <md>
+            <mrow>(\exists x,y) \mathpunct{.} \phi(x,y) \text{ and } (\exists y,x) \mathpunct{.} \phi(y,x)</mrow>
+        </md>
+        are the same proposition.
+    </p>
+    <p>
+        The first use of the following proposition occurs in the proof of *234·12.<!-- XREF: *234·12, in Volume II of Principia Mathematica, not in this book -->
+        Its utility lies in its enabling us to pass from a hypothesis
+        <md>
+            <mrow>\phi z \mathpunct{.} \chi w \mathpunct{.} \supset_{z,w} \mathpunct{.} \psi z \mathpunct{.} \theta w,</mrow>
+        </md>
+        containing two apparent variables, to the product of two hypotheses each
+        containing only one.
+    </p>
+
+    <!-- page 160 (PDF 212) -->
+    <!-- Original: *11·71 -->
+    <paragraphs xml:id="star-11-prop-11-71">
+        <title>*11·71</title>
+        <p>
+            <md>
+                <mrow>\vdash :: (\exists z) \mathpunct{.} \phi z : (\exists w) \mathpunct{.} \chi w : \supset :.</mrow>
+                <mrow>\phi z \mathpunct{.} \supset_z \mathpunct{.} \psi z : \chi w \mathpunct{.} \supset_w \mathpunct{.} \theta w : \equiv : \phi z \mathpunct{.} \chi w \mathpunct{.} \supset_{z,w} \mathpunct{.} \psi z \mathpunct{.} \theta w</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \text{*3·47} \mathpunct{.} \supset \vdash :. \amp \phi z \mathpunct{.} \supset_z \mathpunct{.} \psi z : \chi w \mathpunct{.} \supset_w \mathpunct{.} \theta w :</mrow>
+                <mrow>\amp \qquad \qquad \supset : \phi z \mathpunct{.} \chi w \mathpunct{.} \supset \mathpunct{.} \psi z \mathpunct{.} \theta w \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·3} \mathpunct{.} \supset \vdash :. \amp \phi z \mathpunct{.} \supset_z \mathpunct{.} \psi z : \chi w \mathpunct{.} \supset_w \mathpunct{.} \theta w :</mrow>
+                <mrow>\amp \qquad \qquad \supset : \phi z \mathpunct{.} \chi w \mathpunct{.} \supset_{z,w} \mathpunct{.} \psi z \mathpunct{.} \theta w \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \supset \vdash :: \amp \phi z \mathpunct{.} \chi w \mathpunct{.} \supset_{z,w} \mathpunct{.} \psi z \mathpunct{.} \theta w : \supset :. \phi z \mathpunct{.} \chi w \mathpunct{.} \supset_w \mathpunct{.} \psi z \mathpunct{.} \theta w :.</mrow>
+                <mrow>\text{[*10·28]} \qquad \amp \qquad \qquad \supset :. (\exists w) \mathpunct{.} \phi z \mathpunct{.} \chi w \mathpunct{.} \supset \mathpunct{.} (\exists w) \mathpunct{.} \psi z \mathpunct{.} \theta w :.</mrow>
+                <mrow>\text{[*10·35]} \qquad \amp \qquad \qquad \supset :. \phi z : (\exists w) \mathpunct{.} \chi w : \supset : \psi z : (\exists w) \mathpunct{.} \theta w \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{Comm} \mathpunct{.} \text{*3·26} \mathpunct{.} \supset \vdash :: \amp (\exists w) \mathpunct{.} \chi w : \supset :. \phi z \mathpunct{.} \chi w \mathpunct{.} \supset_{z,w} \mathpunct{.} \psi z \mathpunct{.} \theta w :</mrow>
+                <mrow>\amp \qquad \qquad \supset : \phi z \mathpunct{.} \supset \mathpunct{.} \psi z \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset \vdash :: \amp (\exists w) \mathpunct{.} \chi w \mathpunct{.} \supset :. \phi z \mathpunct{.} \chi w \mathpunct{.} \supset_{z,w} \mathpunct{.} \psi z \mathpunct{.} \theta w :</mrow>
+                <mrow>\amp \qquad \qquad \supset : \phi z \mathpunct{.} \supset_z \mathpunct{.} \psi z \tag{5}</mrow>
+                <mrow>\text{Similarly} \qquad \vdash :: \amp (\exists z) \mathpunct{.} \phi z \mathpunct{.} \supset :. \phi z \mathpunct{.} \chi w \mathpunct{.} \supset_{z,w} \mathpunct{.} \psi z \mathpunct{.} \theta w :</mrow>
+                <mrow>\amp \qquad \qquad \supset : \chi w \mathpunct{.} \supset_w \mathpunct{.} \theta w \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (5) \mathpunct{.} (6) \mathpunct{.} \text{*3·47} \mathpunct{.} \text{Comp} \mathpunct{.} \supset \amp</mrow>
+                <!-- PDF 212: the ":." after "Hp . ⊃" is worn, with an extra dot; read as ":." -->
+                <mrow>\vdash :: \text{Hp} \mathpunct{.} \supset :. \amp \phi z \mathpunct{.} \chi w \mathpunct{.} \supset_{z,w} \mathpunct{.} \psi z \mathpunct{.} \theta w : \supset : \phi z \mathpunct{.} \supset_z \mathpunct{.} \psi z : \chi w \mathpunct{.} \supset_w \mathpunct{.} \theta w \tag{7}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (7) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
