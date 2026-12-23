@@ -104,7 +104,7 @@
         earlier portions, to read the summaries of previous parts, sections, and
         numbers, since these give explanations of the ideas involved and statements of
         the principal propositions proved. The proofs in <xref ref="part-1" text="custom">Part I</xref>,
-        <xref ref="part-1-section-a" text="custom">Section A</xref>, however,
+        Section A<!-- XREF: Part I, Section A in part-1-section-a -->, however,
         are necessary, since in the course of them the manner of stating proofs is
         explained. The proofs of the earliest propositions are given without the
         omission of any step, but as the work proceeds the proofs are gradually
@@ -157,7 +157,7 @@
         and the Summaries are wholly explanatory, and form no part of the chain of
         deductions. The explanation of the hierarchy of types in the
         <xref ref="introduction" text="custom">Introduction</xref>
-        differs slightly from that given in <xref ref="star-12" text="custom">∗12</xref> of the body of the work. The latter
+        differs slightly from that given in ∗12<!-- XREF: *12 in star-12 --> of the body of the work. The latter
         explanation is stricter and is that which is assumed throughout the rest of
         the book.
     </p>

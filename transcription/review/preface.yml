@@ -1,0 +1,17 @@
+entry: preface
+decisions:
+  - pdf_page: 12
+    where: "p. vi, paragraph 'We have found it necessary', 'The proofs in Part I, Section A, however'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "part-1-section-a is still a placeholder; the live xref is replaced by the printed words 'Section A' with an XREF comment (the xref to Part I, a transcribed part, stays)"
+  - pdf_page: 13
+    where: "p. vii, paragraph 'Our logical system is wholly contained', 'differs slightly from that given in *12'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-12 is still a placeholder; the live xref is replaced by the printed '∗12' with an XREF comment"
+summary: "Only one reviewer file was present (claude). Both findings were correct: two live xrefs pointed into placeholder entries (Section A, *12) and now stand as printed words with XREF comments; the text otherwise matches the scan."
