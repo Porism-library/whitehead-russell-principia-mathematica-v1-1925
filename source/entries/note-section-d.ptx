@@ -1,7 +1,132 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="note-section-d" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Note to Section D</title>
-    <p>
-        Not yet transcribed (printed pages 299-301).
-    </p>
+    <!-- The note has no displays.  Its one run-in italic heading, "General Observations on -->
+    <!-- Relations.", opens a paragraphs division that runs to the end of the note.           -->
+
+    <!-- page 299 (PDF 351) -->
+    <paragraphs xml:id="note-section-d-general-observations">
+        <title>General Observations on Relations</title>
+        <p>
+            The notion of <q>relation</q> is so general
+            that it is important to realize the different sorts of relations to which the
+            notations defined in the preceding section may be applied.  It often happens
+            that a proposition which holds for any relation is only important for relations
+            of certain kinds; hence it is desirable that the reader should have in mind
+            some of the principal kinds of relations.  Of the various uses to which different
+            sorts of relations may be put, there are three which are specially important,
+            namely (1) to give rise to descriptive functions, (2) to establish correlations
+            between different classes, (3) to generate series.  Let us consider these in
+            succession.
+        </p>
+        <p>
+            (1) In order that a relation <m>R</m> may give rise to a descriptive function,
+            it must be such that the referent is unique when the relatum is given.
+            Thus, for example, the relations Cnv, <m>\overrightarrow{R}</m>, <m>\overleftarrow{R}</m>, <m>\mathrm{D}</m>, <m>\convdom</m>, <m>C</m>, <m>R_{\in}</m>, defined above,
+            all give rise to descriptive functions.  In general, if <m>R</m> gives rise to a
+            descriptive function, there will be a certain class, namely <m>\convdom\text{‘}R</m>, to which
+            the argument of the function must belong in order that the function may
+            have a value for that argument.  For example, taking the sine as an illustration,
+            and writing <q><m>\mathrm{sin}\text{‘}y</m></q> instead of <q><m>\mathrm{sin}\, y</m>,</q> <m>y</m> must be a number in order
+            that <m>\mathrm{sin}\text{‘}y</m> may exist.  Then <m>\breve{\mathrm{sin}}</m> is the relation of <m>y</m> to <m>x</m> when <m>x = \mathrm{sin}\text{‘}y</m>.  If
+            we put <m>\alpha =</m> numbers between <m>-\pi/2</m> and <m>\pi/2</m>, both included, <m>\mathrm{sin} \upharpoonright \alpha</m> will be the
+            relation of <m>x</m> to <m>y</m> when <m>x = \mathrm{sin}\text{‘}y</m> and <m>-\pi/2 \leq y \leq \pi/2</m>.  The converse of this
+            relation, which is <m>\alpha \upharpoonleft \breve{\mathrm{sin}}</m>, will also give rise to a descriptive function; thus
+            <m>(\alpha \upharpoonleft \breve{\mathrm{sin}})\text{‘}x =</m> that value of <m>\mathrm{sin}^{-1} x</m> which lies between <m>-\pi/2</m> and <m>\pi/2</m>.  This
+            illustrates a case which arises very frequently, namely, that a relation <m>R</m>
+            does not, as it stands, give rise to a descriptive function, but does do so
+            when its domain or converse domain is suitably limited.  Thus for example
+            the relation <q>parent</q> does not give rise to a descriptive function, but does
+            do so when its domain is limited to males or limited to females.  The relation
+            <q>square root,</q> similarly, gives rise to a descriptive function when its domain
+            is limited to positive numbers, or limited to negative numbers.  The relation
+            <q>wife</q> gives rise to a descriptive function when its converse domain is limited
+            to Christian men, but not when Mohammedans are included.  The domain
+            of a relation which gives rise to a descriptive function without limiting its
+            domain or converse domain consists of all possible values of the function; the
+            converse domain consists of all possible arguments to the function.  Again, if
+            <m>R</m> gives rise to a descriptive function, <m>\overleftarrow{R}\text{‘}x</m> will be the class of those arguments
+            for which the value of the function is <m>x</m>.  Thus <m>\overleftarrow{\mathrm{sin}}\text{‘}x</m> consists of all numbers
+            <!-- page 300 (PDF 352) -->
+            whose sine is <m>x</m>, <em>i.e.</em> all values of <m>\mathrm{sin}^{-1} x</m>.  Again, <m>\mathrm{sin}\text{“}\alpha</m> will be the sines of the
+            various members of <m>\alpha</m>.  If <m>\alpha</m> is a class of numbers, then, by the notation of <xref ref="star-38" text="custom">*38</xref>,
+            <m>2 \times \text{“}\alpha</m> will be the doubles of those numbers, <m>3 \times \text{“}\alpha</m> the trebles of them, and
+            so on.  To take another illustration, let <m>\alpha</m> be a pencil of lines, and let <m>R\text{‘}x</m> be
+            the intersection of a line <m>x</m> with a given transversal.  Then <m>R\text{“}\alpha</m> will be the
+            intersections of lines belonging to the pencil with the transversal.
+        </p>
+        <p>
+            (2) Relations which establish a correlation between two classes are really
+            a particular case of relations giving rise to descriptive functions, namely the
+            case in which the converse relation also gives rise to a descriptive function.
+            In this case, the relation is <q>one-one,</q> <em>i.e.</em> given the referent, the relatum is
+            determinate, and vice versa.  A relation which is to be conceived as a correlation
+            will generally be denoted by <m>S</m> or <m>T</m>.  In such cases, we are as a rule less
+            interested in the particular terms <m>x</m> and <m>y</m> for which <m>xRy</m>, than in classes of
+            such terms.  We generally, in such cases, have some class <m>\beta</m> contained in the
+            converse domain of our relation <m>S</m>, and we have a class <m>\alpha</m> such that <m>\alpha = S\text{“}\beta</m>.
+            In this case, the relation <m>S</m> correlates the members of <m>\alpha</m> and the members of
+            <m>\beta</m>.  We shall have also <m>\beta = \breve{S}\text{“}\alpha</m>, so that, for such a relation, the correlation is
+            reciprocal.  Such relations are fundamental in arithmetic, since they are used
+            in defining what is meant by saying that two classes (or series) have the same
+            cardinal (or ordinal) number of terms.
+        </p>
+        <p>
+            (3) Relations which give rise to series will in general be denoted by <m>P</m>
+            or <m>Q</m>, and in propositions whose chief importance lies in their application to
+            series we shall also, as a rule, denote a variable relation by <m>P</m> or <m>Q</m>.  When
+            <m>P</m> is used, it may be read as <q>precedes.</q>  Then <m>\breve{P}</m> may be read <q>follows,</q>
+            <m>\overrightarrow{P}\text{‘}x</m> may be read <q>predecessors of <m>x</m>,</q> <m>\overleftarrow{P}\text{‘}x</m> may be read <q>followers of <m>x</m>.</q>
+            <m>\mathrm{D}\text{‘}P</m> will be all members of the series generated by <m>P</m> except the last (if any),
+            <m>\convdom\text{‘}P</m> will be all members of the series except the first (if any), <m>C\text{‘}P</m> will be
+            all the members of the series.  <m>P\text{“}\alpha</m> will consist of all terms preceding some
+            member of <m>\alpha</m>.  Suppose, for example, that our series is the series of real numbers,
+            and that <m>\alpha</m> is the class of members of an ascending series <m>x_1, x_2, x_3, \ldots x_\nu, \ldots</m>.
+            Then <m>P\text{“}\alpha</m> will be the segment of the real numbers defined by this series, <em>i.e.</em>
+            it will be all the predecessors of the limit of the series.  (In the event of the
+            series <m>x_1, x_2, x_3, \ldots x_\nu, \ldots</m> growing without limit, <m>P\text{“}\alpha</m> will be the whole series
+            of real numbers.)
+        </p>
+        <p>
+            It very often happens that a relation has more or less of a serial character,
+            without having all the characteristics necessary for generating series.  Take,
+            for example, the relation of son to father.  It is obvious that by means of
+            this relation series can be generated which start from any man and end with
+            Adam.  But these series are not the field of the relation in question; moreover
+            this relation is not <em>transitive</em>, <em>i.e.</em> a son of a son of <m>x</m> is not a son of <m>x</m>.
+            If, however, we substitute for <q>son</q> the relation <q>descendant in the direct
+            <!-- page 301 (PDF 353) -->
+            male line</q> (which can be defined in terms of <q>son</q> by the method explained
+            in <xref ref="star-90" text="custom">*90</xref> and <xref ref="star-91" text="custom">*91</xref>), and if we limit the converse domain of this relation to
+            ancestors of <m>x</m> in the direct male line, we obtain a new relation which <em>is</em>
+            serial, and has for its field <m>x</m> and all his ancestors in the direct male line.
+            Again, one relation may generate a number of series, as for example the
+            relation <q><m>x</m> is east of <m>y</m>.</q>  If <m>x</m> and <m>y</m> are points on the earth's surface, and in
+            the eastern hemisphere, this relation generates one series for every parallel
+            of latitude.  By confining the field of the relation further to one parallel of
+            latitude, we obtain a relation which generates a series.  (The reason for
+            confining <m>x</m> and <m>y</m> to one hemisphere is to insure that the relation shall be
+            transitive, since otherwise we might have <m>x</m> east of <m>y</m> and <m>y</m> east of <m>z</m>, but <m>x</m>
+            west of <m>z</m>.)
+        </p>
+        <p>
+            A relation may have the characteristics of all the three kinds of relations,
+            provided we include in the third kind all those which lead to series by some
+            such limitations as those just described.  For example, the relation <m>+1</m>,
+            <em>i.e.</em> (in virtue of the notation of <xref ref="star-38" text="custom">*38</xref>) the relation of <m>x + 1</m> to <m>x</m>, where <m>x</m> is
+            supposed to be a finite cardinal integer, has the characteristics of all three
+            kinds of relations.  In the first place, it leads to the descriptive function
+            <m>(+1)\text{‘}x</m>, <em>i.e.</em> <m>x + 1</m>.  In the second place, it correlates with any class <m>\alpha</m> of
+            numbers the class obtained by adding 1 to each member of <m>\alpha</m>, <em>i.e.</em> <m>(+1)\text{“}\alpha</m>.
+            This correlation may be used to prove that the number of finite integers is
+            infinite (in one of the two senses of the word <q>infinite</q>); for if we take as
+            our class <m>\alpha</m> all the natural numbers including 0, the class <m>(+1)\text{“}\alpha</m> consists of
+            all the natural numbers except 0, so that the natural numbers can be correlated
+            with a proper part<fn xml:id="note-section-d-fn-1"><em>I.e.</em> a part not the whole.  On this definition of infinity, see *124<!-- XREF: *124, in Volume II, not in this book -->.</fn> of themselves.  Again, the relation <m>+1</m> may be used,
+            like that of father to son, to generate a series, namely the usual series of the
+            natural numbers in order of magnitude, in which each has to its immediate
+            predecessor the relation <m>+1</m>.  Thus this relation partakes of the characteristics
+            of all three kinds of relations.
+        </p>
+    </paragraphs>
 </chapter>
