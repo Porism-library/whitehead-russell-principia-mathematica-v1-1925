@@ -1,8 +1,1383 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *24. The Universal Class, the Null Class, and the Existence of Classes -->
 <chapter xml:id="star-24" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>The Universal Class, the Null Class, and the Existence of Classes</title>
+    <!-- The page prints the heading "*24. THE UNIVERSAL CLASS, THE NULL-CLASS, AND THE EXISTENCE OF CLASSES"; -->
+    <!-- the star number is the chapter's label.  The heading hyphenates "NULL-CLASS"; the job's title is kept. -->
+    <title>The Universal Class, the Null-Class, and the Existence of Classes</title>
+    <!-- Notation, after transcription/conventions.md and the house style of *20 to *23:          -->
+    <!-- membership epsilon \in, "not a member" \sim\in; dot groups \mathpunct{.}, :, :., ::;      -->
+    <!-- inclusion \subset, implication \supset, disjunction \vee; the universal class \mathrm{V},  -->
+    <!-- the null-class \Lambda; existence \exists !; = with a vertical stroke \neq.               -->
+    <!-- Each numbered definition or proposition after the rule on page 217 is a titled           -->
+    <!-- paragraphs element with the printed star number as its title and an xml:id               -->
+    <!-- star-24-prop-24-NNN; PreTeXt numbers none.  The propositions restated in the Summary are -->
+    <!-- plain paragraphs.  Bracketed citations that serve as proofs stay text inside the display. -->
+
+    <!-- page 216 (PDF 268) -->
+    <!-- Original: unnumbered italic heading "Summary of *24.", running to the rule on page 217 -->
+    <paragraphs xml:id="star-24-summary">
+        <title>Summary of *24</title>
+        <p>
+            The universal class, denoted by <m>\mathrm{V}</m>, is the class of all objects of the type
+            which, in the given context, is being denoted by small Latin letters, <em>i.e.</em> of
+            the lowest type concerned. Thus <m>\mathrm{V}</m>, like <q>Cls,</q> is ambiguous as to type. Its
+            definition is as follows:
+        </p>
+        <!-- Original: *24·01, stated in the summary; it is repeated after the rule on page 217 -->
+        <p>
+            *24·01.
+            <md>
+                <mrow>\mathrm{V} = \hat{x} (x = x) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            Any other property possessed by everything would do as well as <q><m>x = x</m>,</q>
+            but this is the only such property which we have hitherto studied.
+        </p>
+        <p>
+            The null-class, denoted by <m>\Lambda</m>, is the class which has no members. Like
+            <m>\mathrm{V}</m>, it is ambiguous as to type. We use the same symbol, <m>\Lambda</m>, for null-classes
+            of various types; but these null-classes differ. The type of <m>\Lambda</m> is determined
+            by that of the terms <m>x</m> concerning which <q><m>x \in \Lambda</m></q> is false: whatever <m>x</m> may be,
+            <q><m>x \in \Lambda</m></q> will not represent a <em>true</em> proposition, but unless <m>x</m> is of the appropriate
+            type, <q><m>x \in \Lambda</m></q> will be meaningless, not false. Thus <m>\Lambda</m> is of the type next above
+            that of an <m>x</m> concerning which <q><m>x \in \Lambda</m></q> is significant and false. The definition
+            of <m>\Lambda</m> is
+        </p>
+        <!-- Original: *24·02, stated in the summary -->
+        <p>
+            *24·02.
+            <md>
+                <mrow>\Lambda = - \mathrm{V} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            When a class <m>\alpha</m> is not null, so that it has one or more members, it is said
+            to <em>exist</em>. (This sense of <q>existence</q> must not be confused with that defined
+            in <xref ref="star-14-prop-14-02" text="custom">*14·02</xref>.) We write <q><m>\exists ! \alpha</m></q> for <q><m>\alpha</m> exists.</q> The definition is
+        </p>
+        <!-- Original: *24·03, stated in the summary -->
+        <p>
+            *24·03.
+            <md>
+                <mrow>\exists ! \alpha \mathpunct{.} = \mathpunct{.} (\exists x) \mathpunct{.} x \in \alpha \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            In the present number, we shall deal first with the properties of <m>\Lambda</m> and <m>\mathrm{V}</m>,
+            then with those of existence. In comparing the algebra of symbolic logic with
+            ordinary algebra, <m>\Lambda</m> takes the place of 0, while <m>\mathrm{V}</m> combines the properties of
+            1 and of <m>\infty</m>.
+        </p>
+        <p>
+            Among the more important properties of <m>\Lambda</m> and <m>\mathrm{V}</m> which are proved in
+            this number are the following:
+        </p>
+        <!-- Original: *24·1, stated in the summary -->
+        <p>
+            *24·1.
+            <md>
+                <mrow>\vdash \mathpunct{.} \Lambda \neq \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <q>nothing is not everything.</q> This is useful as giving us the existence
+            of at least two classes. If the monistic philosophers were right in maintaining
+            that only one individual exists, there would be only two classes, <m>\Lambda</m> and <m>\mathrm{V}</m>,
+            <!-- PDF 268: a blot over the "s" of "case"; the word is "case". -->
+            <m>\mathrm{V}</m> being (in that case) the class whose only member is the one individual. Our
+            primitive propositions do not require the existence of more than one individual.
+        </p>
+
+        <!-- page 217 (PDF 269) -->
+        <p>
+            <xref ref="star-24-prop-24-102" text="custom">*24·102</xref><xref ref="star-24-prop-24-103" text="custom">·103</xref> show that any function which is always true determines the
+            universal class, and any function which is always false determines the null-class.
+        </p>
+        <p>
+            <xref ref="star-24-prop-24-21" text="custom">*24·21</xref><xref ref="star-24-prop-24-22" text="custom">·22</xref> give forms of the laws of contradiction and excluded middle, namely
+            <q>nothing is both <m>\alpha</m> and not-<m>\alpha</m></q> (<m>\alpha \cap - \alpha = \Lambda</m>) and <q>everything is either <m>\alpha</m> or
+            not-<m>\alpha</m></q> (<m>\alpha \cup - \alpha = \mathrm{V}</m>).
+        </p>
+        <p>
+            <xref ref="star-24-prop-24-23" text="custom">*24·23</xref><xref ref="star-24-prop-24-24" text="custom">·24</xref><xref ref="star-24-prop-24-26" text="custom">·26</xref><xref ref="star-24-prop-24-27" text="custom">·27</xref> give the properties of <m>\Lambda</m> and <m>\mathrm{V}</m> with respect to addition and
+            multiplication, namely: multiplication by <m>\mathrm{V}</m> and addition of <m>\Lambda</m> make no change
+            in a class (<xref ref="star-24-prop-24-26" text="custom">*24·26</xref><xref ref="star-24-prop-24-24" text="custom">·24</xref>); addition of <m>\mathrm{V}</m> gives <m>\mathrm{V}</m>, and multiplication by <m>\Lambda</m> gives <m>\Lambda</m>
+            (<xref ref="star-24-prop-24-27" text="custom">*24·27</xref><xref ref="star-24-prop-24-23" text="custom">·23</xref>). It will be observed that the properties of <m>\Lambda</m> and <m>\mathrm{V}</m> result from
+            each other by interchanging addition and multiplication.
+        </p>
+        <!-- Original: *24·3, stated in the summary -->
+        <p>
+            *24·3.
+            <md>
+                <mrow>\vdash : \alpha \subset \beta \mathpunct{.} \equiv \mathpunct{.} \alpha - \beta = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <q><m>\alpha</m> is contained in <m>\beta</m></q> is equivalent to <q>nothing is <m>\alpha</m> but not <m>\beta</m>.</q>
+        </p>
+        <!-- Original: *24·311, stated in the summary -->
+        <p>
+            *24·311.
+            <md>
+                <mrow>\vdash : \alpha \subset - \beta \mathpunct{.} \equiv \mathpunct{.} \alpha \cap \beta = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <q>no <m>\alpha</m> is a <m>\beta</m></q> is equivalent to <q>nothing is both <m>\alpha</m> and <m>\beta</m>.</q>
+        </p>
+        <!-- Original: *24·411, stated in the summary -->
+        <p>
+            *24·411.
+            <md>
+                <mrow>\vdash : \beta \subset \alpha \mathpunct{.} \supset \mathpunct{.} \alpha = \beta \cup (\alpha - \beta)</mrow>
+            </md>
+        </p>
+        <!-- Original: *24·43, stated in the summary -->
+        <p>
+            *24·43.
+            <md>
+                <mrow>\vdash : \alpha - \beta \subset \gamma \mathpunct{.} \equiv \mathpunct{.} \alpha \subset \beta \cup \gamma</mrow>
+            </md>
+        </p>
+        <p>
+            As a rule, propositions concerning <m>\mathrm{V}</m> are much less used than the correlative
+            propositions concerning <m>\Lambda</m>.
+        </p>
+        <p>
+            The properties of the existence of classes result from those of <m>\Lambda</m>, owing to
+            the fact that <m>\exists ! \alpha</m> is the contradictory of <m>\alpha = \Lambda</m>, as is proved in <xref ref="star-24-prop-24-54" text="custom">*24·54</xref>. Thus
+            we have, in virtue of <xref ref="star-24-prop-24-3" text="custom">*24·3</xref>,
+        </p>
+        <!-- Original: *24·55, stated in the summary -->
+        <p>
+            *24·55.
+            <md>
+                <mrow>\vdash : \sim (\alpha \subset \beta) \mathpunct{.} \equiv \mathpunct{.} \exists ! \alpha - \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <q>not all <m>\alpha</m>'s are <m>\beta</m>'s</q> is equivalent to <q>there are <m>\alpha</m>'s which are not <m>\beta</m>'s.</q>
+            This is the familiar proposition of formal logic, that the contradictory of the
+            universal affirmative is the particular negative.
+        </p>
+        <p>
+            We have
+        </p>
+        <!-- Original: *24·56, stated in the summary -->
+        <p>
+            *24·56.
+            <md>
+                <mrow>\vdash :. \exists ! (\alpha \cup \beta) \mathpunct{.} \equiv : \exists ! \alpha \mathpunct{.} \vee \mathpunct{.} \exists ! \beta</mrow>
+            </md>
+        </p>
+        <!-- Original: *24·561, stated in the summary -->
+        <p>
+            *24·561.
+            <md>
+                <mrow>\vdash : \exists ! (\alpha \cap \beta) \mathpunct{.} \supset \mathpunct{.} \exists ! \alpha \mathpunct{.} \exists ! \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if a sum exists, then one of the summands exists, and vice versa; and
+            if a product exists, both the factors exist (but not vice versa).
+        </p>
+        <p>
+            The proofs of propositions in the present number offer no difficulty.
+        </p>
+    </paragraphs>
+
+    <!-- Original: a short rule on page 217 ends the summary; the numbered definitions and propositions follow -->
+    <!-- Original: *24·01 (definition) -->
+    <paragraphs xml:id="star-24-prop-24-01">
+        <title>*24·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{V} = \hat{x} (x = x) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·02 (definition) -->
+    <paragraphs xml:id="star-24-prop-24-02">
+        <title>*24·02</title>
+        <p>
+            <md>
+                <mrow>\Lambda = - \mathrm{V} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·03 (definition) -->
+    <paragraphs xml:id="star-24-prop-24-03">
+        <title>*24·03</title>
+        <p>
+            <md>
+                <mrow>\exists ! \alpha \mathpunct{.} = \mathpunct{.} (\exists x) \mathpunct{.} x \in \alpha \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·1; the sign is = with a vertical stroke, written \neq as in *13 and *22 -->
+    <paragraphs xml:id="star-24-prop-24-1">
+        <title>*24·1</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \Lambda \neq \mathrm{V} \qquad \text{[*22·351 . (*24·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·101 -->
+    <paragraphs xml:id="star-24-prop-24-101">
+        <title>*24·101</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{V} = - \Lambda \qquad \text{[*22·831 . (*24·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 218 (PDF 270) -->
+    <!-- Original: *24·102 -->
+    <paragraphs xml:id="star-24-prop-24-102">
+        <title>*24·102</title>
+        <p>
+            <md>
+                <mrow>\vdash : (x) \mathpunct{.} \phi x \mathpunct{.} \equiv \mathpunct{.} \hat{z} (\phi z) = \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*13·15} \mathpunct{.} \text{*5·501} \mathpunct{.} \supset \vdash :. \phi x \mathpunct{.} \equiv : \phi x \mathpunct{.} \equiv \mathpunct{.} x = x :.</mrow>
+                <!-- PDF 270: a speck below the colon after "(x)" in this line; read as ":". -->
+                <mrow>\text{[*10·11·271]} \amp \qquad \supset \vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \equiv : (x) : \phi x \mathpunct{.} \equiv \mathpunct{.} x = x :</mrow>
+                <mrow>\text{[*20·15]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv : \hat{z} (\phi z) = \hat{z} (x = x) :</mrow>
+                <mrow>\text{[(*24·01)]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv : \hat{z} (\phi z) = \mathrm{V} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            Thus any function which is always true determines the universal class,
+            and vice versa.
+        </p>
+    </paragraphs>
+    <!-- Original: *24·103 -->
+    <paragraphs xml:id="star-24-prop-24-103">
+        <title>*24·103</title>
+        <p>
+            <md>
+                <mrow>\vdash : (x) \mathpunct{.} \sim \phi x \mathpunct{.} \equiv \mathpunct{.} \hat{z} (\phi z) = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·102} \mathpunct{.} \supset \vdash :. (x) \mathpunct{.} \sim \phi x \mathpunct{.} \equiv : \hat{z} (\sim \phi z) = \mathrm{V} :</mrow>
+                <mrow>\text{[*22·392]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv : - \hat{z} (\phi z) = \mathrm{V} :</mrow>
+                <mrow>\text{[*22·831]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv : \hat{z} (\phi z) = - \mathrm{V} :</mrow>
+                <mrow>\text{[(*24·02)]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv : \hat{z} (\phi z) = \Lambda :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·104 -->
+    <paragraphs xml:id="star-24-prop-24-104">
+        <title>*24·104</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (x) \mathpunct{.} x \in \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·3} \mathpunct{.} \supset \vdash : x \in \mathrm{V} \mathpunct{.} \equiv \mathpunct{.} x = x \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*13·15} \mathpunct{.} \text{*10·11·271} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·105 -->
+    <paragraphs xml:id="star-24-prop-24-105">
+        <title>*24·105</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (x) \mathpunct{.} x \sim\in \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·35} \mathpunct{.} \supset \vdash : x \in \Lambda \mathpunct{.} \equiv \mathpunct{.} x \sim\in \mathrm{V} :</mrow>
+                <mrow>\text{[*4·12]} \amp \quad \supset \vdash : x \sim\in \Lambda \mathpunct{.} \equiv \mathpunct{.} x \in \mathrm{V} \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·271} \mathpunct{.} \text{*24·104} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·11 -->
+    <paragraphs xml:id="star-24-prop-24-11">
+        <title>*24·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (\alpha) \mathpunct{.} \alpha \subset \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·104} \mathpunct{.} \text{*10·1} \mathpunct{.} \supset \vdash \mathpunct{.} x \in \mathrm{V} \mathpunct{.}</mrow>
+                <mrow>\text{[Simp]} \amp \qquad\qquad \supset \vdash : x \in \alpha \mathpunct{.} \supset \mathpunct{.} x \in \mathrm{V} :</mrow>
+                <mrow>\text{[*10·11.*22·1]} \amp \qquad\qquad \supset \vdash : \alpha \subset \mathrm{V} :</mrow>
+                <mrow>\text{[*10·11]} \amp \qquad\qquad \supset \vdash : (\alpha) \mathpunct{.} \alpha \subset \mathrm{V} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·12 -->
+    <paragraphs xml:id="star-24-prop-24-12">
+        <title>*24·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (\alpha) \mathpunct{.} \Lambda \subset \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·105} \mathpunct{.} \text{*10·1} \mathpunct{.} \quad \supset \vdash \mathpunct{.} x \sim\in \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*2·21]} \amp \qquad\qquad\qquad\qquad \supset \vdash : x \in \Lambda \mathpunct{.} \supset \mathpunct{.} x \in \alpha \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11} \mathpunct{.} \text{*22·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·13 -->
+    <paragraphs xml:id="star-24-prop-24-13">
+        <title>*24·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha = \Lambda \mathpunct{.} \equiv \mathpunct{.} \alpha \subset \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·12} \mathpunct{.} \text{*4·73} \mathpunct{.} \supset \vdash : \alpha \subset \Lambda \mathpunct{.} \equiv \mathpunct{.} \alpha \subset \Lambda \mathpunct{.} \Lambda \subset \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*22·41]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} \alpha = \Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·14 -->
+    <paragraphs xml:id="star-24-prop-24-14">
+        <title>*24·14</title>
+        <p>
+            <md>
+                <mrow>\vdash : (x) \mathpunct{.} x \in \alpha \mathpunct{.} \equiv \mathpunct{.} \alpha = \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·102} \mathpunct{.} \supset \vdash : (x) \mathpunct{.} x \in \alpha \mathpunct{.} \equiv \mathpunct{.} \hat{x} (x \in \alpha) = \mathrm{V} \mathpunct{.}</mrow>
+                <mrow>\text{[*20·32]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathpunct{.} \alpha = \mathrm{V} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 219 (PDF 271) -->
+    <!-- Original: *24·141 -->
+    <paragraphs xml:id="star-24-prop-24-141">
+        <title>*24·141</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{V} \subset \alpha \mathpunct{.} \equiv \mathpunct{.} \mathrm{V} = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·11} \mathpunct{.} \text{*4·73} \mathpunct{.} \supset \vdash : \mathrm{V} \subset \alpha \mathpunct{.} \equiv \mathpunct{.} \alpha \subset \mathrm{V} \mathpunct{.} \mathrm{V} \subset \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*22·41]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} \alpha = \mathrm{V} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·15 -->
+    <paragraphs xml:id="star-24-prop-24-15">
+        <title>*24·15</title>
+        <p>
+            <md>
+                <mrow>\vdash : (x) \mathpunct{.} x \sim\in \alpha \mathpunct{.} \equiv \mathpunct{.} \alpha = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <!-- PDF 271: the dot after "(x)" in the first line is worn to a comma-like mark; read as the dot of the proposition. -->
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·103} \mathpunct{.} \supset \vdash : (x) \mathpunct{.} x \sim\in \alpha \mathpunct{.} \equiv \mathpunct{.} \hat{x} (x \in \alpha) = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*20·32]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathpunct{.} \alpha = \Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·17 -->
+    <paragraphs xml:id="star-24-prop-24-17">
+        <title>*24·17</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha = \mathrm{V} \mathpunct{.} \equiv \mathpunct{.} - \alpha = \Lambda \qquad \text{[*22·83 . (*24·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·21 -->
+    <paragraphs xml:id="star-24-prop-24-21">
+        <title>*24·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \cap - \alpha = \Lambda \qquad \text{[*24·103 . *22·89]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·22 -->
+    <paragraphs xml:id="star-24-prop-24-22">
+        <title>*24·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \cup - \alpha = \mathrm{V} \qquad \text{[*22·88 . *24·102]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·23 -->
+    <paragraphs xml:id="star-24-prop-24-23">
+        <title>*24·23</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \cap \Lambda = \Lambda \qquad \text{[*24·12 . *22·621]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·24 -->
+    <paragraphs xml:id="star-24-prop-24-24">
+        <title>*24·24</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \cup \Lambda = \alpha \qquad \text{[*24·12 . *22·62]}</mrow>
+            </md>
+        </p>
+        <p>
+            The above two propositions (<xref ref="star-24-prop-24-23" text="custom">*24·23</xref><xref ref="star-24-prop-24-24" text="custom">·24</xref>) exhibit the algebraical analogy of
+            <m>\Lambda</m> to zero.
+        </p>
+    </paragraphs>
+    <!-- Original: *24·26 -->
+    <paragraphs xml:id="star-24-prop-24-26">
+        <title>*24·26</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \cap \mathrm{V} = \alpha \qquad \text{[*22·621 . *24·11]}</mrow>
+            </md>
+        </p>
+        <p>
+            This exhibits the analogy of <m>\mathrm{V}</m> to 1.
+        </p>
+    </paragraphs>
+    <!-- Original: *24·27 -->
+    <paragraphs xml:id="star-24-prop-24-27">
+        <title>*24·27</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \cup \mathrm{V} = \mathrm{V} \qquad \text{[*22·62 . *24·11]}</mrow>
+            </md>
+        </p>
+        <p>
+            This exhibits the analogy of <m>\mathrm{V}</m> to <m>\infty</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *24·3 -->
+    <paragraphs xml:id="star-24-prop-24-3">
+        <title>*24·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset \beta \mathpunct{.} \equiv \mathpunct{.} \alpha - \beta = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*4·53·6} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. x \in \alpha \mathpunct{.} \supset \mathpunct{.} x \in \beta : \equiv : \sim (x \in \alpha \mathpunct{.} x \sim\in \beta) :</mrow>
+                <mrow>\text{[*22·35]} \amp \qquad\qquad\qquad\qquad\qquad \equiv : \sim (x \in \alpha \mathpunct{.} x \in - \beta) :</mrow>
+                <mrow>\text{[*22·33]} \amp \qquad\qquad\qquad\qquad\qquad \equiv : \sim (x \in \alpha - \beta) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·271} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash : \alpha \subset \beta \mathpunct{.} \equiv \mathpunct{.} (x) \mathpunct{.} \sim (x \in \alpha - \beta) \mathpunct{.}</mrow>
+                <mrow>\text{[*24·15]} \amp \quad \equiv \mathpunct{.} \alpha - \beta = \Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is very frequently used.
+        </p>
+    </paragraphs>
+    <!-- Original: *24·31 -->
+    <paragraphs xml:id="star-24-prop-24-31">
+        <title>*24·31</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset \beta \mathpunct{.} \equiv \mathpunct{.} - \alpha \cup \beta = \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*4·6} \mathpunct{.} \qquad \supset \vdash :. x \in \alpha \mathpunct{.} \supset \mathpunct{.} x \in \beta : \equiv : x \sim\in \alpha \mathpunct{.} \vee \mathpunct{.} x \in \beta :.</mrow>
+                <mrow>\text{[*10·11·271]} \amp \supset \vdash :. \alpha \subset \beta \mathpunct{.} \equiv : (x) : x \sim\in \alpha \mathpunct{.} \vee \mathpunct{.} x \in \beta :</mrow>
+                <mrow>\text{[*22·35]} \amp \qquad\qquad\qquad\qquad\qquad \equiv : (x) : x \in - \alpha \mathpunct{.} \vee \mathpunct{.} x \in \beta :</mrow>
+                <mrow>\text{[*22·34]} \amp \qquad\qquad\qquad\qquad\qquad \equiv : (x) \mathpunct{.} x \in (- \alpha \cup \beta) :</mrow>
+                <mrow>\text{[*24·14]} \amp \qquad\qquad\qquad\qquad\qquad \equiv : - \alpha \cup \beta = \mathrm{V} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is the correlative of <xref ref="star-24-prop-24-3" text="custom">*24·3</xref>, but, unlike that proposition,
+            it is not useful in the sequel. Every proposition concerning <m>\Lambda</m> has a correlative
+            concerning <m>\mathrm{V}</m>, but we shall often not give these correlatives, since they
+            are seldom required for subsequent proofs.
+        </p>
+    </paragraphs>
+
+    <!-- page 220 (PDF 272) -->
+    <!-- Original: *24·311 -->
+    <paragraphs xml:id="star-24-prop-24-311">
+        <title>*24·311</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset - \beta \mathpunct{.} \equiv \mathpunct{.} \alpha \cap \beta = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·35} \mathpunct{.} \supset \vdash :. x \in \alpha \mathpunct{.} \supset \mathpunct{.} x \in - \beta : \equiv : x \in \alpha \mathpunct{.} \supset \mathpunct{.} x \sim\in \beta :</mrow>
+                <mrow>\text{[*4·51·62]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv : \sim (x \in \alpha \mathpunct{.} x \in \beta) :</mrow>
+                <mrow>\text{[*22·33]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv : \sim (x \in \alpha \cap \beta) \tag{1}</mrow>
+                <!-- PDF 272: a raised speck after "271" in this line; not part of the text. -->
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·271} \mathpunct{.} \supset \vdash : \alpha \subset - \beta \mathpunct{.} \equiv \mathpunct{.} (x) \mathpunct{.} x \sim\in \alpha \cap \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*24·15]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathpunct{.} \alpha \cap \beta = \Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·312 -->
+    <paragraphs xml:id="star-24-prop-24-312">
+        <title>*24·312</title>
+        <p>
+            <md>
+                <mrow>\vdash : - \alpha \subset \beta \mathpunct{.} \equiv \mathpunct{.} \alpha \cup \beta = \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·35} \mathpunct{.} \supset \vdash :. - \alpha \subset \beta \mathpunct{.} \equiv : x \sim\in \alpha \mathpunct{.} \supset_x \mathpunct{.} x \in \beta :</mrow>
+                <mrow>\text{[*4·64]} \amp \qquad\qquad\qquad\qquad\qquad \equiv : (x) : x \in \alpha \mathpunct{.} \vee \mathpunct{.} x \in \beta :</mrow>
+                <!-- PDF 272: the point of "*22·34" has a speck below it, like a semicolon; read as the point. -->
+                <mrow>\text{[*22·34]} \amp \qquad\qquad\qquad\qquad\qquad \equiv : (x) \mathpunct{.} x \in \alpha \cup \beta :</mrow>
+                <mrow>\text{[*24·14]} \amp \qquad\qquad\qquad\qquad\qquad \equiv : \alpha \cup \beta = \mathrm{V} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·313 -->
+    <paragraphs xml:id="star-24-prop-24-313">
+        <title>*24·313</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \cap \beta = \Lambda \mathpunct{.} \equiv \mathpunct{.} \alpha = \alpha - \beta \qquad \text{[*24·311 . *22·621]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·32 -->
+    <paragraphs xml:id="star-24-prop-24-32">
+        <title>*24·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \cup \beta = \Lambda \mathpunct{.} \equiv \mathpunct{.} \alpha = \Lambda \mathpunct{.} \beta = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·13} \mathpunct{.} \supset \vdash :. \alpha \cup \beta = \Lambda \mathpunct{.} \equiv : \alpha \cup \beta \subset \Lambda :</mrow>
+                <mrow>\text{[*22·59]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv : \alpha \subset \Lambda \mathpunct{.} \beta \subset \Lambda :</mrow>
+                <mrow>\text{[*24·13]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv : \alpha = \Lambda \mathpunct{.} \beta = \Lambda :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·33 -->
+    <paragraphs xml:id="star-24-prop-24-33">
+        <title>*24·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha = \mathrm{V} \mathpunct{.} \supset \mathpunct{.} \alpha \cup \beta = \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·551} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \alpha \cup \beta = \mathrm{V} \cup \beta</mrow>
+                <mrow>\text{[*24·27.*22·57]} \amp \qquad\qquad\qquad\qquad\qquad\qquad = \mathrm{V} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·34 -->
+    <paragraphs xml:id="star-24-prop-24-34">
+        <title>*24·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha = \Lambda \mathpunct{.} \supset \mathpunct{.} \alpha \cap \beta = \Lambda \qquad \text{[*22·481 . *24·23]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·35 -->
+    <paragraphs xml:id="star-24-prop-24-35">
+        <title>*24·35</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha = \mathrm{V} \mathpunct{.} \supset \mathpunct{.} \alpha \cap \beta = \beta \qquad \text{[*22·481 . *24·26]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·36 -->
+    <paragraphs xml:id="star-24-prop-24-36">
+        <title>*24·36</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha = \Lambda \mathpunct{.} \supset \mathpunct{.} \alpha \cup \beta = \beta \qquad \text{[*22·551 . *24·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·37 -->
+    <paragraphs xml:id="star-24-prop-24-37">
+        <title>*24·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \cap \beta = \Lambda \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} \supset_{x, y} \mathpunct{.} x \neq y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·15} \mathpunct{.} \supset \vdash :. \alpha \cap \beta = \Lambda \mathpunct{.} \equiv : (x) \mathpunct{.} x \sim\in (\alpha \cap \beta) :</mrow>
+                <mrow>\text{[*22·33]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv : (x) \mathpunct{.} \sim (x \in \alpha \mathpunct{.} x \in \beta) :</mrow>
+                <mrow>\text{[*13·191]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv : (x, y) : x = y \mathpunct{.} \supset \mathpunct{.} \sim (x \in \alpha \mathpunct{.} y \in \beta) :</mrow>
+                <mrow>\text{[Transp]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv : (x, y) : x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} \supset \mathpunct{.} x \neq y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·38 -->
+    <paragraphs xml:id="star-24-prop-24-38">
+        <title>*24·38</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \cap \beta = \Lambda \mathpunct{.} \supset : \alpha \neq \beta \mathpunct{.} \vee \mathpunct{.} \alpha = \Lambda \mathpunct{.} \beta = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·481} \mathpunct{.} \supset \vdash : \alpha \cap \beta = \Lambda \mathpunct{.} \alpha = \beta \mathpunct{.} \supset \mathpunct{.} \alpha \cap \alpha = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*22·5]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \alpha = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*20·23]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \alpha = \Lambda \mathpunct{.} \beta = \Lambda \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{Exp} \mathpunct{.} \supset \vdash :. \alpha \cap \beta = \Lambda \mathpunct{.} \supset : \alpha = \beta \mathpunct{.} \supset \mathpunct{.} \alpha = \Lambda \mathpunct{.} \beta = \Lambda :</mrow>
+                <mrow>\text{[*4·6]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset : \alpha \neq \beta \mathpunct{.} \vee \mathpunct{.} \alpha = \Lambda \mathpunct{.} \beta = \Lambda :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 221 (PDF 273) -->
+    <!-- Original: *24·39 -->
+    <paragraphs xml:id="star-24-prop-24-39">
+        <title>*24·39</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \cap \beta = \Lambda \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} \supset_x \mathpunct{.} x \sim\in \beta \qquad \text{[*24·311 . *22·35]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·4 -->
+    <paragraphs xml:id="star-24-prop-24-4">
+        <title>*24·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \cap \beta = \Lambda \mathpunct{.} \equiv \mathpunct{.} (\alpha \cup \beta) - \alpha = \beta \mathpunct{.} \equiv \mathpunct{.} (\alpha \cup \beta) - \beta = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·311} \mathpunct{.} \supset \vdash : \alpha \cap \beta = \Lambda \mathpunct{.} \equiv \mathpunct{.} \beta \subset - \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*22·621]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} \beta - \alpha = \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*22·9]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} (\alpha \cup \beta) - \alpha = \beta \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \frac{\beta, \alpha}{\alpha, \beta} \mathpunct{.} \supset \vdash : \beta \cap \alpha = \Lambda \mathpunct{.} \equiv \mathpunct{.} (\beta \cup \alpha) - \beta = \alpha :</mrow>
+                <mrow>\text{[*22·51·57]} \amp \supset \vdash : \alpha \cap \beta = \Lambda \mathpunct{.} \equiv \mathpunct{.} (\alpha \cup \beta) - \beta = \alpha \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·401 -->
+    <paragraphs xml:id="star-24-prop-24-401">
+        <title>*24·401</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \subset \alpha \mathpunct{.} \supset \mathpunct{.} (\beta \cup \gamma) - \alpha = \gamma - \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·68} \mathpunct{.} \supset \vdash \mathpunct{.} (\beta \cup \gamma) - \alpha = (\beta - \alpha) \cup (\gamma - \alpha) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·3} \mathpunct{.} \quad \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \beta - \alpha = \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} (\beta \cup \gamma) - \alpha = \Lambda \cup (\gamma - \alpha)</mrow>
+                <mrow>\text{[*24·24]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \gamma - \alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·402 -->
+    <paragraphs xml:id="star-24-prop-24-402">
+        <title>*24·402</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \cap \beta = \Lambda \mathpunct{.} \xi \subset \alpha \mathpunct{.} \eta \subset \beta \mathpunct{.} \supset \mathpunct{.} \xi \cap \eta = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·49} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \xi \cap \eta \subset \alpha \cap \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*22·55]} \amp \qquad\qquad\qquad\quad \supset \mathpunct{.} \xi \cap \eta \subset \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*24·13]} \amp \qquad\qquad\qquad\quad \supset \mathpunct{.} \xi \cap \eta = \Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·41 -->
+    <paragraphs xml:id="star-24-prop-24-41">
+        <title>*24·41</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha = (\alpha \cap \beta) \cup (\alpha - \beta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·68} \mathpunct{.} \supset \vdash \mathpunct{.} (\alpha \cap \beta) \cup (\alpha - \beta) = \alpha \cap (\beta \cup - \beta)</mrow>
+                <mrow>\text{[*24·22]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \alpha \cap \mathrm{V}</mrow>
+                <mrow>\text{[*24·26]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \alpha \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·411 -->
+    <paragraphs xml:id="star-24-prop-24-411">
+        <title>*24·411</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \subset \alpha \mathpunct{.} \supset \mathpunct{.} \alpha = \beta \cup (\alpha - \beta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·633} \frac{\beta, \alpha, \alpha - \beta}{\alpha, \beta, \gamma} \mathpunct{.} \supset \vdash : \beta \subset \alpha \mathpunct{.} \supset \mathpunct{.} \beta \cup (\alpha - \beta) = (\alpha \cap \beta) \cup (\alpha - \beta)</mrow>
+                <mrow>\text{[*24·41]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·412 -->
+    <paragraphs xml:id="star-24-prop-24-412">
+        <title>*24·412</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \subset \alpha \mathpunct{.} \gamma \subset \beta \mathpunct{.} \supset \mathpunct{.} (\alpha - \beta) \cup (\beta - \gamma) = \alpha - \gamma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·41} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} (\alpha - \beta) \cup (\beta - \gamma) = (\alpha - \beta \cap \gamma) \cup (\alpha - \beta - \gamma) \cup (\beta - \gamma)</mrow>
+                <mrow>\text{[*24·3·23]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\alpha - \beta - \gamma) \cup (\beta - \gamma)</mrow>
+                <mrow>\text{[*22·68]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \{(\alpha - \beta) \cup \beta\} - \gamma</mrow>
+                <mrow>\text{[*24·411]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \alpha - \gamma : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is used in *234·181<!-- XREF: *234·181, in Volume II, not in this book -->, in the theory of continuous functions.
+        </p>
+    </paragraphs>
+    <!-- Original: *24·42 -->
+    <paragraphs xml:id="star-24-prop-24-42">
+        <title>*24·42</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \cap \beta \subset \gamma \mathpunct{.} \alpha - \beta \subset \gamma \mathpunct{.} \equiv \mathpunct{.} \alpha \subset \gamma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·59} \mathpunct{.} \supset \vdash : \alpha \cap \beta \subset \gamma \mathpunct{.} \alpha - \beta \subset \gamma \mathpunct{.} \equiv \mathpunct{.} (\alpha \cap \beta) \cup (\alpha - \beta) \subset \gamma \mathpunct{.}</mrow>
+                <mrow>\text{[*24·41]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} \alpha \subset \gamma : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 222 (PDF 274) -->
+    <!-- Original: *24·43 -->
+    <paragraphs xml:id="star-24-prop-24-43">
+        <title>*24·43</title>
+        <p>
+            <md>
+                <!-- PDF 274: the sign of equivalence in this line is blotted; read as \equiv. -->
+                <mrow>\vdash : \alpha - \beta \subset \gamma \mathpunct{.} \equiv \mathpunct{.} \alpha \subset \beta \cup \gamma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*5·6} \mathpunct{.} \qquad \supset \vdash :: x \in \alpha \mathpunct{.} x \sim\in \beta \mathpunct{.} \supset \mathpunct{.} x \in \gamma : \equiv :. x \in \alpha \mathpunct{.} \supset : x \in \beta \mathpunct{.} \vee \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*22·35·33]} \amp \supset \vdash :: x \in \alpha - \beta \mathpunct{.} \supset \mathpunct{.} x \in \gamma : \equiv :. x \in \alpha \mathpunct{.} \supset : x \in \beta \mathpunct{.} \vee \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*22·34]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv :. x \in \alpha \mathpunct{.} \supset \mathpunct{.} x \in (\beta \cup \gamma) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·271} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·431 -->
+    <paragraphs xml:id="star-24-prop-24-431">
+        <title>*24·431</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (\alpha \cup \gamma) \cap (\beta \cup - \gamma) = (\alpha \cap \beta) \cup (\alpha - \gamma) \cup (\beta \cap \gamma)</mrow>
+            </md>
+        </p>
+        <p>
+            This and the following proposition are lemmas for <xref ref="star-24-prop-24-44" text="custom">*24·44</xref>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·68} \mathpunct{.} \supset \vdash \mathpunct{.} (\alpha \cup \gamma) \cap (\beta \cup - \gamma) = \{(\alpha \cup \gamma) \cap \beta\} \cup \{(\alpha \cup \gamma) \cap - \gamma\}</mrow>
+                <mrow>\text{[*22·68]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\alpha \cap \beta) \cup (\gamma \cap \beta) \cup (\alpha - \gamma) \cup (\gamma - \gamma)</mrow>
+                <mrow>\text{[*24·21]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\alpha \cap \beta) \cup (\gamma \cap \beta) \cup (\alpha - \gamma) \cup \Lambda</mrow>
+                <mrow>\text{[*24·24]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\alpha \cap \beta) \cup (\gamma \cap \beta) \cup (\alpha - \gamma)</mrow>
+                <mrow>\text{[*22·51·57]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\alpha \cap \beta) \cup (\alpha - \gamma) \cup (\beta \cap \gamma) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·432 -->
+    <paragraphs xml:id="star-24-prop-24-432">
+        <title>*24·432</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (\alpha - \gamma) \cup (\beta \cap \gamma) = (\alpha \cap \beta) \cup (\alpha - \gamma) \cup (\beta \cap \gamma)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·22·35} \mathpunct{.} \supset \vdash \mathpunct{.} \alpha \cap \beta = (\alpha \cap \beta) \cap (\gamma \cup - \gamma)</mrow>
+                <mrow>\text{[*22·68]} \amp \qquad\qquad\qquad\qquad\qquad\quad = (\alpha \cap \beta \cap \gamma) \cup (\alpha \cap \beta - \gamma)</mrow>
+                <mrow>\text{[*22·51]} \amp \qquad\qquad\qquad\qquad\qquad\quad = (\alpha \cap \beta \cap \gamma) \cup (\alpha \cap - \gamma \cap \beta) \mathpunct{.}</mrow>
+                <mrow>\text{[*22·551]} \amp \qquad \supset \vdash \mathpunct{.} (\alpha \cap \beta) \cup (\alpha - \gamma) = (\alpha \cap \beta \cap \gamma) \cup (\alpha \cap - \gamma \cap \beta) \cup (\alpha - \gamma)</mrow>
+                <mrow>\text{[*22·63]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\alpha \cap \beta \cap \gamma) \cup (\alpha - \gamma)</mrow>
+                <mrow>\text{[*22·57]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\alpha - \gamma) \cup (\alpha \cap \beta \cap \gamma) \mathpunct{.}</mrow>
+                <mrow>\text{[*22·551]} \amp \qquad \supset \vdash \mathpunct{.} (\alpha \cap \beta) \cup (\alpha - \gamma) \cup (\beta \cap \gamma) = (\alpha - \gamma) \cup (\alpha \cap \beta \cap \gamma) \cup (\beta \cap \gamma)</mrow>
+                <mrow>\text{[*22·63]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\alpha - \gamma) \cup (\beta \cap \gamma) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·44 -->
+    <paragraphs xml:id="star-24-prop-24-44">
+        <title>*24·44</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (\alpha \cup \gamma) \cap (\beta \cup - \gamma) = (\alpha \cap - \gamma) \cup (\beta \cap \gamma) \qquad \text{[*24·431·432]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·45 -->
+    <paragraphs xml:id="star-24-prop-24-45">
+        <title>*24·45</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\alpha \cap \gamma) \cup (\beta - \gamma) = \Lambda \mathpunct{.} \equiv \mathpunct{.} \beta \subset \gamma \mathpunct{.} \gamma \subset - \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·32} \mathpunct{.} \supset \vdash : (\alpha \cap \gamma) \cup (\beta - \gamma) = \Lambda \mathpunct{.} \equiv \mathpunct{.} \alpha \cap \gamma = \Lambda \mathpunct{.} \beta - \gamma = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*24·3·311]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathpunct{.} \gamma \subset - \alpha \mathpunct{.} \beta \subset \gamma : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·46 -->
+    <paragraphs xml:id="star-24-prop-24-46">
+        <title>*24·46</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\alpha \cap \gamma) \cup (\beta - \gamma) = \Lambda \mathpunct{.} \supset \mathpunct{.} \alpha \cap \beta = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·45} \mathpunct{.} \text{*22·44} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \beta \subset - \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*22·811]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \alpha \subset - \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*24·311]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \alpha \cap \beta = \Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: an indented paragraph before *24·47 -->
     <p>
-        Not yet transcribed (printed pages 216-227).
+        The following propositions, down to <xref ref="star-24-prop-24-495" text="custom">*24·495</xref> inclusive, are lemmas inserted
+        for use in much later propositions, most of them being only used a few times.
     </p>
+
+    <!-- page 223 (PDF 275) -->
+    <!-- Original: *24·47 -->
+    <paragraphs xml:id="star-24-prop-24-47">
+        <title>*24·47</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \cap \beta = \Lambda \mathpunct{.} \alpha \cup \beta = \gamma \mathpunct{.} \equiv \mathpunct{.} \alpha \subset \gamma \mathpunct{.} \beta = \gamma - \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·311} \mathpunct{.} \supset \vdash : \alpha \cap \beta = \Lambda \mathpunct{.} \equiv \mathpunct{.} \beta \subset - \alpha \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·41} \mathpunct{.} \supset \vdash : \alpha \cup \beta = \gamma \mathpunct{.} \equiv \mathpunct{.} \alpha \cup \beta \subset \gamma \mathpunct{.} \gamma \subset \alpha \cup \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*22·59.*24·43]} \amp \qquad\qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} \alpha \subset \gamma \mathpunct{.} \beta \subset \gamma \mathpunct{.} \gamma - \alpha \subset \beta \tag{2}</mrow>
+                <!-- PDF 275: a small mark over the second cup in this line, like a breve; a speck, read as \cup (classes, not relations). -->
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash : \alpha \cap \beta = \Lambda \mathpunct{.} \alpha \cup \beta = \gamma \mathpunct{.} \equiv \mathpunct{.} \beta \subset - \alpha \mathpunct{.} \alpha \subset \gamma \mathpunct{.} \beta \subset \gamma \mathpunct{.} \gamma - \alpha \subset \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*4·3]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} \alpha \subset \gamma \mathpunct{.} \beta \subset \gamma \mathpunct{.} \beta \subset - \alpha \mathpunct{.} \gamma - \alpha \subset \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*22·45]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} \alpha \subset \gamma \mathpunct{.} \beta \subset \gamma - \alpha \mathpunct{.} \gamma - \alpha \subset \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*22·41]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} \alpha \subset \gamma \mathpunct{.} \beta = \gamma - \alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·48 -->
+    <paragraphs xml:id="star-24-prop-24-48">
+        <title>*24·48</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \xi \subset \alpha \mathpunct{.} \xi' \subset \alpha \mathpunct{.} \eta \subset \beta \mathpunct{.} \eta' \subset \beta \mathpunct{.} \alpha \cap \beta = \Lambda \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad\qquad\qquad\qquad \xi \cup \eta = \xi' \cup \eta' \mathpunct{.} \equiv \mathpunct{.} \xi = \xi' \mathpunct{.} \eta = \eta'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·73} \mathpunct{.} \amp \amp \supset \vdash : \xi = \xi' \mathpunct{.} \eta = \eta' \mathpunct{.} \supset \mathpunct{.} \xi \cup \eta = \xi' \cup \eta' \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·481} \mathpunct{.} \amp \amp \supset \vdash :. \xi \cup \eta = \xi' \cup \eta' \mathpunct{.} \supset : (\xi \cup \eta) \cap \alpha = (\xi' \cup \eta') \cap \alpha :</mrow>
+                <mrow>\amp \text{[*22·68]} \amp \amp \qquad\qquad\qquad\qquad \supset : (\xi \cap \alpha) \cup (\eta \cap \alpha) = (\xi' \cap \alpha) \cup (\eta' \cap \alpha) \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·621} \mathpunct{.} \amp \amp \supset \vdash : \xi \subset \alpha \mathpunct{.} \supset \mathpunct{.} \xi \cap \alpha = \xi : \xi' \subset \alpha \mathpunct{.} \supset \mathpunct{.} \xi' \cap \alpha = \xi' :</mrow>
+                <mrow>\amp \text{[*3·47]} \amp \amp \supset \vdash : \xi \subset \alpha \mathpunct{.} \xi' \subset \alpha \mathpunct{.} \supset \mathpunct{.} \xi \cap \alpha = \xi \mathpunct{.} \xi' \cap \alpha = \xi' \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·48} \mathpunct{.} \amp \amp \supset \vdash : \eta \subset \beta \mathpunct{.} \supset \mathpunct{.} \eta \cap \alpha \subset \alpha \cap \beta :</mrow>
+                <mrow>\amp \text{[*22·55]} \amp \amp \supset \vdash : \eta \subset \beta \mathpunct{.} \alpha \cap \beta = \Lambda \mathpunct{.} \supset \mathpunct{.} \eta \cap \alpha \subset \Lambda \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*24·13]} \amp \amp \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \eta \cap \alpha = \Lambda \tag{4}</mrow>
+                <mrow>\amp \text{Similarly} \amp \amp \quad \vdash : \eta' \subset \beta \mathpunct{.} \alpha \cap \beta = \Lambda \mathpunct{.} \supset \mathpunct{.} \eta' \cap \alpha = \Lambda \tag{5}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \amp \amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : (\xi \cap \alpha) \cup (\eta \cap \alpha) = \xi \cup \Lambda</mrow>
+                <mrow>\amp \text{[*24·24]} \amp \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \xi \tag{6}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} (5) \mathpunct{.} \amp \amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : (\xi' \cap \alpha) \cup (\eta' \cap \alpha) = \xi' \cup \Lambda</mrow>
+                <mrow>\amp \text{[*24·24]} \amp \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \xi' \tag{7}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (6) \mathpunct{.} (7) \mathpunct{.} \amp \amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : \xi \cup \eta = \xi' \cup \eta' \mathpunct{.} \supset \mathpunct{.} \xi = \xi' \tag{8}</mrow>
+                <mrow>\amp \text{Similarly} \amp \amp \quad \vdash :. \text{Hp} \mathpunct{.} \supset : \xi \cup \eta = \xi' \cup \eta' \mathpunct{.} \supset \mathpunct{.} \eta = \eta' \tag{9}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (8) \mathpunct{.} (9) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp \amp</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition, besides being used in the next two, is used in the
+            theory of couples (*54·6<!-- XREF: star-54, *54·6 -->), in the theory of greater and less (*117·632<!-- XREF: *117·632, in Volume II, not in this book -->), and in
+            the chapter on the ordering of classes by the principle of first differences
+            (*170·68<!-- XREF: *170·68, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *24·481 -->
+    <paragraphs xml:id="star-24-prop-24-481">
+        <title>*24·481</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \cap \beta = \Lambda \mathpunct{.} \alpha \cap \gamma = \Lambda \mathpunct{.} \supset : \alpha \cup \beta = \alpha \cup \gamma \mathpunct{.} \equiv \mathpunct{.} \beta = \gamma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·48} \frac{\alpha, - \alpha, \alpha, \alpha, \beta, \gamma}{\alpha, \beta, \xi, \xi', \eta, \eta'} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. \alpha \subset \alpha \mathpunct{.} \alpha \subset \alpha \mathpunct{.} \beta \subset - \alpha \mathpunct{.} \gamma \subset - \alpha \mathpunct{.} \alpha - \alpha = \Lambda \mathpunct{.} \supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \alpha \cup \beta = \alpha \cup \gamma \mathpunct{.} \equiv \mathpunct{.} \alpha = \alpha \mathpunct{.} \beta = \gamma \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·42} \mathpunct{.} \text{*24·21} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. \alpha \subset \alpha \mathpunct{.} \alpha \subset \alpha \mathpunct{.} \beta \subset - \alpha \mathpunct{.} \gamma \subset - \alpha \mathpunct{.} \alpha - \alpha = \Lambda \mathpunct{.} \equiv \mathpunct{.} \beta \subset - \alpha \mathpunct{.} \gamma \subset - \alpha \mathpunct{.}</mrow>
+                <!-- page 224 (PDF 276) -->
+                <mrow>\text{[*24·311]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathpunct{.} \alpha \cap \beta = \Lambda \mathpunct{.} \alpha \cap \gamma = \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·2} \mathpunct{.} \text{*4·73} \mathpunct{.} \supset \vdash : \alpha = \alpha \mathpunct{.} \beta = \gamma \mathpunct{.} \equiv \mathpunct{.} \beta = \gamma \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is used in the theory of selections (*83·74<!-- XREF: *83·74, in Volume II, not in this book -->), in the
+            theory of greater and less (*117·582<!-- XREF: *117·582, in Volume II, not in this book -->), and in the theory of transfinite induction
+            (*257<!-- XREF: *257, in Volume III, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *24·482 -->
+    <paragraphs xml:id="star-24-prop-24-482">
+        <title>*24·482</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \xi \subset \alpha \mathpunct{.} \eta \subset \beta \mathpunct{.} \alpha \cap \beta = \Lambda \mathpunct{.} \supset : \xi \cup \eta = \alpha \cup \beta \mathpunct{.} \equiv \mathpunct{.} \xi = \alpha \mathpunct{.} \eta = \beta</mrow>
+                <mrow>\qquad \left[\text{*24·48} \frac{\alpha, \beta}{\xi', \eta'} \mathpunct{.} \text{*22·42}\right]</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is used in the theory of convergence (*232·34<!-- XREF: *232·34, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *24·49 -->
+    <paragraphs xml:id="star-24-prop-24-49">
+        <title>*24·49</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \cap \beta = \Lambda \mathpunct{.} \supset : \alpha \subset \beta \cup \gamma \mathpunct{.} \equiv \mathpunct{.} \alpha \subset \gamma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·621} \mathpunct{.} \supset \vdash : \alpha \subset \beta \cup \gamma \mathpunct{.} \equiv \mathpunct{.} \alpha = \alpha \cap (\beta \cup \gamma)</mrow>
+                <mrow>\text{[*22·68]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\alpha \cap \beta) \cup (\alpha \cap \gamma) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·24} \mathpunct{.} \quad \supset \vdash : \alpha \cap \beta = \Lambda \mathpunct{.} \supset \mathpunct{.} (\alpha \cap \beta) \cup (\alpha \cap \gamma) = \alpha \cap \gamma \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \supset : \alpha \subset \beta \cup \gamma \mathpunct{.} \equiv \mathpunct{.} \alpha = \alpha \cap \gamma \mathpunct{.}</mrow>
+                <mrow>\text{[*22·621]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} \alpha \subset \gamma : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·491 -->
+    <paragraphs xml:id="star-24-prop-24-491">
+        <title>*24·491</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \cap \gamma = \Lambda \mathpunct{.} \alpha \subset \beta \cup \gamma \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad \supset \mathpunct{.} \alpha - \beta = \alpha \cap \gamma \mathpunct{.} \alpha - \gamma = \alpha \cap \beta \mathpunct{.} \alpha = (\alpha - \beta) \cup (\alpha - \gamma)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·621} \mathpunct{.} \amp \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \alpha = \alpha \cap (\beta \cup \gamma) \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*22·481]} \amp \amp \qquad\qquad\quad \supset \mathpunct{.} \alpha - \gamma = \alpha \cap (\beta \cup \gamma) - \gamma</mrow>
+                <mrow>\amp \text{[*24·4]} \amp \amp \qquad\qquad\qquad\qquad\quad = \alpha \cap \beta \tag{1}</mrow>
+                <mrow>\amp \text{Similarly} \amp \amp \quad \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \alpha - \beta = \alpha \cap \gamma \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} (\alpha - \beta) \cup (\alpha - \gamma) = (\alpha \cap \gamma) \cup (\alpha \cap \beta)</mrow>
+                <mrow>\amp \text{[*22·68]} \amp \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \alpha \cap (\gamma \cup \beta)</mrow>
+                <mrow>\amp \text{[*22·621]} \amp \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \alpha \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp \amp</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is used in the theory of selections (*83·63·65<!-- XREF: *83·63 and *83·65, in Volume II, not in this book -->) and
+            in the theory of segments of a series (*211·84<!-- XREF: *211·84, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *24·492 -->
+    <paragraphs xml:id="star-24-prop-24-492">
+        <title>*24·492</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \subset \alpha \mathpunct{.} \alpha - \beta = \gamma \mathpunct{.} \supset \mathpunct{.} \alpha - \gamma = \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·481} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \alpha - \gamma = \alpha - (\alpha - \beta)</mrow>
+                <mrow>\text{[*22·8·86]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \alpha \cap (- \alpha \cup \beta)</mrow>
+                <mrow>\text{[*22·8·9]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \alpha \cap \beta</mrow>
+                <mrow>\text{[*22·621]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \beta : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is used fairly frequently, especially in the theory of
+            series. It is first used in *93·273<!-- XREF: *93·273, in Volume II, not in this book -->, in the theory of <q>generations.</q>
+        </p>
+    </paragraphs>
+
+    <!-- page 225 (PDF 277) -->
+    <!-- Original: *24·493 -->
+    <paragraphs xml:id="star-24-prop-24-493">
+        <title>*24·493</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \cap \gamma = \Lambda \mathpunct{.} \supset \mathpunct{.} \alpha = (\alpha - \beta) \cup (\alpha - \gamma)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·84} \mathpunct{.} \text{*24·17} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} - \beta \cup - \gamma = \mathrm{V} \mathpunct{.}</mrow>
+                <mrow>\text{[*24·26]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \alpha = \alpha \cap (- \beta \cup - \gamma)</mrow>
+                <!-- PDF 277: an ink mark below the left of this line; not part of the text. -->
+                <mrow>\text{[*22·68]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\alpha - \beta) \cup (\alpha - \gamma) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·494 -->
+    <paragraphs xml:id="star-24-prop-24-494">
+        <title>*24·494</title>
+        <p>
+            <md>
+                <mrow>\vdash : \xi \subset \alpha \mathpunct{.} \eta \subset \beta \mathpunct{.} \alpha \cap \beta = \Lambda \mathpunct{.} \supset \mathpunct{.} (\xi \cup \eta) - \alpha = \eta \mathpunct{.} (\xi \cup \eta) - \beta = \xi</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·3} \mathpunct{.} \amp \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \xi - \alpha = \Lambda \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·311} \mathpunct{.} \amp \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \beta \subset - \alpha \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*22·44]} \amp \amp \qquad\qquad\quad \supset \mathpunct{.} \eta \subset - \alpha \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*22·621]} \amp \amp \qquad\qquad\quad \supset \mathpunct{.} \eta - \alpha = \eta \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·68} \mathpunct{.} \amp \amp \supset \vdash \mathpunct{.} (\xi \cup \eta) - \alpha = (\xi - \alpha) \cup (\eta - \alpha) \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*24·24} \mathpunct{.} \amp \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} (\xi \cup \eta) - \alpha = \eta \tag{4}</mrow>
+                <mrow>\amp \text{Similarly} \amp \amp \quad \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} (\xi \cup \eta) - \beta = \xi \tag{5}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \amp \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is used in the theory of selections (*83·63<!-- XREF: *83·63, in Volume II, not in this book --> and *88·45<!-- XREF: *88·45, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *24·495 -->
+    <paragraphs xml:id="star-24-prop-24-495">
+        <title>*24·495</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \cap \gamma = \Lambda \mathpunct{.} \supset \mathpunct{.} (\alpha \cup \gamma) - (\beta \cup \gamma) = \alpha - \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·87·68} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (\alpha \cup \gamma) - (\beta \cup \gamma) = (\alpha - \beta - \gamma) \cup (\gamma - \beta - \gamma)</mrow>
+                <mrow>\text{[*24·21]} \amp \qquad\qquad\qquad\qquad\quad = \alpha - \beta - \gamma \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·311} \mathpunct{.} \text{*22·621} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \alpha - \gamma = \alpha \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \qquad\qquad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is used in the theory of minimum points
+            (*205·83·832·84<!-- XREF: *205·83, *205·832 and *205·84, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: an indented paragraph before *24·5 -->
+    <p>
+        In the remainder of this number we shall be concerned with the existence
+        of classes. Many of the properties of the existence of classes follow from the
+        fact that to say a class exists is equivalent to saying that the class is not equal
+        to the null-class. This is proved in <xref ref="star-24-prop-24-54" text="custom">*24·54</xref>.
+    </p>
+    <!-- Original: *24·5 -->
+    <paragraphs xml:id="star-24-prop-24-5">
+        <title>*24·5</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} x \in \alpha \qquad \text{[*4·2 . (*24·03)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·51 -->
+    <paragraphs xml:id="star-24-prop-24-51">
+        <title>*24·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : \sim \exists ! \alpha \mathpunct{.} \equiv \mathpunct{.} \alpha = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·5} \mathpunct{.} \supset \vdash : \sim \exists ! \alpha \mathpunct{.} \equiv \mathpunct{.} \sim \{(\exists x) \mathpunct{.} x \in \alpha\} \mathpunct{.}</mrow>
+                <mrow>\text{[*10·252]} \amp \qquad\qquad\qquad\qquad\qquad \equiv \mathpunct{.} (x) \mathpunct{.} x \sim\in \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*24·15]} \amp \qquad\qquad\qquad\qquad\qquad \equiv \mathpunct{.} \alpha = \Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·52 -->
+    <paragraphs xml:id="star-24-prop-24-52">
+        <title>*24·52</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \exists ! \mathrm{V} \qquad \text{[*24·51·1 . Transp]}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition states that the class of all objects of the type in question
+            is not null, but has at least one member. The assumption that there is
+            <!-- page 226 (PDF 278) -->
+            something, which is equivalent to this proposition, is implicit in the proposition
+            <xref ref="star-10-prop-10-1" text="custom">*10·1</xref>, that what is true always is true in any instance. This would not hold
+            if there were no instances of anything; hence it implies the existence of
+            something. It will be observed that the above proposition (<xref ref="star-24-prop-24-52" text="custom">*24·52</xref>) depends
+            on <xref ref="star-24-prop-24-1" text="custom">*24·1</xref>, which depends on <xref ref="star-22-prop-22-351" text="custom">*22·351</xref>, which depends on <xref ref="star-10-prop-10-251" text="custom">*10·251</xref>, which depends
+            on <xref ref="star-10-prop-10-24" text="custom">*10·24</xref>, which depends on <xref ref="star-10-prop-10-1" text="custom">*10·1</xref> or on *9·1<!-- XREF: star-9, *9·1 -->. The assumption that there is
+            something is involved in the use of the real variable, which would otherwise
+            be meaningless. This is made explicit in *9·1<!-- XREF: star-9, *9·1 -->, and in the proof of *9·2<!-- XREF: star-9, *9·2 -->, which
+            is the same proposition as <xref ref="star-10-prop-10-1" text="custom">*10·1</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *24·53 -->
+    <paragraphs xml:id="star-24-prop-24-53">
+        <title>*24·53</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \sim \exists ! \Lambda \qquad \text{[*24·51 . *20·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·54; the sign is = with a vertical stroke, written \neq -->
+    <paragraphs xml:id="star-24-prop-24-54">
+        <title>*24·54</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \equiv \mathpunct{.} \alpha \neq \Lambda \qquad \text{[*24·51 . Transp]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·55 -->
+    <paragraphs xml:id="star-24-prop-24-55">
+        <title>*24·55</title>
+        <p>
+            <md>
+                <mrow>\vdash : \sim (\alpha \subset \beta) \mathpunct{.} \equiv \mathpunct{.} \exists ! \alpha - \beta \qquad \text{[*24·3 . Transp . *24·54]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·56 -->
+    <paragraphs xml:id="star-24-prop-24-56">
+        <title>*24·56</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \exists ! (\alpha \cup \beta) \mathpunct{.} \equiv : \exists ! \alpha \mathpunct{.} \vee \mathpunct{.} \exists ! \beta \qquad \text{[*10·42 . *22·34]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·561 -->
+    <paragraphs xml:id="star-24-prop-24-561">
+        <title>*24·561</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! (\alpha \cap \beta) \mathpunct{.} \supset \mathpunct{.} \exists ! \alpha \mathpunct{.} \exists ! \beta \qquad \text{[*10·5 . *22·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·57 -->
+    <paragraphs xml:id="star-24-prop-24-57">
+        <title>*24·57</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \cap \beta = \Lambda \mathpunct{.} \supset : \exists ! \alpha \mathpunct{.} \supset \mathpunct{.} \alpha \neq \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·481} \mathpunct{.} \supset \vdash : \alpha \cap \beta = \Lambda \mathpunct{.} \alpha = \beta \mathpunct{.} \supset \mathpunct{.} \alpha \cap \alpha = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*22·5]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \alpha = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*24·51]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \sim \exists ! \alpha \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{Exp} \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·571 -->
+    <paragraphs xml:id="star-24-prop-24-571">
+        <title>*24·571</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \alpha = \beta \mathpunct{.} \supset \mathpunct{.} \exists ! (\alpha \cap \beta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·57} \mathpunct{.} \text{Comm} \mathpunct{.} \supset \vdash :. \exists ! \alpha \mathpunct{.} \supset : \alpha \cap \beta = \Lambda \mathpunct{.} \supset \mathpunct{.} \alpha \neq \beta :</mrow>
+                <mrow>\text{[Transp]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset : \alpha = \beta \mathpunct{.} \supset \mathpunct{.} \alpha \cap \beta \neq \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*24·54]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \exists ! (\alpha \cap \beta) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{Imp} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·58 -->
+    <paragraphs xml:id="star-24-prop-24-58">
+        <title>*24·58</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \subset \beta \mathpunct{.} \supset : \exists ! \alpha \mathpunct{.} \supset \mathpunct{.} \exists ! \beta \qquad \text{[*10·28]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·6 -->
+    <paragraphs xml:id="star-24-prop-24-6">
+        <title>*24·6</title>
+        <p>
+            <md>
+                <!-- PDF 278 (600 dpi): no dot is printed between "\beta" and the following implication sign; kept as printed. -->
+                <mrow>\vdash :. \alpha \subset \beta \supset : \alpha \neq \beta \mathpunct{.} \equiv \mathpunct{.} \exists ! \beta - \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*22·41} \mathpunct{.} \text{Transp} \mathpunct{.} \amp \amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : \alpha \neq \beta \mathpunct{.} \supset \mathpunct{.} \sim (\beta \subset \alpha) \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*24·55]} \amp \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \exists ! \beta - \alpha \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*24·21} \mathpunct{.} \amp \amp \supset \vdash : \alpha = \beta \mathpunct{.} \supset \mathpunct{.} \beta - \alpha = \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{Transp} \mathpunct{.} \text{*24·54} \mathpunct{.} \amp \amp \supset \vdash : \exists ! \beta - \alpha \mathpunct{.} \supset \mathpunct{.} \alpha \neq \beta \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \amp \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·61 -->
+    <paragraphs xml:id="star-24-prop-24-61">
+        <title>*24·61</title>
+        <p>
+            <md>
+                <mrow>\vdash : \sim \exists ! \beta \mathpunct{.} \supset \mathpunct{.} \alpha \cup \beta = \alpha \qquad \text{[*24·51·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *24·62 -->
+    <paragraphs xml:id="star-24-prop-24-62">
+        <title>*24·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : \sim \exists ! \beta \mathpunct{.} \supset \mathpunct{.} \alpha \cap \beta = \Lambda \qquad \text{[*24·51·23]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 227 (PDF 279) -->
+    <!-- Original: *24·63 -->
+    <paragraphs xml:id="star-24-prop-24-63">
+        <title>*24·63</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \Lambda \sim\in \kappa \mathpunct{.} \equiv : \alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} \exists ! \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            In this proposition, the conditions of significance require that <m>\kappa</m> should
+            be a class of classes. The condition <q><m>\alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} \exists ! \alpha</m></q> is one required as
+            hypothesis in many propositions. In virtue of the above proposition, this
+            hypothesis may be replaced by <q><m>\Lambda \sim\in \kappa</m>.</q>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*13·191} \mathpunct{.} \supset \vdash :. \Lambda \sim\in \kappa \mathpunct{.} \equiv : \alpha = \Lambda \mathpunct{.} \supset_{\alpha} \mathpunct{.} \alpha \sim\in \kappa :</mrow>
+                <mrow>\text{[Transp]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv : \alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} \alpha \neq \Lambda :</mrow>
+                <mrow>\text{[*24·54]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv : \alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} \exists ! \alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is frequently used in later parts of the work. We often
+            have to deal with classes of existent classes, and the most convenient form in
+            which to state that all the members of a class of classes exist is <q><m>\Lambda \sim\in \kappa</m>.</q>
+        </p>
+    </paragraphs>
 </chapter>
