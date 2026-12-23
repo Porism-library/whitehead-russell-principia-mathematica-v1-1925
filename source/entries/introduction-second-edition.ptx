@@ -1,7 +1,2014 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="introduction-second-edition" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Introduction to the Second Edition</title>
+    <!-- A preface allows no section, so the printed divisions I to VII and the numbered    -->
+    <!-- divisions 1 to 4 of II are titled paragraphs blocks, with the printed numeral kept -->
+    <!-- in the title; PreTeXt numbers none of them.  The printed propositions cited        -->
+    <!-- (*1·11, *12·1·11, ...) belong to other entries and are written as printed, with an -->
+    <!-- XREF comment.                                                                      -->
+
+    <!-- page xiii (PDF 19) -->
+    <!-- The heading's footnote mark (after "EDITION") is moved to the first words of the   -->
+    <!-- text, since PreTeXt allows no footnote in a title. -->
     <p>
-        Not yet transcribed (printed pages xiii-xlvi).
+        In preparing<!-- Original: footnote * on the heading --><fn>In this introduction, as well as in the Appendices, the authors are under great obligations to Mr F. P. Ramsey of King's College, Cambridge, who has read the whole in MS. and contributed valuable criticisms and suggestions.</fn> this new edition of <pubtitle>Principia Mathematica</pubtitle>, the authors have
+        thought it best to leave the text unchanged, except as regards misprints and
+        minor errors<fn>In regard to these we are indebted to many readers, but especially to Drs Behmann and Boscovitch, of Göttingen.</fn>, even where they were aware of possible improvements.  The
+        chief reason for this decision is that any alteration of the propositions would
+        have entailed alteration of the references, which would have meant a very
+        great labour.  It seemed preferable, therefore, to state in an introduction the
+        main improvements which appear desirable.  Some of these are scarcely open
+        to question; others are, as yet, a matter of opinion.
     </p>
+    <p>
+        The most definite improvement resulting from work in mathematical logic
+        during the past fourteen years is the substitution, in Part I, Section A, of the
+        one indefinable <q><m>p</m> and <m>q</m> are incompatible</q> (or, alternatively, <q><m>p</m> and <m>q</m> are
+        both false</q>) for the two indefinables <q>not-<m>p</m></q> and <q><m>p</m> or <m>q</m>.</q>  This is due to
+        Dr H. M. Sheffer<fn><pubtitle>Trans. Amer. Math. Soc.</pubtitle> Vol. xiv. pp. 481<mdash/>488.</fn>.  Consequentially, M. Jean Nicod<fn><articletitle>A reduction in the number of the primitive propositions of logic,</articletitle> <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> Vol. xix.</fn> showed that one
+        primitive proposition could replace the five primitive propositions *1·2·3·4·5·6.<!-- XREF: *1·2, *1·3, *1·4, *1·5, *1·6 in star-1 -->
+    </p>
+    <p>
+        From this there follows a great simplification in the building up of
+        molecular propositions and matrices; <xref ref="star-9" text="custom">*9</xref> is replaced by a new chapter, <xref ref="appendix-a" text="custom">*8</xref>,
+        given in <xref ref="appendix-a" text="custom">Appendix A</xref> to this Volume.
+    </p>
+    <p>
+        Another point about which there can be no doubt is that there is no need
+        of the distinction between real and apparent variables, nor of the primitive
+        idea <q>assertion of a propositional function.</q>  On all occasions where, in
+        <pubtitle>Principia Mathematica</pubtitle>, we have an asserted proposition of the form <q><m>\vdash \mathpunct{.} fx</m></q>
+        or <q><m>\vdash \mathpunct{.} fp</m>,</q> this is to be taken as meaning <q><m>\vdash \mathpunct{.} (x) \mathpunct{.} fx</m></q> or <q><m>\vdash \mathpunct{.} (p) \mathpunct{.} fp</m>.</q>  Consequently
+        the primitive proposition *1·11<!-- XREF: *1·11 in star-1 --> is no longer required.  All that is
+        necessary, in order to adapt the propositions as printed to this change, is the
+        convention that, when the scope of an apparent variable is the whole of the
+        asserted proposition in which it occurs, this fact will not be explicitly indicated
+        unless <q>some</q> is involved instead of <q>all.</q>  That is to say, <q><m>\vdash \mathpunct{.} \phi x</m></q> is to mean
+        <q><m>\vdash \mathpunct{.} (x) \mathpunct{.} \phi x</m></q>; but in <q><m>\vdash \mathpunct{.} (\exists x) \mathpunct{.} \phi x</m></q> it is still necessary to indicate explicitly
+        the fact that <q>some</q> <m>x</m> (not <q>all</q> <m>x</m>'s) is involved.
+    </p>
+    <p>
+        It is possible to indicate more clearly than was done formerly what are
+        the novelties introduced in Part I, Section B as compared with Section A.
+        <!-- page xiv (PDF 20) -->
+        They are three in number, two being essential logical novelties, and the third
+        merely notational.
+    </p>
+    <p>
+        (1) For the <q><m>p</m></q> of Section A, we substitute <q><m>\phi x</m>,</q> so that in place of
+        <q><m>\vdash \mathpunct{.} (p) \mathpunct{.} fp</m></q> we have <q><m>\vdash \mathpunct{.} (\phi, x) \mathpunct{.} f(\phi x)</m>.</q>  Also, if we have <q><m>\vdash \mathpunct{.} f(p, q, r, \ldots)</m>,</q>
+        we may substitute <m>\phi x</m>, <m>\phi y</m>, <m>\phi z</m>, <m>\ldots</m> for <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> or <m>\phi x</m>, <m>\phi y</m> for <m>p</m>, <m>q</m>, and <m>\psi z</m>, <m>\ldots</m>
+        for <m>r</m>, <m>\ldots</m>, and so on.  We thus obtain a number of new general propositions
+        different from those of Section A.
+    </p>
+    <p>
+        (2) We introduce in Section B the new primitive idea <q><m>(\exists x) \mathpunct{.} \phi x</m>,</q> <em>i.e.</em>
+        existence-propositions, which do not occur in Section A.  In virtue of the
+        abolition of the real variable, general propositions of the form <q><m>(p) \mathpunct{.} fp</m></q> do
+        occur in Section A, but <q><m>(\exists p) \mathpunct{.} fp</m></q> does not occur.
+    </p>
+    <p>
+        (3) By means of definitions, we introduce in Section B general propositions
+        which are molecular constituents of other propositions; thus <q><m>(x) \mathpunct{.} \phi x \mathpunct{.} \vee \mathpunct{.} p</m></q> is
+        to mean <q><m>(x) \mathpunct{.} \phi x \vee p</m>.</q>
+    </p>
+    <p>
+        It is these three novelties which distinguish Section B from Section A.
+    </p>
+    <p>
+        One point in regard to which improvement is obviously desirable is the
+        axiom of reducibility (*12·1·11).<!-- XREF: *12·1 and *12·11 in star-12 -->  This axiom has a purely pragmatic justification:
+        it leads to the desired results, and to no others.  But clearly it is not
+        the sort of axiom with which we can rest content.  On this subject, however,
+        it cannot be said that a satisfactory solution is as yet obtainable.  Dr Leon
+        Chwistek<fn>In his <q>Theory of Constructive Types.</q>  See references at <xref ref="introduction-second-edition-references" text="custom">the end of this Introduction</xref>.</fn> took the heroic course of dispensing with the axiom without
+        adopting any substitute; from his work, it is clear that this course compels
+        us to sacrifice a great deal of ordinary mathematics.  There is another course,
+        recommended by Wittgenstein<fn><pubtitle>Tractatus Logico-Philosophicus</pubtitle>, *5·54 ff.</fn> for philosophical reasons.  This is to assume
+        that functions of propositions are always truth-functions, and that a function
+        can only occur in a proposition through its values.  There are difficulties in
+        the way of this view, but perhaps they are not insurmountable<fn>See <xref ref="appendix-c" text="custom">Appendix C</xref>.</fn>.  It involves
+        the consequence that all functions of functions are extensional.  It requires us
+        to maintain that <q><m>A</m> believes <m>p</m></q> is not a function of <m>p</m>.  How this is possible
+        is shown in <pubtitle>Tractatus Logico-Philosophicus</pubtitle> (<em>loc. cit.</em> and pp. 19<mdash/>21).  We are
+        not prepared to assert that this theory is certainly right, but it has seemed
+        worth while to work out its consequences in the following pages.  It appears
+        that everything in Vol. I remains true (though often new proofs are required);
+        the theory of inductive cardinals and ordinals survives; but it seems that the
+        theory of infinite Dedekindian and well-ordered series largely collapses, so
+        that irrationals, and real numbers generally, can no longer be adequately
+        dealt with.  Also Cantor's proof that <m>2^n > n</m> breaks down unless <m>n</m> is finite.
+        Perhaps some further axiom, less objectionable than the axiom of reducibility,
+        might give these results, but we have not succeeded in finding such an axiom.
+    </p>
+
+    <!-- page xv (PDF 21) -->
+    <p>
+        It should be stated that a new and very powerful method in mathematical
+        logic has been invented by Dr H. M. Sheffer.  This method, however, would
+        demand a complete re-writing of <pubtitle>Principia Mathematica</pubtitle>.  We recommend
+        this task to Dr Sheffer, since what has so far been published by him is
+        scarcely sufficient to enable others to undertake the necessary reconstruction.
+    </p>
+    <p>
+        We now proceed to the detailed development of the above general sketch.
+    </p>
+
+    <!-- Original: I. Atomic and Molecular Propositions -->
+    <paragraphs xml:id="introduction-second-edition-i">
+        <title>I. Atomic and Molecular Propositions</title>
+        <p>
+            Our system begins with <q>atomic propositions.</q>  We accept these as a
+            datum, because the problems which arise concerning them belong to the
+            philosophical part of logic, and are not amenable (at any rate at present) to
+            mathematical treatment.
+        </p>
+        <p>
+            Atomic propositions may be defined negatively as propositions containing
+            no parts that are propositions, and not containing the notions <q>all</q> or <q>some.</q>
+            Thus <q>this is red,</q> <q>this is earlier than that,</q> are atomic propositions.
+        </p>
+        <p>
+            Atomic propositions may also be defined positively<mdash/>and this is the better
+            course<mdash/>as propositions of the following sorts:
+            <ul marker="">
+                <li><m>R_1(x)</m>, meaning <q><m>x</m> has the predicate <m>R_1</m></q>;</li>
+                <li><m>R_2(x, y)</m> [or <m>xR_2y</m>], meaning <q><m>x</m> has the relation <m>R_2</m> (in intension) to <m>y</m></q>;</li>
+                <li><m>R_3(x, y, z)</m>, meaning <q><m>x, y, z</m> have the triadic relation <m>R_3</m> (in intension)</q>;</li>
+                <li><m>R_4(x, y, z, w)</m>, meaning <q><m>x,y,z,w</m> have the tetradic relation <m>R_4</m> (in intension)</q>;</li>
+            </ul>
+            and so on <em>ad infinitum</em>, or at any rate as long as possible.  Logic does not
+            know whether there are in fact <m>n</m>-adic relations (in intension); this is an empirical
+            question.  We know as an empirical fact that there are at least dyadic relations
+            (in intension), because without them series would be impossible.  But logic is
+            not interested in this fact; it is concerned solely with the <em>hypothesis</em> of there
+            being propositions of such-and-such a form.  In certain cases, this hypothesis is
+            itself of the form in question, or contains a part which is of the form in question;
+            in these cases, the fact that the hypothesis can be framed proves that it is
+            true.  But even when a hypothesis occurs in logic, the fact that it can be
+            framed does not itself belong to logic.
+        </p>
+        <p>
+            Given all true atomic propositions, together with the fact that they are all,
+            every other true proposition can theoretically be deduced by logical methods.
+            That is to say, the apparatus of crude fact required in proofs can all be condensed
+            into the true atomic propositions together with the fact that every
+            true atomic proposition is one of the following: (here the list should follow).
+            If used, this method would presumably involve an infinite enumeration,
+            since it seems natural to suppose that the number of true atomic propositions
+            is infinite, though this should not be regarded as certain.  In practice,
+            generality is not obtained by the method of complete enumeration, because
+            this method requires more knowledge than we possess.
+        </p>
+
+        <!-- page xvi (PDF 22) -->
+        <p>
+            We must now advance to molecular propositions.  Let <m>p</m>, <m>q</m>, <m>r</m>, <m>s</m>, <m>t</m> denote,
+            to begin with, atomic propositions.  We introduce the primitive idea
+            <md>
+                <mrow>p | q,</mrow>
+            </md>
+            which may be read <q><m>p</m> is incompatible with <m>q</m>,</q><fn>For what follows, see Nicod, <articletitle>A reduction in the number of the primitive propositions of logic,</articletitle> <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> Vol. xix. pp. 32<mdash/>41.</fn> and is to be true whenever
+            either or both are false.  Thus it may also be read <q><m>p</m> is false or <m>q</m> is false</q>;
+            or again, <q><m>p</m> implies not-<m>q</m>.</q>  But as we are going to define disjunction, implication,
+            and negation in terms of <m>p | q</m>, these ways of reading <m>p | q</m> are better
+            avoided to begin with.  The symbol <q><m>p | q</m></q> is pronounced: <q><m>p</m> stroke <m>q</m>.</q>  We
+            now put
+            <md>
+                <mrow>{\sim}p \mathpunct{.} = \mathpunct{.} p | p \amp \quad \text{Df,}</mrow>
+                <mrow>p \supset q \mathpunct{.} = \mathpunct{.} p | {\sim}q \amp \quad \text{Df,}</mrow>
+                <mrow>p \vee q \mathpunct{.} = \mathpunct{.} {\sim}p | {\sim}q \amp \quad \text{Df,}</mrow>
+                <mrow>p \mathpunct{.} q \mathpunct{.} = \mathpunct{.} {\sim}(p | q) \amp \quad \text{Df.}</mrow>
+            </md>
+            Thus all the usual truth-functions can be constructed by means of the stroke.
+            Note that by the above,
+            <md>
+                <mrow>p \supset q \mathpunct{.} = \mathpunct{.} p | (q | q) \quad \text{Df.}</mrow>
+            </md>
+            We find that
+            <md>
+                <mrow>p \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r \mathpunct{.} \equiv \mathpunct{.} p | (q | r).</mrow>
+            </md>
+            Thus <m>p \supset q</m> is a degenerate case of a function of <em>three</em> propositions.
+        </p>
+        <p>
+            We can construct new propositions indefinitely by means of the stroke;
+            for example, <m>(p | q) | r</m>, <m>p | (q | r)</m>, <m>(p|q) | (r|s)</m>, and so on.  Note that the stroke obeys
+            the permutative law <m>(p | q) \equiv (q | p)</m> but not the associative law <m>(p|q)|r \equiv p|(q|r)</m>.
+            (These of course are results to be proved later.)  Note also that, when we
+            construct a new proposition by means of the stroke, we cannot know its truth
+            or falsehood unless either (<m>a</m>) we know the truth or falsehood of some of its
+            constituents, or (<m>b</m>) at least one of its constituents occurs several times in a
+            suitable manner.  The case (<m>a</m>) interests logic as giving rise to the <em>rule of inference</em>,
+            viz.
+            <md>
+                <mrow>\text{Given } p \text{ and } p | (q | r) \text{, we can infer } r.</mrow>
+            </md>
+            This or some variant must be taken as a primitive proposition.  For the
+            moment, we are applying it only when <m>p</m>, <m>q</m>, <m>r</m> are atomic propositions, but we
+            shall extend it later.  We shall consider (<m>b</m>) in a moment.
+        </p>
+        <p>
+            In constructing new propositions by means of the stroke, we assume that
+            the stroke can have on either side of it any proposition so constructed, and
+            need not have an atomic proposition on either side.  Thus given three atomic
+            propositions <m>p</m>, <m>q</m>, <m>r</m>, we can form, first, <m>p | q</m> and <m>q | r</m>, and thence <m>(p | q) | r</m> and
+            <m>p | (q | r)</m>.  Given four, <m>p</m>, <m>q</m>, <m>r</m>, <m>s</m>, we can form
+            <md>
+                <mrow>\{(p | q) | r\} | s, \quad (p | q) | (r | s), \quad p | \{q | (r | s)\}</mrow>
+            </md>
+            and of course others by permuting <m>p</m>, <m>q</m>, <m>r</m>, <m>s</m>.  The above three are substantially
+            <!-- page xvii (PDF 23) -->
+            different propositions.  We have in fact
+            <md>
+                <mrow>\amp \{(p | q) | r\} | s \mathpunct{.} \equiv :. {\sim}p \vee {\sim}q \mathpunct{.} r : \vee : {\sim}s,</mrow>
+                <mrow>\amp (p | q) | (r | s) \mathpunct{.} \equiv : p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} r \mathpunct{.} s,</mrow>
+                <mrow>\amp p | \{q | (r | s)\} \mathpunct{.} \equiv :. {\sim}p : \vee : q \mathpunct{.} {\sim}r \vee {\sim}s.</mrow>
+            </md>
+        </p>
+        <p>
+            All the propositions obtained by this method follow from one rule: in
+            <q><m>p | q</m>,</q> substitute, for <m>p</m> or <m>q</m> or both, propositions already constructed by means
+            of the stroke.  This rule generates a definite assemblage of new propositions
+            out of the original assemblage of atomic propositions.  All the propositions so
+            generated (excluding the original atomic propositions) will be called <q>molecular
+            propositions.</q>  Thus molecular propositions are all of the form <m>p | q</m>, but
+            the <m>p</m> and <m>q</m> may now themselves be molecular propositions.  If <m>p</m> is <m>p_1 | p_2</m>,
+            <m>p_1</m> and <m>p_2</m> may be molecular; suppose <m>p_1 = p_{11} | p_{12}</m>.  <m>p_{11}</m> may be of the form
+            <m>p_{111} | p_{112}</m>, and so on; but after a finite number of steps of this kind, we are to
+            arrive at atomic constituents.  In a proposition <m>p | q</m>, the stroke between <m>p</m> and
+            <m>q</m> is called the <q>principal</q> stroke; if <m>p = p_1 | p_2</m>, the stroke between <m>p_1</m> and <m>p_2</m> is
+            a secondary stroke; so is the stroke between <m>q_1</m> and <m>q_2</m> if <m>q = q_1 | q_2</m>.  If <m>p_1 = p_{11} | p_{12}</m>,
+            the stroke between <m>p_{11}</m> and <m>p_{12}</m> is a tertiary stroke, and so on.
+        </p>
+        <p>
+            Atomic and molecular propositions together are <q>elementary propositions.</q>
+            Thus elementary propositions are atomic propositions together with all that
+            can be generated from them by means of the stroke applied any finite number
+            of times.  This is a definite assemblage of propositions.  We shall now, until
+            further notice, use the letters <m>p</m>, <m>q</m>, <m>r</m>, <m>s</m>, <m>t</m> to denote elementary propositions,
+            not necessarily atomic propositions.  The rule of inference stated above is to
+            hold still; <em>i.e.</em>
+        </p>
+        <p>
+            If <m>p</m>, <m>q</m>, <m>r</m> are elementary propositions, given <m>p</m> and <m>p | (q | r)</m>, we can infer <m>r</m>.
+        </p>
+        <p>
+            This is a primitive proposition.
+        </p>
+        <p>
+            We can now take up the point (<m>b</m>) mentioned above.  When a molecular
+            proposition contains repetitions of a constituent proposition in a suitable
+            manner, it can be known to be true without our having to know the truth or
+            falsehood of any constituent.  The simplest instance is
+            <md>
+                <mrow>p | (p | p),</mrow>
+            </md>
+            which is always true.  It means <q><m>p</m> is incompatible with the incompatibility
+            of <m>p</m> with itself,</q> which is obvious.  Again, take <q><m>p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} p</m>.</q>  This is
+            <md>
+                <mrow>\{(p | q) | (p | q)\} | (p | p).</mrow>
+            </md>
+            Again, take <q><m>{\sim}p \mathpunct{.} \supset \mathpunct{.} {\sim}p \vee {\sim}q</m>.</q>  This is
+            <md>
+                <mrow>(p | p) | \{(p | q) | (p | q)\}.</mrow>
+            </md>
+            Again, <q><m>p \mathpunct{.} \supset \mathpunct{.} p \vee q</m></q> is
+            <md>
+                <mrow>p | [\{(p | p) | (q | q)\} | \{(p | p) | (q | q)\}].</mrow>
+            </md>
+            All these are true however <m>p</m> and <m>q</m> may be chosen.  It is the fact that we can
+            build up invariable truths of this sort that makes molecular propositions
+            important to logic.  Logic is helpless with atomic propositions, because their
+            <!-- page xviii (PDF 24) -->
+            truth or falsehood can only be known empirically.  But the truth of molecular
+            propositions of suitable form can be known universally without empirical
+            evidence.
+        </p>
+        <p>
+            The laws of logic, so far as elementary propositions are concerned, are all
+            assertions to the effect that, whatever elementary propositions <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> may
+            be, a certain function
+            <md>
+                <mrow>F(p, q, r, \ldots),</mrow>
+            </md>
+            whose values are molecular propositions, built up by means of the stroke, is
+            always true.  The proposition <q><m>F(p)</m> is true, whatever elementary proposition
+            <m>p</m> may be</q> is denoted by
+            <md>
+                <mrow>(p) \mathpunct{.} F(p).</mrow>
+            </md>
+            Similarly the proposition <q><m>F(p, q, r, \ldots)</m> is true, whatever elementary propositions
+            <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> may be</q> is denoted by
+            <md>
+                <mrow>(p, q, r, \ldots) \mathpunct{.} F(p, q, r, \ldots).</mrow>
+            </md>
+            When such a proposition is <em>asserted</em>, we shall omit the <q><m>(p, q, r, \ldots)</m></q> at the
+            beginning.  Thus
+            <md>
+                <mrow>\text{“}\vdash \mathpunct{.} F(p, q, r, \ldots)\text{”}</mrow>
+            </md>
+            denotes the assertion (as opposed to the hypothesis) that <m>F(p, q, r, \ldots)</m> is true
+            whatever elementary propositions <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> may be.
+        </p>
+        <p>
+            (The distinction between real and apparent variables, which occurs in
+            Frege and in <pubtitle>Principia Mathematica</pubtitle>, is unnecessary.  Whatever appears as a
+            real variable in <pubtitle>Principia Mathematica</pubtitle> is to be taken as an apparent variable
+            whose scope is the whole of the asserted proposition in which it occurs.)
+        </p>
+        <p>
+            The rule of inference, in the form given above, is never required within
+            logic, but only when logic is applied.  Within logic, the rule required is different.
+            In the logic of propositions, which is what concerns us at present, the rule
+            used is:
+        </p>
+        <!-- The rule is printed as an indented paragraph whose second line, of words and    -->
+        <!-- formulas in quotation marks, begins further in; it is kept as prose (PDF 24).   -->
+        <p>
+            Given, whatever elementary propositions <m>p</m>, <m>q</m>, <m>r</m> may be, both
+            <q><m>\vdash \mathpunct{.} F(p, q, r, \ldots)</m></q> and <q><m>\vdash \mathpunct{.} F(p, q, r, \ldots) | \{G(p, q, r, \ldots) | H(p, q, r, \ldots)\}</m>,</q>
+            we can infer <q><m>\vdash \mathpunct{.} H(p, q, r, \ldots)</m>.</q>
+        </p>
+        <p>
+            Other forms of the rule of inference will meet us later.  For the present,
+            the above is the form we shall use.
+        </p>
+        <p>
+            Nicod has shown that the logic of propositions (<xref ref="star-1" text="custom">*1</xref><mdash/><xref ref="star-5" text="custom">*5</xref>) can be deduced,
+            by the help of the rule of inference, from two primitive propositions
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} p | (p | p)</mrow>
+                <mrow>\text{and} \qquad \amp \vdash : p \supset q \mathpunct{.} \supset \mathpunct{.} s | q \supset p | s.</mrow>
+            </md>
+            The first of these may be interpreted as <q><m>p</m> is incompatible with not-<m>p</m>,</q> or
+            as <q><m>p</m> or not-<m>p</m>,</q> or as <q>not (<m>p</m> and not-<m>p</m>),</q> or as <q><m>p</m> implies <m>p</m>.</q>  The second
+            may be interpreted as
+            <md>
+                <mrow>p \supset q \mathpunct{.} \supset : q \supset {\sim}s \mathpunct{.} \supset \mathpunct{.} p \supset {\sim}s,</mrow>
+            </md>
+            <!-- page xix (PDF 25) -->
+            which is a form of the principle of the syllogism.  Written wholly in terms of
+            the stroke, the principle becomes
+            <md>
+                <mrow>\{p | (q | q)\} | [\{(s | q) | ((p | s) | (p | s))\} | \{(s | q) | ((p | s) | (p | s))\}].</mrow>
+            </md>
+        </p>
+        <p>
+            Nicod has shown further that these two principles may be replaced by
+            one.  Written wholly in terms of the stroke, this one principle is
+            <md>
+                <mrow>\{p | (q | r)\} | [\{t | (t | t)\} | \{(s | q) | ((p | s) | (p | s))\}].</mrow>
+            </md>
+            It will be seen that, written in this form, the principle is less complex than
+            the second of the above principles written wholly in terms of the stroke.
+            When interpreted into the language of implication, Nicod's one principle
+            becomes
+            <md>
+                <mrow>p \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r : \supset \mathpunct{.} t \supset t \mathpunct{.} s | q \supset p | s.</mrow>
+            </md>
+            In this form, it looks more complex than
+            <md>
+                <mrow>p \supset q \mathpunct{.} \supset \mathpunct{.} s | q \supset p | s,</mrow>
+            </md>
+            but in itself it is less complex.
+        </p>
+        <p>
+            From the above primitive proposition, together with the rule of inference,
+            everything that logic can ascertain about elementary propositions can be
+            proved, provided we add one other primitive proposition, viz. that, given a
+            proposition <m>(p, q, r, \ldots) \mathpunct{.} F(p, q, r, \ldots)</m>, we may substitute for <m>p, q, r, \ldots</m>
+            functions of the form
+            <md>
+                <mrow>f_1(p, q, r, \ldots), \quad f_2(p, q, r, \ldots), \quad f_3(p, q, r, \ldots)</mrow>
+            </md>
+            and assert
+            <md>
+                <mrow>(p, q, r, \ldots) \mathpunct{.} F\{f_1(p, q, r, \ldots), f_2(p, q, r, \ldots), f_3(p, q, r, \ldots), \ldots\},</mrow>
+            </md>
+            where <m>f_1</m>, <m>f_2</m>, <m>f_3</m>, <m>\ldots</m> are functions constructed by means of the stroke.  Since
+            the former assertion applied to all elementary propositions, while the latter
+            applies only to some, it is obvious that the former implies the latter.
+        </p>
+        <p>
+            A more general form of this principle will concern us later.
+        </p>
+    </paragraphs>
+
+    <!-- Original: II. Elementary Functions of Individuals -->
+    <!-- The heading of II is followed at once by the heading of its division 1; it is a  -->
+    <!-- paragraphs block of its own, whose only content is an empty p (the schema asks   -->
+    <!-- for one). -->
+    <paragraphs xml:id="introduction-second-edition-ii">
+        <title>II. Elementary Functions of Individuals</title>
+        <p/>
+    </paragraphs>
+
+    <!-- Original: II. 1. Definition of "individual" -->
+    <paragraphs xml:id="introduction-second-edition-ii-1">
+        <title>1. <em>Definition of <q>individual</q></em></title>
+        <p>
+            We saw that atomic propositions are of one of the series of forms:
+            <md>
+                <mrow>R_1(x), \quad R_2(x, y), \quad R_3(x, y, z), \quad R_4(x, y, z, w), \quad \ldots .</mrow>
+            </md>
+            Here <m>R_1</m>, <m>R_2</m>, <m>R_3</m>, <m>R_4</m>, <m>\ldots</m> are each characteristic of the special form in which
+            they are found: that is to say, <m>R_n</m> cannot occur in an atomic proposition
+            <m>R_m(x_1, x_2, \ldots x_m)</m> unless <m>n = m</m>, and then can only occur as <m>R_m</m> occurs, not as
+            <m>x_1</m>, <m>x_2</m>, <m>\ldots</m> <m>x_m</m> occur.  On the other hand, any term which can occur as the
+            <m>x</m>'s occur in <m>R_n(x_1, x_2, \ldots x_n)</m> can also occur as one of the <m>x</m>'s in <m>R_m(x_1, x_2, \ldots x_m)</m>
+            even if <m>m</m> is not equal to <m>n</m>.  Terms which can occur in any form of atomic
+            proposition are called <q>individuals</q> or <q>particulars</q>; terms which occur as the
+            <m>R</m>'s occur are called <q>universals.</q>
+        </p>
+        <p>
+            We might state our definition compendiously as follows: An <q>individual</q>
+            is anything that can be the subject of an atomic proposition.
+        </p>
+        <!-- page xx (PDF 26) -->
+        <p>
+            Given an atomic proposition <m>R_n(x_1, x_2, \ldots x_n)</m>, we shall call any of the <m>x</m>'s
+            a <q>constituent</q> of the proposition, and <m>R_n</m> a <q>component</q> of the proposition<fn>This terminology is taken from Wittgenstein.</fn>.
+            We shall say the same as regards any molecular proposition in which
+            <m>R_n(x_1, x_2, \ldots x_n)</m> occurs.  Given an elementary proposition <m>p | q</m>, where <m>p</m> and <m>q</m>
+            may be atomic or molecular, we shall call <m>p</m> and <m>q</m> <q>parts</q> of <m>p | q</m>; and any
+            parts of <m>p</m> or <m>q</m> will in turn be called parts of <m>p | q</m>, and so on until we reach the
+            atomic parts of <m>p | q</m>.  Thus to say that a proposition <m>r</m> <q>occurs in</q> <m>p | q</m> and to
+            say that <m>r</m> is a <q>part</q> of <m>p | q</m> will be synonymous.
+        </p>
+    </paragraphs>
+
+    <!-- Original: II. 2. Definition of an elementary function of an individual -->
+    <paragraphs xml:id="introduction-second-edition-ii-2">
+        <title>2. <em>Definition of an elementary function of an individual</em></title>
+        <p>
+            Given any elementary proposition which contains a part of which an
+            individual <m>a</m> is a constituent, other propositions can be obtained by replacing
+            <m>a</m> by other individuals in succession.  We thus obtain a certain assemblage
+            of elementary propositions.  We may call the original proposition <m>\phi a</m>, and
+            then the propositional function obtained by putting a variable <m>x</m> in the
+            place of <m>a</m> will be called <m>\phi x</m>.  Thus <m>\phi x</m> is a function of which the argument
+            is <m>x</m> and the values are elementary propositions.  The essential use of <q><m>\phi x</m></q>
+            is that it collects together a certain set of propositions, namely all those that
+            are its values with different arguments.
+        </p>
+        <p>
+            We have already had various special functions of propositions.  If <m>p</m> is a
+            part of some molecular proposition, we may consider the set of propositions
+            resulting from the substitution of other propositions for <m>p</m>.  If we call the
+            original molecular proposition <m>fp</m>, the result of substituting <m>q</m> is called <m>fq</m>.
+        </p>
+        <p>
+            When an individual or a proposition occurs twice in a proposition, three
+            functions can be obtained, by varying only one, or only another, or both, of
+            the occurrences.  For example, <m>p | p</m> is a value of any one of the three functions
+            <m>p | q</m>, <m>q | p</m>, <m>q | q</m>, where <m>q</m> is the argument.  Similar considerations apply when an
+            argument occurs more than twice.  Thus <m>p | (p | p)</m> is a value of <m>q | (r | s)</m>, or
+            <m>q | (r | q)</m>, or <m>q | (q | r)</m>, or <m>q | (r | r)</m>, or <m>q | (q | q)</m>.  When we assert a proposition
+            <q><m>\vdash \mathpunct{.} (p) \mathpunct{.} Fp</m>,</q> the <m>p</m> is to be varied whenever it occurs.  We may similarly
+            assert a proposition of the form <q><m>(x) \mathpunct{.} \phi x</m>,</q> meaning <q>all propositions of the
+            assemblage indicated by <m>\phi x</m> are true</q>; here also, every occurrence of <m>x</m> is to be
+            varied.
+        </p>
+    </paragraphs>
+
+    <!-- Original: II. 3. "Always true" and "sometimes true" -->
+    <paragraphs xml:id="introduction-second-edition-ii-3">
+        <title>3. <em><q>Always true</q> and <q>sometimes true</q></em></title>
+        <p>
+            Given any function, it may happen that all its values are true; again, it
+            may happen that at least one of its values is true.  The proposition that all
+            the values of a function <m>\phi(x, y, z, \ldots)</m> are true is expressed by the symbol
+            <md>
+                <mrow>\text{“}(x, y, z, \ldots) \mathpunct{.} \phi(x, y, z, \ldots)\text{”}</mrow>
+            </md>
+            unless we wish to assert it, in which case the assertion is written
+            <md>
+                <mrow>\text{“}\vdash \mathpunct{.} \phi(x, y, z, \ldots)\text{.”}</mrow>
+            </md>
+            <!-- page xxi (PDF 27) -->
+            We have already had assertions of this kind where the variables were elementary
+            propositions.  We want now to consider the case where the variables
+            are individuals and the function is elementary, <em>i.e.</em> all its values are elementary
+            propositions.  We no longer wish to confine ourselves to the case in which it
+            is <em>asserted</em> that all the values of <m>\phi(x, y, z, \ldots)</m> are true; we desire to be able
+            to make the proposition
+            <md>
+                <mrow>(x, y, z, \ldots) \mathpunct{.} \phi(x, y, z, \ldots)</mrow>
+            </md>
+            a part of a stroke function.  For the present, however, we will ignore this
+            desideratum, which will occupy us in <xref ref="introduction-second-edition-iii" text="custom">Section III</xref> of this Introduction.
+        </p>
+        <p>
+            In addition to the proposition that a function <m>\phi x</m> is <q>always true</q>
+            (<em>i.e.</em> <m>(x) \mathpunct{.} \phi x</m>), we need also the proposition that <m>\phi x</m> is <q>sometimes true,</q> <em>i.e.</em> is
+            true for at least one value of <m>x</m>.  This we denote by
+            <md>
+                <mrow>\text{“}(\exists x) \mathpunct{.} \phi x\text{.”}</mrow>
+            </md>
+            Similarly the proposition that <m>\phi(x, y, z, \ldots)</m> is <q>sometimes true</q> is denoted by
+            <md>
+                <mrow>\text{“}(\exists x, y, z, \ldots) \mathpunct{.} \phi(x, y, z, \ldots)\text{.”}</mrow>
+            </md>
+            We need, in addition to <m>(x, y, z, \ldots) \mathpunct{.} \phi(x, y, z, \ldots)</m> and <m>(\exists x, y, z, \ldots) \mathpunct{.} \phi(x, y, z, \ldots)</m>,
+            various other propositions of an analogous kind.  Consider first a function of
+            two variables.  We can form
+            <md>
+                <mrow>(\exists x) : (y) \mathpunct{.} \phi(x, y), (x) : (\exists y) \mathpunct{.} \phi(x, y), (\exists y) : (x) \mathpunct{.} \phi(x, y), (y) : (\exists x) \mathpunct{.} \phi(x, y).</mrow>
+            </md>
+            These are substantially different propositions, of which no two are always
+            equivalent.  It would seem natural, in forming these propositions, to regard
+            the function <m>\phi(x, y)</m> as formed in two stages.  Given <m>\phi(a, b)</m>, where <m>a</m> and <m>b</m>
+            are constants, we can first form a function <m>\phi(a, y)</m>, containing the one variable
+            <m>y</m>; we can then form
+            <md>
+                <mrow>(y) \mathpunct{.} \phi(a, y) \text{ and } (\exists y) \mathpunct{.} \phi(a, y).</mrow>
+            </md>
+            We can now vary <m>a</m>, obtaining again a function of one variable, and leading
+            to the four propositions
+            <md>
+                <mrow>(x) : (y) \mathpunct{.} \phi(x, y), (\exists x) : (y) \mathpunct{.} \phi(x, y), (x) : (\exists y) \mathpunct{.} \phi(x, y), (\exists x) : (\exists y) \mathpunct{.} \phi(x, y).</mrow>
+            </md>
+            On the other hand, we might have gone from <m>\phi(a, b)</m> to <m>\phi(x, b)</m>, thence to
+            <m>(x) \mathpunct{.} \phi(x, b)</m> and <m>(\exists x) \mathpunct{.} \phi(x, b)</m>, and thence to
+            <md>
+                <mrow>(y) : (x) \mathpunct{.} \phi(x, y), (\exists y) : (x) \mathpunct{.} \phi(x, y), (y) : (\exists x) \mathpunct{.} \phi(x, y), (\exists y) : (\exists x) \mathpunct{.} \phi(x, y).</mrow>
+            </md>
+        </p>
+        <p>
+            All of these will be called <q>general propositions</q>; thus eight general
+            propositions can be derived from the function <m>\phi(x, y)</m>.  We have
+            <md>
+                <mrow>(x) : (y) \mathpunct{.} \phi(x, y) : \equiv : (y) : (x) \mathpunct{.} \phi(x, y),</mrow>
+                <mrow>(\exists x) : (\exists y) \mathpunct{.} \phi(x, y) : \equiv : (\exists y) : (\exists x) \mathpunct{.} \phi(x, y).</mrow>
+            </md>
+            But there are no other equivalences that always hold.  For example, the distinction
+            between <q><m>(x) : (\exists y) \mathpunct{.} \phi(x, y)</m></q> and <q><m>(\exists y) : (x) \mathpunct{.} \phi(x, y)</m></q> is the same
+            as the distinction in analysis between <q>For every <m>\epsilon</m>, however small, there is a
+            <m>\delta</m> such that<ellipsis/></q> and <q>There is a <m>\delta</m> such that, for every <m>\epsilon</m>, however small, <ellipsis/>.</q>
+        </p>
+        <!-- page xxii (PDF 28) -->
+        <p>
+            Although it might seem easier, in view of the above considerations, to
+            regard every function of several variables as obtained by successive steps, each
+            involving only a function of one variable, yet there are powerful considerations
+            on the other side.  There are two grounds in favour of the step-by-step method;
+            first, that only functions of <em>one</em> variable need be taken as a primitive idea;
+            secondly, that such definitions as the above seem to require <em>either</em> that we
+            should first vary <m>x</m>, keeping <m>y</m> constant, <em>or</em> that we should first vary <m>y</m>, keeping
+            <m>x</m> constant.  The former seems to be involved when <q><m>(y)</m></q> or <q><m>(\exists y)</m></q> appears
+            to the left of <q><m>(x)</m></q> or <q><m>(\exists x)</m>,</q> the latter in the converse case.  The grounds
+            against the step-by-step method are that it interferes with the method of
+            matrices, which brings order into the successive generation of types of propositions
+            and functions demanded by the theory of types, and that it requires
+            us, from the start, to deal with such propositions as <m>(y) \mathpunct{.} \phi(a, y)</m>, which are
+            not elementary.  Take, for example, the proposition <q><m>\vdash : q \mathpunct{.} \supset \mathpunct{.} p \vee q</m>.</q>  This
+            will be
+            <md>
+                <mrow>\amp \vdash :. (p) :. (q) : q \mathpunct{.} \supset \mathpunct{.} p \vee q,</mrow>
+                <mrow>\text{or} \qquad \amp \vdash :. (q) :. (p) : q \mathpunct{.} \supset \mathpunct{.} p \vee q,</mrow>
+            </md>
+            and will thus involve all values of either
+            <md>
+                <mrow>\amp (q) : q \mathpunct{.} \supset \mathpunct{.} p \vee q \text{ considered as a function of } p,</mrow>
+                <mrow>\text{or} \qquad \amp (p) : q \mathpunct{.} \supset \mathpunct{.} p \vee q \text{ considered as a function of } q.</mrow>
+            </md>
+            This makes it impossible to start our logic with elementary propositions, as
+            we wish to do.  It is useless to enlarge the definition of elementary propositions,
+            since that only increases the values of <m>q</m> or <m>p</m> in the above functions.  Hence
+            it seems necessary to start with an elementary function
+            <md>
+                <mrow>\phi(x_1, x_2, x_3, \ldots x_n),</mrow>
+            </md>
+            before which we write, for each <m>x_r</m>, either <q><m>(x_r)</m></q> or <q><m>(\exists x_r)</m>,</q> the variables in
+            this process being taken in any order we like.  Here <m>\phi(x_1, x_2, x_3, \ldots x_n)</m> is
+            called the <q>matrix,</q> and what comes before it is called the <q>prefix.</q>  Thus in
+            <md>
+                <mrow>(\exists x) : (y) \mathpunct{.} \phi(x, y)</mrow>
+            </md>
+            <q><m>\phi(x, y)</m></q> is the matrix and <q><m>(\exists x) : (y)</m></q> is the prefix.  It thus appears that
+            a matrix containing <m>n</m> variables gives rise to <m>n!\,2^n</m> propositions by taking its
+            variables in all possible orders and distinguishing <q><m>(x_r)</m></q> and <q><m>(\exists x_r)</m></q> in each
+            case.  (Some of these, however, are equivalent.)  The process of obtaining such
+            propositions from a matrix will be called <q>generalization,</q> whether we take
+            <q>all values</q> or <q>some value,</q> and the propositions which result will be called
+            <q>general propositions.</q>
+        </p>
+        <p>
+            We shall later have occasion to consider matrices containing variables that
+            are not individuals; we may therefore say:
+        </p>
+        <p>
+            A <q>matrix</q> is a function of any number of variables (which may or may
+            not be individuals), which has elementary propositions as its values, and is
+            used for the purpose of generalization.
+        </p>
+        <!-- page xxiii (PDF 29) -->
+        <p>
+            A <q>general proposition</q> is one derived from a matrix by generalization.
+            We shall add one further definition at this stage:
+        </p>
+        <p>
+            A <q>first-order proposition</q> is one derived by generalization from a matrix
+            in which all the variables are individuals.
+        </p>
+    </paragraphs>
+
+    <!-- Original: II. 4. Methods of proving general propositions -->
+    <paragraphs xml:id="introduction-second-edition-ii-4">
+        <title>4. <em>Methods of proving general propositions</em></title>
+        <p>
+            There are two fundamental methods of proving general propositions, one
+            for universal propositions, the other for such as assert existence.  The method
+            of proving universal propositions is as follows.  Given a proposition
+            <md>
+                <mrow>\text{“}\vdash \mathpunct{.} F(p, q, r, \ldots)\text{,”}</mrow>
+            </md>
+            where <m>F</m> is built up by the stroke, and <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> are elementary, we may replace
+            them by elementary functions of individuals in any way we like, putting
+            <md>
+                <mrow>p \amp = f_1(x_1, x_2, \ldots x_n),</mrow>
+                <mrow>q \amp = f_2(x_1, x_2, \ldots x_n),</mrow>
+            </md>
+            and so on, and then assert the result for all values of <m>x_1</m>, <m>x_2</m>, <m>\ldots</m> <m>x_n</m>.  What we
+            thus assert is less than the original assertion, since <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> could originally
+            take all values that are elementary propositions, whereas now they can only
+            take such as are values of <m>f_1, f_2, f_3, \ldots</m>.  (Any two or more of <m>f_1, f_2, f_3, \ldots</m> may
+            be identical.)
+        </p>
+        <!-- *8·1 and *8·11 are the propositions of Appendix A (appendix-a-8-1, appendix-a-8-11); -->
+        <!-- they are written as printed, at the head of flush-left lines. -->
+        <p>
+            For proving existence-theorems we have two primitive propositions, namely
+            <md>
+                <mrow>\amp \text{*8·1.} \quad \vdash \mathpunct{.} (\exists x, y) \mathpunct{.} \phi a | (\phi x | \phi y) \text{ and}</mrow>
+                <mrow>\amp \text{*8·11.} \quad \vdash \mathpunct{.} (\exists x) \mathpunct{.} \phi x | (\phi a | \phi b)</mrow>
+            </md>
+            Applying the definitions to be given shortly, these assert respectively
+            <md>
+                <mrow>\amp \phi a \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</mrow>
+                <mrow>\text{and} \qquad \amp (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} \phi a \mathpunct{.} \phi b.</mrow>
+            </md>
+            These two primitive propositions are to be assumed, not only for one variable,
+            but for any number.  Thus we assume
+            <md>
+                <mrow>\phi(a_1, a_2, \ldots a_n) \mathpunct{.} \supset \mathpunct{.} (\exists x_1, x_2, \ldots x_n) \mathpunct{.} \phi(x_1, x_2, \ldots x_n),</mrow>
+                <mrow>(x_1, x_2, \ldots x_n) \mathpunct{.} \phi(x_1, x_2, \ldots x_n) \mathpunct{.} \supset \mathpunct{.} \phi(a_1, a_2, \ldots a_n) \mathpunct{.} \phi(b_1, b_2, \ldots b_n).</mrow>
+            </md>
+            The proposition <m>(x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} \phi a \mathpunct{.} \phi b</m>, in this form, does not look suitable for
+            proving existence-theorems.  But it may be written
+            <md>
+                <mrow>\amp (\exists x) \mathpunct{.} {\sim}\phi x \mathpunct{.} \vee \mathpunct{.} \phi a \mathpunct{.} \phi b</mrow>
+                <mrow>\text{or} \qquad \amp {\sim}\phi a \vee {\sim}\phi b \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} {\sim}\phi x,</mrow>
+            </md>
+            in which form it is identical with *9·11,<!-- XREF: *9·11 in star-9 --> writing <m>\phi</m> for <m>{\sim}\phi</m>.  Thus our two
+            primitive propositions are the same as *9·1<!-- XREF: *9·1 in star-9 --> and *9·11.<!-- XREF: *9·11 in star-9 -->
+        </p>
+        <p>
+            For purposes of inference, we still assume that from <m>(x) \mathpunct{.} \phi x</m> and
+            <m>(x) \mathpunct{.} \phi x \supset \psi x</m> we can infer <m>(x) \mathpunct{.} \psi x</m>, and from <m>p</m> and <m>p \supset q</m> we can infer <m>q</m>, even
+            when the functions or propositions involved are not elementary.
+        </p>
+        <!-- page xxiv (PDF 30) -->
+        <p>
+            Existence-theorems are very often obtained from the above primitive
+            propositions in the following manner.  Suppose we know a proposition
+            <md>
+                <mrow>\vdash \mathpunct{.} f(x, x).</mrow>
+            </md>
+            Since <m>\phi x \mathpunct{.} \supset \mathpunct{.} (\exists y) \mathpunct{.} \phi y</m>, we can infer
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} (\exists y) \mathpunct{.} f(x, y),</mrow>
+                <mrow>\textit{i.e.} \qquad \amp \vdash : (x) : (\exists y) \mathpunct{.} f(x, y).</mrow>
+                <mrow>\text{Similarly} \qquad \amp \vdash : (y) : (\exists x) \mathpunct{.} f(x, y).</mrow>
+            </md>
+            Again, since <m>\phi(x, y) \mathpunct{.} \supset \mathpunct{.} (\exists z, w) \mathpunct{.} \phi(z, w)</m>, we can infer
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} (\exists x, y) \mathpunct{.} f(x, y)</mrow>
+                <mrow>\text{and} \qquad \amp \vdash \mathpunct{.} (\exists y, x) \mathpunct{.} f(x, y).</mrow>
+            </md>
+        </p>
+        <p>
+            We may illustrate the proofs both of universal and of existence propositions
+            by a simple example.  We have
+            <md>
+                <mrow>\vdash \mathpunct{.} (p) \mathpunct{.} p \supset p.</mrow>
+            </md>
+            Hence, substituting <m>\phi x</m> for <m>p</m>,
+            <md>
+                <mrow>\vdash \mathpunct{.} (x) \mathpunct{.} \phi x \supset \phi x.</mrow>
+            </md>
+            Hence, as in the case of <m>f(x, x)</m> above,
+            <md>
+                <mrow>\amp \vdash : (x) : (\exists y) \mathpunct{.} \phi x \supset \phi y,</mrow>
+                <mrow>\amp \vdash : (y) : (\exists x) \mathpunct{.} \phi x \supset \phi y,</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (\exists x, y) \mathpunct{.} \phi x \supset \phi y.</mrow>
+            </md>
+            Apart from special axioms asserting existence-theorems (such as the axiom of
+            reducibility, the multiplicative axiom, and the axiom of infinity), the above
+            two primitive propositions give the sole method of proving existence-theorems
+            in logic.  They are, in fact, always derived from general propositions of the
+            form <m>(x) \mathpunct{.} f(x, x)</m> or <m>(x) \mathpunct{.} f(x, x, x)</m> or etc., by substituting other variables for
+            some of the occurrences of <m>x</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: III. General Propositions of Limited Scope -->
+    <paragraphs xml:id="introduction-second-edition-iii">
+        <title>III. General Propositions of Limited Scope</title>
+        <p>
+            In virtue of a primitive proposition, given <m>(x) \mathpunct{.} \phi x</m> and <m>(x) \mathpunct{.} \phi x \supset \psi x</m>, we
+            can infer <m>(x) \mathpunct{.} \psi x</m>.  So far, however, we have introduced no notation which
+            would enable us to state the corresponding <em>implication</em> (as opposed to <em>inference</em>).
+            Again, <m>(\exists x) \mathpunct{.} \phi x</m> and <m>(x, y) \mathpunct{.} \phi x \supset \psi y</m> enable us to infer <m>(y) \mathpunct{.} \psi y</m>; here again,
+            we wish to be able to state the corresponding implication.  So far, we have only
+            defined occurrences of general propositions as complete asserted propositions.
+            Theoretically, this is their only use, and there is no need to define any other.
+            But practically, it is highly convenient to be able to treat them as parts
+            of stroke-functions.  This is entirely a matter of definition.  By introducing
+            suitable definitions, first-order propositions can be shown to satisfy all the
+            propositions of <xref ref="star-1" text="custom">*1</xref><mdash/><xref ref="star-5" text="custom">*5</xref>.  Hence in using the propositions of <xref ref="star-1" text="custom">*1</xref><mdash/><xref ref="star-5" text="custom">*5</xref>, it will
+            no longer be necessary to assume that <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> are elementary.
+        </p>
+        <p>
+            The fundamental definitions are given below.
+        </p>
+        <!-- page xxv (PDF 31) -->
+        <p>
+            When a general proposition occurs as part of another, it is said to have
+            limited scope.  If it contains an apparent variable <m>x</m>, the scope of <m>x</m> is said to
+            be limited to the general proposition in question.  Thus in <m>p | \{(x) \mathpunct{.} \phi x\}</m>, the
+            scope of <m>x</m> is limited to <m>(x) \mathpunct{.} \phi x</m>, whereas in <m>(x) \mathpunct{.} p | \phi x</m> the scope of <m>x</m> extends
+            to the whole proposition.  Scope is indicated by dots.
+        </p>
+        <p>
+            The new chapter <xref ref="appendix-a" text="custom">*8</xref> (given in <xref ref="appendix-a" text="custom">Appendix A</xref>) should replace <xref ref="star-9" text="custom">*9</xref> in <pubtitle>Principia
+            Mathematica</pubtitle>.  Its general procedure will, however, be explained now.
+        </p>
+        <p>
+            The occurrence of a general proposition as part of a stroke-function is
+            defined by means of the following definitions:
+            <md>
+                <mrow>\{(x) \mathpunct{.} \phi x\} | q \mathpunct{.} = \mathpunct{.} (\exists x) \mathpunct{.} \phi x | q \amp \quad \text{Df,}</mrow>
+                <mrow>\{(\exists x) \mathpunct{.} \phi x\} | q \mathpunct{.} = \mathpunct{.} (x) \mathpunct{.} \phi x | q \amp \quad \text{Df,}</mrow>
+                <mrow>p | \{(y) \mathpunct{.} \psi y\} \mathpunct{.} = \mathpunct{.} (\exists y) \mathpunct{.} p | \psi y \amp \quad \text{Df,}</mrow>
+                <mrow>p | \{(\exists y) \mathpunct{.} \psi y\} \mathpunct{.} = \mathpunct{.} (y) \mathpunct{.} p | \psi y \amp \quad \text{Df.}</mrow>
+            </md>
+            These define, in the first place, only what is meant by the stroke when it
+            occurs between two propositions of which one is elementary while the other is
+            of the first order.  When the stroke occurs between two propositions which
+            are both of the first order, we shall adopt the convention that the one on the
+            left is to be eliminated first, treating the one on the right as if it were elementary;
+            then the one on the right is to be eliminated, in each case, in
+            accordance with the above definitions.  Thus
+            <md>
+                <mrow>\{(x) \mathpunct{.} \phi x\} | \{(y) \mathpunct{.} \psi y\} \mathpunct{.} \amp = : (\exists x) : \phi x | \{(y) \mathpunct{.} \psi y\} :</mrow>
+                <mrow>\amp = : (\exists x) : (\exists y) \mathpunct{.} \phi x | \psi y,</mrow>
+                <mrow>\{(x) \mathpunct{.} \phi x\} | \{(\exists y) \mathpunct{.} \psi y\} \mathpunct{.} \amp = : (\exists x) : \phi x | \{(\exists y) \mathpunct{.} \psi y\} :</mrow>
+                <mrow>\amp = : (\exists x) : (y) \mathpunct{.} \phi x | \psi y,</mrow>
+                <mrow>\{(\exists x) \mathpunct{.} \phi x\} | \{(y) \mathpunct{.} \psi y\} \mathpunct{.} \amp = : (x) : (\exists y) \mathpunct{.} \phi x | \psi y.</mrow>
+            </md>
+        </p>
+        <p>
+            The rule about the order of elimination is only required for the sake of
+            definiteness, since the two orders give equivalent results.  For example, in
+            the last of the above instances, if we had eliminated <m>y</m> first we should have
+            obtained
+            <md>
+                <mrow>(\exists y) : (x) \mathpunct{.} \phi x | \psi y,</mrow>
+            </md>
+            which requires either <m>(x) \mathpunct{.} {\sim}\phi x</m> or <m>(\exists y) \mathpunct{.} {\sim}\psi y</m>, and is then true.
+            <md>
+                <mrow>\text{And} \qquad (x) : (\exists y) \mathpunct{.} \phi x | \psi y</mrow>
+            </md>
+            is true in the same circumstances.  This possibility of changing the order of
+            the variables in the prefix is only due to the way in which they occur, <em>i.e.</em> to
+            the fact that <m>x</m> only occurs on one side of the stroke and <m>y</m> only on the other.
+            The order of the variables in the prefix is indifferent whenever the occurrences
+            of one variable are all on one side of a certain stroke, while those of the other
+            are all on the other side of it.  We do not have in general
+            <md>
+                <mrow>(\exists x) : (y) \mathpunct{.} \chi(x, y) : \equiv : (y) : (\exists x) \mathpunct{.} \chi(x, y);</mrow>
+            </md>
+            <!-- page xxvi (PDF 32) -->
+            here the right-hand side is more often true than the left-hand side.  But we
+            do have
+            <md>
+                <mrow>(\exists x) : (y) \mathpunct{.} \phi x | \psi y : \equiv : (y) : (\exists x) \mathpunct{.} \phi x | \psi y.</mrow>
+            </md>
+            The possibility of altering the order of the variables in the prefix when they
+            are separated by a stroke is a primitive proposition.  In general it is convenient
+            to put on the left the variables of which <q>all</q> are involved, and on the right
+            those of which <q>some</q> are involved, after the elimination has been finished,
+            always assuming that the variables occur in a way to which our primitive
+            proposition is applicable.
+        </p>
+        <p>
+            It is not necessary for the above primitive proposition that the stroke
+            separating <m>x</m> and <m>y</m> should be the principal stroke, <em>e.g.</em>
+            <md>
+                <mrow>p | [\{(\exists x) \mathpunct{.} \phi x\} | \{(y) \mathpunct{.} \psi y\}] \mathpunct{.} \amp = \mathpunct{.} p | [(x) : (\exists y) \mathpunct{.} \phi x | \psi y] \mathpunct{.}</mrow>
+                <mrow>\amp = : (\exists x) : (y) \mathpunct{.} p | (\phi x | \psi y) :</mrow>
+                <mrow>\amp \equiv : (y) : (\exists x) \mathpunct{.} p | (\phi x | \psi y).</mrow>
+            </md>
+            All that is necessary is that there should be <em>some</em> stroke which separates <m>x</m>
+            from <m>y</m>.  When this is not the case, the order cannot in general be changed.
+            Take <em>e.g.</em> the matrix
+            <md>
+                <mrow>\phi x \vee \psi y \mathpunct{.} {\sim}\phi x \vee {\sim}\psi y.</mrow>
+            </md>
+            <md>
+                <mrow>\text{This may be written} \qquad \amp (\phi x \supset \psi y) | (\psi y \supset \phi x)</mrow>
+                <mrow>\text{or} \qquad \amp \{\phi x | (\psi y | \psi y)\} | \{\psi y | (\phi x | \phi x)\}.</mrow>
+            </md>
+            Here there is no stroke which separates all the occurrences of <m>x</m> from all those
+            of <m>y</m>, and in fact the two propositions
+            <md>
+                <mrow>\amp (y) : (\exists x) \mathpunct{.} \phi x \vee \psi y \mathpunct{.} {\sim}\phi x \vee {\sim}\psi y</mrow>
+                <mrow>\text{and} \qquad \amp (\exists x) : (y) \mathpunct{.} \phi x \vee \psi y \mathpunct{.} {\sim}\phi x \vee {\sim}\psi y</mrow>
+            </md>
+            are not equivalent except for special values of <m>\phi</m> and <m>\psi</m>.
+        </p>
+        <p>
+            By means of the above definitions, we are able to derive all propositions,
+            of whatever order, from a matrix of elementary propositions combined by
+            means of the stroke.  Given any such matrix, containing a part <m>p</m>, we may
+            replace <m>p</m> by <m>\phi x</m> or <m>\phi(x, y)</m> or etc., and proceed to add the prefix <m>(x)</m> or <m>(\exists x)</m>
+            or <m>(x, y)</m> or <m>(x) : (\exists y)</m> or <m>(y) : (\exists x)</m> or etc.  If <m>p</m> and <m>q</m> both occur, we may replace
+            <m>p</m> by <m>\phi x</m> and <m>q</m> by <m>\psi y</m>, or we may replace both by <m>\phi x</m>, or one by <m>\phi x</m> and another
+            by some stroke-function of <m>\phi x</m>.
+        </p>
+        <p>
+            In the case of a proposition such as
+            <md>
+                <mrow>p | \{(x) : (\exists y) \mathpunct{.} \psi(x, y)\}</mrow>
+            </md>
+            we must treat it as a case of <m>p | \{(x) \mathpunct{.} \phi x\}</m>, and first eliminate <m>x</m>.  Thus
+            <md>
+                <mrow>p | \{(x) : (\exists y) \mathpunct{.} \psi(x, y)\} \mathpunct{.} = : (\exists x) : (y) \mathpunct{.} p | \psi(x, y).</mrow>
+            </md>
+            That is to say, the definitions of <m>\{(x) \mathpunct{.} \phi x)\} | q</m><!-- As printed: the closing parenthesis after φx has no opening partner (PDF 32). --> etc. are to be applicable unchanged
+            when <m>\phi x</m> is not an elementary function.
+        </p>
+        <!-- page xxvii (PDF 33) -->
+        <p>
+            The definitions of <m>{\sim}p</m>, <m>p \vee q</m>, <m>p \mathpunct{.} q</m>, <m>p \supset q</m> are to be taken over unchanged.
+            Thus
+            <md>
+                <mrow>{\sim}\{(x) \mathpunct{.} \phi x\} \mathpunct{.} \amp = : \{(x) \mathpunct{.} \phi x\} | \{(x) \mathpunct{.} \phi x\} :</mrow>
+                <mrow>\amp = : (\exists x) : \phi x | \{(x) \mathpunct{.} \phi x\} :</mrow>
+                <mrow>\amp = : (\exists x) : (\exists y) \mathpunct{.} (\phi x | \phi y),</mrow>
+                <mrow>{\sim}\{(\exists x) \mathpunct{.} \phi x\} \mathpunct{.} \amp = : (x) : (y) \mathpunct{.} (\phi x | \phi y),</mrow>
+                <mrow>p \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \phi x : \amp = : p | [\{(x) \mathpunct{.} \phi x\} | \{(x) \mathpunct{.} \phi x\}] :</mrow>
+                <mrow>\amp = : p | \{(\exists x) : (\exists y) \mathpunct{.} (\phi x | \phi y)\} :</mrow>
+                <mrow>\amp = : (x) : (y) \mathpunct{.} p | (\phi x | \phi y),</mrow>
+                <mrow>(x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} p : \amp = : \{(x) \mathpunct{.} \phi x\} | (p | p) :</mrow>
+                <mrow>\amp = : (\exists x) \mathpunct{.} \phi x | (p | p) : = : (\exists x) \mathpunct{.} \phi x \supset p,</mrow>
+                <mrow>(x) \mathpunct{.} \phi x \mathpunct{.} \vee \mathpunct{.} p : \amp = : [{\sim}\{(x) \mathpunct{.} \phi x\}] | {\sim}p :</mrow>
+                <mrow>\amp = : \{(\exists x) : (\exists y) \mathpunct{.} (\phi x | \phi y)\} | (p | p) :</mrow>
+                <mrow>\amp = : (x) \mathpunct{.} \{(\exists y) \mathpunct{.} (\phi x | \phi y)\} | (p | p) :</mrow>
+                <mrow>\amp = : (x) : (y) \mathpunct{.} (\phi x | \phi y) | (p | p),</mrow>
+                <mrow>p \mathpunct{.} \vee \mathpunct{.} (x) \mathpunct{.} \phi x : \amp = : (x) : (y) \mathpunct{.} (p | p) | (\phi x | \phi y).</mrow>
+            </md>
+            It will be seen that in the above two variables appear where only one might
+            have been expected.  We shall find, before long, that the two variables can be
+            reduced to one; <em>i.e.</em> we shall have
+            <md>
+                <mrow>(\exists x) : (\exists y) \mathpunct{.} \phi x | \phi y : \amp \equiv \mathpunct{.} (\exists x) \mathpunct{.} \phi x | \phi x,</mrow>
+                <mrow>(x) : (y) \mathpunct{.} \phi x | \phi y : \amp \equiv \mathpunct{.} (x) \mathpunct{.} \phi x | \phi x.</mrow>
+            </md>
+            These lead to
+            <md>
+                <mrow>{\sim}\{(x) \mathpunct{.} \phi x\} \mathpunct{.} \amp \equiv \mathpunct{.} (\exists x) \mathpunct{.} {\sim}\phi x,</mrow>
+                <mrow>{\sim}\{(\exists x) \mathpunct{.} \phi x\} \mathpunct{.} \amp \equiv \mathpunct{.} (x) \mathpunct{.} {\sim}\phi x.</mrow>
+            </md>
+            But we cannot prove these propositions at our present stage; nor, if we could,
+            would they be of much use to us, since we do not yet know that, when two
+            general propositions are equivalent, either may be substituted for the other
+            as part of a stroke-proposition without changing the truth-value.
+        </p>
+        <p>
+            For the present, therefore, suppose we have a stroke-function in which <m>p</m>
+            occurs several times, say <m>p | (p | p)</m>, and we wish to replace <m>p</m> by <m>(x) \mathpunct{.} \phi x</m>, we
+            shall have to write the second occurrence of <m>p</m> <q><m>(y) \mathpunct{.} \phi y</m>,</q> and the third
+            <q><m>(z) \mathpunct{.} \phi z</m>.</q>  Thus the resulting proposition will contain as many separate
+            variables as there are occurrences of <m>p</m>.
+        </p>
+        <p>
+            The primitive propositions required, which have been already mentioned,
+            are four in number.  They are as follows:
+        </p>
+        <p>
+            (1) <m>\vdash \mathpunct{.} (\exists x, y) \mathpunct{.} \phi a | (\phi x | \phi y)</m>, <em>i.e.</em> <m>\vdash : \phi a \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</m>.
+        </p>
+        <p>
+            (2) <m>\vdash \mathpunct{.} (\exists x) \mathpunct{.} \phi x | (\phi a | \phi b)</m>, <em>i.e.</em> <m>\vdash : (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} \phi a \mathpunct{.} \phi b</m>.
+        </p>
+        <p>
+            (3) The extended rule of inference, <em>i.e.</em> from <m>(x) \mathpunct{.} \phi x</m> and <m>(x) \mathpunct{.} \phi x \supset \psi x</m>
+            we can infer <m>(x) \mathpunct{.} \psi x</m>, even when <m>\phi</m> and <m>\psi</m> are not elementary.
+        </p>
+        <p>
+            (4) If all the occurrences of <m>x</m> are separated from all the occurrences of
+            <m>y</m> by a certain stroke, the order of <m>x</m> and <m>y</m> can be changed in the prefix; <em>i.e.</em>
+        </p>
+        <!-- page xxviii (PDF 34) -->
+        <p>
+            For <m>(\exists x) : (y) \mathpunct{.} \phi x | \psi y</m> we can substitute <m>(y) : (\exists x) \mathpunct{.} \phi x | \psi y</m>, and <em>vice
+            versa</em>, even when this is only a part of the whole asserted proposition.
+        </p>
+        <p>
+            The above primitive propositions are to be assumed, not only for one
+            variable, but for any number.
+        </p>
+        <p>
+            By means of the above primitive propositions it can be proved that all
+            the propositions of <xref ref="star-1" text="custom">*1</xref><mdash/><xref ref="star-5" text="custom">*5</xref> apply equally when one or more of the propositions
+            <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> involved are not elementary.  For this purpose, we make use of the
+            work of Nicod, who proved that the primitive propositions of <xref ref="star-1" text="custom">*1</xref> can all be
+            deduced from
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} p \supset p</mrow>
+                <mrow>\text{and} \qquad \amp \vdash \mathpunct{.} p \supset q \mathpunct{.} \supset \mathpunct{.} s | q \supset p | s</mrow>
+            </md>
+            together with the rule of inference: <q>Given <m>p</m> and <m>p | (q | r)</m>, we can infer <m>r</m>.</q>
+        </p>
+        <p>
+            Thus all we have to do is to show that the above propositions remain true
+            when <m>p</m>, <m>q</m>, <m>s</m>, or some of them, are not elementary.  This is done in <xref ref="appendix-a" text="custom">*8</xref> in
+            <xref ref="appendix-a" text="custom">Appendix A</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: IV. Functions as Variables -->
+    <paragraphs xml:id="introduction-second-edition-iv">
+        <title>IV. Functions as Variables</title>
+        <p>
+            The essential use of a variable is to pick out a certain assemblage of
+            elementary propositions, and enable us to assert that all members of this
+            assemblage are true, or that at least one member is true.  We have already
+            used functions of individuals, by substituting <m>\phi x</m> for <m>p</m> in the propositions of
+            <xref ref="star-1" text="custom">*1</xref><mdash/><xref ref="star-5" text="custom">*5</xref>, and by the primitive propositions of <xref ref="appendix-a" text="custom">*8</xref>.  But hitherto we have always
+            supposed that the function is kept constant while the individual is varied, and
+            we have not considered cases where we have <q><m>\exists \phi</m>,</q> or where the scope of <q><m>\phi</m></q>
+            is less than the whole asserted proposition.  It is necessary now to consider
+            such cases.
+        </p>
+        <p>
+            Suppose <m>a</m> is a constant.  Then <q><m>\phi a</m></q> will denote, for the various values
+            of <m>\phi</m>, all the various elementary propositions of which <m>a</m> is a constituent.  This
+            is a different assemblage of elementary propositions from any that can be
+            obtained by variation of individuals; consequently it gives rise to new general
+            propositions.  The values of the function are still elementary propositions,
+            just as when the argument is an individual; but they are a new assemblage
+            of elementary propositions, different from previous assemblages.
+        </p>
+        <p>
+            As we shall have occasion later to consider functions whose values are not
+            elementary propositions, we will distinguish those that have elementary
+            propositions for their values by a note of exclamation between the letter
+            denoting the function and the letter denoting the argument.  Thus <q><m>\phi ! x</m></q> is
+            a function of two variables, <m>x</m> and <m>\phi ! \hat{z}</m>.  It is a matrix, since it contains no
+            apparent variable and has elementary propositions for its values.  We shall
+            henceforth write <q><m>\phi ! x</m></q> where we have hitherto written <m>\phi x</m>.
+        </p>
+        <p>
+            If we replace <m>x</m> by a constant <m>a</m>, we can form such propositions as
+            <md>
+                <mrow>(\phi) \mathpunct{.} \phi ! a, \quad (\exists \phi) \mathpunct{.} \phi ! a.</mrow>
+            </md>
+            <!-- page xxix (PDF 35) -->
+            These are not elementary propositions, and are therefore not of the form <m>\phi ! a</m>.
+            The assertion of such propositions is derived from matrices by the method of
+            <xref ref="appendix-a" text="custom">*8</xref>.  The primitive propositions of <xref ref="appendix-a" text="custom">*8</xref> are to apply when the variables, or some
+            of them, are elementary functions as well as when they are all individuals.
+        </p>
+        <p>
+            <em>A function can only appear in a matrix through its values</em><fn>This assumption is fundamental in the following theory.  It has its difficulties, but for the moment we ignore them.  It takes the place (not quite adequately) of the axiom of reducibility.  It is discussed in <xref ref="appendix-c" text="custom">Appendix C</xref>.</fn>.  To obtain a
+            matrix, proceed, as before, by writing <m>\phi ! x</m>, <m>\psi ! y</m>, <m>\chi ! z</m>, <m>\ldots</m> in place of <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m>
+            in some molecular proposition built up by means of the stroke.  We can then
+            apply the rules of <xref ref="appendix-a" text="custom">*8</xref> to <m>\phi</m>, <m>\psi</m>, <m>\chi</m>, <m>\ldots</m> as well as to <m>x</m>, <m>y</m>, <m>z</m>, <m>\ldots</m>.  The difference
+            between a function of an individual and a function of an elementary function
+            of individuals is that, in the former, the passage from one value to another
+            is effected by making the same statement about a different individual, while
+            in the latter it is effected by making a different statement about the same
+            individual.  Thus the passage from <q>Socrates is mortal</q> to <q>Plato is mortal</q>
+            is a passage from <m>f ! x</m> to <m>f ! y</m>, but the passage from <q>Socrates is mortal</q> to
+            <q>Socrates is wise</q> is a passage from <m>\phi ! a</m> to <m>\psi ! a</m>.  Functional variation is
+            involved in such a proposition as: <q>Napoleon had all the characteristics of a
+            great general.</q>
+        </p>
+        <p>
+            Taking the collection of elementary propositions, every matrix has values
+            all of which belong to this collection.  Every general proposition results from
+            some matrix by generalization<fn>In a proposition of logic, all the variables in the matrix must be generalized.  In other general propositions, such as <q>all men are mortal,</q> some of the variables in the matrix are replaced by constants.</fn>.  Every matrix intrinsically determines a
+            certain classification of elementary propositions, which in turn determines the
+            scope of the generalization of that matrix.  Thus <q><m>x</m> loves Socrates</q> picks out
+            a certain collection of propositions, generalized in <q><m>(x) \mathpunct{.} x</m> loves Socrates</q> and
+            <q><m>(\exists x) \mathpunct{.} x</m> loves Socrates.</q>  But <q><m>\phi !</m> Socrates</q> picks out those, among elementary
+            propositions, which mention Socrates.  The generalizations <q><m>(\phi) \mathpunct{.} \phi !</m> Socrates</q>
+            and <q><m>(\exists \phi) \mathpunct{.} \phi !</m> Socrates</q> involve a class of elementary propositions which
+            cannot be obtained from an individual-variable.  But any value of <q><m>\phi !</m> Socrates</q>
+            is an ordinary elementary proposition; the novelty introduced by the variable
+            <m>\phi</m> is a novelty of classification, not of material classified.  On the other hand,
+            <m>(x) \mathpunct{.} x</m> loves Socrates, <m>(\phi) \mathpunct{.} \phi !</m> Socrates, etc. are new propositions, not contained
+            among elementary propositions.  It is the business of <xref ref="appendix-a" text="custom">*8</xref> to show that these
+            propositions obey the same rules as elementary propositions.  The method of
+            proof makes it irrelevant what the variables are, so long as all the functions
+            concerned have values which are elementary propositions.  The variables may
+            themselves be elementary propositions, as they are in <xref ref="star-1" text="custom">*1</xref><mdash/><xref ref="star-5" text="custom">*5</xref>.
+        </p>
+        <p>
+            A variable function which has values that are not elementary propositions
+            starts a new set.  But variables of this sort seem unnecessary.  Every elementary
+            proposition is a value of <m>\phi ! \hat{x}</m>; therefore
+            <md>
+                <mrow>(p) \mathpunct{.} fp \mathpunct{.} \equiv \mathpunct{.} (\phi, x) \mathpunct{.} f(\phi ! x) : (\exists p) \mathpunct{.} fp \mathpunct{.} \equiv \mathpunct{.} (\exists \phi, x) \mathpunct{.} f(\phi ! x).</mrow>
+            </md>
+            <!-- page xxx (PDF 36) -->
+            Hence all second-order propositions in which the variable is an elementary
+            proposition can be derived from elementary matrices.  The question of other
+            second-order propositions will be dealt with in the next section.  A function
+            of two variables, say <m>\phi(x, y)</m>, picks out a certain class of classes of propositions.
+            We shall have the class <m>\phi(a, y)</m>, for given <m>a</m> and variable <m>y</m>; then the class of
+            all classes <m>\phi(a, y)</m> as <m>a</m> varies.  Whether we are to regard our function as
+            giving classes <m>\phi(a, y)</m> or <m>\phi(x, b)</m> depends upon the order of generalization
+            adopted.  Thus <q><m>(\exists x) : (y)</m></q> involves <m>\phi(a, y)</m>, but <q><m>(y) : (\exists x)</m></q> involves
+            <m>\phi(x, b)</m>.
+        </p>
+        <p>
+            Consider now the matrix <m>\phi ! x</m>, as a function of two variables.  If we first
+            vary <m>x</m>, keeping <m>\phi</m> fixed (which seems the more natural order), we form a class
+            of propositions <m>\phi ! x</m>, <m>\phi ! y</m>, <m>\phi ! z</m>, <m>\ldots</m> which differ solely by the substitution of
+            one individual for another.  Having made one such class, we make another,
+            and so on, until we have done so in all possible ways.  But now suppose we
+            vary <m>\phi</m> first, keeping <m>x</m> fixed and equal to <m>a</m>.  We then first form the class of
+            all propositions of the form <m>\phi ! a</m>, <em>i.e.</em> all elementary propositions of which <m>a</m> is
+            a constituent; we next form the class <m>\phi ! b</m>; and so on.  The set of propositions
+            which are values of <m>\phi ! a</m> is a set not obtainable by variation of individuals,
+            <em>i.e.</em> not of the form <m>fx</m> [for constant <m>f</m> and variable <m>x</m>].  This is what makes <m>\phi</m>
+            a new sort of variable, different from <m>x</m>.  This also is why generalization of the
+            form <m>(\phi) \mathpunct{.} F ! (\phi ! \hat{z}, x)</m> gives a function not of the form <m>f ! x</m> [for constant <m>f</m>].
+            Observe also that whereas <m>a</m> is a constituent of <m>f ! a</m>, <m>f</m> is not; thus the matrix
+            <m>\phi ! x</m> has the peculiarity that, when a value is assigned to <m>x</m>, this value is a
+            constituent of the result, but when a value is assigned to <m>\phi</m>, this value is
+            absorbed in the resulting proposition, and completely disappears.  We may
+            define a function <m>\phi ! \hat{x}</m> as that kind of similarity between propositions which
+            exists when one results from the other by the substitution of one individual
+            for another.
+        </p>
+        <p>
+            We have seen that there are matrices containing, as variables, functions
+            of individuals.  We may denote any such matrix by
+            <md>
+                <mrow>f ! (\phi ! \hat{z}, \psi ! \hat{z}, \chi ! \hat{z}, \ldots x, y, z, \ldots).</mrow>
+            </md>
+            Since a function can only occur through its values, <m>\phi ! \hat{z}</m> (<em>e.g.</em>) can only occur
+            in the above matrix through the occurrence of <m>\phi ! x</m>, <m>\phi ! y</m>, <m>\phi ! z</m>, <m>\ldots</m> or of <m>\phi ! a</m>,
+            <m>\phi ! b</m>, <m>\phi ! c</m>, <m>\ldots</m>, where <m>a</m>, <m>b</m>, <m>c</m> are constants.  Constants do not occur in logic, that
+            is to say, the <m>a</m>, <m>b</m>, <m>c</m> which we have been supposing constant are to be regarded
+            as obtained by an extra-logical assignment of values to variables.  They may
+            therefore be absorbed into the <m>x</m>, <m>y</m>, <m>z</m>, <m>\ldots</m>.  Now <m>x</m>, <m>y</m>, <m>z</m> themselves will only
+            occur in logic as arguments to variable functions.  Hence any matrix which
+            contains the variables <m>\phi ! \hat{z}</m>, <m>\psi ! \hat{z}</m>, <m>\chi ! \hat{z}</m>, <m>x</m>, <m>y</m>, <m>z</m> and no others, if it is of the sort
+            that can occur explicitly in logic, will result from substituting <m>\phi ! x</m>, <m>\phi ! y</m>, <m>\phi ! z</m>,
+            <m>\psi ! x</m>, <m>\psi ! y</m>, <m>\psi ! z</m>, <m>\chi ! x</m>, <m>\chi ! y</m>, <m>\chi ! z</m>, or some of them, for elementary propositions
+            in some stroke-function.
+        </p>
+        <!-- page xxxi (PDF 37) -->
+        <p>
+            It is necessary here to explain what is meant when we speak of a <q>matrix
+            that can occur explicitly in logic,</q> or, as we may call it, a <q>logical matrix.</q>
+            A logical matrix is one that contains no constants.  Thus <m>p | q</m> is a logical
+            matrix; so is <m>\phi ! x</m>, where <m>\phi</m> and <m>x</m> are both variable.  Taking any elementary
+            proposition, we shall obtain a logical matrix if we replace all its components
+            and constituents by variables.  Other matrices result from logical matrices by
+            assigning values to some of their variables.  There are, however, various ways
+            of analysing a proposition, and therefore various logical matrices can be derived
+            from a given proposition.  Thus a proposition which is a value of <m>p | q</m> will
+            also be a value of <m>(\phi ! x) | (\psi ! y)</m> and of <m>\chi ! (x, y)</m>.  Different forms are required
+            for different purposes; but all the forms of matrices required explicitly in
+            logic are logical matrices as above defined.  This is merely an illustration of
+            the fact that logic aims always at complete generality.  The test of a logical
+            matrix is that it can be expressed without introducing any symbols other
+            than those of logic, <em>e.g.</em> we must not require the symbol <q>Socrates.</q>  Consider
+            the expression
+            <md>
+                <mrow>f ! (\phi ! \hat{z}, \psi ! \hat{z}, \chi ! \hat{z}, \ldots x, y, z).</mrow>
+            </md>
+            When a value is assigned to <m>f</m>, this represents a matrix containing the variables
+            <m>\phi</m>, <m>\psi</m>, <m>\chi</m>, <m>\ldots</m> <m>x</m>, <m>y</m>, <m>z</m>, <m>\ldots</m>.  But while <m>f</m> remains unassigned, it is a matrix of a
+            new sort, containing the new variable <m>f</m>.  We call <m>f</m> a <q>second-order function,</q>
+            because it takes functions among its arguments.  When a value is assigned,
+            not only to <m>f</m>, but also to <m>\phi</m>, <m>\psi</m>, <m>\chi</m>, <m>\ldots</m> <m>x</m>, <m>y</m>, <m>z</m>, <m>\ldots</m>, we obtain an elementary
+            proposition; but when a value is assigned to <m>f</m> alone, we obtain a matrix
+            containing as variables only first-order functions and individuals.  This is
+            analogous to what happens when we consider the matrix <m>\phi ! x</m>.  If we give
+            values to both <m>\phi</m> and <m>x</m>, we obtain an elementary proposition; but if we give
+            a value to <m>\phi</m> alone, we obtain a matrix containing only an individual as variable.
+        </p>
+        <p>
+            There is no logical matrix of the form <m>f ! (\phi ! \hat{z})</m>.  The only matrices in
+            which <m>\phi ! \hat{z}</m> is the only argument are those containing <m>\phi ! a</m>, <m>\phi ! b</m>, <m>\phi ! c</m>, <m>\ldots</m>, where
+            <m>a</m>, <m>b</m>, <m>c</m>, <m>\ldots</m> are constants; but these are not logical matrices, being derived
+            from the logical matrix <m>\phi ! x</m>.  Since <m>\phi</m> can only appear through its values, it
+            must appear, in a logical matrix, with one or more variable arguments.  The
+            simplest logical functions of <m>\phi</m> alone are <m>(x) \mathpunct{.} \phi ! x</m> and <m>(\exists x) \mathpunct{.} \phi ! x</m>, but these
+            are not matrices.  A logical matrix
+            <md>
+                <mrow>f ! (\phi ! \hat{z}, x_1, x_2, \ldots x_n)</mrow>
+            </md>
+            is always derived from a stroke-function
+            <md>
+                <mrow>F(p_1, p_2, p_3, \ldots p_n)</mrow>
+            </md>
+            by substituting <m>\phi ! x_1</m>, <m>\phi ! x_2</m>, <m>\ldots</m> <m>\phi ! x_n</m> for <m>p_1</m>, <m>p_2</m>, <m>\ldots</m> <m>p_n</m>.  This is the sole method
+            of constructing such matrices.  (We may however have <m>x_r = x_s</m> for some values
+            of <m>r</m> and <m>s</m>.)
+        </p>
+        <p>
+            Second-order functions have two connected properties which first-order
+            functions do not have.  The first of these is that, when a value is assigned to
+            <!-- page xxxii (PDF 38) -->
+            <m>f</m>, the result may be a logical matrix; the second is that certain constant values
+            of <m>f</m> can be assigned without going outside logic.
+        </p>
+        <p>
+            To take the first point first: <m>f ! (\phi ! \hat{z}, x)</m>, for example, is a matrix containing
+            three variables, <m>f</m>, <m>\phi</m>, and <m>x</m>.  The following logical matrices (among an infinite
+            number) result from the above by assigning a value to <m>f</m>: <m>\phi ! x</m>, <m>(\phi ! x) | (\phi ! x)</m>,
+            <m>\phi ! x \supset \phi ! x</m>, etc.  Similarly <m>\phi ! x \supset \phi ! y</m>, which is a logical matrix, results from
+            assigning a value to <m>f</m> in <m>f ! (\phi ! \hat{z}, x, y)</m>.  In all these cases, the constant value
+            assigned to <m>f</m> is one which can be expressed in logical symbols alone (which
+            was the second property of <m>f</m>).  This is not the case with <m>\phi ! x</m>: in order to
+            assign a value to <m>\phi</m>, we must introduce what we may call <q>empirical constants,</q>
+            such as <q>Socrates</q> and <q>mortality</q> and <q>being Greek.</q>  The functions of <m>x</m>
+            that can be formed without going outside logic must involve a function as a
+            generalized variable; they are (in the simplest case) such as <m>(\phi) \mathpunct{.} \phi ! x</m> and
+            <m>(\exists \phi) \mathpunct{.} \phi ! x</m>.
+        </p>
+        <p>
+            To some extent, however, the above peculiarity of functions of the second
+            and higher orders is arbitrary.  We might have adopted in logic the symbols
+            <md>
+                <mrow>R_1(x), \quad R_2(x, y), \quad R_3(x, y, z), \quad \ldots,</mrow>
+            </md>
+            where <m>R_1</m> represents a variable predicate, <m>R_2</m> a variable dyadic relation (in
+            intension), and so on.  Each of the symbols <m>R_1(x)</m>, <m>R_2(x, y)</m>, <m>R_3(x, y, z)</m>, <m>\ldots</m> is
+            a logical matrix, so that, if we used them, we should have logical matrices not
+            containing variable functions.  It is perhaps worth while to remind ourselves
+            of the meaning of <q><m>\phi ! a</m>,</q> where <m>a</m> is a constant.  The meaning is as follows.
+            Take any finite number of propositions of the various forms <m>R_1(x)</m>, <m>R_2(x, y)</m>, <m>\ldots</m>
+            and combine them by means of the stroke in any way desired, allowing any
+            one of them to be repeated any finite number of times.  If at least one of
+            them has <m>a</m> as a constituent, <em>i.e.</em> is of the form
+            <md>
+                <mrow>R_n(a, b_1, b_2, \ldots b_{n-1}),</mrow>
+            </md>
+            then the molecular proposition we have constructed is of the form <m>\phi ! a</m>,
+            <em>i.e.</em> is a value of <q><m>\phi ! a</m></q> with a suitable <m>\phi</m>.  This of course also holds of the
+            proposition <m>R_n(a, b_1, b_2, \ldots b_{n-1})</m> itself.  It is clear that the logic of propositions,
+            and still more of general propositions concerning a given argument, would be
+            intolerably complicated if we abstained from the use of variable functions;
+            but it can hardly be said that it would be impossible.  As for the question of
+            matrices, we could form a matrix <m>f ! (R_1, x)</m>, of which <m>R_1(x)</m> would be a value.
+            That is to say, the properties of second-order matrices which we have been
+            discussing would also belong to matrices containing variable universals.  They
+            cannot belong to matrices containing only variable individuals.
+        </p>
+        <p>
+            By assigning <m>\phi ! \hat{z}</m> and <m>x</m> in <m>f ! (\phi ! \hat{z}, x)</m>, while leaving <m>f</m> variable, we obtain
+            an assemblage of elementary propositions not to be obtained by means of
+            variables representing individuals and first-order functions.  This is why the
+            new variable <m>f</m> is useful.
+        </p>
+        <!-- page xxxiii (PDF 39) -->
+        <p>
+            We can proceed in like manner to matrices
+            <md>
+                <mrow>F ! \{f ! (\hat{\phi} ! \hat{z}, \hat{x}), g ! (\hat{\phi} ! \hat{z}, \hat{x}), \ldots \psi ! \hat{z}, \chi ! \hat{z}, \ldots x, y, \ldots\}</mrow>
+            </md>
+            and so on indefinitely.  These merely represent new ways of grouping elementary
+            propositions, leading to new kinds of generality.
+        </p>
+    </paragraphs>
+
+    <!-- Original: V. Functions Other Than Matrices -->
+    <paragraphs xml:id="introduction-second-edition-v">
+        <title>V. Functions Other Than Matrices</title>
+        <p>
+            When a matrix contains several variables, functions of some of them can
+            be obtained by turning the others into apparent variables.  Functions obtained
+            in this way are not matrices, and their values are not elementary propositions.
+            The simplest examples are
+            <md>
+                <mrow>(y) \mathpunct{.} \phi ! (x, y) \text{ and } (\exists y) \mathpunct{.} \phi ! (x, y).</mrow>
+            </md>
+            When we have a general proposition <m>(\phi) \mathpunct{.} F\{\phi ! \hat{z}, x, y, \ldots\}</m>, the only values <m>\phi</m>
+            can take are matrices, so that functions containing apparent variables are not
+            included.  We can, if we like, introduce a new variable, to denote not only
+            functions such as <m>\phi ! \hat{x}</m>, but also such as
+            <md>
+                <mrow>(y) \mathpunct{.} \phi ! (\hat{x}, y), \quad (y, z) \mathpunct{.} \phi ! (\hat{x}, y, z), \quad \ldots \quad (\exists y) \mathpunct{.} \phi ! (\hat{x}, y), \quad \ldots;</mrow>
+            </md>
+            in a word, all such functions of one variable as can be derived by generalization
+            from matrices containing only individual-variables.  Let us denote any such
+            function by <m>\phi_1 x</m>, or <m>\psi_1 x</m>, or <m>\chi_1 x</m>, or etc.  Here the suffix 1 is intended to indicate
+            that the values of the functions may be first-order propositions, resulting
+            from generalization in respect of individuals.  In virtue of <xref ref="appendix-a" text="custom">*8</xref>, no harm can
+            come from including such functions along with matrices as values of single
+            variables.
+        </p>
+        <p>
+            Theoretically, it is unnecessary to introduce such variables as <m>\phi_1</m>, because
+            they can be replaced by an infinite conjunction or disjunction.  Thus <em>e.g.</em>
+            <md>
+                <mrow>(\phi_1) \mathpunct{.} \phi_1 x \mathpunct{.} \equiv : (\phi) \mathpunct{.} \phi ! x : (\phi, y) \mathpunct{.} \phi ! (x, y) : (\phi) : (\exists y) \mathpunct{.} \phi ! (x, y) : \text{etc.,}</mrow>
+                <mrow>(\exists \phi_1) \mathpunct{.} \phi_1 x \mathpunct{.} \equiv : (\exists \phi) \mathpunct{.} \phi ! x : \vee : (\exists \phi) : (y) \mathpunct{.} \phi ! (x, y) : \vee : (\exists \phi, y) \mathpunct{.} \phi ! (x, y) : \vee : \text{etc.,}</mrow>
+            </md>
+            and generally, given any matrix <m>f ! (\phi ! \hat{z}, x)</m>, we shall have the following process
+            for interpreting <m>(\phi_1) \mathpunct{.} f ! (\phi_1 \hat{z}, x)</m> and <m>(\exists \phi_1) \mathpunct{.} f ! (\phi_1 \hat{z}, x)</m>.  Put
+            <md>
+                <mrow>(\phi^1) \mathpunct{.} f ! (\phi^1 \hat{z}, x) \mathpunct{.} = : (\phi) \mathpunct{.} f ! \{(y) \mathpunct{.} \phi ! (\hat{z}, y), x\} : (\phi) \mathpunct{.} f ! \{(\exists y) \mathpunct{.} \phi ! (\hat{z}, y), x\},</mrow>
+            </md>
+            where <m>f ! \{(y) \mathpunct{.} \phi ! (\hat{z}, y), x\}</m> is constructed as follows: wherever, in <m>f ! \{\phi ! \hat{z}, x\}</m>,
+            a value of <m>\phi</m>, say <m>\phi ! a</m>, occurs, substitute <m>(y) \mathpunct{.} \phi ! (a, y)</m>, and develop by the
+            definitions at the beginning of <xref ref="appendix-a" text="custom">*8</xref>.  <m>f ! \{(\exists y) \mathpunct{.} \phi ! (\hat{z}, y), x\}</m> is similarly constructed.
+            Similarly put
+            <md>
+                <mrow>(\phi^2) \mathpunct{.} f ! (\phi^2 ! \hat{z}, x) \mathpunct{.} \amp = : (\phi) \mathpunct{.} f ! \{(y, w) \mathpunct{.} \phi ! (\hat{z}, y, w), x\} :</mrow>
+                <mrow>\amp \phantom{= :}\, (\phi) \mathpunct{.} f ! \{(y) : (\exists w) \mathpunct{.} \phi ! (\hat{z}, y, w), x\} : \text{etc.,}</mrow>
+            </md>
+            where <q>etc.</q> covers the prefixes <m>(\exists y) : (w) \mathpunct{.}</m>, <m>(\exists y, w) \mathpunct{.}</m>, <m>(w) : (\exists y)</m>.  We define
+            <m>\phi^3</m>, <m>\phi^4</m>, <m>\ldots</m> similarly.  Then
+            <md>
+                <mrow>(\phi_1) \mathpunct{.} f ! (\phi_1 \hat{z}, x) \mathpunct{.} = : (\phi^1) \mathpunct{.} f ! (\phi^1 \hat{z}, x) : (\phi^2) \mathpunct{.} f ! (\phi^2 \hat{z}, x) : \text{etc.}</mrow>
+            </md>
+            This process depends upon the fact that <m>f ! (\phi ! \hat{z}, x)</m>, for each value of <m>\phi</m> and <m>x</m>,
+            is a proposition constructed out of elementary propositions by the stroke, and
+            <!-- page xxxiv (PDF 40) -->
+            that <xref ref="appendix-a" text="custom">*8</xref> enables us to replace any of these by a proposition which is not
+            elementary.  <m>(\exists \phi_1) \mathpunct{.} f ! (\phi_1 \hat{z}, x)</m> is defined by an exactly analogous <em>disjunction</em>.
+        </p>
+        <p>
+            It is obvious that, in practice, an infinite conjunction or disjunction such
+            as the above cannot be manipulated without assumptions <em>ad hoc</em>.  We can
+            work out results for any segment of the infinite conjunction or disjunction,
+            and we can <q>see</q> that these results hold throughout.  But we cannot prove
+            this, because mathematical induction is not applicable.  We therefore adopt
+            certain primitive propositions, which assert only that what we can prove in
+            each case holds generally.  By means of these it becomes possible to manipulate
+            such variables as <m>\phi_1</m>.
+        </p>
+        <p>
+            In like manner we can introduce <m>f_1(\phi_1 \hat{z}, \hat{x})</m>, where any number of individuals
+            and functions <m>\psi_1</m>, <m>\chi_1</m>, <m>\ldots</m> may appear as apparent variables.
+        </p>
+        <p>
+            No essential difficulty arises in this process so long as the apparent
+            variables involved in a function are not of higher order than the argument to
+            the function.  For example, <m>x \in \mathrm{D}\text{‘}R</m>, which is <m>(\exists y) \mathpunct{.} xRy</m>, may be treated
+            without danger as if it were of the form <m>\phi ! x</m>.  In virtue of <xref ref="appendix-a" text="custom">*8</xref>, <m>\phi_1 x</m> may be
+            substituted for <m>\phi ! x</m> without interfering with the truth of any logical proposition
+            which<!-- As printed: "which φ!x is a part", without "of" (PDF 40). --> <m>\phi ! x</m> is a part.  Similarly whatever logical proposition holds
+            concerning <m>f ! (\phi_1 \hat{z}, x)</m> will hold concerning <m>f_1(\phi_1 \hat{z}, x)</m>.
+        </p>
+        <p>
+            But when the apparent variable is of higher order than the argument, a
+            new situation arises.  The simplest cases are
+            <md>
+                <mrow>(\phi) \mathpunct{.} f ! (\phi ! \hat{z}, x), \quad (\exists \phi) \mathpunct{.} f ! (\phi ! \hat{z}, x).</mrow>
+            </md>
+            These are functions of <m>x</m>, but are obviously not included among the values
+            for <m>\phi ! x</m> (where <m>\phi</m> is the argument).  If we adopt a new variable <m>\phi_2</m> which is
+            to include functions in which <m>\phi ! \hat{z}</m> can be an apparent variable, we shall obtain
+            other new functions
+            <md>
+                <mrow>(\phi_2) \mathpunct{.} f ! (\phi_2 \hat{z}, x), \quad (\exists \phi_2) \mathpunct{.} f ! (\phi_2 \hat{z}, x),</mrow>
+            </md>
+            which are again not among values for <m>\phi_2 x</m> (where <m>\phi_2</m> is the argument), because
+            the totality of values of <m>\phi_2 \hat{z}</m>, which is now involved, is different from the totality
+            of values of <m>\phi ! \hat{z}</m>, which was formerly involved.  However much we may enlarge
+            the meaning of <m>\phi</m>, a function of <m>x</m> in which <m>\phi</m> occurs as apparent variable
+            has a correspondingly enlarged meaning, so that, however <m>\phi</m> may be defined,
+            <md>
+                <mrow>(\phi) \mathpunct{.} f ! (\phi \hat{z}, x) \text{ and } (\exists \phi) \mathpunct{.} f ! (\phi \hat{z}, x)</mrow>
+            </md>
+            can never be values for <m>\phi x</m>.  To attempt to make them so is like attempting
+            to catch one's own shadow.  It is impossible to obtain one variable which
+            embraces among its values all possible functions of individuals.
+        </p>
+        <p>
+            We denote by <m>\phi_2 x</m> a function of <m>x</m> in which <m>\phi_1</m> is an apparent variable, but
+            there is no variable of higher order.  Similarly <m>\phi_3 x</m> will contain <m>\phi_2</m> as apparent
+            variable, and so on.
+        </p>
+        <!-- page xxxv (PDF 41) -->
+        <p>
+            The essence of the matter is that a variable may travel through any well-defined
+            totality of values, provided these values are all such that any one can
+            replace any other significantly in any context.  In constructing <m>\phi_1 x</m>, the only
+            totality involved is that of individuals, which is already presupposed.  But
+            when we allow <m>\phi</m> to be an apparent variable in a function of <m>x</m>, we enlarge the
+            totality of functions of <m>x</m>, however <m>\phi</m> may have been defined.  It is therefore
+            always necessary to specify what sort of <m>\phi</m> is involved, whenever <m>\phi</m> appears as
+            an apparent variable.
+        </p>
+        <p>
+            The other condition, that of significance, is fully provided for by the
+            definitions of <xref ref="appendix-a" text="custom">*8</xref>, together with the principle that a function can only occur
+            through its values.  In virtue of the principle, a function of a function is a
+            stroke-function of values of the function.  And in virtue of the definitions in
+            <xref ref="appendix-a" text="custom">*8</xref>, a value of any function can significantly replace any proposition in a
+            stroke-function, because propositions containing any number of apparent
+            variables can always be substituted for elementary propositions and for each
+            other in any stroke-function.  What is necessary for significance is that every
+            complete asserted proposition should be derived from a matrix by generalization,
+            and that, in the matrix, the substitution of constant values for the
+            variables should always result, ultimately, in a stroke-function of atomic
+            propositions.  We say <q>ultimately,</q> because, when such variables as <m>\phi_2 \hat{z}</m> are
+            admitted, the substitution of a value for <m>\phi_2</m> may yield a proposition still
+            containing apparent variables, and in this proposition the apparent variables
+            must be replaced by constants before we arrive at a stroke-function of atomic
+            propositions.  We may introduce variables requiring several such stages, but
+            the end must always be the same: a stroke-function of atomic propositions.
+        </p>
+        <p>
+            It seems, however, though it might be difficult to prove formally, that the
+            functions <m>\phi_1</m>, <m>f_1</m> introduce no propositions that cannot be expressed without
+            them.  Let us take first a very simple illustration.  Consider the proposition
+            <md>
+                <mrow>(\exists \phi_1) \mathpunct{.} \phi_1 x \mathpunct{.} \phi_1 a, \text{ which we will call } f(x, a).</mrow>
+            </md>
+            Since <m>\phi_1</m> includes all possible values of <m>\phi !</m> and also a great many other values
+            in its range, <m>f(x, a)</m> might seem to make a smaller assertion than would be
+            made by
+            <md>
+                <mrow>(\exists \phi) \mathpunct{.} \phi ! x \mathpunct{.} \phi ! a, \text{ which we will call } f_0(x, a).</mrow>
+            </md>
+            But in fact <m>f(x, a) \mathpunct{.} \supset \mathpunct{.} f_0(x, a)</m>.  This may be seen as follows: <m>\phi_1 x</m> has one of
+            the various sets of forms:
+            <md>
+                <mrow>\amp (y) \mathpunct{.} \phi ! (x, y), (y, z) \mathpunct{.} \phi ! (x, y, z), \ldots,</mrow>
+                <mrow>\amp (\exists y) \mathpunct{.} \phi ! (x, y), (\exists y, z) \mathpunct{.} \phi ! (x, y, z), \ldots,</mrow>
+                <mrow>\amp (y) : (\exists z) \mathpunct{.} \phi ! (x, y, z), (\exists y) : (z) \mathpunct{.} \phi ! (x, y, z), \ldots.</mrow>
+            </md>
+            Suppose first that <m>\phi_1 x \mathpunct{.} = \mathpunct{.} (y) \mathpunct{.} \phi ! (x, y)</m>.  Then
+            <md>
+                <mrow>\phi_1 x \mathpunct{.} \phi_1 a \mathpunct{.} \amp \equiv : (y) \mathpunct{.} \phi ! (x, y) : (y) \mathpunct{.} \phi ! (a, y) :</mrow>
+                <mrow>\amp \supset : \phi ! (x, b) \mathpunct{.} \phi ! (a, b) :</mrow>
+                <mrow>\amp \supset : (\exists \phi) \mathpunct{.} \phi ! x \mathpunct{.} \phi ! a.</mrow>
+            </md>
+            <!-- page xxxvi (PDF 42) -->
+            Next suppose <m>\phi_1 x \mathpunct{.} = \mathpunct{.} (\exists y) \mathpunct{.} \phi ! (x, y)</m>.  Then
+            <md>
+                <mrow>\phi_1 x \mathpunct{.} \phi_1 a \mathpunct{.} \amp \equiv : (\exists y) \mathpunct{.} \phi ! (x, y) : (\exists z) \mathpunct{.} \phi ! (a, z) :</mrow>
+                <mrow>\amp \supset : (\exists y, z) : \phi ! (x, y) \vee \phi ! (x, z) \mathpunct{.} \phi ! (a, y) \vee \phi ! (a, z) :</mrow>
+                <mrow>\amp \supset : (\exists \phi) \mathpunct{.} \phi ! x \mathpunct{.} \phi ! a,</mrow>
+            </md>
+            because <m>\phi ! (x, y) \vee \phi ! (x, z)</m> is of the form <m>\phi ! x</m>, when <m>y</m> and <m>z</m> are fixed.  It is
+            obvious that this method of proof applies to the other cases mentioned above.
+            Hence
+            <md>
+                <mrow>(\exists \phi_1) \mathpunct{.} \phi_1 x \mathpunct{.} \phi_1 a \mathpunct{.} \equiv \mathpunct{.} (\exists \phi) \mathpunct{.} \phi ! x \mathpunct{.} \phi ! a.</mrow>
+            </md>
+        </p>
+        <p>
+            We can satisfy ourselves that the same result holds in the general form
+            <md>
+                <mrow>(\exists \phi_1) \mathpunct{.} f ! (\phi_1 \hat{z}, x) \mathpunct{.} \equiv \mathpunct{.} (\exists \phi) \mathpunct{.} f ! (\phi ! \hat{z}, x)</mrow>
+            </md>
+            by a similar argument.  We know that <m>f ! (\phi ! \hat{z}, x)</m> is derived from some
+            stroke-function
+            <md>
+                <mrow>F(p, q, r, \ldots)</mrow>
+            </md>
+            by substituting <m>\phi ! x</m>, <m>\phi ! a</m>, <m>\phi ! b</m>, <m>\ldots</m> (where <m>a</m>, <m>b</m>, <m>\ldots</m> are constants) for some of
+            the propositions <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> and <m>g_1 ! x</m>, <m>g_2 ! x</m>, <m>g_3 ! x</m>, <m>\ldots</m> (where <m>g_1</m>, <m>g_2</m>, <m>g_3</m>, <m>\ldots</m> are
+            constants) for others of <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m>, while replacing any remaining propositions
+            <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> by constant propositions.  Take a typical case; suppose
+            <md>
+                <mrow>f ! (\phi ! \hat{z}, x) \mathpunct{.} = \mathpunct{.} (\phi ! a) | \{(\phi ! x) | (\phi ! b)\}.</mrow>
+            </md>
+            We then have to prove
+            <md>
+                <mrow>\phi_1 a | (\phi_1 x | \phi_1 b) \mathpunct{.} \supset \mathpunct{.} (\exists \phi) \mathpunct{.} \phi ! a | (\phi ! x | \phi ! b),</mrow>
+            </md>
+            where <m>\phi_1 x</m> may have any of the forms enumerated above.
+        </p>
+        <p>
+            Suppose first that <m>\phi_1 x \mathpunct{.} = \mathpunct{.} (y) \mathpunct{.} \phi ! (x, y)</m>.  Then
+            <md>
+                <mrow>\phi_1 a | (\phi_1 x | \phi_1 b) \mathpunct{.} \amp = : (\exists y) : (z, w) \mathpunct{.} \phi ! (a, y) | \{\phi ! (x, z) | \phi ! (b, w)\} :</mrow>
+                <mrow>\amp \supset : (\exists y) \mathpunct{.} \phi ! (a, y) | \{\phi ! (x, y) | \phi ! (b, y)\} :</mrow>
+                <mrow>\amp \supset : (\exists \phi) \mathpunct{.} \phi ! a | (\phi ! x | \phi ! b)</mrow>
+            </md>
+            because, for a given <m>y</m>, <m>\phi ! (x, y)</m> is of the form <m>\phi ! x</m>.
+        </p>
+        <p>
+            Suppose next that <m>\phi_1 x \mathpunct{.} = \mathpunct{.} (\exists y) \mathpunct{.} \phi ! (x, y)</m>.  Then
+            <md>
+                <mrow>\phi_1 a | (\phi_1 x | \phi_1 b) \mathpunct{.} \amp = : (y) : (\exists z, w) \mathpunct{.} \phi ! (a, y) | \{\phi ! (x, z) | \phi ! (b, w)\} :</mrow>
+                <mrow>\amp \supset : (\exists \psi) \mathpunct{.} \psi ! a | (\psi ! x | \psi ! b),</mrow>
+            </md>
+            putting <m>\psi ! x \mathpunct{.} = \mathpunct{.} \phi ! (x, z) \vee \phi ! (x, w)</m>.  Similarly the other cases can be dealt
+            with.  Hence the result follows.
+        </p>
+        <p>
+            Consider next the correlative proposition
+            <md>
+                <mrow>(\phi_1) \mathpunct{.} f ! (\phi_1 \hat{z}, x) \mathpunct{.} \equiv \mathpunct{.} (\phi) \mathpunct{.} f ! (\phi ! \hat{z}, x).</mrow>
+            </md>
+            Here it is the converse implication that needs proving, <em>i.e.</em>
+            <md>
+                <mrow>(\phi) \mathpunct{.} f ! (\phi ! \hat{z}, x) \mathpunct{.} \supset \mathpunct{.} (\phi_1) \mathpunct{.} f ! (\phi_1 \hat{z}, x).</mrow>
+            </md>
+            This follows from the previous case by transposition.  It can also be seen independently
+            as follows.  Suppose, as before, that
+            <md>
+                <mrow>f ! (\phi_1 \hat{z}, x) \mathpunct{.} = \mathpunct{.} (\phi_1 a) | (\phi_1 x | \phi_1 b),</mrow>
+            </md>
+            <md>
+                <mrow>\text{and put first} \qquad \phi_1 x \mathpunct{.} = \mathpunct{.} (y) \mathpunct{.} \phi ! (x, y).</mrow>
+            </md>
+            <md>
+                <mrow>\text{Then} \quad (\phi_1 a) | (\phi_1 x | \phi_1 b) \mathpunct{.} = : (\exists y) : (z, w) \mathpunct{.} \phi ! (a, y) | \{\phi ! (x, z) | \phi ! (b, w)\}.</mrow>
+            </md>
+            <!-- page xxxvii (PDF 43) -->
+            Thus we require that, given
+            <md>
+                <mrow>(\psi) \mathpunct{.} (\psi ! a) | (\psi ! x | \psi ! b),</mrow>
+            </md>
+            <md>
+                <mrow>\text{we should have} \quad (\exists y) : (z, w) \mathpunct{.} \phi ! (a, y) | \{\phi ! (x, z) | \phi ! (b, w)\}.</mrow>
+            </md>
+            Now
+            <!-- The labels (1), (2) are cited only in the last line of the same display. -->
+            <md>
+                <mrow>\amp (\psi) \mathpunct{.} \psi ! a | (\psi ! x | \psi ! b) \mathpunct{.} \supset :. \phi ! (a, z) \mathpunct{.} \supset \mathpunct{.} \phi ! (x, z) \mathpunct{.} \phi ! (b, z) :</mrow>
+                <mrow>\amp \qquad \qquad \qquad \qquad \qquad \qquad \phi ! (a, w) \mathpunct{.} \supset \mathpunct{.} \phi ! (x, w) \mathpunct{.} \phi ! (b, w) :.</mrow>
+                <mrow>\amp \qquad \qquad \qquad \supset :. \phi ! (a, z) \mathpunct{.} \phi ! (a, w) \mathpunct{.} \supset \mathpunct{.} \phi ! (x, z) \mathpunct{.} \phi ! (b, w) :.</mrow>
+                <mrow>\amp \qquad \qquad \qquad \supset :. \phi ! (a, w) \mathpunct{.} \supset : \phi ! (a, z) \mathpunct{.} \supset \mathpunct{.} \phi ! (x, z) \mathpunct{.} \phi ! (b, w) \tag{1}</mrow>
+                <mrow>\amp \text{Also} \qquad \qquad \qquad {\sim}\phi ! (a, w) \mathpunct{.} \supset : \phi ! (a, w) \mathpunct{.} \supset \mathpunct{.} \phi ! (x, z) \mathpunct{.} \phi ! (b, w) \tag{2}</mrow>
+                <mrow>\amp (1) \mathpunct{.} (2) \mathpunct{.} \supset :. (\psi) \mathpunct{.} \psi ! a | (\psi ! x | \psi ! b) : \supset :. (\exists y) : \phi ! (a, y) \mathpunct{.} \supset \mathpunct{.} \phi ! (x, z) \mathpunct{.} \phi ! (b, w)</mrow>
+            </md>
+            which was to be proved.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{Put next} \qquad \phi_1 x \mathpunct{.} = \mathpunct{.} (\exists y) \mathpunct{.} \phi ! (x, y).</mrow>
+                <mrow>\text{Then} \quad (\phi_1 a) | (\phi_1 x | \phi_1 b) \mathpunct{.} = : (y) : (\exists z, w) \mathpunct{.} \phi ! (a, y) | \{\phi ! (x, z) | \phi ! (b, w)\}.</mrow>
+            </md>
+            In this case we merely put <m>z = w = y</m> and the result follows.
+        </p>
+        <p>
+            The method will be the same in any other case.  Hence generally:
+            <md>
+                <mrow>(\phi_1) \mathpunct{.} f ! (\phi_1 \hat{z}, x) \mathpunct{.} \equiv \mathpunct{.} (\phi) \mathpunct{.} f ! (\phi ! \hat{z}, x).</mrow>
+            </md>
+            Although the above arguments do not amount to formal proofs, they suffice
+            to make it clear that, in fact, any general propositions about <m>\phi ! \hat{z}</m> are also
+            true about <m>\phi_1 \hat{z}</m>.  This gives us, so far as such functions are concerned, all that
+            could have been got from the axiom of reducibility.
+        </p>
+        <p>
+            Since the proof can only be conducted in each separate case, it is necessary
+            to introduce a primitive proposition stating that the result holds always.  This
+            primitive proposition is
+            <md>
+                <mrow>\vdash : (\phi) \mathpunct{.} f ! (\phi ! \hat{z}, x) \mathpunct{.} \supset \mathpunct{.} f ! (\phi_1 \hat{z}, x) \quad \text{Pp.}</mrow>
+            </md>
+            As an illustration: suppose we have proved some property of all classes defined
+            by functions of the form <m>\phi ! \hat{z}</m>, the above primitive proposition enables us to
+            substitute the class <m>\mathrm{D}\text{‘}R</m>, where <m>R</m> is the relation defined by <m>\phi ! (\hat{x}, \hat{y})</m>, or by
+            <m>(\exists z) \mathpunct{.} \phi ! (\hat{x}, \hat{y}, z)</m>, or etc.  Wherever a class or relation is defined by a function
+            containing no apparent variables except individuals, the above primitive proposition
+            enables us to treat it as if it were defined by a matrix.
+        </p>
+        <p>
+            We have now to consider functions of the form <m>\phi_2 x</m>, where
+            <md>
+                <mrow>\phi_2 x \mathpunct{.} = \mathpunct{.} (\phi) \mathpunct{.} f ! (\phi ! \hat{z}, x) \text{ or } \phi_2 x \mathpunct{.} = \mathpunct{.} (\exists \phi) \mathpunct{.} f ! (\phi ! \hat{z}, x).</mrow>
+            </md>
+            We want to discover whether, or under what circumstances, we have
+            <md>
+                <mrow xml:id="introduction-second-edition-eq-a">(\phi) \mathpunct{.} g ! (\phi ! \hat{z}, x) \mathpunct{.} \supset \mathpunct{.} g ! (\phi_2 \hat{z}, x). \tag{A}</mrow>
+            </md>
+            Let us begin with an important particular case.  Put
+            <md>
+                <mrow>g ! (\phi ! \hat{z}, x) \mathpunct{.} = \mathpunct{.} \phi ! a \supset \phi ! x.</mrow>
+            </md>
+            Then <m>(\phi) \mathpunct{.} g ! (\phi ! \hat{z}, x) \mathpunct{.} = \mathpunct{.} x = a</m>, according to *13·1.<!-- XREF: *13·1 in star-13 -->
+            <!-- page xxxviii (PDF 44) -->
+            We want to prove
+            <md>
+                <mrow>\amp (\phi) \mathpunct{.} \phi ! a \supset \phi ! x \mathpunct{.} \supset \mathpunct{.} \phi_2 a \supset \phi_2 x,</mrow>
+                <mrow>\textit{i.e.} \qquad \amp (\phi) \mathpunct{.} \phi ! a \supset \phi ! x \mathpunct{.} \supset : (\phi) \mathpunct{.} f ! (\phi ! \hat{z}, a) \mathpunct{.} \supset \mathpunct{.} (\phi) \mathpunct{.} f ! (\phi ! \hat{z}, x) :</mrow>
+                <mrow>\amp \qquad \qquad \qquad \qquad \quad (\exists \phi) \mathpunct{.} f ! (\phi ! \hat{z}, a) \mathpunct{.} \supset \mathpunct{.} (\exists \phi) \mathpunct{.} f ! (\phi ! \hat{z}, x).</mrow>
+            </md>
+            Now <m>f ! (\phi ! \hat{z}, x)</m> must be derived from some stroke-function
+            <md>
+                <mrow>F(p, q, r, \ldots)</mrow>
+            </md>
+            by substituting for some of <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> the values <m>\phi ! x</m>, <m>\phi ! b</m>, <m>\phi ! c</m>, <m>\ldots</m> where
+            <m>b</m>, <m>c</m>, <m>\ldots</m> are constants.  As soon as <m>\phi</m> is assigned, this is of the form <m>\psi ! x</m>.  Hence
+            <md>
+                <mrow>(\phi) \mathpunct{.} \phi ! a \supset \phi ! x \mathpunct{.} \amp \supset : (\phi) : f ! (\phi ! \hat{z}, a) \mathpunct{.} \supset \mathpunct{.} f ! (\phi ! \hat{z}, x) :</mrow>
+                <mrow>\amp \supset : (\phi) \mathpunct{.} f ! (\phi ! \hat{z}, a) \mathpunct{.} \supset \mathpunct{.} (\phi) \mathpunct{.} f ! (\phi ! \hat{z}, x) :</mrow>
+                <mrow>\amp \phantom{\supset :}\, (\exists \phi) \mathpunct{.} f ! (\phi ! \hat{z}, a) \mathpunct{.} \supset \mathpunct{.} (\exists \phi) \mathpunct{.} f ! (\phi ! \hat{z}, x).</mrow>
+            </md>
+            Thus generally <m>(\phi) \mathpunct{.} \phi ! a \supset \phi ! x \mathpunct{.} \supset \mathpunct{.} (\phi_2) \mathpunct{.} \phi_2 a \supset \phi_2 x</m> without the need of any
+            axiom of reducibility.
+        </p>
+        <p>
+            It must not, however, be assumed that <xref ref="introduction-second-edition-eq-a" text="custom">(A)</xref> is always true.  The procedure
+            is as follows: <m>f ! (\phi ! \hat{z}, x)</m> results from some stroke-function
+            <md>
+                <mrow>F(p, q, r, \ldots)</mrow>
+            </md>
+            by substituting for some of <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> the values <m>\phi ! x</m>, <m>\phi ! a</m>, <m>\phi ! b</m>, <m>\ldots</m> (<m>a</m>, <m>b</m>, <m>\ldots</m>
+            being constants).  We assume that, <em>e.g.</em>
+            <md>
+                <mrow>\amp \phi_2 x \mathpunct{.} = \mathpunct{.} (\phi) \mathpunct{.} f ! (\phi ! \hat{z}, x).</mrow>
+                <mrow xml:id="introduction-second-edition-eq-b">\text{Thus} \qquad \amp \phi_2 x \mathpunct{.} = \mathpunct{.} (\phi) \mathpunct{.} F(\phi ! x, \phi ! a, \phi ! b, \ldots). \tag{B}</mrow>
+            </md>
+            What we want to discover is whether
+            <md>
+                <mrow>(\phi) \mathpunct{.} g ! (\phi ! \hat{z}, x) \mathpunct{.} \supset \mathpunct{.} g ! (\phi_2 \hat{z}, x).</mrow>
+            </md>
+            Now <m>g ! (\phi ! \hat{z}, x)</m> will be derived from a stroke-function
+            <md>
+                <mrow>G(p, q, r, \ldots)</mrow>
+            </md>
+            by substituting <m>\phi ! x</m>, <m>\phi ! a'</m>, <m>\phi ! b'</m>, <m>\ldots</m> for some of <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m>.  To obtain
+            <m>g ! (\phi_2 \hat{z}, x)</m>, we have to put <m>\phi_2 x</m>, <m>\phi_2 a'</m>, <m>\phi_2 b'</m>, <m>\ldots</m> in <m>G(p, q, r, \ldots)</m>, instead of
+            <m>\phi ! x</m>, <m>\phi ! a'</m>, <m>\phi ! b'</m>, <m>\ldots</m>.  We shall thus obtain a new matrix.
+        </p>
+        <p>
+            If <m>(\phi) \mathpunct{.} g ! (\phi ! \hat{z}, x)</m> is known to be true because <m>G(p, q, r, \ldots)</m> is always
+            true, then <m>g ! (\phi_2 \hat{z}, x)</m> is true in virtue of <xref ref="appendix-a" text="custom">*8</xref>, because it is obtained from
+            <m>G(p, q, r, \ldots)</m> by substituting for some of <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> the propositions <m>\phi_2 x</m>,
+            <m>\phi_2 a'</m>, <m>\phi_2 b'</m>, <m>\ldots</m> which contain apparent variables.  Thus in this case an inference
+            is warranted.
+        </p>
+        <p>
+            We have thus the following important proposition:
+        </p>
+        <!-- The proposition below is printed as an indented paragraph with no heading; a   -->
+        <!-- preface allows no theorem-like block, so it stays a paragraph.                 -->
+        <p xml:id="introduction-second-edition-important-proposition">
+            Whenever <m>(\phi) \mathpunct{.} g ! (\phi ! \hat{z}, x)</m> is known to be true because <m>g ! (\phi ! \hat{z}, x)</m> is
+            always a value of a stroke-function
+            <md>
+                <mrow>G(p, q, r, \ldots),</mrow>
+            </md>
+            which is true for all values of <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m>, then <m>g ! (\phi_2 \hat{z}, x)</m> is also true, and so
+            (of course) is <m>(\phi_2) \mathpunct{.} g ! (\phi_2 \hat{z}, x)</m>.
+        </p>
+        <!-- page xxxix (PDF 45) -->
+        <p>
+            This, however, does not cover the case where <m>(\phi) \mathpunct{.} g ! (\phi ! \hat{z}, x)</m> is not a
+            truth of logic, but a hypothesis, which may be true for some values of <m>x</m> and
+            false for others.  When this is the case, the inference to <m>g ! (\phi_2 \hat{z}, x)</m> is sometimes
+            legitimate and sometimes not; the various cases must be investigated
+            separately.  We shall have an important illustration of the failure of the
+            inference in connection with mathematical induction.
+        </p>
+    </paragraphs>
+
+    <!-- Original: VI. Classes -->
+    <paragraphs xml:id="introduction-second-edition-vi">
+        <title>VI. Classes</title>
+        <p>
+            The theory of classes is at once simplified in one direction and complicated
+            in another by the assumption that functions only occur through their values
+            and by the abandonment of the axiom of reducibility.
+        </p>
+        <p>
+            According to our present theory, all functions of functions are extensional,
+            <em>i.e.</em>
+            <md>
+                <mrow>\phi x \equiv_x \psi x \mathpunct{.} \supset \mathpunct{.} f(\phi \hat{z}) \equiv f(\psi \hat{z}).</mrow>
+            </md>
+            This is obvious, since <m>\phi</m> can only occur in <m>f(\phi \hat{z})</m> by the substitution of values
+            of <m>\phi</m> for <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> in a stroke-function, and, if <m>\phi x \equiv \psi x</m>, the substitution of
+            <m>\phi x</m> for <m>p</m> in a stroke-function gives the same truth-value to the truth-function
+            as the substitution of <m>\psi x</m>.  Consequently there is no longer any reason to
+            distinguish between functions and classes, for we have, in virtue of the above,
+            <md>
+                <mrow>\phi x \equiv_x \psi x \mathpunct{.} \supset \mathpunct{.} \phi \hat{x} = \psi \hat{x}.</mrow>
+            </md>
+            We shall continue to use the notation <m>\hat{x}(\phi x)</m>, which is often more convenient
+            than <m>\phi \hat{x}</m>; but there will no longer be any difference between the meanings of
+            the two symbols.  Thus classes, as distinct from functions, lose even that
+            shadowy being which they retain in <xref ref="star-20" text="custom">*20</xref>.  The same, of course, applies to
+            relations in extension.  This, so far, is a simplification.
+        </p>
+        <p>
+            On the other hand, we now have to distinguish classes of different orders
+            composed of members of the same order.  Taking classes of individuals as the
+            simplest case, <m>\hat{x}(\phi ! x)</m> must be distinguished from <m>\hat{x}(\phi_2 x)</m> and so on.  In
+            virtue of the proposition at <xref ref="introduction-second-edition-important-proposition" text="custom">the end of the last section</xref>, the general logical
+            properties of classes will be the same for classes of all orders.  Thus <em>e.g.</em>
+            <md>
+                <mrow>\alpha \subset \beta \mathpunct{.} \beta \subset \gamma \mathpunct{.} \supset \mathpunct{.} \alpha \subset \gamma</mrow>
+            </md>
+            will hold whatever may be the orders of <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> respectively.  In other kinds of
+            cases, however, trouble arises.  Take, as a first instance, <m>p\text{‘}\kappa</m> and <m>s\text{‘}\kappa</m>.  We have
+            <md>
+                <mrow>x \in p\text{‘}\kappa \mathpunct{.} \equiv : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} x \in \alpha.</mrow>
+            </md>
+            Thus <m>p\text{‘}\kappa</m> is a class of higher order than any of the members of <m>\kappa</m>.  Hence the
+            hypothesis <m>(\alpha) \mathpunct{.} f\alpha</m> may not imply <m>f(p\text{‘}\kappa)</m>, if <m>\alpha</m> is of the order of the members
+            of <m>\kappa</m>.  There is a kind of proof invented by Zermelo, of which the simplest
+            example is his second proof of the Schröder-Bernstein theorem (given in <xref ref="star-73" text="custom">*73</xref>).
+            This kind of proof consists in defining a certain class of classes <m>\kappa</m>, and then
+            showing that <m>p\text{‘}\kappa \in \kappa</m>.  On the face of it, <q><m>p\text{‘}\kappa \in \kappa</m></q> is impossible, since <m>p\text{‘}\kappa</m> is
+            <!-- page xl (PDF 46) -->
+            not of the same order as members of <m>\kappa</m>.  This, however, is not all that is to be
+            said.  A class of classes <m>\kappa</m> is always defined by some function of the form
+            <md>
+                <mrow>(x_1, x_2, \ldots) : (\exists y_1, y_2, \ldots) \mathpunct{.} F(x_1 \in \alpha, x_2 \in \alpha, \ldots y_1 \in \alpha, y_2 \in \alpha, \ldots),</mrow>
+            </md>
+            where <m>F</m> is a stroke-function, and <q><m>\alpha \in \kappa</m></q> means that the above function is
+            true.  It may well happen that the above function is true when <m>p\text{‘}\kappa</m> is substituted
+            for <m>\alpha</m>, and the result is interpreted by <xref ref="appendix-a" text="custom">*8</xref>.  Does this justify us in
+            asserting <m>p\text{‘}\kappa \in \kappa</m>?
+        </p>
+        <p>
+            Let us take an illustration which is important in connection with
+            mathematical induction.  Put
+            <md>
+                <mrow>\amp \kappa = \hat{\alpha}(\breve{R}\text{“}\alpha \subset \alpha \mathpunct{.} a \in \alpha).</mrow>
+                <mrow>\text{Then} \qquad \amp \breve{R}\text{“}p\text{‘}\kappa \subset p\text{‘}\kappa \mathpunct{.} a \in p\text{‘}\kappa \quad \text{(see *40·81)}</mrow>
+            </md>
+            <!-- XREF: *40·81 in star-40 -->
+            so that, in a sense, <m>p\text{‘}\kappa \in \kappa</m>.  That is to say, if we substitute <m>p\text{‘}\kappa</m> for <m>\alpha</m> in the
+            defining function of <m>\kappa</m>, and apply <xref ref="appendix-a" text="custom">*8</xref>, we obtain a true proposition.  By the
+            definition of <xref ref="star-90" text="custom">*90</xref>,
+            <md>
+                <mrow>\overleftarrow{R_*}\text{‘}a = p\text{‘}\kappa.</mrow>
+            </md>
+            Thus <m>\overleftarrow{R_*}\text{‘}a</m> is a second-order class.  Consequently, if we have a hypothesis
+            <m>(\alpha) \mathpunct{.} f\alpha</m>, where <m>\alpha</m> is a first-order class, we cannot assume
+            <md>
+                <mrow xml:id="introduction-second-edition-vi-eq-a">(\alpha) \mathpunct{.} f\alpha \mathpunct{.} \supset \mathpunct{.} f(\overleftarrow{R_*}\text{‘}a). \tag{A}</mrow>
+            </md>
+            By the proposition at <xref ref="introduction-second-edition-important-proposition" text="custom">the end of the previous section</xref>, if <m>(\alpha) \mathpunct{.} f\alpha</m> is deduced by
+            logic from a universally-true stroke-function of elementary propositions,
+            <m>f(\overleftarrow{R_*}\text{‘}a)</m> will also be true.  Thus we may substitute <m>\overleftarrow{R_*}\text{‘}a</m> for <m>\alpha</m> in any asserted
+            proposition <q><m>\vdash \mathpunct{.} f\alpha</m></q> which occurs in <pubtitle>Principia Mathematica</pubtitle>.  But when
+            <m>(\alpha) \mathpunct{.} f\alpha</m> is a hypothesis, not a universal truth, the implication <xref ref="introduction-second-edition-vi-eq-a" text="custom">(A)</xref> is not, <em>prima
+            facie</em>, necessarily true.
+        </p>
+        <p>
+            For example, if <m>\kappa = \hat{\alpha}(\breve{R}\text{“}\alpha \subset \alpha \mathpunct{.} a \in \alpha)</m>, we have
+            <md>
+                <mrow>\amp \alpha \in \kappa \mathpunct{.} \supset : \alpha \cap \beta \in \kappa \mathpunct{.} \equiv \mathpunct{.} \breve{R}\text{“}(\alpha \cap \beta) \subset \beta \mathpunct{.} a \in \beta.</mrow>
+                <mrow xml:id="introduction-second-edition-vi-eq-1">\text{Hence} \qquad \amp \alpha \in \kappa \mathpunct{.} \breve{R}\text{“}(\alpha \cap \beta) \subset \beta \mathpunct{.} a \in \beta \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa \subset \beta \tag{1}</mrow>
+            </md>
+            In many of the propositions of <xref ref="star-90" text="custom">*90</xref>, as hitherto proved, we substitute <m>p\text{‘}\kappa</m> for
+            <m>\alpha</m>, whence we obtain
+            <md>
+                <mrow xml:id="introduction-second-edition-vi-eq-2">\breve{R}\text{“}(\beta \cap p\text{‘}\kappa) \subset \beta \mathpunct{.} a \in \beta \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa \subset \beta \tag{2}</mrow>
+            </md>
+            <em>i.e.</em>
+            <md>
+                <mrow>\amp z \in \beta \mathpunct{.} aR_*z \mathpunct{.} \supset_{z,w} \mathpunct{.} w \in \beta : a \in \beta \mathpunct{.} aR_*x : \supset \mathpunct{.} x \in \beta</mrow>
+                <mrow>\text{or} \qquad \amp aR_*x \mathpunct{.} \supset :. z \in \beta \mathpunct{.} aR_*z \mathpunct{.} \supset_{z,w} \mathpunct{.} w \in \beta : a \in \beta : \supset \mathpunct{.} x \in \beta.</mrow>
+            </md>
+            This is a more powerful form of induction than that used in the definition of
+            <m>aR_*x</m>.  But the proof is not valid, because we have no right to substitute <m>p\text{‘}\kappa</m>
+            for <m>\alpha</m> in passing from <xref ref="introduction-second-edition-vi-eq-1" text="custom">(1)</xref> to <xref ref="introduction-second-edition-vi-eq-2" text="custom">(2)</xref>.  Therefore the proofs which use this form of
+            induction have to be reconstructed.
+        </p>
+        <!-- page xli (PDF 47) -->
+        <p>
+            It will be found that the form to which we can reduce most of the fallacious
+            inferences that seem plausible is the following:
+        </p>
+        <p>
+            Given <q><m>\vdash \mathpunct{.} (x) \mathpunct{.} f(x, x)</m></q> we can infer <q><m>\vdash : (x) : (\exists y) \mathpunct{.} f(x, y)</m>.</q>  Thus given
+            <q><m>\vdash \mathpunct{.} (\alpha) \mathpunct{.} f(\alpha, \alpha)</m></q> we can infer <q><m>\vdash : (\alpha) : (\exists \beta) \mathpunct{.} f(\alpha, \beta)</m>.</q>  But this depends upon
+            the possibility of <m>\alpha = \beta</m>.  If, now, <m>\alpha</m> is of one order and <m>\beta</m> of another, we do
+            not know that <m>\alpha = \beta</m> is possible.  Thus suppose we have
+            <md>
+                <mrow>\alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} g\alpha</mrow>
+            </md>
+            and we wish to infer <m>g\beta</m>, where <m>\beta</m> is a class of higher order satisfying <m>\beta \in \kappa</m>.
+            The proposition
+            <md>
+                <mrow>(\beta) :. \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} g\alpha : \supset : \beta \in \kappa \mathpunct{.} \supset \mathpunct{.} g\beta</mrow>
+            </md>
+            becomes, when developed by <xref ref="appendix-a" text="custom">*8</xref>,
+            <md>
+                <mrow>(\beta) :: (\exists \alpha) :. \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} g\alpha : \supset : \beta \in \kappa \mathpunct{.} \supset \mathpunct{.} g\beta.</mrow>
+            </md>
+            This is only valid if <m>\alpha = \beta</m> is possible.  Hence the inference is fallacious if <m>\beta</m>
+            is of higher order than <m>\alpha</m>.
+        </p>
+        <p>
+            Let us apply these considerations to Zermelo's proof of the Schröder-Bernstein
+            theorem, given in *73·8 ff.<!-- XREF: *73·8 in star-73 -->  We have a class of classes
+            <md>
+                <mrow>\kappa = \hat{\alpha}(\alpha \subset \mathrm{D}\text{‘}R \mathpunct{.} \beta - \convdom\text{‘}R \subset \alpha \mathpunct{.} \breve{R}\text{“}\alpha \subset \alpha)</mrow>
+            </md>
+            and we prove <m>p\text{‘}\kappa \in \kappa</m> (*73·81),<!-- XREF: *73·81 in star-73 --> which is admissible in the limited sense explained
+            above.  We then add the hypothesis
+            <md>
+                <mrow>x \mathrel{{\sim}\in} (\beta - \convdom\text{‘}R) \cup \breve{R}\text{“}p\text{‘}\kappa</mrow>
+            </md>
+            and proceed to prove <m>p\text{‘}\kappa - \iota\text{‘}x \in \kappa</m> (in the fourth line of the proof of *73·82).<!-- XREF: *73·82 in star-73 -->
+            This also is admissible in the limited sense.  But in the next line of the same
+            proof we make a use of it which is not admissible, arguing from <m>p\text{‘}\kappa - \iota\text{‘}x \in \kappa</m>
+            to <m>p\text{‘}\kappa \subset p\text{‘}\kappa - \iota\text{‘}x</m>, because
+            <md>
+                <mrow>\alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} p\text{‘}\kappa \subset \alpha.</mrow>
+            </md>
+            The inference from
+            <md>
+                <mrow>\alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} p\text{‘}\kappa \subset \alpha \quad \text{to} \quad p\text{‘}\kappa - \iota\text{‘}x \in \kappa \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa \subset p\text{‘}\kappa - \iota\text{‘}x</mrow>
+            </md>
+            is only valid if <m>p\text{‘}\kappa - \iota\text{‘}x</m> is a class of the same order as the members of <m>\kappa</m>.
+            For, when <m>\alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} p\text{‘}\kappa \subset \alpha</m> is written out it becomes
+            <md>
+                <mrow>(\alpha) ::: (\exists \beta) ::. (x) :: \alpha \in \kappa \mathpunct{.} \supset :. \beta \in \kappa \mathpunct{.} \supset \mathpunct{.} x \in \beta : \supset \mathpunct{.} x \in \alpha.</mrow>
+            </md>
+            This is deduced from
+            <md>
+                <mrow>\alpha \in \kappa \mathpunct{.} \supset :. \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} x \in \alpha : \supset \mathpunct{.} x \in \alpha</mrow>
+            </md>
+            by the principle that <m>f(\alpha, \alpha)</m> implies <m>(\exists \beta) \mathpunct{.} f(\alpha, \beta)</m>.  But here the <m>\beta</m> must be
+            of the same order as the <m>\alpha</m>, while in our case <m>\alpha</m> and <m>\beta</m> are not of the same
+            order, if <m>\alpha = p\text{‘}\kappa - \iota\text{‘}x</m> and <m>\beta</m> is an ordinary member of <m>\kappa</m>.  At this point, therefore,
+            where we infer <m>p\text{‘}\kappa \subset p\text{‘}\kappa - \iota\text{‘}x</m>, the proof breaks down.
+        </p>
+        <p>
+            It is easy, however, to remedy this defect in the proof.  All we need is
+            <md>
+                <mrow>x \mathrel{{\sim}\in} (\beta - \convdom\text{‘}R) \cup \breve{R}\text{“}p\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} x \mathrel{{\sim}\in} p\text{‘}\kappa</mrow>
+            </md>
+            or, conversely,
+            <md>
+                <mrow>x \in p\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} x \in (\beta - \convdom\text{‘}R) \cup \breve{R}\text{“}p\text{‘}\kappa.</mrow>
+            </md>
+            <!-- page xlii (PDF 48) -->
+            Now
+            <md>
+                <mrow>\amp x \in p\text{‘}\kappa \mathpunct{.} \supset :. \alpha \in \kappa \mathpunct{.} \supset_\alpha : \alpha - \iota\text{‘}x \mathrel{{\sim}\in} \kappa :</mrow>
+                <mrow>\amp \qquad \qquad \qquad \supset_\alpha : {\sim}(\beta - \convdom\text{‘}R \subset \alpha - \iota\text{‘}x) \mathpunct{.} \vee \mathpunct{.} {\sim}\{\breve{R}\text{“}(\alpha - \iota\text{‘}x) \subset \alpha - \iota\text{‘}x\} :</mrow>
+                <mrow>\amp \qquad \qquad \qquad \supset_\alpha : x \in \beta - \convdom\text{‘}R \mathpunct{.} \vee \mathpunct{.} x \in \breve{R}\text{“}(\alpha - \iota\text{‘}x)</mrow>
+                <mrow>\amp \qquad \quad \supset :. x \in \beta - \convdom\text{‘}R : \vee : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} x \in \breve{R}\text{“}\alpha.</mrow>
+            </md>
+            Hence, by *72·341,<!-- XREF: *72·341 in star-72 -->
+            <md>
+                <mrow>x \in p\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} x \in (\beta - \convdom\text{‘}R) \cup \breve{R}\text{“}p\text{‘}\kappa</mrow>
+            </md>
+            which gives the required result.
+        </p>
+        <p>
+            We assume that <m>\alpha - \iota\text{‘}x</m> is of no higher order than <m>\alpha</m>; this can be secured
+            by taking <m>\alpha</m> to be of at least the second order, since <m>\iota\text{‘}x</m>, and therefore <m>-\iota\text{‘}x</m>,
+            is of the second order.  We may always assume our classes raised to a given
+            order, but not raised indefinitely.
+        </p>
+        <p>
+            Thus the Schröder-Bernstein theorem survives.
+        </p>
+        <p>
+            Another difficulty arises in regard to sub-classes.  We put
+            <md>
+                <mrow>\mathrm{Cl}\text{‘}\alpha = \hat{\beta}(\beta \subset \alpha) \quad \text{Df.}</mrow>
+            </md>
+            Now <q><m>\beta \subset \alpha</m></q> is significant when <m>\beta</m> is of higher order than <m>\alpha</m>, provided its
+            members are of the same type as those of <m>\alpha</m>.  But when we have
+            <md>
+                <mrow>\beta \subset \alpha \mathpunct{.} \supset_\beta \mathpunct{.} f\beta,</mrow>
+            </md>
+            the <m>\beta</m> must be of some definite type.  As a rule, we shall be able to show
+            that a proposition of this sort holds whatever the type of <m>\beta</m>, if we can show
+            that it holds when <m>\beta</m> is of the same type as <m>\alpha</m>.  Consequently no difficulty
+            arises until we come to Cantor's proposition <m>2^n > n</m>, which results from the
+            proposition
+            <md>
+                <mrow>{\sim}\{(\mathrm{Cl}\text{‘}\alpha) \mathrel{\mathrm{sm}} \alpha\}</mrow>
+            </md>
+            which is proved in *102.<!-- XREF: *102, in Volume II, outside this book -->  The proof is as follows:
+            <!-- The sign before R̆‘y in the second line is the old not-equal sign, an equals    -->
+            <!-- sign crossed by a vertical stroke; it is written \neq (PDF 48). -->
+            <md>
+                <mrow>\amp \qquad R \in 1 \rightarrow 1 \mathpunct{.} \mathrm{D}\text{‘}R = \alpha \mathpunct{.} \convdom\text{‘}R \subset \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \xi = \hat{x}\{x \in \alpha - \breve{R}\text{‘}x\} \mathpunct{.} \supset :</mrow>
+                <mrow>\amp y \in \alpha \mathpunct{.} y \in \breve{R}\text{‘}y \mathpunct{.} \supset_y \mathpunct{.} y \mathrel{{\sim}\in} \xi : y \in \alpha \mathpunct{.} y \mathrel{{\sim}\in} \breve{R}\text{‘}y \mathpunct{.} \supset_y \mathpunct{.} y \in \xi : \supset : y \in \alpha \mathpunct{.} \supset_y \mathpunct{.} \xi \neq \breve{R}\text{‘}y :</mrow>
+                <mrow>\amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \supset : \xi \mathrel{{\sim}\in} \convdom\text{‘}R.</mrow>
+            </md>
+            As this proposition is crucial, we shall enter into it somewhat minutely.
+        </p>
+        <p>
+            Let <m>\alpha = \hat{x}(\mathrm{A} ! x)</m>, and let
+            <md>
+                <mrow>xR\{\hat{z}(\phi ! z)\} \mathpunct{.} = \mathpunct{.} f ! (\phi ! \hat{z}, x).</mrow>
+            </md>
+            Then by our data,
+            <md>
+                <mrow>\amp \mathrm{A} ! x \mathpunct{.} \supset \mathpunct{.} (\exists \phi) \mathpunct{.} f ! (\phi ! \hat{z}, x),</mrow>
+                <mrow>\amp f ! (\phi ! \hat{z}, x) \mathpunct{.} \supset \mathpunct{.} \mathrm{A} ! x \mathpunct{.} \phi ! y \supset_y \mathrm{A} ! y,</mrow>
+                <mrow>\amp f ! (\phi ! \hat{z}, x) \mathpunct{.} f ! (\phi ! \hat{z}, y) \mathpunct{.} \supset \mathpunct{.} x = y,</mrow>
+                <mrow>\amp f ! (\phi ! \hat{z}, x) \mathpunct{.} f ! (\psi ! \hat{z}, x) \mathpunct{.} \supset \mathpunct{.} \phi ! y \equiv_y \psi ! y.</mrow>
+            </md>
+            With these data,
+            <md>
+                <mrow>\amp x \in \alpha - \breve{R}\text{‘}x \mathpunct{.} \equiv : \mathrm{A} ! x : f ! (\phi ! \hat{z}, x) \mathpunct{.} \supset_\phi \mathpunct{.} {\sim}\phi ! x.</mrow>
+                <mrow>\text{Thus} \qquad \amp \xi = \hat{x}\{(\phi) : \mathrm{A} ! x : f ! (\phi ! \hat{z}, x) \mathpunct{.} \supset \mathpunct{.} {\sim}\phi ! x\}.</mrow>
+            </md>
+            <!-- page xliii (PDF 49) -->
+            Thus <m>\xi</m> is defined by a function in which <m>\phi</m> appears as apparent variable.  If
+            we enlarge the initial range of <m>\phi</m>, we shall enlarge the range of values involved
+            in the definition of <m>\xi</m>.  There is therefore no way of escaping from the result
+            that <m>\xi</m> is of higher order than the sub-classes of <m>\alpha</m> contemplated in the
+            definition of <m>\mathrm{Cl}\text{‘}\alpha</m>.  Consequently the proof of <m>2^n > n</m> collapses when the
+            axiom of reducibility is not assumed.  We shall find, however, that the proposition
+            remains true when <m>n</m> is finite.
+        </p>
+        <p>
+            With regard to relations, exactly similar questions arise as with regard to
+            classes.  A relation is no longer to be distinguished from a function of two
+            variables, and we have
+            <md>
+                <mrow>\phi(\hat{x}, \hat{y}) = \psi(\hat{x}, \hat{y}) \mathpunct{.} \equiv : \phi(x, y) \mathpunct{.} \equiv_{x,y} \mathpunct{.} \psi(x, y).</mrow>
+            </md>
+            The difficulties as regards <m>\dot{p}\text{‘}\lambda</m> and <m>\mathrm{Rl}\text{‘}P</m> are less important than those concerning
+            <m>p\text{‘}\kappa</m> and <m>\mathrm{Cl}\text{‘}\alpha</m>, because <m>\dot{p}\text{‘}\lambda</m> and <m>\mathrm{Rl}\text{‘}P</m> are less used.  But a very serious difficulty
+            occurs as regards similarity.  We have
+            <md>
+                <mrow>\alpha \mathrel{\mathrm{sm}} \beta \mathpunct{.} \equiv \mathpunct{.} (\exists R) \mathpunct{.} R \in 1 \rightarrow 1 \mathpunct{.} \alpha = \mathrm{D}\text{‘}R \mathpunct{.} \beta = \convdom\text{‘}R.</mrow>
+            </md>
+            Here <m>R</m> must be confined within some type; but whatever type we choose,
+            there may be a correlator of higher type by which <m>\alpha</m> and <m>\beta</m> can be correlated.
+            Thus we can never prove <m>{\sim}(\alpha \mathrel{\mathrm{sm}} \beta)</m>, except in such special cases as when
+            either <m>\alpha</m> or <m>\beta</m> is finite.  This difficulty was illustrated by Cantor's theorem
+            <m>2^n > n</m>, which we have just examined.  Almost all our propositions are concerned
+            in proving that two classes <em>are</em> similar, and these can all be interpreted
+            so as to remain valid.  But the few propositions which are concerned with
+            proving that two classes are <em>not</em> similar collapse, except where one at least of
+            the two is finite.
+        </p>
+    </paragraphs>
+
+    <!-- Original: VII. Mathematical Induction -->
+    <paragraphs xml:id="introduction-second-edition-vii">
+        <title>VII. Mathematical Induction</title>
+        <p>
+            All the propositions on mathematical induction in <xref ref="part-2-section-e" text="custom">Part II, Section E</xref> and
+            Part III, Section C<!-- XREF: Part III, Section C, in Volume II, outside this book --> remain valid, when suitably interpreted.  But the proofs
+            of many of them become fallacious when the axiom of reducibility is not
+            assumed, and in some cases new proofs can only be obtained with considerable
+            labour.  The difficulty becomes at once apparent on observing the definition
+            of <q><m>xR_*y</m></q> in <xref ref="star-90" text="custom">*90</xref>.  Omitting the factor <q><m>x \in C\text{‘}R</m>,</q> which is irrelevant for
+            our purposes, the definition of <q><m>xR_*y</m></q> may be written
+            <md>
+                <mrow xml:id="introduction-second-edition-vii-eq-a">zRw \mathpunct{.} \supset_{z,w} \mathpunct{.} \phi ! z \supset \phi ! w : \supset_\phi \mathpunct{.} \phi ! x \supset \phi ! y, \tag{A}</mrow>
+            </md>
+            <em>i.e.</em> <q><m>y</m> has every elementary hereditary property possessed by <m>x</m>.</q>  We may,
+            instead of elementary properties, take any other order of properties; as we
+            shall see later, it is advantageous to take third-order properties when <m>R</m> is
+            one-many or many-one, and fifth-order properties in other cases.  But for
+            preliminary purposes it makes no difference what order of properties we take,
+            and therefore for the sake of definiteness we take elementary properties to
+            begin with.  The difficulty is that, if <m>\phi_2</m> is any second-order property, we
+            cannot deduce from <xref ref="introduction-second-edition-vii-eq-a" text="custom">(A)</xref>
+            <md>
+                <mrow xml:id="introduction-second-edition-vii-eq-b">zRw \mathpunct{.} \supset_{z,w} \mathpunct{.} \phi_2 z \supset \phi_2 w : \supset \mathpunct{.} \phi_2 x \supset \phi_2 y. \tag{B}</mrow>
+            </md>
+            <!-- page xliv (PDF 50) -->
+            Suppose, for example, that <m>\phi_2 z \mathpunct{.} = \mathpunct{.} (\phi) \mathpunct{.} f ! (\phi ! \hat{z}, z)</m>; then from <xref ref="introduction-second-edition-vii-eq-a" text="custom">(A)</xref> we can
+            deduce
+            <md>
+                <mrow>\amp zRw \mathpunct{.} \supset_{z,w} \mathpunct{.} f ! (\phi ! \hat{z}, z) \supset_\phi f ! (\phi ! \hat{z}, w) : \supset : f ! (\phi ! \hat{z}, x) \mathpunct{.} \supset_\phi \mathpunct{.} f ! (\phi ! \hat{z}, y) :</mrow>
+                <mrow xml:id="introduction-second-edition-vii-eq-c">\amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \supset : \phi_2 x \mathpunct{.} \supset \mathpunct{.} \phi_2 y. \tag{C}</mrow>
+            </md>
+            But in general our hypothesis here is not implied by the hypothesis of <xref ref="introduction-second-edition-vii-eq-b" text="custom">(B)</xref>.
+            If we put <m>\phi_2 z \mathpunct{.} = \mathpunct{.} (\exists \phi) \mathpunct{.} f ! (\phi ! \hat{z}, z)</m>, we get exactly analogous results.
+        </p>
+        <p>
+            Hence in order to apply mathematical induction to a second-order property,
+            it is not sufficient that it should be itself hereditary, but it must be composed
+            of hereditary elementary properties.  That is to say, if the property in question
+            is <m>\phi_2 z</m>, where <m>\phi_2 z</m> is either
+            <md>
+                <mrow>(\phi) \mathpunct{.} f ! (\phi ! \hat{z}, z) \text{ or } (\exists \phi) \mathpunct{.} f ! (\phi ! \hat{z}, z),</mrow>
+            </md>
+            it is not enough to have
+            <md>
+                <mrow>zRw \mathpunct{.} \supset_{z,w} \mathpunct{.} \phi_2 z \supset \phi_2 w,</mrow>
+            </md>
+            but we must have, for each elementary <m>\phi</m>,
+            <md>
+                <mrow>zRw \mathpunct{.} \supset_{z,w} \mathpunct{.} f ! (\phi ! \hat{z}, z) \supset f ! (\phi ! \hat{z}, w).</mrow>
+            </md>
+        </p>
+        <p>
+            One inconvenient consequence is that, <em>primâ facie</em>, an inductive property
+            must not be of the form
+            <md>
+                <mrow>\amp xR_*z \mathpunct{.} \phi ! z</mrow>
+                <mrow>\text{or} \qquad \amp S \in \mathrm{Potid}\text{‘}R \mathpunct{.} \phi ! S</mrow>
+                <mrow>\text{or} \qquad \amp \alpha \in \mathrm{NC\,induct} \mathpunct{.} \phi ! \alpha.</mrow>
+            </md>
+            This is inconvenient, because often such properties are hereditary when <m>\phi</m>
+            alone is not, <em>i.e.</em> we may have
+            <md>
+                <mrow>xR_*z \mathpunct{.} \phi ! z \mathpunct{.} zRw \mathpunct{.} \supset_{z,w} \mathpunct{.} xR_*w \mathpunct{.} \phi ! w</mrow>
+            </md>
+            when we do not have
+            <md>
+                <mrow>\phi ! z \mathpunct{.} zRw \mathpunct{.} \supset_{z,w} \mathpunct{.} \phi ! w,</mrow>
+            </md>
+            and similarly in the other cases.
+        </p>
+        <p>
+            These considerations make it necessary to re-examine all inductive proofs.
+            In some cases they are still valid, in others they are easily rectified; in still
+            others, the rectification is laborious, but it is always possible.  The method of
+            rectification is explained in <xref ref="appendix-b" text="custom">Appendix B</xref> to this volume.
+        </p>
+        <p>
+            There is, however, so far as we can discover, no way by which our present
+            primitive propositions can be made adequate to Dedekindian and well-ordered
+            relations.  The practical uses of Dedekindian relations depend upon *211·63<mdash/>·692,
+            which lead to *214·3<mdash/>·34,<!-- XREF: *211·63 to *211·692 and *214·3 to *214·34, in Volume II, outside this book --> showing that the series of segments of a series
+            is Dedekindian.  It is upon this that the theory of real numbers rests, real
+            numbers being defined as segments of the series of rationals.  This subject is
+            dealt with in *310.<!-- XREF: *310, in Volume III, outside this book -->  If we were to regard as doubtful the proposition that the
+            series of real numbers is Dedekindian, analysis would collapse.
+        </p>
+        <p>
+            The proofs of this proposition in <pubtitle>Principia Mathematica</pubtitle> depend upon the
+            axiom of reducibility, since they depend upon *211·64,<!-- XREF: *211·64, in Volume II, outside this book --> which asserts
+            <md>
+                <mrow>\lambda \subset \mathrm{D}\text{‘}P_{\in} \mathpunct{.} \supset \mathpunct{.} s\text{‘}\lambda \in \mathrm{D}\text{‘}P_{\in}.</mrow>
+            </md>
+            <!-- page xlv (PDF 51) -->
+            For reasons explained above, if <m>\alpha</m> is of the order of members of <m>\lambda</m>, <m>(\alpha) \mathpunct{.} f\alpha</m> may
+            not imply <m>f(s\text{‘}\lambda)</m>, because <m>s\text{‘}\lambda</m> is a class of higher order than the members of
+            <m>\lambda</m>.  Thus although we have
+            <md>
+                <mrow>\mathrm{D}\text{‘}P_{\in} \amp = \hat{\alpha}\{(\exists \beta) \mathpunct{.} \alpha = P\text{“}\beta\},</mrow>
+                <mrow>s\text{‘}\lambda \amp = P\text{“}s\text{‘}\breve{P}_{\in}\text{“}\lambda,</mrow>
+            </md>
+            yet we cannot infer <m>s\text{‘}\lambda \in \mathrm{D}\text{‘}P_{\in}</m> except when <m>s\text{‘}\lambda</m> or <m>s\text{‘}\breve{P}_{\in}\text{“}\lambda</m> is, for some special
+            reason, of the same order as the members of <m>\lambda</m>.  This will be the case when <m>\lambda</m>
+            is finite, but not necessarily otherwise.  Hence the theory of irrationals will
+            require reconstruction.
+        </p>
+        <p>
+            Exactly similar difficulties arise in regard to well-ordered series.  The
+            theory of well-ordered series rests on the definition *250·01:<!-- XREF: *250·01, in Volume II, outside this book -->
+            <md>
+                <mrow>\amp \mathrm{Bord} = \hat{P}(\mathrm{Cl\,ex}\text{‘}C\text{‘}P \subset \convdom\text{‘}\mathrm{min}_P) \quad \text{Df,}</mrow>
+                <mrow>\text{whence} \qquad \amp P \in \mathrm{Bord} \mathpunct{.} \equiv : \alpha \subset C\text{‘}P \mathpunct{.} \exists ! \alpha \mathpunct{.} \supset_\alpha \mathpunct{.} \exists ! \alpha - \breve{P}\text{“}\alpha.</mrow>
+            </md>
+            In making deductions, we constantly substitute for <m>\alpha</m> some constructed class
+            of higher order than <m>C\text{‘}P</m>.  For instance, in *250·122<!-- XREF: *250·122, in Volume II, outside this book --> we substitute for <m>\alpha</m> the
+            class <m>C\text{‘}P \cap p\text{‘}\overleftarrow{P}\text{“}(\alpha \cap C\text{‘}P)</m>, which is in general of higher order than <m>\alpha</m>.  If this
+            substitution is illegitimate, we cannot prove that a class contained in <m>C\text{‘}P</m>
+            and having successors must have an immediate successor, without which the
+            theory of well-ordered series becomes impossible.  This particular difficulty
+            might be overcome, but it is obvious that many important propositions must
+            collapse.
+        </p>
+        <p>
+            It might be possible to sacrifice infinite well-ordered series to logical
+            rigour, but the theory of real numbers is an integral part of ordinary mathematics,
+            and can hardly be the object of a reasonable doubt.  We are therefore
+            justified in supposing that some logical axiom which is true will justify it.
+            The axiom required may be more restricted than the axiom of reducibility,
+            but, if so, it remains to be discovered.
+        </p>
+        <!-- The list of works is printed in small type with hanging indents and the authors' -->
+        <!-- names in small capitals; a preface allows no references division, so it is an    -->
+        <!-- unmarked list.  Book and journal titles, italic in the print, are pubtitle;       -->
+        <!-- article titles are roman in the print and stay plain text. -->
+        <p xml:id="introduction-second-edition-references">
+            The following are among the contributions to mathematical logic since the
+            publication of the first edition of <pubtitle>Principia Mathematica</pubtitle>.
+            <ul marker="">
+                <li>D. Hilbert.  Axiomatisches Denken, <pubtitle>Mathematische Annalen</pubtitle>, Vol. 78.  Die logischen Grundlagen der Mathematik, <em>ib.</em> Vol. 88.  Neue Begründung der Mathematik, <pubtitle>Abhandlungen aus dem mathematischen Seminar der Hamburgischen Universität</pubtitle>, 1922.</li>
+                <li>P. Bernays.  Ueber Hilbert's Gedanken zur Grundlegung der Arithmetik, <pubtitle>Jahresbericht der deutschen Mathematiker-Vereinigung</pubtitle>, Vol. 31.</li>
+                <li>H. Behmann.  Beiträge zur Algebra der Logik.  <pubtitle>Mathematische Annalen</pubtitle>, Vol. 86.</li>
+                <li>L. Chwistek.  Ueber die Antinomien der Prinzipien der Mathematik, <pubtitle>Mathematische Zeitschrift</pubtitle>, Vol. 14.  The Theory of Constructive Types.  <pubtitle>Annales de la Société Mathématique de Pologne</pubtitle>, 1923.  (Dr Chwistek has kindly allowed us to read in MS. a longer work with the same title.)</li>
+                <li>H. Weyl.  <pubtitle>Das Kontinuum</pubtitle>, Veit, 1918.  Ueber die neue Grundlagenkrise der Mathematik, <pubtitle>Mathematische Zeitschrift</pubtitle>, Vol. 10.  Randbemerkungen zu Hauptproblemen der Mathematik, <pubtitle>Mathematische Zeitschrift</pubtitle>, Vol. 20.</li>
+                <!-- page xlvi (PDF 52) -->
+                <li>L. E. J. Brouwer.  Begründung der Mengenlehre unabhängig vom logischen Satz des ausgeschlossenen Dritten.  <pubtitle>Verhandelingen d. K. Akademie v. Wetenschappen</pubtitle>, Amsterdam, 1918, 1919.  Intuitionistische Mengenlehre, <pubtitle>Jahresbericht der deutschen Mathematiker-Vereinigung</pubtitle>, Vol. 28.</li>
+                <li>A. Tajtelbaum-Tarski.  Sur le terme primitif de la logistique, <pubtitle>Fundamenta Mathematicae</pubtitle>, Tom. IV.  Sur les <q>truth-functions</q> au sens de MM. Russell et Whitehead, <em>ib.</em> Tom. V.  Sur quelques théorèmes qui équivalent à l'axiome du choix, <em>ib.</em></li>
+                <li>F. Bernstein.  Die Mengenlehre Georg Cantor's und der Finitismus, <pubtitle>Jahresbericht der deutschen Mathematiker-Vereinigung</pubtitle>, Vol. 28.</li>
+                <li>J. König.  <pubtitle>Neue Grundlagen der Logik, Arithmetik und Mengenlehre</pubtitle>, Veit, 1914.</li>
+                <li>C. I. Lewis.  <pubtitle>A Survey of Symbolic Logic</pubtitle>, University of California, 1918.</li>
+                <li>H. M. Sheffer.  Total determinations of deductive systems with special reference to the Algebra of Logic.  <pubtitle>Bulletin of the American Mathematical Society</pubtitle>, Vol. xvi.  <pubtitle>Trans. Amer. Math. Soc.</pubtitle> Vol. xiv. pp. 481<mdash/>488.  <pubtitle>The general theory of notational relativity</pubtitle>, Cambridge, Mass. 1921.</li>
+                <li>J. G. P. Nicod.  A reduction in the number of the primitive propositions of logic.  <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> Vol. xix.</li>
+                <li>L. Wittgenstein.  <pubtitle>Tractatus Logico-Philosophicus</pubtitle>, Kegan Paul, 1922.</li>
+                <li>M. Schönwinkel.  Ueber die Bausteine der mathematischen Logik, <pubtitle>Math. Annalen</pubtitle>, Vol. 92.</li>
+            </ul>
+        </p>
+    </paragraphs>
+
 </preface>
