@@ -1,8 +1,792 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *21. General Theory of Relations -->
 <chapter xml:id="star-21" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*21. GENERAL THEORY OF RELATIONS"; the star number is the chapter's label. -->
     <title>General Theory of Relations</title>
+    <!-- Notation, after transcription/conventions.md: membership epsilon is \in; the inverted -->
+    <!-- iota of descriptions is \text{℩}; dot groups \mathpunct{.}, :, :.; negation \sim;      -->
+    <!-- a circumflex over a variable is \hat{...}.  As in *20, each numbered proposition after -->
+    <!-- the rule on page 202 is a titled paragraphs element with the printed star number as   -->
+    <!-- its title and an xml:id star-21-prop-21-NNN; PreTeXt numbers none.  The propositions  -->
+    <!-- restated in the Summary are plain paragraphs.  The bracketed citations that serve as  -->
+    <!-- proofs stay text inside the display, as in *20.                                         -->
+
+    <!-- page 200 (PDF 252) -->
+    <!-- Original: unnumbered italic heading "Summary of *21.", running to the rule on page 202 -->
+    <paragraphs xml:id="star-21-summary">
+        <title>Summary of *21</title>
+        <p>
+            The definitions and propositions of this number are exactly analogous to
+            those of <xref ref="star-20" text="custom">*20</xref>, from which they differ by being concerned with functions of two
+            variables instead of one. A <em>relation</em>, as we shall use the word, will be understood
+            in extension: it may be regarded as the class of couples <m>(x, y)</m> for which
+            some given function <m>\psi (x, y)</m> is true. Its relation to the function <m>\psi (\hat{x}, \hat{y})</m> is
+            just like that of the class to its determining function. We put
+        </p>
+        <!-- Original: *21·01, stated in the summary; it is repeated after the rule on page 202 -->
+        <p>
+            *21·01.
+            <md>
+                <mrow>f \{\hat{x} \hat{y} \psi (x, y)\} \mathpunct{.} = : (\exists \phi) : \phi ! (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \psi (x, y) : f \{\phi ! (\hat{u}, \hat{v})\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            Here <q><m>\hat{x} \hat{y} \psi (x, y)</m></q> has no meaning in isolation, but only in certain of its uses.
+            In <xref ref="star-21-prop-21-01" text="custom">*21·01</xref> the <em>alphabetical</em> order of <m>u</m> and <m>v</m> corresponds to the <em>typographical</em>
+            order of <m>\hat{x}</m> and <m>\hat{y}</m> in <m>f \{\hat{x} \hat{y} \psi (x, y)\}</m>, so that
+            <md>
+                <mrow>f \{\hat{y} \hat{x} \psi (x, y)\} \mathpunct{.} = : (\exists \phi) : \phi ! (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \psi (x, y) : f \{\phi ! (\hat{v}, \hat{u})\} \qquad \text{Df}</mrow>
+            </md>
+            This is important in relation to the substitution-convention below.
+        </p>
+        <p>
+            It will be shown that
+            <md>
+                <mrow>\hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \chi (x, y) \mathpunct{.} \equiv : \psi (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \chi (x, y),</mrow>
+            </md>
+            <em>i.e.</em> that two relations, as above defined, are identical when, and only when,
+            they are satisfied by the same pair of arguments.
+        </p>
+        <p xml:id="star-21-substitution-convention">
+            For substitution in <m>\phi ! (\hat{x}, \hat{y})</m> and <m>\phi ! (\hat{y}, \hat{x})</m>, we adopt the convention that
+            when a function (as opposed to its values) is represented in a form involving
+            <m>\hat{x}</m> and <m>\hat{y}</m>, or any other two letters of the alphabet, the value of this function
+            for the arguments <m>a</m> and <m>b</m> is to be found by substituting <m>a</m> for <m>\hat{x}</m> and <m>b</m> for <m>\hat{y}</m>,
+            while the value for the arguments <m>b</m> and <m>a</m> is to be found by substituting <m>b</m>
+            for <m>\hat{x}</m> and <m>a</m> for <m>\hat{y}</m>. That is, the argument mentioned first is to be substituted
+            for the letter which comes first in the alphabet, and the argument mentioned
+            second for the later letter; thus the mode of substitution depends upon the
+            <em>alphabetical</em> order of the letters which have circumflexes and the <em>typographical</em>
+            order of the other letters.
+        </p>
+        <p>
+            The above convention as to order is presupposed in the following definition,
+            where <m>a</m> is the first argument mentioned and <m>b</m> the second:
+        </p>
+        <!-- Original: *21·02, stated in the summary; it is repeated after the rule on page 202 -->
+        <p>
+            *21·02.
+            <md>
+                <mrow>a \{\phi ! (\hat{x}, \hat{y})\} b \mathpunct{.} = \mathpunct{.} \phi ! (a, b) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, following the convention,
+            <md>
+                <mrow>b \{\phi ! (\hat{x}, \hat{y})\} a \mathpunct{.} = \mathpunct{.} \phi ! (b, a) \amp \quad \text{Df}</mrow>
+                <mrow>a \{\phi ! (\hat{y}, \hat{x})\} b \mathpunct{.} = \mathpunct{.} \phi ! (b, a) \amp \quad \text{Df}</mrow>
+                <mrow>b \{\phi ! (\hat{y}, \hat{x})\} a \mathpunct{.} = \mathpunct{.} \phi ! (a, b) \amp \quad \text{Df}</mrow>
+            </md>
+            This definition is not used as it stands, but is introduced for the sake of
+            <md>
+                <mrow>a \{\hat{x} \hat{y} \psi (x, y)\} b \mathpunct{.} \equiv : (\exists \phi) : \phi ! (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \psi (x, y) : \phi ! (a, b)</mrow>
+            </md>
+            <!-- page 201 (PDF 253) -->
+            which results from <xref ref="star-21-prop-21-01" text="custom">*21·01</xref><xref ref="star-21-prop-21-02" text="custom">·02</xref>. We shall use capital Latin letters to represent
+            variable expressions of the form <m>\hat{x} \hat{y} \phi ! (x, y)</m>, just as we used Greek letters for
+            variable expressions of the form <m>\hat{z} (\phi ! z)</m>. If a capital Latin letter, say <m>R</m>, is
+            used as an apparent variable, it is supposed that the <m>R</m> which occurs in the
+            form <q><m>(R)</m></q> or <q><m>(\exists R)</m></q> is to be replaced by <q><m>(\phi)</m></q> or <q><m>(\exists \phi)</m>,</q> while the <m>R</m> which
+            occurs later is to be replaced by <q><m>\hat{x} \hat{y} \phi ! (x, y)</m>.</q> In fact we put
+            <md>
+                <mrow>(R) \mathpunct{.} fR \mathpunct{.} = \mathpunct{.} (\phi) \mathpunct{.} f \{\hat{x} \hat{y} \phi ! (x, y)\} \qquad \text{Df.}</mrow>
+            </md>
+            The use of single letters for such expressions as <m>\hat{x} \hat{y} \phi (x, y)</m> is a practically
+            indispensable convenience.
+        </p>
+        <p>
+            The following is the definition of the class of relations:
+        </p>
+        <!-- Original: *21·03, stated in the summary; it is repeated after the rule on page 202 -->
+        <p>
+            *21·03.
+            <md>
+                <mrow>\text{Rel} = \hat{R} \{(\exists \phi) \mathpunct{.} R = \hat{x} \hat{y} \phi ! (x, y)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            Similar remarks apply to it as to the definition of <q>Cls</q> (<xref ref="star-20-prop-20-03" text="custom">*20·03</xref>).
+        </p>
+        <p>
+            In virtue of the definitions <xref ref="star-21-prop-21-01" text="custom">*21·01</xref><xref ref="star-21-prop-21-02" text="custom">·02</xref> and the convention as to capital
+            Latin letters, the notation <q><m>xRy</m></q> will mean <q><m>x</m> has the relation <m>R</m> to <m>y</m>.</q> This
+            notation is practically convenient, and will, after the preliminaries, wholly
+            replace the cumbrous notation <m>x \{\hat{x} \hat{y} \phi (x, y)\} y</m>.
+        </p>
+        <p>
+            The proofs of the propositions of this number are usually omitted, since
+            they are exactly analogous to those of <xref ref="star-20" text="custom">*20</xref>, merely substituting <xref ref="star-12-prop-12-11" text="custom">*12·11</xref> for
+            <xref ref="star-12-prop-12-1" text="custom">*12·1</xref>, and propositions in <xref ref="star-11" text="custom">*11</xref> for propositions in <xref ref="star-10" text="custom">*10</xref>.
+        </p>
+        <p>
+            The propositions of this number, like those of <xref ref="star-20" text="custom">*20</xref>, fall into three sections.
+            Those of the second section are seldom referred to. Those of the third section,
+            extending to relations the formal properties hitherto assumed or proved for
+            individuals and functions, are not explicitly referred to in the sequel, but are
+            constantly relevant, namely whenever a proposition which has been assumed
+            or proved for individuals and functions is applied to relations. The principal
+            propositions of the first section are the following.
+        </p>
+        <!-- Original: *21·15, *21·31, *21·43, *21·3, *21·151, restated in the summary -->
+        <p>
+            *21·15.
+            <md>
+                <mrow>\vdash :. \psi (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \chi (x, y) : \equiv \mathpunct{.} \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \chi (x, y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> two relations are identical when, and only when, their defining functions
+            are formally equivalent.
+        </p>
+        <p>
+            *21·31.
+            <md>
+                <mrow>\vdash :. \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \chi (x, y) \mathpunct{.} \equiv : x \{\hat{x} \hat{y} \psi (x, y)\} y \mathpunct{.} \equiv_{x, y} \mathpunct{.} x \{\hat{x} \hat{y} \chi (x, y)\} y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> two relations are identical when, and only when, they hold between
+            the same pairs of terms. The same fact is expressed by the following
+            proposition:
+        </p>
+        <p>
+            *21·43.
+            <md>
+                <mrow>\vdash :. R = S \mathpunct{.} \equiv : xRy \mathpunct{.} \equiv_{x, y} \mathpunct{.} xSy</mrow>
+            </md>
+        </p>
+        <p>
+            <xref ref="star-21-prop-21-2" text="custom">*21·2</xref><xref ref="star-21-prop-21-21" text="custom">·21</xref><xref ref="star-21-prop-21-22" text="custom">·22</xref> show that identity of relations is reflexive, symmetrical and
+            transitive.
+        </p>
+        <p>
+            *21·3.
+            <md>
+                <mrow>\vdash : x \{\hat{x} \hat{y} \psi (x, y)\} y \mathpunct{.} \equiv \mathpunct{.} \psi (x, y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> two terms have a given relation when, and only when, they satisfy its
+            defining function.
+        </p>
+
+        <!-- page 202 (PDF 254) -->
+        <p>
+            *21·151.
+            <md>
+                <mrow>\vdash \mathpunct{.} (\exists \phi) \mathpunct{.} \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \phi ! (x, y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> every relation can be defined by a predicative function. Hence when,
+            using <xref ref="star-21-prop-21-07" text="custom">*21·07</xref> or <xref ref="star-21-prop-21-071" text="custom">*21·071</xref>, we have a relation as apparent variable, and are therefore
+            confined to predicative defining functions, there is no loss of generality.
+        </p>
+    </paragraphs>
+
+    <!-- Original: a short rule on page 202 ends the summary; the numbered propositions follow -->
+    <!-- Original: *21·01 (definition) -->
+    <paragraphs xml:id="star-21-prop-21-01">
+        <title>*21·01</title>
+        <p>
+            <md>
+                <mrow>f \{\hat{x} \hat{y} \psi (x, y)\} \mathpunct{.} = : (\exists \phi) : \phi ! (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \psi (x, y) : f \{\phi ! (\hat{u}, \hat{v})\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            On the convention as to order in <xref ref="star-21-prop-21-01" text="custom">*21·01</xref><xref ref="star-21-prop-21-02" text="custom">·02</xref>, cf. <xref ref="star-21-substitution-convention" text="custom">p. 200</xref>, and thus relate <m>\hat{u}</m>, <m>\hat{v}</m>
+            to <m>\hat{x}</m>, <m>\hat{y}</m> so that
+            <md>
+                <mrow>f \{\hat{y} \hat{x} \psi (x, y)\} \mathpunct{.} = : (\exists \phi) : \phi ! (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \psi (x, y) : f \{\phi ! (\hat{v}, \hat{u})\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·02 (definition) -->
+    <paragraphs xml:id="star-21-prop-21-02">
+        <title>*21·02</title>
+        <p>
+            <md>
+                <mrow>a \{\phi ! (\hat{x}, \hat{y})\} b \mathpunct{.} = \mathpunct{.} \phi ! (a, b) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·03 (definition) -->
+    <paragraphs xml:id="star-21-prop-21-03">
+        <title>*21·03</title>
+        <p>
+            <md>
+                <mrow>\text{Rel} = \hat{R} \{(\exists \phi) \mathpunct{.} R = \hat{x} \hat{y} \phi ! (x, y)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 200-204).
+        The following definitions merely extend to relations, with as little modification
+        as possible, the definitions already given for other symbols.
+    </p>
+    <!-- Original: *21·07 (definition) -->
+    <paragraphs xml:id="star-21-prop-21-07">
+        <title>*21·07</title>
+        <p>
+            <md>
+                <mrow>(R) \mathpunct{.} fR \mathpunct{.} = \mathpunct{.} (\phi) \mathpunct{.} f \{\hat{x} \hat{y} \phi ! (x, y)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·071 (definition) -->
+    <paragraphs xml:id="star-21-prop-21-071">
+        <title>*21·071</title>
+        <p>
+            <md>
+                <mrow>(\exists R) \mathpunct{.} fR \mathpunct{.} = \mathpunct{.} (\exists \phi) \mathpunct{.} f \{\hat{x} \hat{y} \phi ! (x, y)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·072 (definition) -->
+    <paragraphs xml:id="star-21-prop-21-072">
+        <title>*21·072</title>
+        <p>
+            <md>
+                <mrow>[(\text{℩}R) (\phi R)] \mathpunct{.} f (\text{℩}R) (\phi R) \mathpunct{.} = : (\exists S) : \phi R \mathpunct{.} \equiv_R \mathpunct{.} R = S : fS \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·08 (definition) -->
+    <paragraphs xml:id="star-21-prop-21-08">
+        <title>*21·08</title>
+        <p>
+            <md>
+                <mrow>f \{\hat{R} \hat{S} \psi (R, S)\} \mathpunct{.} = : (\exists \phi) : \psi (R, S) \mathpunct{.} \equiv_{R, S} \mathpunct{.} \phi ! (R, S) : f \{\phi ! (\hat{R}, \hat{S})\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·081 (definition) -->
+    <paragraphs xml:id="star-21-prop-21-081">
+        <title>*21·081</title>
+        <p>
+            <md>
+                <mrow>P \{\phi ! (\hat{R}, \hat{S})\} Q \mathpunct{.} = \mathpunct{.} \phi ! (P, Q) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            The convention as to typographic and alphabetic order is here retained.
+        </p>
+    </paragraphs>
+    <!-- Original: *21·082 (definition) -->
+    <paragraphs xml:id="star-21-prop-21-082">
+        <title>*21·082</title>
+        <p>
+            <md>
+                <mrow>f \{\hat{R} (\psi R)\} \mathpunct{.} = : (\exists \phi) : \psi R \mathpunct{.} \equiv_R \mathpunct{.} \phi ! R : f (\phi ! \hat{R}) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·083 (definition) -->
+    <paragraphs xml:id="star-21-prop-21-083">
+        <title>*21·083</title>
+        <p>
+            <md>
+                <mrow>R \in \phi ! \hat{R} \mathpunct{.} = \mathpunct{.} \phi ! R \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·1 -->
+    <paragraphs xml:id="star-21-prop-21-1">
+        <title>*21·1</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :. f \{\hat{x} \hat{y} \psi (x, y)\} \mathpunct{.} \equiv : (\exists \phi) : \phi ! (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \psi (x, y) : f \{\phi ! (\hat{u}, \hat{v})\}</mrow>
+                <mrow>\amp \text{[*4·2 . (*21·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·11 -->
+    <paragraphs xml:id="star-21-prop-21-11">
+        <title>*21·11</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :. \psi (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \chi (x, y) : \supset : f \{\hat{x} \hat{y} \psi (x, y)\} \mathpunct{.} \equiv \mathpunct{.} f \{\hat{x} \hat{y} \chi (x, y)\}</mrow>
+                <mrow>\amp \text{[*4·86·36 . *10·281 . *21·1]}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition proves that every proposition about a relation expresses
+            an extensional property of the determining function.
+        </p>
+    </paragraphs>
+    <!-- Original: *21·111 -->
+    <paragraphs xml:id="star-21-prop-21-111">
+        <title>*21·111</title>
+        <p>
+            <md>
+                <!-- PDF 254: the page prints "g {φ!(x, y)}" without circumflexes, where the f before it has "φ!(x̂, ŷ)"; checked at 600 dpi and kept as printed. -->
+                <mrow>\amp \vdash :. f \{\phi ! (\hat{x}, \hat{y})\} \mathpunct{.} \equiv_{\phi} \mathpunct{.} g \{\phi ! (x, y)\} : \supset : f \{\hat{x} \hat{y} \phi ! (x, y)\} \mathpunct{.} \equiv_{\phi} \mathpunct{.} g \{\hat{x} \hat{y} \phi ! (x, y)\}</mrow>
+                <mrow>\amp \text{[Fact . *11·11·3 . *10·281 . *21·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·112 -->
+    <paragraphs xml:id="star-21-prop-21-112">
+        <title>*21·112</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (\exists g) :. f \{\hat{x} \hat{y} \phi ! (x, y)\} \mathpunct{.} \equiv_{\phi} \mathpunct{.} g ! \{\hat{x} \hat{y} \phi ! (x, y)\} \qquad \text{[*12·1 . *21·111]}</mrow>
+            </md>
+        </p>
+        <p>
+            It is <xref ref="star-12-prop-12-1" text="custom">*12·1</xref>, not <xref ref="star-12-prop-12-11" text="custom">*12·11</xref>, which is required in this proposition, because we
+            are concerned with a function (<m>f</m>) of <em>one</em> variable, namely <m>\phi</m>, although that
+            one variable is itself a function of two variables.
+        </p>
+    </paragraphs>
+    <!-- Original: *21·12 -->
+    <paragraphs xml:id="star-21-prop-21-12">
+        <title>*21·12</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :. (\exists \phi) :. \phi ! (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \psi (x, y) : f \{\hat{x} \hat{y} \psi (x, y)\} \mathpunct{.} \equiv \mathpunct{.} f \{\hat{x} \hat{y} \phi ! (x, y)\}</mrow>
+                <mrow>\amp \text{[*21·11 . *12·11]}</mrow>
+            </md>
+        </p>
+        <p>
+            This is the first use of the primitive proposition <xref ref="star-12-prop-12-11" text="custom">*12·11</xref>, except in
+            <xref ref="star-20-prop-20-701" text="custom">*20·701</xref><xref ref="star-20-prop-20-702" text="custom">·702</xref><xref ref="star-20-prop-20-703" text="custom">·703</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *21·13 -->
+    <paragraphs xml:id="star-21-prop-21-13">
+        <title>*21·13</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :. \psi (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \chi (x, y) : \supset \mathpunct{.} \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \chi (x, y)</mrow>
+                <mrow>\amp \text{[*21·1 . *12·11 . *13·195]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 203 (PDF 255) -->
+    <!-- Original: *21·14 -->
+    <paragraphs xml:id="star-21-prop-21-14">
+        <title>*21·14</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :. \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \chi (x, y) \mathpunct{.} \supset : \psi (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \chi (x, y)</mrow>
+                <mrow>\amp \text{[Proof as in *20·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·15 -->
+    <paragraphs xml:id="star-21-prop-21-15">
+        <title>*21·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \psi (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \chi (x, y) : \equiv \mathpunct{.} \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \chi (x, y) \qquad \text{[*21·13·14]}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition states that two double functions determine the same
+            relation when, and only when, they are formally equivalent, <em>i.e.</em> are satisfied
+            by the same pairs of arguments. This is a fundamental property of relations
+            as defined above (<xref ref="star-21-prop-21-01" text="custom">*21·01</xref>).
+        </p>
+    </paragraphs>
+    <!-- Original: *21·151 -->
+    <paragraphs xml:id="star-21-prop-21-151">
+        <title>*21·151</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (\exists \phi) \mathpunct{.} \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \phi ! (x, y) \qquad \text{[*21·15 . *12·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·16 -->
+    <paragraphs xml:id="star-21-prop-21-16">
+        <title>*21·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists \phi) : f \{\hat{x} \hat{y} \psi (x, y)\} \mathpunct{.} \equiv \mathpunct{.} f \{\hat{x} \hat{y} \phi ! (x, y)\} \qquad \text{[*21·12]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·17 -->
+    <paragraphs xml:id="star-21-prop-21-17">
+        <title>*21·17</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\phi) \mathpunct{.} f \{\hat{x} \hat{y} \phi ! (x, y)\} \mathpunct{.} \supset \mathpunct{.} f \{\hat{x} \hat{y} \psi (x, y)\} \qquad \text{[*21·16 . *10·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·18 -->
+    <paragraphs xml:id="star-21-prop-21-18">
+        <title>*21·18</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :. \hat{x} \hat{y} \phi (x, y) = \hat{x} \hat{y} \psi (x, y) \mathpunct{.} \supset : f \{\hat{x} \hat{y} \phi (x, y)\} \mathpunct{.} \equiv \mathpunct{.} f \{\hat{x} \hat{y} \psi (x, y)\}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \text{[*21·11·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·19 -->
+    <paragraphs xml:id="star-21-prop-21-19">
+        <title>*21·19</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :. \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \chi (x, y) \mathpunct{.} \equiv : (f) : f ! \hat{x} \hat{y} \psi (x, y) \mathpunct{.} \supset \mathpunct{.} f ! \hat{x} \hat{y} \chi (x, y)</mrow>
+                <mrow>\amp \text{[*21·18 . *10·11·21 . *21·1 . *10·35 . (*13·01) . *21·112 . *10·301]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·191 -->
+    <paragraphs xml:id="star-21-prop-21-191">
+        <title>*21·191</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :. \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \chi (x, y) \mathpunct{.} \equiv : (f) : f ! \hat{x} \hat{y} \psi (x, y) \mathpunct{.} \equiv \mathpunct{.} f ! \hat{x} \hat{y} \chi (x, y)</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \text{[*21·18·19]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·2 -->
+    <paragraphs xml:id="star-21-prop-21-2">
+        <title>*21·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{x} \hat{y} \phi (x, y) = \hat{x} \hat{y} \phi (x, y) \qquad \text{[*21·15 . *4·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·21 -->
+    <paragraphs xml:id="star-21-prop-21-21">
+        <title>*21·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : \hat{x} \hat{y} \phi (x, y) = \hat{x} \hat{y} \psi (x, y) \mathpunct{.} \equiv \mathpunct{.} \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \phi (x, y) \qquad \text{[*21·15 . *10·32]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·22 -->
+    <paragraphs xml:id="star-21-prop-21-22">
+        <title>*21·22</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash : \hat{x} \hat{y} \phi (x, y) = \hat{x} \hat{y} \psi (x, y) \mathpunct{.} \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \chi (x, y) \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \hat{x} \hat{y} \phi (x, y) = \hat{x} \hat{y} \chi (x, y) \qquad \text{[*21·15 . *10·301]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·23 -->
+    <paragraphs xml:id="star-21-prop-21-23">
+        <title>*21·23</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash : \hat{x} \hat{y} \phi (x, y) = \hat{x} \hat{y} \psi (x, y) \mathpunct{.} \hat{x} \hat{y} \phi (x, y) = \hat{x} \hat{y} \chi (x, y) \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \chi (x, y) \qquad \text{[*21·21·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·24 -->
+    <paragraphs xml:id="star-21-prop-21-24">
+        <title>*21·24</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash : \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \phi (x, y) \mathpunct{.} \hat{x} \hat{y} \chi (x, y) = \hat{x} \hat{y} \phi (x, y) \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \chi (x, y) \qquad \text{[*21·21·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·3 -->
+    <paragraphs xml:id="star-21-prop-21-3">
+        <title>*21·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \{\hat{x} \hat{y} \psi (x, y)\} y \mathpunct{.} \equiv \mathpunct{.} \psi (x, y) \qquad \text{[*21·1·02 . *10·43·35 . *12·11]}</mrow>
+            </md>
+        </p>
+        <p>
+            This shows that <m>x</m> has to <m>y</m> the relation determined by <m>\psi</m> when, and only
+            when, <m>x</m> and <m>y</m> satisfy <m>\psi (x, y)</m>.
+        </p>
+        <p>
+            Note that the primitive proposition <xref ref="star-12-prop-12-11" text="custom">*12·11</xref> is again required here.
+        </p>
+    </paragraphs>
+    <!-- Original: *21·31 -->
+    <paragraphs xml:id="star-21-prop-21-31">
+        <title>*21·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :. \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \chi (x, y) \mathpunct{.} \equiv : x \{\hat{x} \hat{y} \psi (x, y)\} y \mathpunct{.} \equiv_{x, y} \mathpunct{.} x \{\hat{x} \hat{y} \chi (x, y)\} y</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \text{[*21·15·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·32 -->
+    <paragraphs xml:id="star-21-prop-21-32">
+        <title>*21·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{x} \hat{y} [x \{\hat{x} \hat{y} \phi (x, y)\} y] = \hat{x} \hat{y} \phi (x, y) \qquad \text{[*21·3·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·33 -->
+    <paragraphs xml:id="star-21-prop-21-33">
+        <title>*21·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R = \hat{x} \hat{y} \phi (x, y) \mathpunct{.} \equiv : xRy \mathpunct{.} \equiv_{x, y} \mathpunct{.} \phi (x, y) \qquad \text{[*21·31·3]}</mrow>
+            </md>
+        </p>
+        <p>
+            Here <m>R</m> is written for some expression of the form <m>\hat{x} \hat{y} \psi (x, y)</m>. The use
+            of a single capital letter for a relation is convenient whenever the determining
+            function is irrelevant.
+        </p>
+    </paragraphs>
+    <!-- Original: *21·4 -->
+    <paragraphs xml:id="star-21-prop-21-4">
+        <title>*21·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \text{Rel} \mathpunct{.} \equiv \mathpunct{.} (\exists \phi) \mathpunct{.} R = \hat{x} \hat{y} \phi ! (x, y) \qquad \text{[*20·3 . (*21·03)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·41 -->
+    <paragraphs xml:id="star-21-prop-21-41">
+        <title>*21·41</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{x} \hat{y} \phi (x, y) \in \text{Rel} \qquad \text{[*21·4·151]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·42 -->
+    <paragraphs xml:id="star-21-prop-21-42">
+        <title>*21·42</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{x} \hat{y} (xRy) = R \qquad \text{[*21·3·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·43 -->
+    <paragraphs xml:id="star-21-prop-21-43">
+        <title>*21·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R = S \mathpunct{.} \equiv : xRy \mathpunct{.} \equiv_{x, y} \mathpunct{.} xSy \qquad \text{[*21·15·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        <xref ref="star-20-prop-20-5" text="custom">*20·5</xref><xref ref="star-20-prop-20-51" text="custom">·51</xref><xref ref="star-20-prop-20-52" text="custom">·52</xref> have no analogues in the theory of relations.
+    </p>
+
+    <!-- page 204 (PDF 256) -->
+    <!-- Original: *21·53 -->
+    <paragraphs xml:id="star-21-prop-21-53">
+        <title>*21·53</title>
+        <p>
+            <md>
+                <mrow>\vdash :. S = R \mathpunct{.} \supset_S \mathpunct{.} \phi S : \equiv \mathpunct{.} \phi R \qquad \text{[*10·1 . *21·2·18·21 . Comm . *10·11·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·54 -->
+    <paragraphs xml:id="star-21-prop-21-54">
+        <title>*21·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (\exists S) \mathpunct{.} S = R \mathpunct{.} \phi S \mathpunct{.} \equiv \mathpunct{.} \phi R \qquad \text{[*21·18 . *10·11·23 . *21·2 . *10·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·55 -->
+    <paragraphs xml:id="star-21-prop-21-55">
+        <title>*21·55</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{x} \hat{y} \phi (x, y) = (\text{℩}R) \{xRy \mathpunct{.} \equiv_{x, y} \mathpunct{.} \phi (x, y)\} \qquad \text{[*21·33·54 . *14·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·56 -->
+    <paragraphs xml:id="star-21-prop-21-56">
+        <title>*21·56</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! (\text{℩}R) \{xRy \mathpunct{.} \equiv_{x, y} \mathpunct{.} \phi (x, y)\} \qquad \text{[*21·55 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·57 -->
+    <paragraphs xml:id="star-21-prop-21-57">
+        <title>*21·57</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :. \hat{x} \hat{y} \phi (x, y) = (\text{℩}R) (fR) \mathpunct{.} \supset : g \{\hat{x} \hat{y} \phi (x, y)\} \mathpunct{.} \equiv \mathpunct{.} g \{(\text{℩}R) (fR)\}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \text{[*14·1 . *21·54 . *13·183]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·58 -->
+    <paragraphs xml:id="star-21-prop-21-58">
+        <title>*21·58</title>
+        <p>
+            <md>
+                <mrow>\vdash : \hat{x} \hat{y} \phi (x, y) = (\text{℩}R) \{R = \hat{x} \hat{y} \phi (x, y)\} \qquad \text{[*4·2 . *10·11 . *21·54 . *14·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The following propositions are the analogues of <xref ref="star-20-prop-20-6" text="custom">*20·6</xref> ff., and have a similar
+        purpose.
+    </p>
+    <!-- Original: *21·6 -->
+    <paragraphs xml:id="star-21-prop-21-6">
+        <title>*21·6</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists R) \mathpunct{.} fR \mathpunct{.} \equiv \mathpunct{.} \sim \{(R) \mathpunct{.} \sim fR\} \qquad \text{[Proof as in *20·6]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·61 -->
+    <paragraphs xml:id="star-21-prop-21-61">
+        <title>*21·61</title>
+        <p>
+            <md>
+                <mrow>\vdash : (R) \mathpunct{.} fR \mathpunct{.} \supset \mathpunct{.} fS \qquad \text{[Proof as in *20·61]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·62, a proposition stated in words -->
+    <paragraphs xml:id="star-21-prop-21-62">
+        <title>*21·62</title>
+        <p>
+            When <m>fR</m> is true, whatever possible argument of the form <m>\hat{x} \hat{y} \phi ! (x, y)</m>
+            <m>R</m> may be, <m>(R) \mathpunct{.} fR</m> is true. [Proof as in <xref ref="star-20-prop-20-62" text="custom">*20·62</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *21·63 -->
+    <paragraphs xml:id="star-21-prop-21-63">
+        <title>*21·63</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (R) \mathpunct{.} p \vee fR \mathpunct{.} \supset : p \mathpunct{.} \vee \mathpunct{.} (R) \mathpunct{.} fR \qquad \text{[Proof as in *20·63]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·631, a proposition stated in words -->
+    <paragraphs xml:id="star-21-prop-21-631">
+        <title>*21·631</title>
+        <p>
+            If <q><m>fR</m></q> is significant, then if <m>S</m> is of the same type as <m>R</m>, <q><m>fS</m></q> is
+            significant, and vice versa. [Proof as in <xref ref="star-20-prop-20-631" text="custom">*20·631</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *21·632, a proposition stated in words -->
+    <paragraphs xml:id="star-21-prop-21-632">
+        <title>*21·632</title>
+        <p>
+            If, for some <m>R</m>, there is a proposition <m>fR</m>, then there is a function
+            <m>f\hat{R}</m>, and vice versa. [Proof as in <xref ref="star-20-prop-20-632" text="custom">*20·632</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *21·633, a proposition stated in words -->
+    <paragraphs xml:id="star-21-prop-21-633">
+        <title>*21·633</title>
+        <p>
+            <q>Whatever possible relation <m>R</m> may be, <m>f (R, S)</m> is true whatever
+            possible relation <m>S</m> may be</q> implies <q>whatever possible relation <m>S</m> may be,
+            <m>f (R, S)</m> is true whatever possible relation <m>R</m> may be.</q>
+            [Proof as in <xref ref="star-20-prop-20-633" text="custom">*20·633</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *21·64 -->
+    <paragraphs xml:id="star-21-prop-21-64">
+        <title>*21·64</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (R) \mathpunct{.} fR : (R) \mathpunct{.} gR : \supset \mathpunct{.} fS \mathpunct{.} gS \qquad \text{[Proof as in *20·64]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·7 -->
+    <paragraphs xml:id="star-21-prop-21-7">
+        <title>*21·7</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists g) : fR \mathpunct{.} \equiv_R \mathpunct{.} g ! R \qquad \text{[Proof as in *20·7]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·701 -->
+    <paragraphs xml:id="star-21-prop-21-701">
+        <title>*21·701</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists g) : f (R, x) \mathpunct{.} \equiv_{R, x} \mathpunct{.} g ! (R, x) \qquad \text{[Proof as in *20·701]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·702 -->
+    <paragraphs xml:id="star-21-prop-21-702">
+        <title>*21·702</title>
+        <p>
+            <md>
+                <!-- PDF 256: the right side reads "g ! (R, x)", as in *21·701, though the left has f (x, R); kept as printed. -->
+                <mrow>\vdash : (\exists g) : f (x, R) \mathpunct{.} \equiv_{R, x} \mathpunct{.} g ! (R, x) \qquad \text{[Proof as in *20·702]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·703 -->
+    <paragraphs xml:id="star-21-prop-21-703">
+        <title>*21·703</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists g) : f (R, S) \mathpunct{.} \equiv_{R, S} \mathpunct{.} g ! (R, S) \qquad \text{[Proof as in *20·703]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·704 -->
+    <paragraphs xml:id="star-21-prop-21-704">
+        <title>*21·704</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists g) : f (R, \alpha) \mathpunct{.} \equiv_{R, \alpha} \mathpunct{.} g ! (R, \alpha) \qquad \text{[Proof as in *20·703]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·705 -->
+    <paragraphs xml:id="star-21-prop-21-705">
+        <title>*21·705</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists g) : f (\alpha, R) \mathpunct{.} \equiv_{\alpha, R} \mathpunct{.} g ! (\alpha, R) \qquad \text{[Proof as in *20·703]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *21·71 -->
+    <paragraphs xml:id="star-21-prop-21-71">
+        <title>*21·71</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R = S \mathpunct{.} \equiv : g ! R \mathpunct{.} \supset_g \mathpunct{.} g ! S \qquad \text{[Proof as in *20·71]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        From the above propositions it appears that relations, like classes, have
+        all the formal properties which they would have if they were symbols having
+        a meaning in isolation. Hence unless a symbol occurs in a way in which only
+        a relation can occur significantly, we do not need to decide whether it stands
+        for a relation or not. This result, like the corresponding result for classes
+        mentioned at the end of <xref ref="star-20" text="custom">*20</xref>, is important as giving greater generality to our
+        propositions than they would otherwise possess. The results obtained in <xref ref="star-20" text="custom">*20</xref>
+        and <xref ref="star-21" text="custom">*21</xref> for classes and relations whose members or terms are neither classes
+        nor relations can be extended, by mere repetition of the proofs, to classes of
+        classes, classes of relations, relations of classes, relations of relations, and so on.
     </p>
 </chapter>
