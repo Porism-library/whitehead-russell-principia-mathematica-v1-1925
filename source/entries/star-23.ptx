@@ -1,8 +1,750 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *23. Calculus of Relations -->
 <chapter xml:id="star-23" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*23. CALCULUS OF RELATIONS"; the star number is the chapter's label. -->
     <title>Calculus of Relations</title>
+    <!-- Notation, after transcription/conventions.md and the house style of *20 to *22:         -->
+    <!-- dotted relation signs \mathrel{\dot\subset}, \mathbin{\dot\cap}, \mathbin{\dot\cup},     -->
+    <!-- \mathbin{\dot{-}} (binary) and \dot{-} (prefix); membership \in; dot groups              -->
+    <!-- \mathpunct{.}, :, :.; implication \supset; disjunction \vee; "Rel" \text{Rel}.           -->
+    <!-- Each numbered definition or proposition after the rule on page 213 is a titled          -->
+    <!-- paragraphs element with the printed star number as its title and an xml:id               -->
+    <!-- star-23-prop-23-NNN; PreTeXt numbers none.  The number prints no proofs.                 -->
+
+    <!-- page 213 (PDF 265) -->
+    <!-- Original: unnumbered italic heading "Summary of *23.", running to the rule on page 213 -->
+    <paragraphs xml:id="star-23-summary">
+        <title>Summary of *23</title>
+        <p>
+            The definitions and propositions of this number are to be exact analogues
+            of those of <xref ref="star-22" text="custom">*22</xref>. Properties of relations which have no analogues for classes
+            will not be dealt with till <xref ref="part-1-section-d" text="custom">Section D</xref>. Proofs will be omitted in the present
+            number, as they are precisely analogous to those of analogous propositions in
+            <xref ref="star-22" text="custom">*22</xref>. In this number, as always in future, capital Latin letters stand for
+            expressions of the form <m>\hat{x} \hat{y} \phi ! (x, y)</m>, or, where they are not being used as
+            apparent variables, for <m>\hat{x} \hat{y} \phi (x, y)</m>. The principal propositions of this number
+            are the analogues of those of <xref ref="star-22" text="custom">*22</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: a short rule on page 213 ends the summary; the numbered definitions and propositions follow -->
+    <!-- Original: *23·01 (definition) -->
+    <paragraphs xml:id="star-23-prop-23-01">
+        <title>*23·01</title>
+        <p>
+            <md>
+                <mrow>R \mathrel{\dot\subset} S \mathpunct{.} = : xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} xSy \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·02 (definition) -->
+    <paragraphs xml:id="star-23-prop-23-02">
+        <title>*23·02</title>
+        <p>
+            <md>
+                <mrow>R \mathbin{\dot\cap} S = \hat{x} \hat{y} (xRy \mathpunct{.} xSy) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·03 (definition) -->
+    <paragraphs xml:id="star-23-prop-23-03">
+        <title>*23·03</title>
+        <p>
+            <md>
+                <mrow>R \mathbin{\dot\cup} S = \hat{x} \hat{y} (xRy \mathpunct{.} \vee \mathpunct{.} xSy) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·04 (definition) -->
+    <paragraphs xml:id="star-23-prop-23-04">
+        <title>*23·04</title>
+        <p>
+            <md>
+                <mrow>\dot{-} R = \hat{x} \hat{y} \{\sim (xRy)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·05 (definition) -->
+    <paragraphs xml:id="star-23-prop-23-05">
+        <title>*23·05</title>
+        <p>
+            <md>
+                <mrow>R \mathbin{\dot{-}} S = R \mathbin{\dot\cap} \dot{-} S \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: an indented paragraph of commentary on the five definitions, before *23·1 -->
     <p>
-        Not yet transcribed (printed pages 213-215).
+        Similar remarks apply to these definitions as to those of <xref ref="star-22" text="custom">*22</xref>.
     </p>
+    <!-- Original: *23·1 -->
+    <paragraphs xml:id="star-23-prop-23-1">
+        <title>*23·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \mathrel{\dot\subset} S \mathpunct{.} \equiv : xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} xSy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·2 -->
+    <paragraphs xml:id="star-23-prop-23-2">
+        <title>*23·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cap} S = \hat{x} \hat{y} (xRy \mathpunct{.} xSy)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·3 -->
+    <paragraphs xml:id="star-23-prop-23-3">
+        <title>*23·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cup} S = \hat{x} \hat{y} (xRy \mathpunct{.} \vee \mathpunct{.} xSy)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·31 -->
+    <paragraphs xml:id="star-23-prop-23-31">
+        <title>*23·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{-} R = \hat{x} \hat{y} \{\sim (xRy)\}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·32 -->
+    <paragraphs xml:id="star-23-prop-23-32">
+        <title>*23·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot{-}} S = \hat{x} \hat{y} \{xRy \mathpunct{.} \sim (xSy)\}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·33 -->
+    <paragraphs xml:id="star-23-prop-23-33">
+        <title>*23·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : x (R \mathbin{\dot\cap} S) y \mathpunct{.} \equiv \mathpunct{.} xRy \mathpunct{.} xSy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·34 -->
+    <paragraphs xml:id="star-23-prop-23-34">
+        <title>*23·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x (R \mathbin{\dot\cup} S) y \mathpunct{.} \equiv : xRy \mathpunct{.} \vee \mathpunct{.} xSy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·35 (PDF 265: the point between "23" and "35" is not printed, a gap only; read as *23·35) -->
+    <paragraphs xml:id="star-23-prop-23-35">
+        <title>*23·35</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \dot{-} R y \mathpunct{.} \equiv \mathpunct{.} \sim (xRy)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·351; the sign is = with a vertical stroke, written \neq as in *13 and *22 -->
+    <paragraphs xml:id="star-23-prop-23-351">
+        <title>*23·351</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{-} R \neq R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·36 -->
+    <paragraphs xml:id="star-23-prop-23-36">
+        <title>*23·36</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cap} S \in \text{Rel}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·37 -->
+    <paragraphs xml:id="star-23-prop-23-37">
+        <title>*23·37</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cup} S \in \text{Rel}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·38 -->
+    <paragraphs xml:id="star-23-prop-23-38">
+        <title>*23·38</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{-} R \in \text{Rel}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·39 -->
+    <paragraphs xml:id="star-23-prop-23-39">
+        <title>*23·39</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{x} \hat{y} \phi (x, y) \mathbin{\dot\cap} \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \{\phi (x, y) \mathpunct{.} \psi (x, y)\}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·391 -->
+    <paragraphs xml:id="star-23-prop-23-391">
+        <title>*23·391</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{x} \hat{y} \phi (x, y) \mathbin{\dot\cup} \hat{x} \hat{y} \psi (x, y) = \hat{x} \hat{y} \{\phi (x, y) \mathpunct{.} \vee \mathpunct{.} \psi (x, y)\}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·392 -->
+    <paragraphs xml:id="star-23-prop-23-392">
+        <title>*23·392</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{-} \hat{x} \hat{y} \phi (x, y) = \hat{x} \hat{y} \{\sim \phi (x, y)\}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·4 -->
+    <paragraphs xml:id="star-23-prop-23-4">
+        <title>*23·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \mathrel{\dot\subset} S \mathpunct{.} S \mathrel{\dot\subset} R \mathpunct{.} \equiv : xRy \mathpunct{.} \equiv_{x, y} \mathpunct{.} xSy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·41 -->
+    <paragraphs xml:id="star-23-prop-23-41">
+        <title>*23·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} S \mathrel{\dot\subset} R \mathpunct{.} \equiv \mathpunct{.} R = S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·42 -->
+    <paragraphs xml:id="star-23-prop-23-42">
+        <title>*23·42</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathrel{\dot\subset} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·43 -->
+    <paragraphs xml:id="star-23-prop-23-43">
+        <title>*23·43</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cap} S \mathrel{\dot\subset} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·44 -->
+    <paragraphs xml:id="star-23-prop-23-44">
+        <title>*23·44</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} S \mathrel{\dot\subset} T \mathpunct{.} \supset \mathpunct{.} R \mathrel{\dot\subset} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·441 -->
+    <paragraphs xml:id="star-23-prop-23-441">
+        <title>*23·441</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} xRy \mathpunct{.} \supset \mathpunct{.} xSy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 214 (PDF 266) -->
+    <!-- Original: *23·45 (a speck under the final T; ignored) -->
+    <paragraphs xml:id="star-23-prop-23-45">
+        <title>*23·45</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} R \mathrel{\dot\subset} T \mathpunct{.} \supset \mathpunct{.} R \mathrel{\dot\subset} S \mathbin{\dot\cap} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·46 -->
+    <paragraphs xml:id="star-23-prop-23-46">
+        <title>*23·46</title>
+        <p>
+            <md>
+                <mrow>\vdash : xRy \mathpunct{.} R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} xSy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·47 -->
+    <paragraphs xml:id="star-23-prop-23-47">
+        <title>*23·47</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} T \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S \mathrel{\dot\subset} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·48 -->
+    <paragraphs xml:id="star-23-prop-23-48">
+        <title>*23·48</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} T \mathrel{\dot\subset} S \mathbin{\dot\cap} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·481 -->
+    <paragraphs xml:id="star-23-prop-23-481">
+        <title>*23·481</title>
+        <p>
+            <md>
+                <mrow>\vdash : R = S \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} T = S \mathbin{\dot\cap} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·49 -->
+    <paragraphs xml:id="star-23-prop-23-49">
+        <title>*23·49</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathrel{\dot\subset} Q \mathpunct{.} R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} P \mathbin{\dot\cap} R \mathrel{\dot\subset} Q \mathbin{\dot\cap} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·5 -->
+    <paragraphs xml:id="star-23-prop-23-5">
+        <title>*23·5</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cap} R = R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·51 -->
+    <paragraphs xml:id="star-23-prop-23-51">
+        <title>*23·51</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cap} S = S \mathbin{\dot\cap} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·52 -->
+    <paragraphs xml:id="star-23-prop-23-52">
+        <title>*23·52</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R \mathbin{\dot\cap} S) \mathbin{\dot\cap} T = R \mathbin{\dot\cap} (S \mathbin{\dot\cap} T)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·53 (definition) -->
+    <paragraphs xml:id="star-23-prop-23-53">
+        <title>*23·53</title>
+        <p>
+            <md>
+                <mrow>R \mathbin{\dot\cap} S \mathbin{\dot\cap} T = (R \mathbin{\dot\cap} S) \mathbin{\dot\cap} T \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·54 -->
+    <paragraphs xml:id="star-23-prop-23-54">
+        <title>*23·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R = S \mathpunct{.} \supset : R \mathrel{\dot\subset} T \mathpunct{.} \equiv \mathpunct{.} S \mathrel{\dot\subset} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·55 -->
+    <paragraphs xml:id="star-23-prop-23-55">
+        <title>*23·55</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R = S \mathpunct{.} \supset : T \mathrel{\dot\subset} R \mathpunct{.} \equiv \mathpunct{.} T \mathrel{\dot\subset} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·551 -->
+    <paragraphs xml:id="star-23-prop-23-551">
+        <title>*23·551</title>
+        <p>
+            <md>
+                <mrow>\vdash : R = S \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} T = S \mathbin{\dot\cup} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·56 -->
+    <paragraphs xml:id="star-23-prop-23-56">
+        <title>*23·56</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cup} R = R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·57 -->
+    <paragraphs xml:id="star-23-prop-23-57">
+        <title>*23·57</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cup} S = S \mathbin{\dot\cup} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·58 -->
+    <paragraphs xml:id="star-23-prop-23-58">
+        <title>*23·58</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathrel{\dot\subset} R \mathbin{\dot\cup} S \mathpunct{.} S \mathrel{\dot\subset} R \mathbin{\dot\cup} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·59 -->
+    <paragraphs xml:id="star-23-prop-23-59">
+        <title>*23·59</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} T \mathpunct{.} S \mathrel{\dot\subset} T \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cup} S \mathrel{\dot\subset} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·6 -->
+    <paragraphs xml:id="star-23-prop-23-6">
+        <title>*23·6</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x (R \mathbin{\dot\cup} S) y \mathpunct{.} \equiv : R \mathrel{\dot\subset} T \mathpunct{.} S \mathrel{\dot\subset} T \mathpunct{.} \supset_T \mathpunct{.} xTy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·61 -->
+    <paragraphs xml:id="star-23-prop-23-61">
+        <title>*23·61</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} R \mathrel{\dot\subset} S \mathbin{\dot\cup} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·62 -->
+    <paragraphs xml:id="star-23-prop-23-62">
+        <title>*23·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cup} S = S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·621 -->
+    <paragraphs xml:id="star-23-prop-23-621">
+        <title>*23·621</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} S = R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·63 -->
+    <paragraphs xml:id="star-23-prop-23-63">
+        <title>*23·63</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cup} (R \mathbin{\dot\cap} S) = R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·631 -->
+    <paragraphs xml:id="star-23-prop-23-631">
+        <title>*23·631</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cap} (R \mathbin{\dot\cup} S) = R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·632 -->
+    <paragraphs xml:id="star-23-prop-23-632">
+        <title>*23·632</title>
+        <p>
+            <md>
+                <mrow>\vdash : R = S \mathpunct{.} \supset \mathpunct{.} R = R \mathbin{\dot\cap} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·633 -->
+    <paragraphs xml:id="star-23-prop-23-633">
+        <title>*23·633</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} T = (R \mathbin{\dot\cap} S) \mathbin{\dot\cup} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·64 -->
+    <paragraphs xml:id="star-23-prop-23-64">
+        <title>*23·64</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \mathrel{\dot\subset} T \mathpunct{.} \vee \mathpunct{.} S \mathrel{\dot\subset} T : \supset \mathpunct{.} R \mathbin{\dot\cap} S \mathrel{\dot\subset} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·65 -->
+    <paragraphs xml:id="star-23-prop-23-65">
+        <title>*23·65</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \mathrel{\dot\subset} S \mathpunct{.} \vee \mathpunct{.} R \mathrel{\dot\subset} T : \supset \mathpunct{.} R \mathrel{\dot\subset} S \mathbin{\dot\cup} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·66 (the page passes from *23·66 to *23·68; no *23·67 is printed) -->
+    <paragraphs xml:id="star-23-prop-23-66">
+        <title>*23·66</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} T \mathrel{\dot\subset} S \mathbin{\dot\cup} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·68 -->
+    <paragraphs xml:id="star-23-prop-23-68">
+        <title>*23·68</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R \mathbin{\dot\cap} S) \mathbin{\dot\cup} (R \mathbin{\dot\cap} T) = R \mathbin{\dot\cap} (S \mathbin{\dot\cup} T)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·69 -->
+    <paragraphs xml:id="star-23-prop-23-69">
+        <title>*23·69</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R \mathbin{\dot\cup} S) \mathbin{\dot\cap} (R \mathbin{\dot\cup} T) = R \mathbin{\dot\cup} (S \mathbin{\dot\cap} T)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·7 -->
+    <paragraphs xml:id="star-23-prop-23-7">
+        <title>*23·7</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R \mathbin{\dot\cup} S) \mathbin{\dot\cup} T = R \mathbin{\dot\cup} (S \mathbin{\dot\cup} T)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·71 (definition) -->
+    <paragraphs xml:id="star-23-prop-23-71">
+        <title>*23·71</title>
+        <p>
+            <md>
+                <mrow>R \mathbin{\dot\cup} S \mathbin{\dot\cup} T = (R \mathbin{\dot\cup} S) \mathbin{\dot\cup} T \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·72 -->
+    <paragraphs xml:id="star-23-prop-23-72">
+        <title>*23·72</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathrel{\dot\subset} R \mathpunct{.} Q \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} P \mathbin{\dot\cup} Q \mathrel{\dot\subset} R \mathbin{\dot\cup} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·73 -->
+    <paragraphs xml:id="star-23-prop-23-73">
+        <title>*23·73</title>
+        <p>
+            <md>
+                <mrow>\vdash : P = R \mathpunct{.} Q = S \mathpunct{.} \supset \mathpunct{.} P \mathbin{\dot\cup} Q = R \mathbin{\dot\cup} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·74 -->
+    <paragraphs xml:id="star-23-prop-23-74">
+        <title>*23·74</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathbin{\dot\cap} Q \mathrel{\dot\subset} R \mathpunct{.} P \mathbin{\dot\cap} R \mathrel{\dot\subset} Q \mathpunct{.} \equiv \mathpunct{.} P \mathbin{\dot\cap} Q = P \mathbin{\dot\cap} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·8 -->
+    <paragraphs xml:id="star-23-prop-23-8">
+        <title>*23·8</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{-} (\dot{-} R) = R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·81 -->
+    <paragraphs xml:id="star-23-prop-23-81">
+        <title>*23·81</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \equiv \mathpunct{.} \dot{-} S \mathrel{\dot\subset} \dot{-} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·811 -->
+    <paragraphs xml:id="star-23-prop-23-811">
+        <title>*23·811</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} \dot{-} S \mathpunct{.} \equiv \mathpunct{.} S \mathrel{\dot\subset} \dot{-} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·82 -->
+    <paragraphs xml:id="star-23-prop-23-82">
+        <title>*23·82</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathbin{\dot\cap} S \mathrel{\dot\subset} T \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot{-}} T \mathrel{\dot\subset} \dot{-} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·83 -->
+    <paragraphs xml:id="star-23-prop-23-83">
+        <title>*23·83</title>
+        <p>
+            <md>
+                <mrow>\vdash : R = S \mathpunct{.} \equiv \mathpunct{.} \dot{-} R = \dot{-} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 215 (PDF 267) -->
+    <!-- Original: *23·831 -->
+    <paragraphs xml:id="star-23-prop-23-831">
+        <title>*23·831</title>
+        <p>
+            <md>
+                <mrow>\vdash : R = \dot{-} S \mathpunct{.} \equiv \mathpunct{.} S = \dot{-} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·84 -->
+    <paragraphs xml:id="star-23-prop-23-84">
+        <title>*23·84</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{-} (R \mathbin{\dot\cap} S) = \dot{-} R \mathbin{\dot\cup} \dot{-} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·85 -->
+    <paragraphs xml:id="star-23-prop-23-85">
+        <title>*23·85</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cap} S = \dot{-} (\dot{-} R \mathbin{\dot\cup} \dot{-} S)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·86 -->
+    <paragraphs xml:id="star-23-prop-23-86">
+        <title>*23·86</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{-} (\dot{-} R \mathbin{\dot\cap} \dot{-} S) = R \mathbin{\dot\cup} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·87 -->
+    <paragraphs xml:id="star-23-prop-23-87">
+        <title>*23·87</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{-} R \mathbin{\dot\cap} \dot{-} S = \dot{-} (R \mathbin{\dot\cup} S)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·88 -->
+    <paragraphs xml:id="star-23-prop-23-88">
+        <title>*23·88</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (x, y) \mathpunct{.} x (R \mathbin{\dot\cup} \dot{-} R) y</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·89 -->
+    <paragraphs xml:id="star-23-prop-23-89">
+        <title>*23·89</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (x, y) \mathpunct{.} \sim \{x (R \mathbin{\dot{-}} R) y\}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·9 -->
+    <paragraphs xml:id="star-23-prop-23-9">
+        <title>*23·9</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R \mathbin{\dot\cup} S) \mathbin{\dot{-}} S = R \mathbin{\dot{-}} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·91 -->
+    <paragraphs xml:id="star-23-prop-23-91">
+        <title>*23·91</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cup} S = R \mathbin{\dot\cup} (S \mathbin{\dot{-}} R)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·92 -->
+    <paragraphs xml:id="star-23-prop-23-92">
+        <title>*23·92</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} S = R \mathbin{\dot\cup} (S \mathbin{\dot{-}} R)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·93 -->
+    <paragraphs xml:id="star-23-prop-23-93">
+        <title>*23·93</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot{-}} S = R \mathbin{\dot{-}} (R \mathbin{\dot\cap} S)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·94 -->
+    <paragraphs xml:id="star-23-prop-23-94">
+        <title>*23·94</title>
+        <p>
+            <md>
+                <mrow>\vdash : (R) \mathpunct{.} f R \mathpunct{.} \equiv \mathpunct{.} (R) \mathpunct{.} f (\dot{-} R)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *23·95 -->
+    <paragraphs xml:id="star-23-prop-23-95">
+        <title>*23·95</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists R) \mathpunct{.} f R \mathpunct{.} \equiv \mathpunct{.} (\exists R) \mathpunct{.} f (\dot{-} R)</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
