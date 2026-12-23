@@ -1944,6 +1944,7 @@
                 <mrow>\amp \vdash \mathpunct{.} P|(Q \mathbin{\dot\cap} R) \mathrel{\dot\subset} (P|Q) \mathbin{\dot\cap} (P|R),</mrow>
                 <mrow>\amp \vdash \mathpunct{.} (Q \mathbin{\dot\cap} R)|P \mathrel{\dot\subset} (Q|P) \mathbin{\dot\cap} (Q|R).</mrow>
             </md>
+            <!-- As printed: the last factor of the second line is "(Q|R)" (PDF 86); the sense, by symmetry with the line above, requires (R|P). -->
         </p>
         <p>
             The relative product does not obey the law of tautology, <em>i.e.</em> we do not
