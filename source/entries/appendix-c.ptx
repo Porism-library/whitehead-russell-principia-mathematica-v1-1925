@@ -2,7 +2,457 @@
 <!-- Original: C. Truth-Functions and Others -->
 <appendix xml:id="appendix-c" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Truth-Functions and Others</title>
+    <!-- The page prints "APPENDIX C" above the title; PreTeXt supplies "Appendix C".          -->
+    <!-- The opening "IN" is in small capitals (typography).  Dot groups are \mathpunct{.}    -->
+    <!-- as the book's conventions say; the shriek of predicative functions (φ ! x) is         -->
+    <!-- written \phi\,!\,x.  The entry has no numbered items, footnotes or figures.          -->
+
+    <!-- page 659 (PDF 711) -->
     <p>
-        Not yet transcribed (printed pages 659-666).
+        In the <xref ref="introduction-second-edition" text="custom">Introduction to the present edition</xref>
+        we have assumed that a function
+        can only enter into a proposition through its values. We have in fact
+        assumed that a matrix <m>f\,!\,(\phi\,!\,\hat{z})</m> always arises through some stroke-function
+        <md>
+            <mrow>F(p, q, r, \ldots)</mrow>
+        </md>
+        by substituting <m>\phi\,!\,a</m>, <m>\phi\,!\,b</m>, <m>\phi\,!\,c</m>, <ellipsis/> for some or all of
+        <m>p</m>, <m>q</m>, <m>r</m>, <ellipsis/>, and that all
+        other functions of functions are derivable from such matrices by generalization
+        <mdash/><em>i.e.</em> by replacing some or all of <m>a</m>, <m>b</m>, <m>c</m>, <ellipsis/> by variables, and taking
+        <q>all values</q> or <q>some value.</q>
+    </p>
+    <p>
+        The uses which we have made of this assumption can be validated by
+        definition, even if the assumption is not universally true. That is to say, we
+        can decide that mathematics is to confine itself to functions of functions which
+        obey the above assumption. This amounts to saying that mathematics is
+        essentially extensional rather than intensional. We might, on this ground,
+        abstain from the inquiry whether our assumption is universally true or not.
+        The inquiry, however, is important on its own account, and we shall, in what
+        follows, suggest certain considerations without arriving at a dogmatic conclusion.
+    </p>
+    <p>
+        There is a prior question, which is simpler, and that is the question
+        whether all functions of propositions are truth-functions. Or, more precisely,
+        can all propositions which do not contain apparent variables be built up from
+        atomic propositions by means of the stroke? If this were the case, we should
+        have, if <m>f\hat{p}</m> is any function of propositions,
+        <md>
+            <mrow>p \equiv q \mathpunct{.} \supset \mathpunct{.} fp \equiv fq.</mrow>
+        </md>
+        Consequently, according to the definition *13·01<!-- XREF: *13·01 in star-13 -->,
+        <md>
+            <mrow>p \equiv q \mathpunct{.} \supset \mathpunct{.} p = q.</mrow>
+        </md>
+        There will thus be only two propositions, one true and one false. This was
+        Frege's point of view, but it is one which cannot easily be accepted. Frege
+        maintained that every proposition is a proper name, either for the true or for
+        the false. On grounds not connected with our present question, we cannot
+        regard propositions as names; but that does not decide the question whether
+        equivalent propositions are identical. It is this latter question that concerns
+        us. That is to say, we have to consider whether, or in what sense, there are
+        functions <m>fp</m> which are true for some true values of <m>p</m> and false for other true
+        values of <m>p</m>.
+    </p>
+    <p>
+        Two obvious <em>primâ facie</em> instances are <q><m>A</m> believes <m>p</m></q> and
+        <q><m>p</m> is about <m>A</m>.</q>
+        We may take these instances as crucial. If <m>A</m> believes <m>p</m> and <m>p</m> is true, it does
+        <!-- page 660 (PDF 712) -->
+        not follow that <m>A</m> believes every other true proposition <m>q</m>; nor, if <m>A</m> believes <m>p</m>,
+        and <m>p</m> is false, does it follow that <m>A</m> believes every other false proposition <m>q</m>.
+        Again, the proposition <q><m>A</m> is mortal</q> is about <m>A</m>; but the proposition <q><m>B</m> is
+        mortal,</q> which is equally true, is not about <m>A</m>. Thus the function <q><m>p</m> is about
+        <m>A</m></q> is not a truth-function of <m>p</m>. This instance is important, because the
+        notation <q><m>\phi x</m></q> is used to denote a proposition about <m>x</m>, and thus the conception
+        involved <em>seems</em> to be presupposed in the whole procedure of propositional
+        functions.
+    </p>
+    <p>
+        We must, to begin with, distinguish between a proposition as a fact and
+        a proposition as a vehicle of truth or falsehood. The following series of black
+        marks: <q>Socrates is mortal,</q> is a fact of geography. The noise which I should
+        make if I were to say <q>Socrates is mortal</q> would be a fact of acoustics. The
+        mental occurrence when I entertain the belief <q>Socrates is mortal</q> is a fact
+        of psychology. None of these introduces the notion of truth or falsehood,
+        which is, for logic, the essential characteristic of propositions. We shall return
+        in a moment to the consideration of propositions as facts.
+    </p>
+    <p>
+        <!-- A speck between "for" and "logic" in the scan; not a mark of the text. -->
+        When we say that truth or falsehood is, for logic, the essential characteristic
+        of propositions, we must not be misunderstood. It does not matter, for mathematical
+        logic, what constitutes truth or falsehood; all that matters is that
+        they divide propositions into two classes according to certain rules. Let us
+        take a set of marks
+        <md>
+            <mrow>x_1,\ x_2,\ \ldots\ x_{2n-1},\ x_{2n}.</mrow>
+        </md>
+        Let us put, as unexplained assertions,
+        <md>
+            <mrow>\amp T(x_{2m+1}) \amp\amp (m \lt n),</mrow>
+            <mrow>\amp F(x_{2m}) \amp\amp (m \leq n).</mrow>
+        </md>
+        Let us further introduce the symbol <m>x_r |x_s</m>, and assume
+        <md>
+            <mrow>\amp T(x_r |x_s) \text{ if } F(x_r) \text{ or } F(x_s);</mrow>
+            <mrow>\amp F(x_r |x_s) \text{ if } T(x_r) \text{ and } T(x_s).</mrow>
+        </md>
+        Assume further that, if <m>p</m>, <m>q</m>, <m>s</m> are any one of the <m>x</m>'s or any combination of
+        them by means of the stroke, the above rules are to apply to <m>p |q</m>, etc., and
+        further we are to have:
+        <md>
+            <mrow>\amp T\{p |(p |p)\},</mrow>
+            <mrow>\amp T\{p \supset q \mathpunct{.} \supset \mathpunct{.} s |q \supset p |s\},</mrow>
+        </md>
+        where <q><m>p \supset q</m></q> means <q><m>p |(q |q)</m>.</q> Further: given
+        <m>T\{p |(q |r)\}</m> and <m>T(p)</m>, we are to have <m>T(r)</m>.
+    </p>
+    <p>
+        Taking the above as mere conventional rules, all the logic of molecular
+        propositions follows, replacing <q><m>\vdash \mathpunct{.} p</m></q> by <q><m>T(p)</m>.</q>
+    </p>
+    <p>
+        <!-- "classes": the second s of the word is damaged in the print. -->
+        Thus from the formal point of view it is irrelevant what constitutes truth
+        or falsehood: all that matters is that propositions are divided into two classes
+        according to certain rules. It does not matter what propositions are, so long
+        as we are content to regard our primitive propositions as defining hypotheses,
+        <!-- page 661 (PDF 713) -->
+        not as truths. (From a philosophical point of view, this formal procedure may
+        be shown to presuppose the non-formal interpretation of our primitive propositions;
+        but that does not matter for our present purpose.)
+    </p>
+    <p>
+        Throughout the logic of molecular propositions, we do not want to know
+        anything about propositions except whether they are true or false. Further,
+        we are concerned only with those combinations of propositions which are true
+        in virtue of the rules, whether their constituent propositions are true or false.
+        That is<mdash/>to take the simplest illustration<mdash/>we assert <m>p |(p |p)</m>, but we never
+        assert any proposition <m>p</m> that has not some suitable molecular structure,
+        although we believe that half of such propositions are true. Our assertions
+        depend always upon structure, never upon the mere fact that some proposition
+        is true.
+    </p>
+    <p>
+        <!-- "we have" and "and we infer" are set at the left margin with the two formulas -->
+        <!-- in a column to their right.                                                    -->
+        A new situation arises, however, when we replace <m>p</m> by <m>\phi\,!\,x</m>. For example,
+        we have
+        <md>
+            <mrow>\vdash \mathpunct{.} p |(p |p)</mrow>
+        </md>
+        and we infer
+        <md>
+            <mrow>\vdash \mathpunct{.} \phi\,!\,x |(\phi\,!\,x |\phi\,!\,x).</mrow>
+        </md>
+        We cannot <em>explain</em> the notation <m>\phi\,!\,x</m> without introducing characteristics of
+        propositions other than their truth or falsehood. Take for example the
+        primitive proposition (<xref ref="appendix-a-8-11" text="custom">*8·11</xref>)
+        <md>
+            <mrow>\vdash \mathpunct{.} (\exists x) \mathpunct{.} \phi\,!\,x |(\phi\,!\,a |\phi\,!\,b).</mrow>
+        </md>
+        The truth of this proposition depends upon the <em>form</em> of the constituent propositions
+        <m>\phi\,!\,x</m>, <m>\phi\,!\,a</m>, <m>\phi\,!\,b</m>, not simply upon their truth or falsehood. It cannot
+        be replaced by
+        <md>
+            <mrow>\text{“}\vdash \mathpunct{.} (\exists p) \mathpunct{.} p |(q |r)\text{,”}</mrow>
+        </md>
+        which is true but does not have the desired consequences. We are therefore
+        compelled to consider what is meant by saying that a proposition is of the
+        form <m>\phi\,!\,a</m> (where <m>a</m> is some constant). This brings us back to
+        <q><m>A</m> occurs in <m>p</m>,</q>
+        which we gave above as an example of a function which is not a truth-function.
+        And this, we shall find, brings us back to the proposition as fact, in opposition
+        to the proposition as true or false.
+    </p>
+    <p>
+        Let us revert to our two instances: <q><m>A</m> believes <m>p</m></q> and <q><m>p</m> is about <m>A</m>.</q>
+        We shall avoid certain psychological difficulties if we take, to begin with,
+        <q><m>A</m> asserts <m>p</m></q> instead of <q><m>A</m> believes <m>p</m>.</q> Suppose <q><m>p</m></q> is <q>Socrates is Greek.</q>
+        A word is a class of similar noises. Thus a person who asserts <q>Socrates is
+        Greek</q> is a person who makes, in rapid succession, three noises, of which the
+        first is a member of the class <q>Socrates,</q> the second a member of the class
+        <q>is,</q> and the third a member of the class <q>Greek.</q> This series of events is
+        part of the series of events which constitutes the person. If <m>A</m> is the series of
+        events constituting the person, <m>\alpha</m> is the class of noises <q>Socrates,</q> <m>\beta</m> the class
+        <q>is,</q> and <m>\gamma</m> the class <q>Greek,</q> then <q><m>A</m> asserts that Socrates is Greek</q> is
+        (omitting the rapidity of the succession)
+        <!-- The union and inclusion signs carry a dot inside (zoomed at 600 dpi). -->
+        <md>
+            <mrow>(\exists x, y, z) \mathpunct{.} x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} z \in \gamma \mathpunct{.} x \downarrow y \dot\cup x \downarrow z \dot\cup y \downarrow z \mathrel{\dot\subset} A.</mrow>
+        </md>
+        It is obvious that this is not a function of <m>p</m> as <m>p</m> occurs in a truth-function.
+    </p>
+
+    <!-- page 662 (PDF 714) -->
+    <p>
+        If we now take up <q><m>A</m> believes <m>p</m>,</q> we find the matter rather more complicated,
+        owing to doubt as to what constitutes belief. Some people maintain
+        that a proposition must be expressed in words before we can believe it; if
+        that were so, there would not, from our point of view, be any vital difference
+        between believing and asserting. But if we adopt a less unorthodox standpoint,
+        we shall say that when a man believes <q>Socrates is Greek</q> he has
+        simultaneously two thoughts, one of which <q>means</q> Socrates while the other
+        <q>means</q> Greek, and these two thoughts are related in the way we call
+        <q>predication.</q> It is not necessary for our purposes to define <q>meaning,</q>
+        beyond noticing that two different thoughts may <q>have the same meaning.</q>
+        The relation <q>having the same meaning</q> is symmetrical and transitive;
+        moreover, if two thoughts <q>have the same meaning,</q> either can replace the
+        other in any belief without altering its truth-value. Thus we have one class
+        of thoughts, called <q>Socrates,</q> which all <q>have the same meaning</q>; call this
+        class <m>\alpha</m>. We have another class of thoughts, called <q>Greek,</q> which all <q>have
+        the same meaning</q>; call this class <m>\beta</m>. Call the relation of predication between
+        two thoughts <m>P</m>. (This is the relation which holds between our thought of
+        the subject and our thought of the predicate when we believe that the subject
+        has the predicate. It is wholly different from the relation which holds between
+        the subject and the predicate when our belief is true.) Then <q><m>A</m> believes
+        that Socrates is Greek</q> is
+        <md>
+            <mrow>(\exists x, y) \mathpunct{.} x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} xPy \mathpunct{.} x, y \in C\text{‘}A.</mrow>
+        </md>
+        Here, again, the proposition as it occurs in truth-functions has disappeared.
+    </p>
+    <p>
+        It is not necessary to lay any stress upon the above analysis of belief,
+        which may be completely mistaken. All that is intended is to show that
+        <q><m>A</m> believes <m>p</m></q> may very well not be a function of <m>p</m>, in the sense in which
+        <m>p</m> occurs in truth-functions.
+    </p>
+    <p>
+        We have now to consider <q><m>p</m> is about <m>A</m>,</q> <em>e.g.</em>
+        <q><sq>Socrates is Greek</sq> is about Socrates.</q>
+        Here we have to distinguish (1) the fact, (2) the belief, (3) the
+        verbal proposition. The fact and the belief, however, do not raise separate
+        problems, since it is fairly clear that Socrates is a constituent of the fact in
+        the same sense in which the thought of Socrates is a constituent of the belief.
+        And the verbal proposition raises no difficulty, since each instance of the
+        verbal proposition is a series containing a part which is an instance of
+        <q>Socrates.</q> That is to say, <q>Socrates</q> (the word) is a class of series of noises,
+        say <m>\lambda</m>; and <q>Socrates is Greek</q> is another class of series, say <m>\mu</m>; and the fact
+        that <q>Socrates</q> occurs in <q>Socrates is Greek</q> is
+        <md>
+            <mrow>P \in \mu \mathpunct{.} \supset \mathpunct{.} (\exists Q) \mathpunct{.} Q \in \lambda \mathpunct{.} Q \mathrel{\dot\subset} P.</mrow>
+        </md>
+        Thus we are left with the question: What do we mean by saying that Socrates
+        is a constituent of the fact that Socrates is Greek? This raises the whole
+        problem of analysis. But we do not need an ultimate answer; we only need
+        <!-- page 663 (PDF 715) -->
+        an answer sufficient to throw light on the question whether there are functions
+        of propositions which are not truth-functions.
+    </p>
+    <p>
+        There are those who deny the legitimacy of analysis. Without admitting
+        that they are in the right, we can frame a theory which they need not reject.
+        Let us assume that facts are capable of various kinds of resemblances and
+        differences. Two facts may have particular-resemblance; then we shall say
+        that they are about the same particular. Again they may have predicate-resemblance,
+        or dyadic-relation-resemblance, or etc. We shall say that a fact
+        is about only one particular if any two facts which have particular-resemblance
+        to the given fact have particular-resemblance to each other. Given such a
+        fact, we may define its one particular as the class of all facts having particular-resemblance
+        to the given fact. In that case, to say that Socrates is a constituent
+        of the fact that Socrates is Greek (assuming conventionally that
+        Socrates is a particular) is to say that the fact is a member of the class of
+        facts which is Socrates. In the case of a belief about Socrates, which is itself
+        a fact composed of thoughts, we shall say that a belief is about Socrates if it
+        is one of the class of facts constituting a certain idea which <q>means</q> Socrates
+        in whatever sense we may give to <q>meaning.</q> Here an <q>idea</q> is taken to be
+        a class of psychical facts, say all the beliefs which <q>refer to</q> Socrates.
+    </p>
+    <p>
+        We can define predicates by a similar procedure. Take a fact which is
+        only capable of two kinds of resemblance such as we are considering, namely
+        particular-resemblance and predicate-resemblance; such a fact will be a
+        subject-predicate fact. The predicate involved in it is the class of facts to
+        which it has predicate-resemblance.
+    </p>
+    <p>
+        We shall assume also various kinds of difference: particular-difference,
+        predicate-difference, etc. These are not necessarily incompatible with the
+        corresponding kind of resemblance; <em>e.g.</em> <m>R(x, x)</m> and <m>R(x, y)</m> have both
+        particular-resemblance in respect of <m>x</m> and particular-difference in respect of
+        <m>y</m>. This enables us to define what is meant by saying that a particular occurs
+        twice in a fact, as <m>x</m> occurs twice in <m>R(x, x)</m>. First: <m>R(x, x)</m> is a dyadic-relation-fact
+        because it is capable of dyadic-relation-resemblance to other facts;
+        second: any two facts having particular-resemblance to <m>R(x, x)</m> have particular-resemblance
+        to each other. This is what we mean by saying that <m>R(x, x)</m> is a
+        dyadic-relation-fact in which <m>x</m> occurs twice, not a subject-predicate fact. Take
+        next a triadic-relation-fact <m>R(x, x, z)</m>. This is, by definition, a triadic-relation-fact
+        because it is capable of triadic-relation-resemblance. The facts having
+        particular-resemblance to <m>R(x, x, z)</m> can be divided into two groups (not three)
+        such that any two members of one group have particular-resemblance to each
+        other. This shows that there is repetition, but not whether it is <m>x</m> or <m>z</m> that
+        is repeated. The facts of the one group are <m>R(x, x, c)</m> for varying <m>c</m>; the facts
+        of the other are <m>R(a, b, z)</m> for varying <m>a</m> and <m>b</m>. Each fact of the group <m>R(x, x, c)</m>
+        belongs to only two groups constituted by particular-resemblance, whereas
+        <!-- page 664 (PDF 716) -->
+        the facts of the group <m>R(a, b, z)</m>, except when it happens that <m>a = b</m>, belong
+        to three groups constituted by particular-resemblance. This defines what is
+        meant by saying that <m>x</m> occurs twice and <m>z</m> once in the fact <m>R(x, x, z)</m>. It is
+        obvious that we can deal with tetradic etc. relations in the same way.
+    </p>
+    <p>
+        According to the above, when we say that Socrates is a constituent of the
+        fact that Socrates is Greek, we mean that this fact is a member of the class
+        of facts which is Socrates.
+    </p>
+    <p>
+        When we use the notation <q><m>\phi\,!\,x</m></q> to denote a proposition in which <q><m>x</m></q>
+        occurs, it is a fact that <q><m>x</m></q> occurs in <q><m>\phi\,!\,x</m>,</q> but we do not need to assert
+        the fact; the fact does its work without having to be asserted. It is also a
+        fact that, if <q><m>x</m></q> occurs in a proposition <m>p</m>, and <m>p</m> asserts a fact, then <m>x</m> is a
+        constituent of that fact. This is not a law of logic, but a law of language. It
+        might be false in some languages. For instance, in former days, when a crime
+        was committed in India, the indictment stated that it was committed <q>in the
+        manor of East Greenwich.</q> These words did not denote any constituents of
+        the fact. But a logical language avoids fictions of this kind.
+    </p>
+    <p>
+        The notation for functions is an illustration of Wittgenstein's principle,
+        that a logical symbol must, in certain formal respects, resemble what it symbolizes.
+        All the facts of which <m>x</m> is a constituent, according to the above,
+        constitute a certain class defined by particular-resemblance. The various
+        symbols <m>\phi x</m>, <m>\psi x</m>, <m>\chi x</m>, <ellipsis/> also all resemble each other in a certain respect, namely
+        that their right-hand halves are very similar (not <em>exactly</em> similar, because no
+        two <m>x</m>'s are exactly alike). The symbols <m>R(x, x)</m>, <m>R(x, x, z)</m>, etc. are appropriate
+        to their meanings for similar reasons. The symbols are <em>used</em> before their
+        suitability can be explained. To explain <em>why</em> <q><m>\phi x</m></q> is a suitable symbol for a
+        proposition about <m>x</m> is, as we have seen, a complicated matter. But to use the
+        symbol is not a complicated matter. Our symbolism, as a set of facts, resembles,
+        in certain logical respects, the facts which it is to symbolize. This makes it
+        a good symbolism. But in using it we do not presuppose the explanation of
+        why it is good, which belongs to a later stage. And so the notation <q><m>\phi x</m></q> can
+        be used without first explaining what we mean by <q>a proposition about <m>x</m>.</q>
+    </p>
+    <p>
+        We are now in a position to deal with the difference between propositions
+        considered factually and propositions as vehicles of truth and falsehood. When
+        we say <q><sq>Socrates</sq> occurs in the proposition <sq>Socrates is Greek,</sq></q> we are
+        taking the proposition factually. Taken in this way, it is a class of series, and
+        <sq>Socrates</sq> is another class of series. Our statement is only true when we take
+        the proposition and the name as classes. The particular <sq>Socrates</sq> that occurs
+        at the beginning of our sentence does not occur in the proposition <sq>Socrates
+        is Greek</sq>; what is true is that another particular closely resembling it occurs
+        in the proposition. It is therefore absolutely essential to all such statements
+        to take words and propositions as classes of similar occurrences, not as single
+        occurrences. But when we assert a proposition, the single occurrence is all
+        <!-- page 665 (PDF 717) -->
+        that is relevant. When I assert <q>Socrates is Greek,</q> the particular occurrences
+        of the words have meaning, and the assertion is made by the particular occurrence
+        of that sentence. And to say of that sentence <q><sq>Socrates</sq> occurs in
+        it</q> is simply false, if I mean the <sq>Socrates</sq> that I have just written down,
+        since it was a different <sq>Socrates</sq> that occurred in it. Thus we conclude:
+    </p>
+    <p>
+        A proposition as the vehicle of truth or falsehood is a particular occurrence,
+        while a proposition considered factually is a class of similar occurrences. It is
+        the proposition considered factually that occurs in such statements as <q><m>A</m>
+        believes <m>p</m></q> and <q><m>p</m> is about <m>A</m>.</q>
+    </p>
+    <p>
+        Of course it is possible to make statements about the particular fact
+        <q>Socrates is Greek.</q> We may say how many centimetres long it is; we may
+        say it is black; and so on. But these are not the statements that a philosopher
+        or logician is tempted to make.
+    </p>
+    <p>
+        When an assertion occurs, it is made by means of a particular fact, which
+        is an instance of the proposition asserted. But this particular fact is, so to
+        speak, <q>transparent</q>; nothing is said about it, but by means of it something
+        is said about something else. It is this <q>transparent</q> quality which belongs
+        to propositions as they occur in truth-functions. This belongs to <m>p</m> when <m>p</m> is
+        asserted, but not when we say <q><m>p</m> is true.</q> Thus suppose we say: <q>All that
+        Xenophon said about Socrates is true.</q> Put
+        <md>
+            <mrow>\amp X(p) \mathpunct{.} = \mathpunct{.} \text{Xenophon asserted } p,</mrow>
+            <mrow>\amp S(p) \mathpunct{.} = \mathpunct{.} p \text{ is about Socrates.}</mrow>
+        </md>
+        Then our statement is
+        <md>
+            <mrow>X(p) \mathpunct{.} S(p) \mathpunct{.} \supset_p \mathpunct{.} p \text{ is true.}</mrow>
+        </md>
+        Here the occurrence of <m>p</m> is not <q>transparent.</q> But if we say
+        <md>
+            <mrow>x \in \alpha \mathpunct{.} \supset_x \mathpunct{.} \phi\,!\,x</mrow>
+        </md>
+        we are asserting <m>\phi\,!\,x</m> for a whole class of values of <m>x</m>, and yet <q><m>\phi\,!\,x</m></q> still has
+        a <q>transparent</q> occurrence. The essential difference is that in the former
+        case we speak <em>about</em> the symbol or belief, whereas in the latter we merely use
+        it to speak about something else. This is the point which distinguishes the
+        occurrences of propositions in mathematical logic from their occurrences in
+        non-truth-functions.
+    </p>
+    <p>
+        Let us endeavour to give greater definiteness to this point. Take the
+        statement <q>Socrates had all the predicates that Xenophon said he had.</q> Let
+        the series of events which was Xenophon be called <m>X</m>. Then if Xenophon
+        attributed the predicate <m>\alpha</m> to Socrates, we might appear to have (writing
+        <m>x \downarrow y \downarrow z \downarrow w</m> for the series <m>x</m>, <m>y</m>, <m>z</m>, <m>w</m>)
+        <md>
+            <mrow>\text{Socrates} \downarrow \text{had} \downarrow \text{predicate} \downarrow \alpha \mathrel{\dot\subset} X.</mrow>
+        </md>
+        Thus our assertion would be
+        <md>
+            <mrow>\text{Socrates} \downarrow \text{had} \downarrow \text{predicate} \downarrow \alpha \mathrel{\dot\subset} X \mathpunct{.} \supset_{\alpha} \mathpunct{.} \text{Socrates had predicate } \alpha.</mrow>
+        </md>
+        Here, however, there is an ambiguity. On the left, <q>Socrates,</q> <q>had,</q> <q>predicate,</q>
+        and <q><m>\alpha</m></q> occur as noises; on the right they occur as symbols. This
+        <!-- page 666 (PDF 718) -->
+        ambiguity amounts to a fallacy. For, in fact, what I write on paper is not the
+        noise that Xenophon made, but a symbol for that noise. Thus I am using
+        one symbol <q>Socrates</q> in two senses: (<em>a</em>) to mean the noise that Xenophon
+        made on a certain occasion, (<em>b</em>) to mean a certain man. We must say:
+    </p>
+    <p>
+        If Xenophon made a series of noises which mean what is meant by <q>Socrates
+        had the predicate <m>\alpha</m>,</q> then what this means is true.
+    </p>
+    <p>
+        For example: If Xenophon said <q>Socrates was wise,</q> then what is meant
+        by <q>Socrates was wise</q> is true.
+    </p>
+    <p>
+        But this does not assert that Socrates was wise. When I actually assert
+        that Socrates was wise, I say something which cannot be said by talking about
+        the words I use in saying it; and when I assert that Socrates was wise, although
+        an instance of the proposition occurs, yet I do not say anything whatever about
+        the proposition<mdash/>in particular I do not say that it is true. This is an inference,
+        not logical, but linguistic.
+    </p>
+    <p>
+        If the above considerations in any way approximate to the truth, we see
+        that there is an absolute gulf between the assertion of a proposition and an
+        assertion about the proposition. The <m>p</m> that occurs when we assert <m>p</m> and the
+        <m>p</m> that occurs in <q><m>A</m> asserts <m>p</m></q> are by no means identical. The occurrence of
+        propositions as asserted is simpler than their occurrence as something spoken
+        about. In the assertion of a proposition, and in the assertion of any molecular
+        function of a proposition, the proposition does not occur, if we mean by the
+        proposition the <m>p</m> that occurs in such propositions as <q><m>A</m> asserts <m>p</m></q> or <q><m>p</m> is
+        about <m>A</m>.</q> When these latter are analysed, they are found not to conflict with
+        the view that propositions, in the sense in which they occur when they are
+        asserted, only occur in truth-functions.
+    </p>
+    <p>
+        When <m>p</m> is asserted, <m>p</m> does not really occur, but the constituents of <m>p</m> occur,
+        or an instance of <m>p</m> occurs. The same is true when a molecular proposition
+        containing <m>p</m> is asserted. Thus we cannot infer <m>p = q</m>, because here <m>p</m> and <m>q</m>
+        occur in a sense in which they do not occur when molecular propositions containing
+        them are asserted.
+    </p>
+    <p>
+        Similar considerations apply to propositional functions. Suppose there are
+        two predicates <m>\alpha</m> and <m>\beta</m> which are always found together; we may still say
+        that they are two, on the ground that <m>\alpha(x)</m> and <m>\beta(x)</m> are facts which do not
+        have predicate-resemblance. But the propositional function <m>\alpha(\hat{x})</m> is solely to
+        be used in building up matrices by means of the stroke. The predicate <m>\alpha</m> is
+        a class of facts, whereas the propositional function <m>\alpha(\hat{x})</m> is merely a symbolic
+        convenience in speaking about certain propositions. Thus we may have
+        <m>\alpha(\hat{x}) = \beta(\hat{x})</m> without having <m>\alpha = \beta</m>. In this way we escape the
+        <em>primâ facie</em>
+        paradoxes of the theory that propositions only occur in truth-functions and
+        propositional functions only occur through their values. The paradoxes rest
+        on the confusion between factual and assertive propositions.
     </p>
 </appendix>
