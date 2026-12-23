@@ -42,18 +42,18 @@
         <p>
             When we are given two asserted propositional functions <q><m>\vdash \mathpunct{.} \phi x</m></q> and
             <q><m>\vdash \mathpunct{.} \psi x</m>,</q> we shall have <q><m>\vdash \mathpunct{.} \phi x \mathpunct{.} \psi x</m></q> whenever <m>\phi</m> and <m>\psi</m> take arguments of
-            the same type. This will be proved for any functions in <xref ref="star-9" text="custom">*9</xref>; for the present,
+            the same type. This will be proved for any functions in *9<!-- XREF: *9 in star-9 -->; for the present,
             we are confined to <em>elementary</em> propositional functions of elementary
             propositions. In this case, the result is proved as follows:
         </p>
         <p>
-            By *1·7<!-- XREF: *1·7 in star-1 -->, <m>{\sim}\phi p</m> and <m>{\sim}\psi p</m> are elementary propositional functions, and
-            therefore, by *1·72<!-- XREF: *1·72 in star-1 -->, <m>{\sim}\phi p \vee {\sim}\psi p</m> is an elementary propositional function. Hence
-            by *2·11<!-- XREF: *2·11 in star-2 -->,
+            By <xref ref="star-1-prop-1-7" text="custom">*1·7</xref>, <m>{\sim}\phi p</m> and <m>{\sim}\psi p</m> are elementary propositional functions, and
+            therefore, by <xref ref="star-1-prop-1-72" text="custom">*1·72</xref>, <m>{\sim}\phi p \vee {\sim}\psi p</m> is an elementary propositional function. Hence
+            by <xref ref="star-2-prop-2-11" text="custom">*2·11</xref>,
             <md>
                 <mrow>\vdash : {\sim}\phi p \vee {\sim}\psi p \mathpunct{.} \vee \mathpunct{.} {\sim}({\sim}\phi p \vee {\sim}\psi p).</mrow>
             </md>
-            Hence by *2·32<!-- XREF: *2·32 in star-2 --> and *1·01<!-- XREF: *1·01 in star-1 -->,
+            Hence by <xref ref="star-2-prop-2-32" text="custom">*2·32</xref> and <xref ref="star-1-prop-1-01" text="custom">*1·01</xref>,
             <md>
                 <mrow>\vdash :. \phi p \mathpunct{.} \supset : \psi p \mathpunct{.} \supset \mathpunct{.} {\sim}({\sim}\phi p \vee {\sim}\psi p),</mrow>
             </md>
@@ -61,13 +61,13 @@
             <md>
                 <mrow>\vdash :. \phi p \mathpunct{.} \supset : \psi p \mathpunct{.} \supset \mathpunct{.} \phi p \mathpunct{.} \psi p.</mrow>
             </md>
-            Hence by *1·11<!-- XREF: *1·11 in star-1 -->, when we have <q><m>\vdash \mathpunct{.} \phi p</m></q> and <q><m>\vdash \mathpunct{.} \psi p</m></q> we have <q><m>\vdash \mathpunct{.} \phi p \mathpunct{.} \psi p</m>.</q>
-            This proposition is <xref ref="star-3-prop-3-03" text="custom">*3·03</xref>. It is to be understood, like *1·72<!-- XREF: *1·72 in star-1 -->, as applying also
+            Hence by <xref ref="star-1-prop-1-11" text="custom">*1·11</xref>, when we have <q><m>\vdash \mathpunct{.} \phi p</m></q> and <q><m>\vdash \mathpunct{.} \psi p</m></q> we have <q><m>\vdash \mathpunct{.} \phi p \mathpunct{.} \psi p</m>.</q>
+            This proposition is <xref ref="star-3-prop-3-03" text="custom">*3·03</xref>. It is to be understood, like <xref ref="star-1-prop-1-72" text="custom">*1·72</xref>, as applying also
             to functions of two or more variables.
         </p>
         <p>
             The above is the practically most useful form of the axiom of identification
-            of real variables (cf. *1·72<!-- XREF: *1·72 in star-1 -->). In practice, when the restriction to <em>elementary</em>
+            of real variables (cf. <xref ref="star-1-prop-1-72" text="custom">*1·72</xref>). In practice, when the restriction to <em>elementary</em>
             propositions and propositional functions has been removed, a convenient means
             by which two functions can often be recognized as taking arguments of the
             same type is the following:
@@ -96,7 +96,7 @@
                 <mrow>p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r \mathpunct{.} s,</mrow>
             </md>
             which is <xref ref="star-3-prop-3-47" text="custom">*3·47</xref>. Now in (1) and (2), <m>p</m>, <m>q</m>, <m>r</m>, <m>s</m> are elementary propositions
-            (as everywhere in <xref ref="part-1-section-a" text="custom">Section A</xref>); hence by *1·7·71<!-- XREF: *1·7 and *1·71 in star-1 -->, applied repeatedly,
+            (as everywhere in Section A<!-- XREF: Section A in part-1-section-a -->); hence by <xref ref="star-1-prop-1-7" text="custom">*1·7</xref><xref ref="star-1-prop-1-71" text="custom">·71</xref>, applied repeatedly,
             <q><m>p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r</m></q> and <q><m>p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : q \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} r \mathpunct{.} s</m></q> are
             elementary propositional functions. Hence by <xref ref="star-3-prop-3-03" text="custom">*3·03</xref>, we have
             <md>
@@ -156,7 +156,7 @@
         </p>
         <p>
             <em>I.e.</em> <q>if <m>p</m> is true, and <m>q</m> follows from it, then <m>q</m> is true.</q> This will be called
-            the <q>principle of assertion</q> (referred to as <q>Ass</q>). It differs from *1·1<!-- XREF: *1·1 in star-1 --> by
+            the <q>principle of assertion</q> (referred to as <q>Ass</q>). It differs from <xref ref="star-1-prop-1-1" text="custom">*1·1</xref> by
             the fact that it does not apply only when <m>p</m> really is true, but requires merely
             the <em>hypothesis</em> that <m>p</m> is true.
         </p>
@@ -290,7 +290,7 @@
         <md>
             <mrow>\text{“}{\sim}(q \mathpunct{.} p) \mathpunct{.} \supset \mathpunct{.} {\sim}(p \mathpunct{.} q)\text{,”}</mrow>
         </md>
-        as was explained in the proof of *2·31<!-- XREF: *2·31 in star-2 -->.
+        as was explained in the proof of <xref ref="star-2-prop-2-31" text="custom">*2·31</xref>.
     </p>
     <!-- Original: *3·24 -->
     <p xml:id="star-3-prop-3-24">
@@ -340,7 +340,7 @@
         </md>
     </p>
     <p>
-        <xref ref="star-3-prop-3-26" text="custom">*3·26</xref>·<xref ref="star-3-prop-3-27" text="custom">27</xref> will both be called the <q>principle of simplification,</q> like *2·02<!-- XREF: *2·02 in star-2 -->,
+        <xref ref="star-3-prop-3-26" text="custom">*3·26</xref>·<xref ref="star-3-prop-3-27" text="custom">27</xref> will both be called the <q>principle of simplification,</q> like <xref ref="star-2-prop-2-02" text="custom">*2·02</xref>,
         from which they are deduced. They will be referred to as <q>Simp.</q>
     </p>
     <!-- Original: *3·3 -->
@@ -388,7 +388,7 @@
     </p>
     <p>
         These two propositions will hereafter be referred to as <q>Syll</q>; they are
-        usually more convenient than either *2·05<!-- XREF: *2·05 in star-2 --> or *2·06<!-- XREF: *2·06 in star-2 -->.
+        usually more convenient than either <xref ref="star-2-prop-2-05" text="custom">*2·05</xref> or <xref ref="star-2-prop-2-06" text="custom">*2·06</xref>.
     </p>
     <!-- Original: *3·35 -->
     <p xml:id="star-3-prop-3-35">
@@ -482,7 +482,7 @@
         This principle shows that we may multiply both sides of an implication
         by a common factor; hence it is called by Peano the <q>principle of the factor.</q>
         We shall refer to it as <q>Fact.</q> It is the analogue, for multiplication, of the
-        primitive proposition *1·6<!-- XREF: *1·6 in star-1 -->.
+        primitive proposition <xref ref="star-1-prop-1-6" text="custom">*1·6</xref>.
     </p>
     <p>
         <em>Dem.</em>
