@@ -49,7 +49,7 @@
             for which the value of the function is <m>x</m>.  Thus <m>\overleftarrow{\mathrm{sin}}\text{‘}x</m> consists of all numbers
             <!-- page 300 (PDF 352) -->
             whose sine is <m>x</m>, <em>i.e.</em> all values of <m>\mathrm{sin}^{-1} x</m>.  Again, <m>\mathrm{sin}\text{“}\alpha</m> will be the sines of the
-            various members of <m>\alpha</m>.  If <m>\alpha</m> is a class of numbers, then, by the notation of <xref ref="star-38" text="custom">*38</xref>,
+            various members of <m>\alpha</m>.  If <m>\alpha</m> is a class of numbers, then, by the notation of *38<!-- XREF: *38, star-38 (not yet transcribed) -->,
             <m>2 \times \text{“}\alpha</m> will be the doubles of those numbers, <m>3 \times \text{“}\alpha</m> the trebles of them, and
             so on.  To take another illustration, let <m>\alpha</m> be a pencil of lines, and let <m>R\text{‘}x</m> be
             the intersection of a line <m>x</m> with a given transversal.  Then <m>R\text{“}\alpha</m> will be the
@@ -97,7 +97,7 @@
             If, however, we substitute for <q>son</q> the relation <q>descendant in the direct
             <!-- page 301 (PDF 353) -->
             male line</q> (which can be defined in terms of <q>son</q> by the method explained
-            in <xref ref="star-90" text="custom">*90</xref> and <xref ref="star-91" text="custom">*91</xref>), and if we limit the converse domain of this relation to
+            in *90<!-- XREF: *90, star-90 (not yet transcribed) --> and *91<!-- XREF: *91, star-91 (not yet transcribed) -->), and if we limit the converse domain of this relation to
             ancestors of <m>x</m> in the direct male line, we obtain a new relation which <em>is</em>
             serial, and has for its field <m>x</m> and all his ancestors in the direct male line.
             Again, one relation may generate a number of series, as for example the
@@ -113,7 +113,7 @@
             A relation may have the characteristics of all the three kinds of relations,
             provided we include in the third kind all those which lead to series by some
             such limitations as those just described.  For example, the relation <m>+1</m>,
-            <em>i.e.</em> (in virtue of the notation of <xref ref="star-38" text="custom">*38</xref>) the relation of <m>x + 1</m> to <m>x</m>, where <m>x</m> is
+            <em>i.e.</em> (in virtue of the notation of *38<!-- XREF: *38, star-38 (not yet transcribed) -->) the relation of <m>x + 1</m> to <m>x</m>, where <m>x</m> is
             supposed to be a finite cardinal integer, has the characteristics of all three
             kinds of relations.  In the first place, it leads to the descriptive function
             <m>(+1)\text{‘}x</m>, <em>i.e.</em> <m>x + 1</m>.  In the second place, it correlates with any class <m>\alpha</m> of
