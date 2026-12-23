@@ -1,8 +1,410 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *12. The Hierarchy of Types and the Axiom of Reducibility -->
 <chapter xml:id="star-12" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*12. THE HIERARCHY OF TYPES AND THE AXIOM OF REDUCIBILITY"; the star number is the chapter's label. -->
     <title>The Hierarchy of Types and the Axiom of Reducibility</title>
+
+    <!-- page 161 (PDF 213) -->
     <p>
-        Not yet transcribed (printed pages 161-167).
+        The primitive idea <q><m>(x) \mathpunct{.} \phi x</m></q> has been explained to mean <q><m>\phi x</m> is always
+        true,</q> <em>i.e.</em> <q>all values of <m>\phi x</m> are true.</q> But whatever function <m>\phi</m> may be, there
+        will be arguments <m>x</m> with which <m>\phi x</m> is meaningless, <em>i.e.</em> with which as arguments
+        <m>\phi</m> does not have any value. The arguments with which <m>\phi x</m> has values
+        form what we will call the <q>range of significance</q> of <m>\phi x</m>. A <q><em>type</em></q> is defined
+        as the range of significance of some function. In virtue of *9·14,<!-- XREF: *9·14, in star-9 --> if <m>\phi x</m>, <m>\phi y</m>,
+        and <m>\psi x</m> are significant, <em>i.e.</em> either true or false, so is <m>\psi y</m>. From this it follows
+        that two types which have a common member coincide, and that two different
+        types are mutually exclusive. Any proposition of the form <m>(x) \mathpunct{.} \phi x</m>, <em>i.e.</em> any
+        proposition containing an apparent variable, determines some type as the
+        range of the apparent variable, the type being fixed by the function <m>\phi</m>.
+    </p>
+    <p>
+        The division of objects into types is necessitated by the vicious-circle
+        fallacies which otherwise arise<!-- Original: footnote * --><fn>Cf. <xref ref="intro-ch2" text="custom">Introduction, Chapter II</xref>.</fn>. These fallacies show that there must be
+        no totalities which, if legitimate, would contain members defined in terms of
+        themselves. Hence any expression containing an apparent variable must not
+        be in the range of that variable, <em>i.e.</em> must belong to a different type. Thus
+        the apparent variables contained or presupposed in an expression are what
+        determines its type. This is the guiding principle in what follows.
+    </p>
+    <p>
+        As explained in <xref ref="star-9" text="custom">*9</xref>, propositions containing variables are generated from
+        propositional functions which do not contain these apparent variables, by the
+        process of asserting all or some values of such functions. Suppose <m>\phi a</m> is a
+        proposition containing <m>a</m>; we will give the name of <em>generalization</em> to the
+        process which turns <m>\phi a</m> into <m>(x) \mathpunct{.} \phi x</m> or <m>(\exists x) \mathpunct{.} \phi x</m>, and we will give the name
+        of <em>generalized propositions</em> to all such as contain apparent variables. It is
+        plain that propositions containing apparent variables presuppose others not
+        containing apparent variables, from which they can be derived by generalization.
+        Propositions which contain no apparent variables we call <em>elementary
+        propositions</em><!-- Original: footnote † --><fn>Cf. pp. 91, 92.<!-- XREF: pages 91, 92 (PDF 143, 144), the opening of star-1 on elementary propositions --></fn>, and the terms of such propositions, other than functions, we call
+        <em>individuals</em>. Then individuals form the first type.
+    </p>
+    <p>
+        It is unnecessary, in practice, to know what objects belong to the lowest
+        type, or even whether the lowest type of variable occurring in a given context
+        is that of individuals or some other. For in practice only the <em>relative</em> types
+        of variables are relevant; thus the lowest type occurring in a given context
+        may be called that of individuals, so far as that context is concerned. Accordingly
+        the above account of individuals is not essential to the truth of what
+        <!-- page 162 (PDF 214) -->
+        follows; all that is essential is the way in which other types are generated
+        from individuals, however the type of individuals may be constituted.
+    </p>
+    <p>
+        By applying the process of generalization to individuals occurring in
+        elementary propositions, we obtain new propositions. The legitimacy of this
+        process requires only that no individuals should be propositions. That this is
+        so, is to be secured by the meaning we give to the word <em>individual</em>. We may
+        explain an individual as something which exists on its own account; it is then
+        obviously not a proposition, since propositions, as explained in <xref ref="intro-ch2" text="custom">Chapter II of
+        the Introduction</xref> (p. 43<!-- XREF: page 43 (PDF 95), in intro-ch2, on propositions as incomplete symbols -->), are incomplete symbols, having no meaning except
+        in use. Hence in applying the process of generalization to individuals we run
+        no risk of incurring reflexive fallacies. We will give the name of <em>first-order
+        propositions</em> to such as contain one or more apparent variables whose possible
+        values are individuals, but contain no other apparent variables. First-order
+        propositions are not all of the same type, since, as was explained in <xref ref="star-9" text="custom">*9</xref>, two
+        propositions which do not contain the same number of apparent variables
+        cannot be of the same type. But owing to the systematic ambiguity of negation
+        and disjunction, their differences of type may usually be ignored in practice.
+        No reflexive fallacies will result, since no first-order proposition involves any
+        totality except that of individuals.
+    </p>
+    <!-- This paragraph gives "the reasons explained on p. 162" cited on PDF 217. -->
+    <p xml:id="star-12-p162">
+        Let us denote by <q><m>\phi ! \hat{x}</m></q> or <q><m>\phi ! (\hat{x}, \hat{y})</m></q> or etc. an elementary function whose
+        argument or arguments are individual. We will call such a function a <em>predicative
+        function of an individual</em>. Such functions, together with those derived
+        from them by generalization, will be called <em>first-order functions</em>. In practice
+        we may without risk of reflexive fallacies treat first-order functions as a type,
+        since the only totality they involve is that of individuals, and, by means of the
+        systematic ambiguity of negation and disjunction, any function of a first-order
+        function which will concern us will be significant whatever first-order function
+        is taken as argument, provided the right meanings are given to the negations
+        and disjunctions involved.
+    </p>
+    <p>
+        For the sake of clearness, we will repeat in somewhat different terms our
+        account of what is meant by a first-order function. Let us give the name of
+        <em>matrix</em> to any function, of however many variables, which does not involve any
+        apparent variables. Then any possible function other than a matrix is derived
+        from a matrix by means of generalization, <em>i.e.</em> by considering the proposition
+        which asserts that the function in question is true with all possible values or
+        with some value of one of the arguments, the other argument or arguments
+        remaining undetermined. Thus <em>e.g.</em> from the function <m>\phi (x, y)</m> we shall be able
+        to derive the four functions
+        <md>
+            <mrow>(x) \mathpunct{.} \phi (x, y), \quad (\exists x) \mathpunct{.} \phi (x, y), \quad (y) \mathpunct{.} \phi (x, y), \quad (\exists y) \mathpunct{.} \phi (x, y),</mrow>
+        </md>
+        of which the two first are functions of <m>y</m>, while the two last are functions of <m>x</m>.
+        (All <em>propositions</em>, with the exception of such as are values of matrices, are also
+        derived from matrices by the above process of generalization. In order to obtain
+        <!-- page 163 (PDF 215) -->
+        a proposition from a matrix containing <m>n</m> variables, without assigning values
+        to any of the variables, it is necessary to turn all the variables into apparent
+        variables. Thus if <m>\phi (x, y)</m> is a matrix, <m>(x, y) \mathpunct{.} \phi (x, y)</m> is a proposition.) We
+        will give the name <em>first-order matrices</em> to such as have only individuals for
+        their arguments, and we will give the name of <em>first-order functions</em> (of any
+        number of variables) to such as either are first-order matrices or are derived
+        from first-order matrices by generalization applied to some (not all) of the
+        arguments to such matrices. First-order <em>propositions</em> will be such as result
+        from applying generalization to <em>all</em> the arguments to a first-order matrix.
+    </p>
+    <p>
+        As we have already stated, the notation <q><m>\phi ! \hat{z}</m></q> is used for any elementary
+        function of one variable. Thus <q><m>\phi ! x</m></q> represents any value of any elementary
+        function of one variable. It will be seen that <q><m>\phi ! x</m></q> is a function of two
+        variables, namely <m>\phi ! \hat{z}</m> and <m>x</m>. Since it contains no apparent variable, it is
+        a matrix, but since it contains a variable (namely <m>\phi ! \hat{z}</m>) which is not an individual,
+        it is not a first-order matrix. The same applies to <m>\phi ! a</m>, where <m>a</m> is
+        some definite constant. We can build up a number of new matrices, such as
+        <md>
+            <mrow>\sim \phi ! a, \quad \sim \phi ! x, \quad \phi ! x \vee \phi ! y, \quad \phi ! x \vee \psi ! x, \quad \phi ! x \vee \psi ! y,</mrow>
+            <mrow>\phi ! x \mathpunct{.} \supset \mathpunct{.} \psi ! x, \quad \phi ! x \mathpunct{.} \psi ! x, \quad \phi ! x \vee \psi ! y \vee \chi ! z, \text{ and so on.}</mrow>
+        </md>
+        All these are matrices which involve first-order functions among their arguments.
+        Such matrices we will call <em>second-order matrices</em>. From these matrices,
+        by applying generalization to their arguments, whether to such as are functions
+        or to such (if any) as are individuals, we obtain new functions and propositions.
+        Such functions (together with second-order matrices) will be called <em>second-order
+        functions</em>, and such propositions will be called <em>second-order propositions</em>.
+        Thus we are led to the following definitions:
+    </p>
+    <p>
+        A <em>second-order matrix</em> is one which has at least one first-order matrix
+        among its arguments, but has no arguments other than first-order matrices
+        and individuals.
+    </p>
+    <p>
+        A <em>second-order function</em> is one which either is a second-order matrix or
+        results from one by applying generalization to some (not all) of the arguments
+        to a second-order matrix.
+    </p>
+    <p>
+        A <em>second-order proposition</em> is one which results from a second-order matrix
+        by applying generalization to all its arguments.
+    </p>
+    <p>
+        In addition to the above illustrations of second-order matrices, we may
+        give the following examples of second-order functions:
+    </p>
+    <p>
+        (1) Functions in which the argument is <m>\phi ! \hat{z}</m>: <m>(x) \mathpunct{.} \phi ! x</m>, <m>(\exists x) \mathpunct{.} \phi ! x</m>,
+        <m>\phi ! a \mathpunct{.} \supset \mathpunct{.} \phi ! b</m>, where <m>a</m> and <m>b</m> are constants, <m>\phi ! x \mathpunct{.} \supset_x \mathpunct{.} g ! x</m>, where <m>g ! \hat{z}</m> is a
+        constant function, and so on.
+    </p>
+    <!-- The formula line of (2) is set on a line of its own, indented, after a short line ending in a colon: a display. -->
+    <p>
+        (2) Functions in which the arguments are <m>\phi ! \hat{z}</m> and <m>\psi ! \hat{z}</m>:
+        <md>
+            <mrow>\phi ! x \mathpunct{.} \supset_x \mathpunct{.} \psi ! x, \quad \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x, \quad (\exists x) \mathpunct{.} \phi x \mathpunct{.} \psi x, \quad \phi ! a \mathpunct{.} \supset \mathpunct{.} \psi ! b,</mrow>
+        </md>
+        where <m>a</m> and <m>b</m> are constants, and so on.
+    </p>
+    <!-- page 164 (PDF 216) -->
+    <p xml:id="star-12-ex-3">
+        (3) Functions in which the argument is an individual <m>x</m>: <m>(\phi) \mathpunct{.} \phi ! x</m>,
+        <m>(\exists \phi) \mathpunct{.} \phi ! x</m>, <m>\phi ! x \mathpunct{.} \supset_\phi \mathpunct{.} \phi ! a</m>, where <m>a</m> is constant, and so on.
+    </p>
+    <p>
+        (4) Functions in which the arguments are <m>\phi ! \hat{z}</m> and <m>x</m>: <m>\phi ! x</m>, <m>\phi ! x \mathpunct{.} \supset \mathpunct{.} \phi ! a</m>,
+        where <m>a</m> is constant, <m>(\exists \psi) : \phi ! x \mathpunct{.} \equiv \mathpunct{.} \psi ! x</m>, and so on.
+    </p>
+    <p>
+        Examples of second-order functions might, of course, be multiplied indefinitely,
+        but the above seem sufficient for purposes of illustration.
+    </p>
+    <p>
+        A second-order matrix of one variable will be called a <em>predicative second-order
+        function of one variable</em> or a <em>predicative function of a first-order matrix</em>.
+        Thus <m>\phi ! a</m>, <m>\sim \phi ! a</m> and <m>\phi ! a \supset \phi ! b</m> are predicative functions of <m>\phi ! \hat{z}</m>. Similarly
+        a function of several variables of which at least one is a first-order matrix,
+        while the rest are either individuals or first-order matrices, will be called
+        <em>predicative</em> if it is a matrix.
+    </p>
+    <p>
+        It will be seen, however, that a second-order function may have only
+        individuals for its arguments; instances were given just now under the
+        heading <xref ref="star-12-ex-3" text="custom">(3)</xref>. Such functions we shall not call predicative, since predicative
+        functions of individuals have already been defined as being such as are of the
+        first order. Thus the order of a function is not determined by the order of its
+        argument or arguments; indeed, the function may be of any order superior to
+        the order or orders of its arguments.
+    </p>
+    <p>
+        A variable matrix whose argument is <m>\phi ! \hat{z}</m> will be denoted by <m>f ! \phi ! \hat{z}</m>, and
+        generally, a matrix whose arguments are <m>\phi ! \hat{z}, \psi ! \hat{z}, \ldots x, y, \ldots</m> (where there is
+        at least one function among the arguments) will be denoted by
+        <md>
+            <mrow>f ! (\phi ! \hat{z}, \psi ! \hat{z}, \ldots x, y, \ldots).</mrow>
+        </md>
+        Such a matrix is not of the first or second order, since it contains the new
+        variable <m>f</m>, whose values are second-order matrices. We proceed to construct
+        new matrices as we did with the matrix <m>\phi ! \hat{x}</m>; these constitute <em>third-order
+        matrices</em>. These together with the functions derived from them by generalization
+        are called <em>third-order functions</em>, and the propositions derived from third-order
+        matrices by generalization are called <em>third-order propositions</em>.
+    </p>
+    <p>
+        In this way we can proceed indefinitely to matrices, functions and propositions
+        of higher and higher orders. We introduce the following definition:
+    </p>
+    <p>
+        A function is said to be <em>predicative</em> when it is a matrix. It will be
+        observed that, in a hierarchy in which all the variables are individuals or
+        matrices, a matrix is the same thing as an elementary function (cf. pp.
+        127, 128<!-- XREF: pages 127, 128 (PDF 179, 180), in star-9, on elementary functions -->).
+    </p>
+    <p>
+        <q>Matrix</q> or <q>predicative function</q> is a primitive idea.
+    </p>
+    <p>
+        The fact that a function is predicative is indicated, as above, by a note of
+        exclamation after the functional letter.
+    </p>
+    <p>
+        The variables occurring in the present work, from this point onwards, will
+        all be either individuals or matrices of some order in the above hierarchy.
+        Propositions, which have occurred hitherto as variables, will no longer do so
+        <!-- page 165 (PDF 217) -->
+        except in a few isolated cases of which no subsequent use is made. In practice,
+        for the reasons explained on <xref ref="star-12-p162" text="custom">p. 162</xref>, a function of a matrix may be regarded
+        as capable of any argument which is a function of the same order and takes
+        arguments of the same type.
+    </p>
+    <p>
+        In practice, we never need to know the absolute types of our variables, but
+        only their <em>relative</em> types. That is to say, if we prove any proposition on the
+        assumption that one of our variables is an individual, and another is a function
+        of order <m>n</m>, the proof will still hold if, in place of an individual, we take a
+        function of order <m>m</m>, and in place of our function of order <m>n</m> we take a function
+        of order <m>n + m</m>, with corresponding changes for any other variables that may
+        be involved. This results from the assumption that our primitive propositions
+        are to apply to variables of any order.
+    </p>
+    <p>
+        We shall use small Latin letters (other than <m>p</m>, <m>q</m>, <m>r</m>, <m>s</m>) for variables of the
+        lowest type concerned in any context. For functions, we shall use the letters
+        <m>\phi</m>, <m>\psi</m>, <m>\chi</m>, <m>\theta</m>, <m>f</m>, <m>g</m>, <m>F</m> (except that, at a later stage, <m>F</m> will be defined as a constant
+        relation, and <m>\theta</m> will be defined as the order-type of the continuum).
+    </p>
+    <p>
+        We shall explain later a different hierarchy, that of classes and relations,
+        which is derived from the functional hierarchy explained above, but is more
+        convenient in practice.
+    </p>
+    <p>
+        When any predicative function, say <m>\phi ! \hat{z}</m>, occurs as apparent variable, it
+        would be strictly more correct to indicate the fact by placing <q><m>(\phi ! \hat{z})</m></q> before
+        what follows, as thus: <q><m>(\phi ! \hat{z}) \mathpunct{.} f(\phi ! \hat{z})</m>.</q> But for the sake of brevity we
+        write simply <q><m>(\phi)</m></q> instead of <q><m>(\phi ! \hat{z})</m>.</q> Since what follows the <m>\phi</m> in brackets
+        must always contain <m>\phi</m> with arguments supplied, no confusion can result from
+        this practice.
+    </p>
+    <p>
+        It should be observed that, in virtue of the manner in which our hierarchy
+        of functions was generated, non-predicative functions always result from such
+        as are predicative by means of generalization. Hence it is unnecessary to
+        introduce a special notation for non-predicative functions of a given order and
+        taking arguments of a given order. For example, second-order functions of an
+        individual <m>x</m> are always derived by generalization from a matrix
+        <md>
+            <mrow>f ! (\phi ! \hat{z}, \psi ! \hat{z}, \ldots x, y, z, \ldots),</mrow>
+        </md>
+        where the functions <m>f</m>, <m>\phi</m>, <m>\psi</m>, <m>\ldots</m> are predicative. It is possible, therefore, without
+        loss of generality, to use no apparent variables except such as are predicative.
+    </p>
+    <p>
+        We require, however, a means of symbolizing a function whose order is not
+        assigned. We shall use <q><m>\phi x</m></q> or <q><m>f(\chi ! \hat{z})</m></q> or etc. to express a function (<m>\phi</m> or <m>f</m>)
+        whose order, relatively to its argument, is not given. Such a function cannot
+        be made into an apparent variable, unless we suppose its order previously fixed.
+        As the only purpose of the notation is to avoid the necessity of fixing the order,
+        such a function will not be used as an apparent variable; the only functions
+        which will be so used will be predicative functions, because, as we have just
+        seen, this restriction involves no loss of generality.
+    </p>
+    <!-- page 166 (PDF 218) -->
+    <p>
+        We have now to state and explain the <em>axiom of reducibility</em>.
+    </p>
+    <p>
+        It is important to observe that, since there are various types of propositions
+        and functions, and since generalization can only be applied within some one
+        type (or, by means of systematic ambiguity, within some well-defined and
+        completed set of types), all phrases referring to <q>all propositions</q> or <q>all
+        functions,</q> or to <q>some (undetermined) proposition</q> or <q>some (undetermined)
+        function,</q> are <em>prima facie</em> meaningless, though in certain cases they are capable
+        of an unobjectionable interpretation. Contradictions arise from the use of
+        such phrases in cases where no innocent meaning can be found.
+    </p>
+    <p>
+        If mathematics is to be possible, it is absolutely necessary (as explained
+        in the <xref ref="intro-ch2" text="custom">Introduction, Chapter II</xref>) that we should have some method of making
+        statements which will usually be equivalent to what we have in mind when
+        we (inaccurately) speak of <q>all properties of <m>x</m>.</q> (A <q>property of <m>x</m></q> may be
+        defined as a propositional function satisfied by <m>x</m>.) Hence we must find, if
+        possible, some method of reducing the order of a propositional function without
+        affecting the truth or falsehood of its values. This seems to be what common-sense
+        effects by the admission of <em>classes</em>. Given any propositional function <m>\psi x</m>,
+        of whatever order, this is assumed to be equivalent, for all values of <m>x</m>, to a
+        statement of the form <q><m>x</m> belongs to the class <m>\alpha</m>.</q> Now assuming that there
+        is such an entity as the class <m>\alpha</m>, this statement is of the first order, since it
+        involves no allusion to a variable function. Indeed its only practical advantage
+        over the original statement <m>\psi x</m> is that it is of the first order. There is no
+        advantage in assuming that there really are such things as classes, and the
+        contradiction about the classes which are not members of themselves shows
+        that, if there are classes, they must be something radically different from individuals.
+        It would seem that the sole purpose which classes serve, and one
+        main reason which makes them linguistically convenient, is that they provide
+        a method of reducing the order of a propositional function. We shall, therefore,
+        not assume anything of what may seem to be involved in the common-sense
+        admission of classes, except this, that every propositional function is equivalent,
+        for all its values, to some predicative function of the same argument or arguments.
+    </p>
+    <p>
+        This assumption with regard to functions is to be made whatever may be
+        the type of their arguments. Let <m>fu</m> be a function, of any order, of an argument
+        <m>u</m>, which may itself be either an individual or a function of any order. If <m>f</m> is
+        a matrix, we write the function in the form <m>f ! u</m>; in such a case we call <m>f</m> a
+        <em>predicative</em> function. Thus a predicative function of an individual is a first-order
+        function; and for higher types of arguments, predicative functions take
+        the place that first-order functions take in respect of individuals. We assume,
+        then, that every function of one variable is equivalent, for all its values, to
+        some predicative function of the same argument. This assumption seems to
+        be the essence of the usual assumption of classes; at any rate, it retains as much
+        <!-- page 167 (PDF 219) -->
+        of classes as we have any use for, and little enough to avoid the contradictions
+        which a less grudging admission of classes is apt to entail. We will call this
+        assumption the <em>axiom of classes</em>, or the <em>axiom of reducibility</em>.
+    </p>
+    <p>
+        We shall assume similarly that every function of two variables is equivalent,
+        for all its values, to a predicative function of those variables, <em>i.e.</em> to a matrix.
+        This assumption is what seems to be meant by saying that any statement about
+        two variables defines a relation between them. We will call this assumption
+        the <em>axiom of relations</em> or (like the previous axiom) the <em>axiom of reducibility</em>.
+    </p>
+    <p>
+        In dealing with relations between more than two terms, similar assumptions
+        would be needed for three, four, <m>\ldots</m> variables. But these assumptions are not
+        indispensable for our purpose, and are therefore not made in this work.
+    </p>
+    <p>
+        Stated in symbols, the two forms of the axiom of reducibility are as follows:
+    </p>
+    <!-- Original: *12·1 (primitive proposition) -->
+    <paragraphs xml:id="star-12-prop-12-1">
+        <title>*12·1</title>
+        <p>
+            <m>\vdash : (\exists f) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} f ! x \qquad \text{Pp}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *12·11 (primitive proposition) -->
+    <paragraphs xml:id="star-12-prop-12-11">
+        <title>*12·11</title>
+        <p>
+            <m>\vdash : (\exists f) : \phi(x,y) \mathpunct{.} \equiv_{x,y} \mathpunct{.} f ! (x,y) \qquad \text{Pp}</m>
+        </p>
+    </paragraphs>
+    <p>
+        We call two functions <m>\phi \hat{x}</m>, <m>\psi \hat{x}</m> <em>formally equivalent</em> when <m>\phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi x</m>, and
+        similarly we call <m>\phi (\hat{x}, \hat{y})</m> and <m>\psi (\hat{x}, \hat{y})</m> formally equivalent when
+        <md>
+            <mrow>\phi (x, y) \mathpunct{.} \equiv_{x,y} \mathpunct{.} \psi (x, y).</mrow>
+        </md>
+        Thus the above axioms state that any function of one or two variables is
+        formally equivalent to some <em>predicative</em> function of one or two variables, as
+        the case may be.
+    </p>
+    <p>
+        Of the above two axioms, the first is chiefly needed in the theory of classes
+        (<xref ref="star-20" text="custom">*20</xref>), and the second in the theory of relations (<xref ref="star-21" text="custom">*21</xref>). But the first is also
+        essential to the theory of identity, if identity is to be defined (as we have done,
+        in *13·01<!-- XREF: *13·01, in star-13 -->); its use in the theory of identity is embodied in the proof of *13·101,<!-- XREF: *13·101, in star-13 -->
+        below.
+    </p>
+    <p>
+        We may sum up what has been said in the present number as follows:
+    </p>
+    <p>
+        (1) A function of the first order is one which involves no variables except
+        individuals, whether as apparent variables or as arguments.
+    </p>
+    <p>
+        (2) A function of the <m>(n + 1)</m>th order is one which has at least one argument
+        or apparent variable of order <m>n</m>, and contains no argument or apparent variable
+        which is not either an individual or a first-order function or a second-order
+        function or <m>\ldots</m> or a function of order <m>n</m>.
+    </p>
+    <p>
+        (3) A predicative function is one which contains no apparent variables,
+        <em>i.e.</em> is a matrix. It is possible, without loss of generality, to use no variables
+        except matrices and individuals, so long as variable <em>propositions</em> are not
+        required.
+    </p>
+    <p>
+        (4) Any function of one argument or of two is formally equivalent to a
+        predicative function of the same argument or arguments.
     </p>
 </chapter>
