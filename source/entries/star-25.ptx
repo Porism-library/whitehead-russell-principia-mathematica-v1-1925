@@ -1,8 +1,713 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *25. The Universal Relation, the Null Relation, and the Existence of Relations -->
 <chapter xml:id="star-25" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*25. THE UNIVERSAL RELATION, THE NULL RELATION, AND THE EXISTENCE -->
+    <!-- OF RELATIONS"; the star number is the chapter's label.                                          -->
     <title>The Universal Relation, the Null Relation, and the Existence of Relations</title>
-    <p>
-        Not yet transcribed (printed pages 228-230).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *23 and *24:               -->
+    <!-- dotted relation signs \dot{V}, \dot\Lambda, \mathrel{\dot\subset}, \mathbin{\dot\cap},          -->
+    <!-- \mathbin{\dot\cup}, \mathbin{\dot{-}} (binary) and \dot{-} (prefix), \dot\exists !;             -->
+    <!-- = with a vertical stroke \neq; membership \in, "not a member" \sim\in; dot groups               -->
+    <!-- \mathpunct{.}, :, :., ::; implication \supset, disjunction \vee.                                -->
+    <!-- Each numbered definition or proposition after the rule on page 228 is a titled paragraphs     -->
+    <!-- element with the printed star number as its title and an xml:id star-25-prop-25-NNN;          -->
+    <!-- PreTeXt numbers none.  The number prints no proofs.                                             -->
+
+    <!-- page 228 (PDF 280) -->
+    <!-- Original: unnumbered italic heading "Summary of *25.", running to the rule on page 228 -->
+    <paragraphs xml:id="star-25-summary">
+        <title>Summary of *25</title>
+        <p>
+            This number contains the analogues, for relations, of the definitions and
+            propositions of <xref ref="star-24" text="custom">*24</xref>. Proofs will not be given, as they proceed precisely as
+            in <xref ref="star-24" text="custom">*24</xref>.
+        </p>
+        <p>
+            The universal relation, denoted by <m>\dot{V}</m>, is the relation which holds between
+            any two terms whatever of the appropriate types, whatever these may be in
+            the given context. The null relation, <m>\dot\Lambda</m>, is the relation which does not hold
+            between any pair of terms whatever, its type being fixed by the types of the
+            terms concerning which the denial that it holds is significant. A relation <m>R</m>
+            is said to <em>exist</em> when there is at least one pair of terms between which it holds;
+            <q><m>R</m> exists</q> is written <q><m>\dot\exists ! R</m>.</q>
+        </p>
+        <p>
+            The propositions of this number are much less often referred to than those
+            of <xref ref="star-24" text="custom">*24</xref>, but for the sake of uniformity we have given the analogues of all
+            propositions in <xref ref="star-24" text="custom">*24</xref>, with the same numeration (except for the integral part).
+        </p>
+        <p>
+            All the remarks made in <xref ref="star-24" text="custom">*24</xref> apply, <em>mutatis mutandis</em>, in the present
+            number.
+        </p>
+    </paragraphs>
+
+    <!-- Original: a short rule on page 228 ends the summary; the numbered definitions and propositions follow -->
+    <!-- Original: *25·01 (definition) -->
+    <paragraphs xml:id="star-25-prop-25-01">
+        <title>*25·01</title>
+        <p>
+            <md>
+                <mrow>\dot{V} = \hat{x} \hat{y} (x = x \mathpunct{.} y = y) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·02 (definition) -->
+    <paragraphs xml:id="star-25-prop-25-02">
+        <title>*25·02</title>
+        <p>
+            <md>
+                <mrow>\dot\Lambda = \dot{-} \dot{V} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·03 (definition); the second existential sign, in (\exists x, y), is undotted -->
+    <paragraphs xml:id="star-25-prop-25-03">
+        <title>*25·03</title>
+        <p>
+            <md>
+                <mrow>\dot\exists ! R \mathpunct{.} = \mathpunct{.} (\exists x, y) \mathpunct{.} xRy \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·1; the sign is = with a vertical stroke, written \neq as in *24 -->
+    <paragraphs xml:id="star-25-prop-25-1">
+        <title>*25·1</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot\Lambda \neq \dot{V}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·101 -->
+    <paragraphs xml:id="star-25-prop-25-101">
+        <title>*25·101</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{V} = \dot{-} \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·102 -->
+    <paragraphs xml:id="star-25-prop-25-102">
+        <title>*25·102</title>
+        <p>
+            <md>
+                <mrow>\vdash : (x, y) \mathpunct{.} \phi (x, y) \mathpunct{.} \equiv \mathpunct{.} \hat{x} \hat{y} \phi (x, y) = \dot{V}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·103 -->
+    <paragraphs xml:id="star-25-prop-25-103">
+        <title>*25·103</title>
+        <p>
+            <md>
+                <mrow>\vdash : (x, y) \mathpunct{.} \sim \phi (x, y) \mathpunct{.} \equiv \mathpunct{.} \hat{x} \hat{y} \phi (x, y) = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·104 -->
+    <paragraphs xml:id="star-25-prop-25-104">
+        <title>*25·104</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (x, y) \mathpunct{.} x \dot{V} y</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·105 -->
+    <paragraphs xml:id="star-25-prop-25-105">
+        <title>*25·105</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (x, y) \mathpunct{.} \sim (x \dot\Lambda y)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·11 -->
+    <paragraphs xml:id="star-25-prop-25-11">
+        <title>*25·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R) \mathpunct{.} R \mathrel{\dot\subset} \dot{V}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·12 -->
+    <paragraphs xml:id="star-25-prop-25-12">
+        <title>*25·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R) \mathpunct{.} \dot\Lambda \mathrel{\dot\subset} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·13 -->
+    <paragraphs xml:id="star-25-prop-25-13">
+        <title>*25·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : R = \dot\Lambda \mathpunct{.} \equiv \mathpunct{.} R \mathrel{\dot\subset} \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·14 -->
+    <paragraphs xml:id="star-25-prop-25-14">
+        <title>*25·14</title>
+        <p>
+            <md>
+                <!-- As printed (PDF 280, 600-dpi zoom): the final V has no dot. -->
+                <mrow>\vdash : (x, y) \mathpunct{.} xRy \mathpunct{.} \equiv \mathpunct{.} R = V</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·141 -->
+    <paragraphs xml:id="star-25-prop-25-141">
+        <title>*25·141</title>
+        <p>
+            <md>
+                <!-- As printed (PDF 280, 600-dpi zoom): the first V is dotted, the second has no dot. -->
+                <mrow>\vdash : \dot{V} \mathrel{\dot\subset} R \mathpunct{.} \equiv \mathpunct{.} V = R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·15 -->
+    <paragraphs xml:id="star-25-prop-25-15">
+        <title>*25·15</title>
+        <p>
+            <md>
+                <mrow>\vdash : (x, y) \mathpunct{.} \sim (xRy) \mathpunct{.} \equiv \mathpunct{.} R = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·17 -->
+    <paragraphs xml:id="star-25-prop-25-17">
+        <title>*25·17</title>
+        <p>
+            <md>
+                <mrow>\vdash : R = \dot{V} \mathpunct{.} \equiv \mathpunct{.} \dot{-} R = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·21 -->
+    <paragraphs xml:id="star-25-prop-25-21">
+        <title>*25·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cap} \dot{-} R = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 229 (PDF 281) -->
+    <!-- Original: *25·22 -->
+    <paragraphs xml:id="star-25-prop-25-22">
+        <title>*25·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cup} \dot{-} R = \dot{V}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·23 -->
+    <paragraphs xml:id="star-25-prop-25-23">
+        <title>*25·23</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cap} \dot\Lambda = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·24 -->
+    <paragraphs xml:id="star-25-prop-25-24">
+        <title>*25·24</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cup} \dot\Lambda = R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·26 -->
+    <paragraphs xml:id="star-25-prop-25-26">
+        <title>*25·26</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cap} \dot{V} = R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·27 -->
+    <paragraphs xml:id="star-25-prop-25-27">
+        <title>*25·27</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathbin{\dot\cup} \dot{V} = \dot{V}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·3 -->
+    <paragraphs xml:id="star-25-prop-25-3">
+        <title>*25·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot{-}} S = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·31 -->
+    <paragraphs xml:id="star-25-prop-25-31">
+        <title>*25·31</title>
+        <p>
+            <md>
+                <!-- As printed (PDF 281, 600-dpi zoom): the final V has no dot. -->
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \equiv \mathpunct{.} \dot{-} R \mathbin{\dot\cup} S = V</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·311 -->
+    <paragraphs xml:id="star-25-prop-25-311">
+        <title>*25·311</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} \dot{-} S \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} S = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·312 -->
+    <paragraphs xml:id="star-25-prop-25-312">
+        <title>*25·312</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot{-} R \mathrel{\dot\subset} S \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cup} S = \dot{V}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·313 -->
+    <paragraphs xml:id="star-25-prop-25-313">
+        <title>*25·313</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathbin{\dot\cap} S = \dot\Lambda \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot{-}} S = R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·32 -->
+    <paragraphs xml:id="star-25-prop-25-32">
+        <title>*25·32</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathbin{\dot\cup} S = \dot\Lambda \mathpunct{.} \equiv \mathpunct{.} R = \dot\Lambda \mathpunct{.} S = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·33 -->
+    <paragraphs xml:id="star-25-prop-25-33">
+        <title>*25·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : R = \dot{V} \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S = \dot{V}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·34 -->
+    <paragraphs xml:id="star-25-prop-25-34">
+        <title>*25·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : R = \dot\Lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·35 -->
+    <paragraphs xml:id="star-25-prop-25-35">
+        <title>*25·35</title>
+        <p>
+            <md>
+                <mrow>\vdash : R = \dot{V} \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S = S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·36 -->
+    <paragraphs xml:id="star-25-prop-25-36">
+        <title>*25·36</title>
+        <p>
+            <md>
+                <mrow>\vdash : R = \dot\Lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S = S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·37 -->
+    <paragraphs xml:id="star-25-prop-25-37">
+        <title>*25·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \mathbin{\dot\cap} S = \dot\Lambda \mathpunct{.} \equiv :. xRy \mathpunct{.} zSw \mathpunct{.} \supset_{x, y, z, w} : x \neq z \mathpunct{.} \vee \mathpunct{.} y \neq w</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·38 -->
+    <paragraphs xml:id="star-25-prop-25-38">
+        <title>*25·38</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \mathbin{\dot\cap} S = \dot\Lambda \mathpunct{.} \supset : R \neq S \mathpunct{.} \vee \mathpunct{.} R = \dot\Lambda \mathpunct{.} S = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·39 -->
+    <paragraphs xml:id="star-25-prop-25-39">
+        <title>*25·39</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \mathbin{\dot\cap} S = \dot\Lambda \mathpunct{.} \equiv : xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} \sim (xSy)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·4 -->
+    <paragraphs xml:id="star-25-prop-25-4">
+        <title>*25·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathbin{\dot\cap} Q = \dot\Lambda \mathpunct{.} \equiv \mathpunct{.} (P \mathbin{\dot\cup} Q) \mathbin{\dot{-}} P = Q \mathpunct{.} \equiv \mathpunct{.} (P \mathbin{\dot\cup} Q) \mathbin{\dot{-}} Q = P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·401 -->
+    <paragraphs xml:id="star-25-prop-25-401">
+        <title>*25·401</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \mathrel{\dot\subset} P \mathpunct{.} \supset \mathpunct{.} (Q \mathbin{\dot\cup} R) \mathbin{\dot{-}} P = R \mathbin{\dot{-}} P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·402 -->
+    <paragraphs xml:id="star-25-prop-25-402">
+        <title>*25·402</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathbin{\dot\cap} Q = \dot\Lambda \mathpunct{.} R \mathrel{\dot\subset} P \mathpunct{.} S \mathrel{\dot\subset} Q \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·41 -->
+    <paragraphs xml:id="star-25-prop-25-41">
+        <title>*25·41</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R = (R \mathbin{\dot\cap} S) \mathbin{\dot\cup} (R \mathbin{\dot{-}} S)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·411 -->
+    <paragraphs xml:id="star-25-prop-25-411">
+        <title>*25·411</title>
+        <p>
+            <md>
+                <mrow>\vdash : S \mathrel{\dot\subset} R \mathpunct{.} \supset \mathpunct{.} R = S \mathbin{\dot\cup} (R \mathbin{\dot{-}} S)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·412 -->
+    <paragraphs xml:id="star-25-prop-25-412">
+        <title>*25·412</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \mathrel{\dot\subset} P \mathpunct{.} S \mathrel{\dot\subset} Q \mathpunct{.} \supset \mathpunct{.} (P \mathbin{\dot{-}} Q) \mathbin{\dot\cup} (Q \mathbin{\dot{-}} S) = P \mathbin{\dot{-}} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·42 -->
+    <paragraphs xml:id="star-25-prop-25-42">
+        <title>*25·42</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathbin{\dot\cap} Q \mathrel{\dot\subset} R \mathpunct{.} P \mathbin{\dot{-}} Q \mathrel{\dot\subset} R \mathpunct{.} \equiv \mathpunct{.} P \mathrel{\dot\subset} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·43 -->
+    <paragraphs xml:id="star-25-prop-25-43">
+        <title>*25·43</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathbin{\dot{-}} Q \mathrel{\dot\subset} R \mathpunct{.} \equiv \mathpunct{.} P \mathrel{\dot\subset} Q \mathbin{\dot\cup} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·431 -->
+    <paragraphs xml:id="star-25-prop-25-431">
+        <title>*25·431</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P \mathbin{\dot\cup} R) \mathbin{\dot\cap} (Q \mathbin{\dot\cup} \dot{-} R) = (P \mathbin{\dot\cap} Q) \mathbin{\dot\cup} (P \mathbin{\dot{-}} R) \mathbin{\dot\cup} (Q \mathbin{\dot\cap} R)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·432 -->
+    <paragraphs xml:id="star-25-prop-25-432">
+        <title>*25·432</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P \mathbin{\dot{-}} R) \mathbin{\dot\cup} (Q \mathbin{\dot\cap} R) = (P \mathbin{\dot\cap} Q) \mathbin{\dot\cup} (P \mathbin{\dot{-}} R) \mathbin{\dot\cup} (Q \mathbin{\dot\cap} R)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·44 -->
+    <paragraphs xml:id="star-25-prop-25-44">
+        <title>*25·44</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P \mathbin{\dot\cup} R) \mathbin{\dot\cap} (Q \mathbin{\dot\cup} \dot{-} R) = (P \mathbin{\dot\cap} \dot{-} R) \mathbin{\dot\cup} (Q \mathbin{\dot\cap} R)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·45 -->
+    <paragraphs xml:id="star-25-prop-25-45">
+        <title>*25·45</title>
+        <p>
+            <md>
+                <mrow>\vdash : (P \mathbin{\dot\cap} R) \mathbin{\dot\cup} (Q \mathbin{\dot{-}} R) = \dot\Lambda \mathpunct{.} \equiv \mathpunct{.} Q \mathrel{\dot\subset} R \mathpunct{.} R \mathrel{\dot\subset} \dot{-} P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·46 -->
+    <paragraphs xml:id="star-25-prop-25-46">
+        <title>*25·46</title>
+        <p>
+            <md>
+                <mrow>\vdash : (P \mathbin{\dot\cap} R) \mathbin{\dot\cup} (Q \mathbin{\dot{-}} R) = \dot\Lambda \mathpunct{.} \supset \mathpunct{.} P \mathbin{\dot\cap} Q = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·47 -->
+    <paragraphs xml:id="star-25-prop-25-47">
+        <title>*25·47</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathbin{\dot\cap} Q = \dot\Lambda \mathpunct{.} P \mathbin{\dot\cup} Q = R \mathpunct{.} \equiv \mathpunct{.} P \mathrel{\dot\subset} R \mathpunct{.} Q = R \mathbin{\dot{-}} P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·48; printed on two lines, the second set to the right -->
+    <paragraphs xml:id="star-25-prop-25-48">
+        <title>*25·48</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :. R \mathrel{\dot\subset} P \mathpunct{.} R' \mathrel{\dot\subset} P \mathpunct{.} S \mathrel{\dot\subset} Q \mathpunct{.} S' \mathrel{\dot\subset} Q \mathpunct{.} P \mathbin{\dot\cap} Q = \dot\Lambda \mathpunct{.} \supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad R \mathbin{\dot\cup} S = R' \mathbin{\dot\cup} S' \mathpunct{.} \equiv \mathpunct{.} R = R' \mathpunct{.} S = S'</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·481 -->
+    <paragraphs xml:id="star-25-prop-25-481">
+        <title>*25·481</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \mathbin{\dot\cap} Q = \dot\Lambda \mathpunct{.} P \mathbin{\dot\cap} R = \dot\Lambda \mathpunct{.} \supset : P \mathbin{\dot\cup} Q = P \mathbin{\dot\cup} R \mathpunct{.} \equiv \mathpunct{.} Q = R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·482 -->
+    <paragraphs xml:id="star-25-prop-25-482">
+        <title>*25·482</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \mathrel{\dot\subset} P \mathpunct{.} S \mathrel{\dot\subset} Q \mathpunct{.} P \mathbin{\dot\cap} Q = \dot\Lambda \mathpunct{.} \supset : R \mathbin{\dot\cup} S = P \mathbin{\dot\cup} Q \mathpunct{.} \equiv \mathpunct{.} R = P \mathpunct{.} S = Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·49 -->
+    <paragraphs xml:id="star-25-prop-25-49">
+        <title>*25·49</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \mathbin{\dot\cap} Q = \dot\Lambda \mathpunct{.} \supset : P \mathrel{\dot\subset} Q \mathbin{\dot\cup} R \mathpunct{.} \equiv \mathpunct{.} P \mathrel{\dot\subset} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 230 (PDF 282) -->
+    <!-- Original: *25·491; printed on two lines, the second set to the right -->
+    <paragraphs xml:id="star-25-prop-25-491">
+        <title>*25·491</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash : Q \mathbin{\dot\cap} R = \dot\Lambda \mathpunct{.} P \mathrel{\dot\subset} Q \mathbin{\dot\cup} R \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\amp \qquad\qquad\qquad P \mathbin{\dot{-}} Q = P \mathbin{\dot\cap} R \mathpunct{.} P \mathbin{\dot{-}} R = P \mathbin{\dot\cap} Q \mathpunct{.} P = (P \mathbin{\dot{-}} Q) \mathbin{\dot\cup} (P \mathbin{\dot{-}} R)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·492 -->
+    <paragraphs xml:id="star-25-prop-25-492">
+        <title>*25·492</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \mathrel{\dot\subset} P \mathpunct{.} P \mathbin{\dot{-}} Q = R \mathpunct{.} \supset \mathpunct{.} P \mathbin{\dot{-}} R = Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·493 -->
+    <paragraphs xml:id="star-25-prop-25-493">
+        <title>*25·493</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \mathbin{\dot\cap} R = \dot\Lambda \mathpunct{.} \supset \mathpunct{.} P = (P \mathbin{\dot{-}} Q) \mathbin{\dot\cup} (P \mathbin{\dot{-}} R)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·494 -->
+    <paragraphs xml:id="star-25-prop-25-494">
+        <title>*25·494</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} P \mathpunct{.} S \mathrel{\dot\subset} Q \mathpunct{.} P \mathbin{\dot\cap} Q = \dot\Lambda \mathpunct{.} \supset \mathpunct{.} (R \mathbin{\dot\cup} S) \mathbin{\dot{-}} P = S \mathpunct{.} (R \mathbin{\dot\cup} S) \mathbin{\dot{-}} Q = R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·495 -->
+    <paragraphs xml:id="star-25-prop-25-495">
+        <title>*25·495</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathbin{\dot\cap} R = \dot\Lambda \mathpunct{.} \supset \mathpunct{.} (P \mathbin{\dot\cup} R) \mathbin{\dot{-}} (Q \mathbin{\dot\cup} R) = P \mathbin{\dot{-}} Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·5; the second existential sign, in (\exists x, y), is undotted -->
+    <paragraphs xml:id="star-25-prop-25-5">
+        <title>*25·5</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! R \mathpunct{.} \equiv \mathpunct{.} (\exists x, y) \mathpunct{.} xRy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·51 -->
+    <paragraphs xml:id="star-25-prop-25-51">
+        <title>*25·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : \sim \dot\exists ! R \mathpunct{.} \equiv \mathpunct{.} R = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·52 -->
+    <paragraphs xml:id="star-25-prop-25-52">
+        <title>*25·52</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot\exists ! \dot{V}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·53 -->
+    <paragraphs xml:id="star-25-prop-25-53">
+        <title>*25·53</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \sim \dot\exists ! \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·54 -->
+    <paragraphs xml:id="star-25-prop-25-54">
+        <title>*25·54</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! R \mathpunct{.} \equiv \mathpunct{.} R \neq \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·55 -->
+    <paragraphs xml:id="star-25-prop-25-55">
+        <title>*25·55</title>
+        <p>
+            <md>
+                <mrow>\vdash : \sim (R \mathrel{\dot\subset} S) \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! R \mathbin{\dot{-}} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·56 -->
+    <paragraphs xml:id="star-25-prop-25-56">
+        <title>*25·56</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \dot\exists ! (R \mathbin{\dot\cup} S) \mathpunct{.} \equiv : \dot\exists ! R \mathpunct{.} \vee \mathpunct{.} \dot\exists ! S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·561 -->
+    <paragraphs xml:id="star-25-prop-25-561">
+        <title>*25·561</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! (R \mathbin{\dot\cap} S) \mathpunct{.} \supset \mathpunct{.} \dot\exists ! R \mathpunct{.} \dot\exists ! S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·57 -->
+    <paragraphs xml:id="star-25-prop-25-57">
+        <title>*25·57</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \mathbin{\dot\cap} S = \dot\Lambda \mathpunct{.} \supset : \dot\exists ! R \mathpunct{.} \supset \mathpunct{.} R \neq S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·571; the label is printed "*25·571.." with two points (PDF 282); the number is kept -->
+    <paragraphs xml:id="star-25-prop-25-571">
+        <title>*25·571</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! R \mathpunct{.} R = S \mathpunct{.} \supset \mathpunct{.} \dot\exists ! (R \mathbin{\dot\cap} S)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·58 -->
+    <paragraphs xml:id="star-25-prop-25-58">
+        <title>*25·58</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \mathrel{\dot\subset} S \mathpunct{.} \supset : \dot\exists ! R \mathpunct{.} \supset \mathpunct{.} \dot\exists ! S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·6 -->
+    <paragraphs xml:id="star-25-prop-25-6">
+        <title>*25·6</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \mathrel{\dot\subset} S \mathpunct{.} \supset : R \neq S \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! S \mathbin{\dot{-}} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·61 -->
+    <paragraphs xml:id="star-25-prop-25-61">
+        <title>*25·61</title>
+        <p>
+            <md>
+                <mrow>\vdash : \sim \dot\exists ! S \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S = R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·62 -->
+    <paragraphs xml:id="star-25-prop-25-62">
+        <title>*25·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : \sim \dot\exists ! S \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *25·63 -->
+    <paragraphs xml:id="star-25-prop-25-63">
+        <title>*25·63</title>
+        <p>
+            <md>
+                <!-- PDF 282: a detached speck above and right of the second kappa; not part of the formula. -->
+                <mrow>\vdash :. \dot\Lambda \sim\in \kappa \mathpunct{.} \equiv : R \in \kappa \mathpunct{.} \supset_{R} \mathpunct{.} \dot\exists ! R</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
