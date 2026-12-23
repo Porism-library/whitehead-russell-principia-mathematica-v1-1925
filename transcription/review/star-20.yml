@@ -1,0 +1,10 @@
+entry: star-20
+decisions:
+  - pdf_page: 250
+    where: "*20·703, Dem., line after '⊢ . (2) . *10·11·281 . ⊃', subscript of the first ≡"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the page shows the subscript as 'χ θ' with no comma. The transcription had added one to match line (1). It is now written χ\\,θ, as printed, with a comment."
+summary: "The only finding was right: a comma had been added to a subscript in the proof of *20·703 (PDF 250). It is now kept as printed, without the comma. Nothing else was reported or found."

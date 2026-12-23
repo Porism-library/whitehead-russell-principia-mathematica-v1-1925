@@ -1278,8 +1278,8 @@
                 <!-- PDF 250: the page prints "g ! {φ ! ẑ, ψ ! ẑ}" at the end of this line, not "g ! {ẑ (φ ! z), ẑ (ψ ! z)}"; kept as printed. -->
                 <mrow>\text{[*20·1.*10·35]} \amp \supset : f \{\hat{z} (\phi ! z), \hat{z} (\psi ! z)\} \mathpunct{.} \equiv_{\phi, \psi} \mathpunct{.} g ! \{\phi ! \hat{z}, \psi ! \hat{z}\} \tag{2}</mrow>
                 <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·281} \mathpunct{.} \supset</mrow>
-                <!-- PDF 250: no comma is visible between χ and θ under the first ≡ of this line (600 dpi); written χ, θ as in line (1). -->
-                <mrow>\amp \vdash :. (\exists g) : f \{\chi ! \hat{z}, \theta ! \hat{z}\} \mathpunct{.} \equiv_{\chi, \theta} \mathpunct{.} g ! \{\chi ! \hat{z}, \theta ! \hat{z}\} : \supset :</mrow>
+                <!-- PDF 250: the page prints the subscript of the first ≡ of this line as "χ θ" with no comma (line (1) has "χ, θ"); kept as printed. -->
+                <mrow>\amp \vdash :. (\exists g) : f \{\chi ! \hat{z}, \theta ! \hat{z}\} \mathpunct{.} \equiv_{\chi \, \theta} \mathpunct{.} g ! \{\chi ! \hat{z}, \theta ! \hat{z}\} : \supset :</mrow>
                 <mrow>\amp \qquad (\exists g) : f \{\hat{z} (\phi ! z), \hat{z} (\psi ! z)\} \mathpunct{.} \equiv_{\phi, \psi} \mathpunct{.} g ! \{\hat{z} (\phi ! z), \hat{z} (\psi ! z)\} \tag{3}</mrow>
                 <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \text{*12·11} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
             </md>
