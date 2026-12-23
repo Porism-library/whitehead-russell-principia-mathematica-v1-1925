@@ -1,8 +1,997 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *2. Immediate Consequences of the Primitive Propositions -->
 <chapter xml:id="star-2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*2. IMMEDIATE CONSEQUENCES OF THE PRIMITIVE PROPOSITIONS"; -->
+    <!-- the star number is the chapter's label. -->
     <title>Immediate Consequences of the Primitive Propositions</title>
+    <!-- The printed propositions keep their printed numbers (*2·01, *2·1, ...), written by    -->
+    <!-- hand at the head of each display, as transcription/conventions.md asks; PreTeXt      -->
+    <!-- numbers none of them.  Each proposition of the body of the number is a paragraph    -->
+    <!-- with an xml:id star-2-prop-2-NNN, so that prose references can link to it; the      -->
+    <!-- restatements in the Summary have no xml:id.  References inside a display (the hints -->
+    <!-- at the left of a proof line, in square brackets) cannot be links and are written as -->
+    <!-- printed.  The italic "Dem." that opens a proof is printed as a word, not as a        -->
+    <!-- PreTeXt proof.  Proof-line labels (1), (2), ... restart in each proof.               -->
+
+    <!-- page 98 (PDF 150) -->
+    <!-- Original: unnumbered italic heading "Summary of *2." -->
+    <paragraphs xml:id="star-2-summary">
+        <title>Summary of *2</title>
+        <p>
+            The proofs of the earlier of the propositions of this number consist simply
+            in noticing that they are instances of the general rules given in <xref ref="star-1" text="custom">*1</xref>. In such
+            cases, these rules are not premisses, since they assert any instance of themselves,
+            not something other than their instances. Hence when a general rule
+            is adduced in early proofs, it will be adduced in brackets<!-- Original: footnote * --><fn>Later on we shall cease to mark the distinction between a premiss and a rule according to
+            which an inference is conducted. It is only in early proofs that this distinction is important.</fn>, with indications,
+            when required, as to the changes of letters from those given in the rule to
+            those in the case considered. Thus <q><m>\text{Taut}\,\frac{{\sim}p}{p}</m></q> will mean what <q>Taut</q> becomes
+            when <m>{\sim}p</m> is written in place of <m>p</m>. If <q><m>\text{Taut}\,\frac{{\sim}p}{p}</m></q> is enclosed in square brackets
+            before an asserted proposition, that means that, in accordance with <q>Taut,</q>
+            we are asserting what <q>Taut</q> becomes when <m>{\sim}p</m> is written in place of <m>p</m>.
+            The recognition that a certain proposition is an instance of some general
+            proposition previously proved or assumed is essential to the process of deduction
+            from general rules, but cannot itself be erected into a general rule,
+            since the application required is particular, and no general rule can <em>explicitly</em>
+            include a particular application.
+        </p>
+        <p>
+            Again, when two different sets of symbols express the same proposition in
+            virtue of a definition, say *1·01<!-- XREF: *1·01 in star-1 -->, and one of these, which we will call (1), has
+            been asserted, the assertion of the other is made by writing <q><m>[(1) \mathpunct{.} (\text{*1·01})]</m></q>
+            before it, meaning that, in virtue of *1·01<!-- XREF: *1·01 in star-1 -->, the new set of symbols asserts the
+            same proposition as was asserted in (1). A reference to a definition is distinguished
+            from a reference to a previous proposition by being enclosed in
+            round brackets.
+        </p>
+        <p>
+            The propositions in this number are all, or nearly all, actually needed in
+            deducing mathematics from our primitive propositions. Although certain
+            abbreviating processes will be gradually introduced, proofs will be given very
+            fully, because the importance of the present subject lies, not in the propositions
+            themselves, but (1) in the fact that they follow from the primitive
+            propositions, (2) in the fact that the subject is the easiest, simplest, and most
+            elementary example of the symbolic method of dealing with the principles of
+            mathematics generally. Later portions<mdash/>the theories of classes, relations,
+            cardinal numbers, series, ordinal numbers, geometry, etc.<mdash/>all employ the
+            same method, but with an increasing complexity in the entities and functions
+            considered.
+        </p>
+        <!-- page 99 (PDF 151) -->
+        <p>
+            The most important propositions proved in the present number are the
+            following:
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*2·02.}\quad \vdash : q \mathpunct{.} \supset \mathpunct{.} p \supset q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <m>q</m> implies that <m>p</m> implies <m>q</m>, <em>i.e.</em> a true proposition is implied by any
+            proposition. This proposition is called the <q>principle of simplification</q> (referred
+            to as <q>Simp</q>), because, as will appear later, it enables us to pass from
+            the joint assertion of <m>q</m> and <m>p</m> to the assertion of <m>q</m> simply. When the special
+            meaning which we have given to implication is remembered, it will be seen
+            that this proposition is obvious.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*2·03.}\quad \vdash : p \supset {\sim}q \mathpunct{.} \supset \mathpunct{.} q \supset {\sim}p</mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*2·15.}\quad \vdash : {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset p</mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*2·16.}\quad \vdash : p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset {\sim}p</mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*2·17.}\quad \vdash : {\sim}q \supset {\sim}p \mathpunct{.} \supset \mathpunct{.} p \supset q</mrow>
+            </md>
+        </p>
+        <p>
+            These four analogous propositions constitute the <q>principle of transposition,</q>
+            referred to as <q>Transp.</q> They lead to the rule that in an implication the two
+            sides may be interchanged by turning negative into positive and positive into
+            negative. They are thus analogous to the algebraical rule that the two sides
+            of an equation may be interchanged by changing the signs.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*2·04.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset : q \mathpunct{.} \supset \mathpunct{.} p \supset r</mrow>
+            </md>
+        </p>
+        <p>
+            This is called the <q>commutative principle</q> and referred to as <q>Comm.</q>
+            It states that, if <m>r</m> follows from <m>q</m> provided <m>p</m> is true, then <m>r</m> follows from <m>p</m>
+            provided <m>q</m> is true.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*2·05.}\quad \vdash :. q \supset r \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r</mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*2·06.}\quad \vdash :. p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r</mrow>
+            </md>
+        </p>
+        <p>
+            These two propositions are the source of the syllogism in Barbara (as will
+            be shown later) and are therefore called the <q>principle of the syllogism</q>
+            (referred to as <q>Syll</q>). The first states that, if <m>r</m> follows from <m>q</m>, then if <m>q</m>
+            follows from <m>p</m>, <m>r</m> follows from <m>p</m>. The second states the same thing with the
+            premisses interchanged.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*2·08.}\quad \vdash \mathpunct{.} p \supset p</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> any proposition implies itself. This is called the <q>principle of identity</q>
+            and referred to as <q>Id.</q> It is not the same as the <q>law of identity</q> (<q><m>x</m> is
+            identical with <m>x</m></q>), but the law of identity is inferred from it (cf. *13·15<!-- XREF: *13·15 in star-13 -->).
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*2·21.}\quad \vdash : {\sim}p \mathpunct{.} \supset \mathpunct{.} p \supset q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> a false proposition implies any proposition.
+        </p>
+        <p>
+            The later propositions of the present number are mostly subsumed under
+            propositions in <xref ref="star-3" text="custom">*3</xref> or <xref ref="star-4" text="custom">*4</xref>, which give the same results in more compendious
+            forms. We now proceed to formal deductions.
+        </p>
+    </paragraphs>
+
+    <!-- A short horizontal rule (PDF 151) separates the Summary from the propositions of the number. -->
+
+    <!-- page 100 (PDF 152) -->
+    <!-- Original: *2·01 -->
+    <p xml:id="star-2-prop-2-01">
+        <md>
+            <mrow>\text{*2·01.}\quad \vdash : p \supset {\sim}p \mathpunct{.} \supset \mathpunct{.} {\sim}p</mrow>
+        </md>
+    </p>
     <p>
-        Not yet transcribed (printed pages 98-108).
+        This proposition states that, if <m>p</m> implies its own falsehood, then <m>p</m> is false. It
+        is called the <q>principle of the <em>reductio ad absurdum</em>,</q> and will be referred to as
+        <!-- The page prints a single opening mark and a double closing one ('Abs."), at the start of a line. -->
+        <q>Abs.</q><!-- Original: footnote * --><fn>There is an interesting historical article on this principle by Vailati, <articletitle>A proposito d' un
+        passo del Teeteto e di una dimostrazione di Euclide</articletitle>, <pubtitle>Rivista di Filosofia e scienze affine</pubtitle>, 1904.</fn>
+        The proof is as follows (where <q><em>Dem.</em></q> is short for <q>demonstration</q>):
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{Taut}\,\frac{{\sim}p}{p}\right] \amp\amp \vdash : {\sim}p \vee {\sim}p \mathpunct{.} \supset \mathpunct{.} {\sim}p \tag{1}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} (\text{*1·01})] \amp\amp \vdash : p \supset {\sim}p \mathpunct{.} \supset \mathpunct{.} {\sim}p</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·02 -->
+    <p xml:id="star-2-prop-2-02">
+        <md>
+            <mrow>\text{*2·02.}\quad \vdash : q \mathpunct{.} \supset \mathpunct{.} p \supset q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{Add}\,\frac{{\sim}p}{p}\right] \amp\amp \vdash : q \mathpunct{.} \supset \mathpunct{.} {\sim}p \vee q \tag{1}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} (\text{*1·01})] \amp\amp \vdash : q \mathpunct{.} \supset \mathpunct{.} p \supset q</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·03 -->
+    <p xml:id="star-2-prop-2-03">
+        <md>
+            <mrow>\text{*2·03.}\quad \vdash : p \supset {\sim}q \mathpunct{.} \supset \mathpunct{.} q \supset {\sim}p</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{Perm}\,\frac{{\sim}p,\ {\sim}q}{p,\quad q}\right] \amp\amp \vdash : {\sim}p \vee {\sim}q \mathpunct{.} \supset \mathpunct{.} {\sim}q \vee {\sim}p \tag{1}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} (\text{*1·01})] \amp\amp \vdash : p \supset {\sim}q \mathpunct{.} \supset \mathpunct{.} q \supset {\sim}p</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·04 -->
+    <p xml:id="star-2-prop-2-04">
+        <md>
+            <mrow>\text{*2·04.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset : q \mathpunct{.} \supset \mathpunct{.} p \supset r</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{Assoc}\,\frac{{\sim}p,\ {\sim}q}{p,\quad q}\right] \amp\amp \vdash :. {\sim}p \vee ({\sim}q \vee r) \mathpunct{.} \supset \mathpunct{.} {\sim}q \vee ({\sim}p \vee r) \tag{1}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} (\text{*1·01})] \amp\amp \vdash :. p \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset : q \mathpunct{.} \supset \mathpunct{.} p \supset r</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·05 -->
+    <p xml:id="star-2-prop-2-05">
+        <md>
+            <mrow>\text{*2·05.}\quad \vdash :. q \supset r \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{Sum}\,\frac{{\sim}p}{p}\right] \amp\amp \vdash :. q \supset r \mathpunct{.} \supset : {\sim}p \vee q \mathpunct{.} \supset \mathpunct{.} {\sim}p \vee r \tag{1}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} (\text{*1·01})] \amp\amp \vdash :. q \supset r \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·06 -->
+    <p xml:id="star-2-prop-2-06">
+        <md>
+            <mrow>\text{*2·06.}\quad \vdash :. p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{Comm}\,\frac{q \supset r,\ p \supset q,\ p \supset r}{p,\qquad q,\qquad r}\right] \amp\amp \vdash :: q \supset r \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r :.</mrow>
+            <mrow>\amp \amp\amp \qquad \supset :. p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r \tag{1}</mrow>
+            <mrow>\amp [\text{*2·05}] \amp\amp \vdash :. q \supset r \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r \tag{2}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} (2) \mathpunct{.} \text{*1·11}] \amp\amp \vdash :. p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r</mrow>
+        </md>
+    </p>
+    <p>
+        In the last line of this proof, <q><m>(1) \mathpunct{.} (2) \mathpunct{.} \text{*1·11}</m></q> means that we are
+        inferring in accordance with *1·11<!-- XREF: *1·11 in star-1 -->, having before us a proposition, namely
+        <m>p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r</m>, which, by (1), is implied by <m>q \supset r \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r</m>,
+        which, by (2), is true. In general, in such cases, we shall omit the reference
+        to *1·11<!-- XREF: *1·11 in star-1 -->.
+    </p>
+    <!-- page 101 (PDF 153) -->
+    <p>
+        The above two propositions will both be referred to as the <q>principle of
+        the syllogism</q> (shortened to <q>Syll</q>), because, as will appear later, the syllogism
+        in Barbara is derived from them.
+    </p>
+    <!-- Original: *2·07 -->
+    <p xml:id="star-2-prop-2-07">
+        <md>
+            <mrow>\text{*2·07.}\quad \vdash : p \mathpunct{.} \supset \mathpunct{.} p \vee p \quad \left[\text{*1·3}\,\frac{p}{q}\right]</mrow>
+        </md>
+    </p>
+    <p>
+        Here we put nothing beyond <q><m>\text{*1·3}\,\frac{p}{q}</m>,</q> because the proposition to be
+        proved is what *1·3<!-- XREF: *1·3 in star-1 --> becomes when <m>p</m> is written in place of <m>q</m>.
+    </p>
+    <!-- Original: *2·08 -->
+    <p xml:id="star-2-prop-2-08">
+        <md>
+            <mrow>\text{*2·08.}\quad \vdash \mathpunct{.} p \supset p</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{*2·05}\,\frac{p \vee p,\ p}{q,\quad r}\right] \amp\amp \vdash :: p \vee p \mathpunct{.} \supset \mathpunct{.} p : \supset :. p \mathpunct{.} \supset \mathpunct{.} p \vee p : \supset \mathpunct{.} p \supset p \tag{1}</mrow>
+            <mrow>\amp [\text{Taut}] \amp\amp \vdash : p \vee p \mathpunct{.} \supset \mathpunct{.} p \tag{2}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} (2) \mathpunct{.} \text{*1·11}] \amp\amp \vdash :. p \mathpunct{.} \supset \mathpunct{.} p \vee p : \supset \mathpunct{.} p \supset p \tag{3}</mrow>
+            <mrow>\amp [\text{*2·07}] \amp\amp \vdash : p \mathpunct{.} \supset \mathpunct{.} p \vee p \tag{4}</mrow>
+            <mrow>\amp [(3) \mathpunct{.} (4) \mathpunct{.} \text{*1·11}] \amp\amp \vdash \mathpunct{.} p \supset p</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·1 -->
+    <p xml:id="star-2-prop-2-1">
+        <md>
+            <mrow>\text{*2·1.}\quad \vdash \mathpunct{.} {\sim}p \vee p \quad [\text{*2·08} \mathpunct{.} (\text{*1·01})]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·11 -->
+    <p xml:id="star-2-prop-2-11">
+        <md>
+            <mrow>\text{*2·11.}\quad \vdash \mathpunct{.} p \vee {\sim}p</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{Perm}\,\frac{{\sim}p,\ p}{p,\quad q}\right] \amp\amp \vdash : {\sim}p \vee p \mathpunct{.} \supset \mathpunct{.} p \vee {\sim}p \tag{1}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} \text{*2·1} \mathpunct{.} \text{*1·11}] \amp\amp \vdash \mathpunct{.} p \vee {\sim}p</mrow>
+        </md>
+    </p>
+    <p>
+        This is the law of excluded middle.
+    </p>
+    <!-- Original: *2·12 -->
+    <p xml:id="star-2-prop-2-12">
+        <md>
+            <mrow>\text{*2·12.}\quad \vdash \mathpunct{.} p \supset {\sim}({\sim}p)</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{*2·11}\,\frac{{\sim}p}{p}\right] \amp\amp \vdash \mathpunct{.} {\sim}p \vee {\sim}({\sim}p) \tag{1}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} (\text{*1·01})] \amp\amp \vdash \mathpunct{.} p \supset {\sim}({\sim}p)</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·13 -->
+    <p xml:id="star-2-prop-2-13">
+        <md>
+            <mrow>\text{*2·13.}\quad \vdash \mathpunct{.} p \vee {\sim}\{{\sim}({\sim}p)\}</mrow>
+        </md>
+    </p>
+    <p>
+        This proposition is a lemma for <xref ref="star-2-prop-2-14" text="custom">*2·14</xref>, which, with <xref ref="star-2-prop-2-12" text="custom">*2·12</xref>, constitutes the
+        principle of double negation.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- Line (1): the antecedent is printed "~p . ⊃ . ~{~(~p)}", with dots, as transcribed. -->
+        <md>
+            <mrow>\amp \left[\text{Sum}\,\frac{{\sim}p,\ {\sim}\{{\sim}({\sim}p)\}}{q,\qquad r}\right] \amp\amp \vdash :. {\sim}p \mathpunct{.} \supset \mathpunct{.} {\sim}\{{\sim}({\sim}p)\} \mathpunct{.} \supset :</mrow>
+            <mrow>\amp \amp\amp \qquad p \vee {\sim}p \mathpunct{.} \supset \mathpunct{.} p \vee {\sim}\{{\sim}({\sim}p)\} \tag{1}</mrow>
+            <mrow>\amp \left[\text{*2·12}\,\frac{{\sim}p}{p}\right] \amp\amp \vdash : {\sim}p \mathpunct{.} \supset \mathpunct{.} {\sim}\{{\sim}({\sim}p)\} \tag{2}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} (2) \mathpunct{.} \text{*1·11}] \amp\amp \vdash : p \vee {\sim}p \mathpunct{.} \supset \mathpunct{.} p \vee {\sim}\{{\sim}({\sim}p)\} \tag{3}</mrow>
+            <mrow>\amp [(3) \mathpunct{.} \text{*2·11} \mathpunct{.} \text{*1·11}] \amp\amp \vdash \mathpunct{.} p \vee {\sim}\{{\sim}({\sim}p)\}</mrow>
+        </md>
+    </p>
+    <!-- page 102 (PDF 154) -->
+    <!-- Original: *2·14 -->
+    <p xml:id="star-2-prop-2-14">
+        <md>
+            <mrow>\text{*2·14.}\quad \vdash \mathpunct{.} {\sim}({\sim}p) \supset p</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{Perm}\,\frac{{\sim}\{{\sim}({\sim}p)\}}{q}\right] \amp\amp \vdash : p \vee {\sim}\{{\sim}({\sim}p)\} \mathpunct{.} \supset \mathpunct{.} {\sim}\{{\sim}({\sim}p)\} \vee p \tag{1}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} \text{*2·13} \mathpunct{.} \text{*1·11}] \amp\amp \vdash \mathpunct{.} {\sim}\{{\sim}({\sim}p)\} \vee p \tag{2}</mrow>
+            <mrow>\amp [(2) \mathpunct{.} (\text{*1·01})] \amp\amp \vdash \mathpunct{.} {\sim}({\sim}p) \supset p</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·15 -->
+    <p xml:id="star-2-prop-2-15">
+        <md>
+            <mrow>\text{*2·15.}\quad \vdash : {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset p</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{*2·05}\,\frac{{\sim}p,\ {\sim}({\sim}q)}{p,\qquad r}\right] \amp\amp \vdash :. q \supset {\sim}({\sim}q) \mathpunct{.} \supset : {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}p \supset {\sim}({\sim}q) \tag{1}</mrow>
+            <mrow>\amp \left[\text{*2·12}\,\frac{q}{p}\right] \amp\amp \vdash \mathpunct{.} q \supset {\sim}({\sim}q) \tag{2}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} (2) \mathpunct{.} \text{*1·11}] \amp\amp \vdash : {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}p \supset {\sim}({\sim}q) \tag{3}</mrow>
+            <mrow>\amp \left[\text{*2·03}\,\frac{{\sim}p,\ {\sim}q}{p,\quad q}\right] \amp\amp \vdash : {\sim}p \supset {\sim}({\sim}q) \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset {\sim}({\sim}p) \tag{4}</mrow>
+            <mrow>\amp \left[\text{*2·05}\,\frac{{\sim}q,\ {\sim}({\sim}p),\ p}{p,\qquad q,\qquad r}\right] \amp\amp \vdash :. {\sim}({\sim}p) \supset p \mathpunct{.} \supset : {\sim}q \supset {\sim}({\sim}p) \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset p \tag{5}</mrow>
+            <mrow>\amp [(5) \mathpunct{.} \text{*2·14} \mathpunct{.} \text{*1·11}] \amp\amp \vdash : {\sim}q \supset {\sim}({\sim}p) \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset p \tag{6}</mrow>
+            <mrow>\amp \left[\text{*2·05}\,\frac{{\sim}p \supset q,\ {\sim}p \supset {\sim}({\sim}q),\ {\sim}q \supset {\sim}({\sim}p)}{p,\qquad\qquad q,\qquad\qquad r}\right] \amp\amp \vdash ::</mrow>
+            <mrow>\amp \amp\amp \qquad {\sim}p \supset {\sim}({\sim}q) \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset {\sim}({\sim}p) : \supset :.</mrow>
+            <mrow>\amp \amp\amp \qquad {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}p \supset {\sim}({\sim}q) : \supset : {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset {\sim}({\sim}p) \tag{7}</mrow>
+            <mrow>\amp [(4) \mathpunct{.} (7) \mathpunct{.} \text{*1·11}] \amp\amp \vdash :. {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}p \supset {\sim}({\sim}q) : \supset :</mrow>
+            <mrow>\amp \amp\amp \qquad {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset {\sim}({\sim}p) \tag{8}</mrow>
+            <mrow>\amp [(3) \mathpunct{.} (8) \mathpunct{.} \text{*1·11}] \amp\amp \vdash : {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset {\sim}({\sim}p) \tag{9}</mrow>
+            <mrow>\amp \left[\text{*2·05}\,\frac{{\sim}p \supset q,\ {\sim}q \supset {\sim}({\sim}p),\ {\sim}q \supset p}{p,\qquad\qquad q,\qquad\qquad r}\right] \amp\amp \vdash :: {\sim}q \supset {\sim}({\sim}p) \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset p :</mrow>
+            <mrow>\amp \amp\amp \qquad \supset :. {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset {\sim}({\sim}p) : \supset : {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset p \tag{10}</mrow>
+            <mrow>\amp [(6) \mathpunct{.} (10) \mathpunct{.} \text{*1·11}] \amp\amp \vdash :. {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset {\sim}({\sim}p) : \supset :</mrow>
+            <mrow>\amp \amp\amp \qquad {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset p \tag{11}</mrow>
+            <mrow>\amp [(9) \mathpunct{.} (11) \mathpunct{.} \text{*1·11}] \amp\amp \vdash : {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset p</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Note on the proof of</em> <xref ref="star-2-prop-2-15" text="custom">*2·15</xref>. In the above proof, it will be seen that (3),
+        (4), (6) are respectively of the forms <m>p_1 \supset p_2</m>, <m>p_2 \supset p_3</m>, <m>p_3 \supset p_4</m>, where <m>p_1 \supset p_4</m> is
+        the proposition to be proved. From <m>p_1 \supset p_2</m>, <m>p_2 \supset p_3</m>, <m>p_3 \supset p_4</m> the proposition
+        <m>p_1 \supset p_4</m> results by repeated applications of <xref ref="star-2-prop-2-05" text="custom">*2·05</xref> or <xref ref="star-2-prop-2-06" text="custom">*2·06</xref> (both of which are
+        called <q>Syll</q>). It is tedious and unnecessary to repeat this process every
+        time it is used; it will therefore be abbreviated into
+        <!-- The display is printed inside quotation marks, which MathJax and LaTeX set here as text. -->
+        <md>
+            <mrow>\text{“}[\text{Syll}] \vdash \mathpunct{.} (a) \mathpunct{.} (b) \mathpunct{.} (c) \mathpunct{.} \supset \vdash \mathpunct{.} (d)\text{,”}</mrow>
+        </md>
+        where <m>(a)</m> is of the form <m>p_1 \supset p_2</m>, <m>(b)</m> of the form <m>p_2 \supset p_3</m>, <m>(c)</m> of the form <m>p_3 \supset p_4</m>,
+        and <m>(d)</m> of the form <m>p_1 \supset p_4</m>. The same abbreviation will be applied to a sorites
+        of any length.
+    </p>
+    <!-- page 103 (PDF 155) -->
+    <p>
+        Also where we have <q><m>\vdash \mathpunct{.} p_1</m></q> and <q><m>\vdash \mathpunct{.} p_1 \supset p_2</m>,</q> and <m>p_2</m> is the proposition to
+        be proved, it is convenient to write simply
+        <!-- The display is printed inside quotation marks, which MathJax and LaTeX set here as text. -->
+        <md>
+            <mrow>\amp \amp\amp \text{“}\vdash \mathpunct{.} p_1 \mathpunct{.} \supset</mrow>
+            <mrow>\amp [\text{etc.}] \amp\amp \phantom{\text{“}}\vdash \mathpunct{.} p_2\text{,”}</mrow>
+        </md>
+        where <q>etc.</q> will be a reference to the previous propositions in virtue of which
+        the implication <q><m>p_1 \supset p_2</m></q> holds. This form embodies the use of *1·11<!-- XREF: *1·11 in star-1 --> or *1·1<!-- XREF: *1·1 in star-1 -->,
+        and makes many proofs at once shorter and easier to follow. It is used in the
+        first two lines of the following proof.
+    </p>
+    <!-- Original: *2·16 -->
+    <p xml:id="star-2-prop-2-16">
+        <md>
+            <mrow>\text{*2·16.}\quad \vdash : p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset {\sim}p</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp [\text{*2·12}] \amp\amp \vdash \mathpunct{.} q \supset {\sim}({\sim}q) \mathpunct{.} \supset</mrow>
+            <mrow>\amp [\text{*2·05}] \amp\amp \vdash : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset {\sim}({\sim}q) \tag{1}</mrow>
+            <mrow>\amp \left[\text{*2·03}\,\frac{{\sim}q}{q}\right] \amp\amp \vdash : p \supset {\sim}({\sim}q) \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset {\sim}p \tag{2}</mrow>
+            <mrow>\amp [\text{Syll}] \amp\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash : p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset {\sim}p</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Note.</em> The proposition to be proved will be called <q>Prop,</q> and when
+        a proof ends, like that of <xref ref="star-2-prop-2-16" text="custom">*2·16</xref>, by an implication between asserted propositions,
+        of which the consequent is the proposition to be proved, we shall
+        write <q><m>\vdash \mathpunct{.} \text{etc.} \supset \vdash \mathpunct{.} \text{Prop}</m></q>. Thus <q><m>\supset \vdash \mathpunct{.} \text{Prop}</m></q> ends a proof, and more or less
+        corresponds to <q>Q.E.D.</q>
+    </p>
+    <!-- Original: *2·17 -->
+    <p xml:id="star-2-prop-2-17">
+        <md>
+            <mrow>\text{*2·17.}\quad \vdash : {\sim}q \supset {\sim}p \mathpunct{.} \supset \mathpunct{.} p \supset q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{*2·03}\,\frac{{\sim}q,\ p}{p,\quad q}\right] \amp\amp \vdash : {\sim}q \supset {\sim}p \mathpunct{.} \supset \mathpunct{.} p \supset {\sim}({\sim}q) \tag{1}</mrow>
+            <mrow>\amp [\text{*2·14}] \amp\amp \vdash : {\sim}({\sim}q) \supset q : \supset</mrow>
+            <mrow>\amp [\text{*2·05}] \amp\amp \vdash : p \supset {\sim}({\sim}q) \mathpunct{.} \supset \mathpunct{.} p \supset q \tag{2}</mrow>
+            <mrow>\amp [\text{Syll}] \amp\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <p>
+        <xref ref="star-2-prop-2-15" text="custom">*2·15</xref>, <xref ref="star-2-prop-2-16" text="custom">*2·16</xref> and <xref ref="star-2-prop-2-17" text="custom">*2·17</xref> are forms of the principle of transposition, and will
+        be all referred to as <q>Transp.</q>
+    </p>
+    <!-- Original: *2·18 -->
+    <p xml:id="star-2-prop-2-18">
+        <md>
+            <mrow>\text{*2·18.}\quad \vdash : {\sim}p \supset p \mathpunct{.} \supset \mathpunct{.} p</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp [\text{*2·12}] \amp\amp \vdash \mathpunct{.} p \supset {\sim}({\sim}p) \mathpunct{.} \supset</mrow>
+            <mrow>\amp [\text{*2·05}] \amp\amp \vdash \mathpunct{.} {\sim}p \supset p \mathpunct{.} \supset \mathpunct{.} {\sim}p \supset {\sim}({\sim}p) \tag{1}</mrow>
+            <mrow>\amp \left[\text{*2·01}\,\frac{{\sim}p}{p}\right] \amp\amp \vdash : {\sim}p \supset {\sim}({\sim}p) \mathpunct{.} \supset \mathpunct{.} {\sim}({\sim}p) \tag{2}</mrow>
+            <mrow>\amp [\text{Syll}] \amp\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash : {\sim}p \supset p \mathpunct{.} \supset \mathpunct{.} {\sim}({\sim}p) \tag{3}</mrow>
+            <mrow>\amp [\text{*2·14}] \amp\amp \vdash \mathpunct{.} {\sim}({\sim}p) \supset p \tag{4}</mrow>
+            <mrow>\amp [\text{Syll}] \amp\amp \vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <p>
+        This is the complement of the principle of the <em>reductio ad absurdum</em>. It
+        <!-- page 104 (PDF 156) -->
+        states that a proposition which follows from the hypothesis of its own falsehood
+        is true.
+    </p>
+    <!-- Original: *2·2 -->
+    <p xml:id="star-2-prop-2-2">
+        <md>
+            <mrow>\text{*2·2.}\quad \vdash : p \mathpunct{.} \supset \mathpunct{.} p \vee q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \amp\amp \vdash \mathpunct{.} \text{Add} \mathpunct{.} \supset \vdash : p \mathpunct{.} \supset \mathpunct{.} q \vee p \tag{1}</mrow>
+            <mrow>\amp [\text{Perm}] \amp\amp \vdash : q \vee p \mathpunct{.} \supset \mathpunct{.} p \vee q \tag{2}</mrow>
+            <mrow>\amp [\text{Syll}] \amp\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·21 -->
+    <p xml:id="star-2-prop-2-21">
+        <md>
+            <mrow>\text{*2·21.}\quad \vdash : {\sim}p \mathpunct{.} \supset \mathpunct{.} p \supset q \quad \left[\text{*2·2}\,\frac{{\sim}p}{p}\right]</mrow>
+        </md>
+    </p>
+    <p>
+        The above two propositions are very frequently used.
+    </p>
+    <!-- Original: *2·24 -->
+    <p xml:id="star-2-prop-2-24">
+        <md>
+            <mrow>\text{*2·24.}\quad \vdash : p \mathpunct{.} \supset \mathpunct{.} {\sim}p \supset q \quad [\text{*2·21} \mathpunct{.} \text{Comm}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·25 -->
+    <p xml:id="star-2-prop-2-25">
+        <md>
+            <mrow>\text{*2·25.}\quad \vdash :. p : \vee : p \vee q \mathpunct{.} \supset \mathpunct{.} q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*2·1} \mathpunct{.} \amp\amp \supset \vdash : {\sim}(p \vee q) \mathpunct{.} \vee \mathpunct{.} (p \vee q) :</mrow>
+            <mrow>\amp [\text{Assoc}] \amp\amp \supset \vdash : p \mathpunct{.} \vee \mathpunct{.} \{{\sim}(p \vee q) \mathpunct{.} \vee \mathpunct{.} q\} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·26 -->
+    <p xml:id="star-2-prop-2-26">
+        <md>
+            <mrow>\text{*2·26.}\quad \vdash :. {\sim}p : \vee : p \supset q \mathpunct{.} \supset \mathpunct{.} q \quad \left[\text{*2·25}\,\frac{{\sim}p}{p}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·27 -->
+    <p xml:id="star-2-prop-2-27">
+        <md>
+            <mrow>\text{*2·27.}\quad \vdash :. p \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} q \quad [\text{*2·26}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·3 -->
+    <p xml:id="star-2-prop-2-3">
+        <md>
+            <mrow>\text{*2·3.}\quad \vdash : p \vee (q \vee r) \mathpunct{.} \supset \mathpunct{.} p \vee (r \vee q)</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{Perm}\,\frac{q,\ r}{p,\ q}\right] \amp\amp \vdash : q \vee r \mathpunct{.} \supset \mathpunct{.} r \vee q :</mrow>
+            <mrow>\amp \left[\text{Sum}\,\frac{q \vee r,\ r \vee q}{q,\qquad r}\right] \amp\amp \supset \vdash : p \vee (q \vee r) \mathpunct{.} \supset \mathpunct{.} p \vee (r \vee q)</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·31 -->
+    <p xml:id="star-2-prop-2-31">
+        <md>
+            <mrow>\text{*2·31.}\quad \vdash : p \vee (q \vee r) \mathpunct{.} \supset \mathpunct{.} (p \vee q) \vee r</mrow>
+        </md>
+    </p>
+    <p>
+        This proposition and <xref ref="star-2-prop-2-32" text="custom">*2·32</xref> together constitute the associative law for
+        logical addition of propositions. In the proof, the following abbreviation
+        (constantly used hereafter) will be employed<!-- Original: footnote * --><fn>This abbreviation applies to the same type of cases as those concerned in the note to <xref ref="star-2-prop-2-15" text="custom">*2·15</xref>,
+        but is often more convenient than the abbreviation explained in that note.</fn>: When we have a series of
+        propositions of the form <m>a \supset b</m>, <m>b \supset c</m>, <m>c \supset d</m>, all asserted, and <q><m>a \supset d</m></q> is the
+        proposition to be proved, the proof in full is as follows:
+        <md>
+            <mrow>\amp [\text{Syll}] \amp\amp \vdash :. a \supset b \mathpunct{.} \supset : b \supset c \mathpunct{.} \supset \mathpunct{.} a \supset c \tag{1}</mrow>
+            <mrow>\amp \amp\amp \vdash : a \mathpunct{.} \supset \mathpunct{.} b \tag{2}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} (2) \mathpunct{.} \text{*1·11}] \amp\amp \vdash : b \supset c \mathpunct{.} \supset \mathpunct{.} a \supset c \tag{3}</mrow>
+            <mrow>\amp \amp\amp \vdash : b \mathpunct{.} \supset \mathpunct{.} c \tag{4}</mrow>
+            <mrow>\amp [(3) \mathpunct{.} (4) \mathpunct{.} \text{*1·11}] \amp\amp \vdash : a \mathpunct{.} \supset \mathpunct{.} c \tag{5}</mrow>
+            <mrow>\amp [\text{Syll}] \amp\amp \vdash :. a \supset c \mathpunct{.} \supset : c \supset d \mathpunct{.} \supset \mathpunct{.} a \supset d \tag{6}</mrow>
+            <mrow>\amp [(5) \mathpunct{.} (6) \mathpunct{.} \text{*1·11}] \amp\amp \vdash : c \supset d \mathpunct{.} \supset \mathpunct{.} a \supset d \tag{7}</mrow>
+            <mrow>\amp \amp\amp \vdash : c \mathpunct{.} \supset \mathpunct{.} d \tag{8}</mrow>
+            <mrow>\amp [(7) \mathpunct{.} (8) \mathpunct{.} \text{*1·11}] \amp\amp \vdash : a \mathpunct{.} \supset \mathpunct{.} d</mrow>
+        </md>
+    </p>
+    <!-- page 105 (PDF 157) -->
+    <p>
+        It is tedious to write out this process in full; we therefore write simply
+        <md>
+            <mrow>\amp \amp\amp \vdash : a \mathpunct{.} \supset \mathpunct{.} b \mathpunct{.}</mrow>
+            <mrow>\amp \amp\amp [\text{etc.}] \supset \mathpunct{.} c \mathpunct{.}</mrow>
+            <mrow>\amp \amp\amp [\text{etc.}] \supset \mathpunct{.} d : \supset \vdash \mathpunct{.} \text{Prop,}</mrow>
+        </md>
+        where <q><m>a \supset d</m></q> is the proposition to be proved. We indicate on the left by
+        references in square brackets the propositions in virtue of which the successive
+        implications hold. We put one dot (not two) after <q><m>b</m>,</q> to show that it is <m>b</m>,
+        not <q><m>a \supset b</m>,</q> that implies <m>c</m>. But we put two dots after <m>d</m>, to show that now
+        the whole proposition <q><m>a \supset d</m></q> is concerned. If <q><m>a \supset d</m></q> is not the proposition
+        to be proved, but is to be used subsequently in the proof, we put
+        <md>
+            <mrow>\amp \amp\amp \vdash : a \mathpunct{.} \supset \mathpunct{.} b \mathpunct{.}</mrow>
+            <mrow>\amp \amp\amp [\text{etc.}] \supset \mathpunct{.} c \mathpunct{.}</mrow>
+            <mrow>\amp \amp\amp [\text{etc.}] \supset \mathpunct{.} d \tag*{(1),}</mrow>
+        </md>
+        and then <q>(1)</q> means <q><m>a \supset d</m>.</q> The proof of <xref ref="star-2-prop-2-31" text="custom">*2·31</xref> is as follows:
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp [\text{*2·3}] \amp\amp \vdash : p \vee (q \vee r) \mathpunct{.} \supset \mathpunct{.} p \vee (r \vee q) \mathpunct{.}</mrow>
+            <mrow>\amp \left[\text{Assoc}\,\frac{r,\ q}{q,\ r}\right] \amp\amp \qquad \supset \mathpunct{.} r \vee (p \vee q) \mathpunct{.}</mrow>
+            <mrow>\amp \left[\text{Perm}\,\frac{r,\ p \vee q}{p,\qquad q}\right] \amp\amp \qquad \supset \mathpunct{.} (p \vee q) \vee r : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·32 -->
+    <p xml:id="star-2-prop-2-32">
+        <md>
+            <mrow>\text{*2·32.}\quad \vdash : (p \vee q) \vee r \mathpunct{.} \supset \mathpunct{.} p \vee (q \vee r)</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{Perm}\,\frac{p \vee q,\ r}{p,\qquad q}\right] \amp\amp \vdash : (p \vee q) \vee r \mathpunct{.} \supset \mathpunct{.} r \vee (p \vee q)</mrow>
+            <mrow>\amp \left[\text{Assoc}\,\frac{r,\ p,\ q}{p,\ q,\ r}\right] \amp\amp \qquad \supset \mathpunct{.} p \vee (r \vee q)</mrow>
+            <mrow>\amp [\text{*2·3}] \amp\amp \qquad \supset \mathpunct{.} p \vee (q \vee r) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·33 (definition) -->
+    <p xml:id="star-2-prop-2-33">
+        <md>
+            <mrow>\text{*2·33.}\quad p \vee q \vee r \mathpunct{.} = \mathpunct{.} (p \vee q) \vee r \qquad \text{Df}</mrow>
+        </md>
+    </p>
+    <p>
+        This definition serves only for the avoidance of brackets.
+    </p>
+    <!-- Original: *2·36 -->
+    <p xml:id="star-2-prop-2-36">
+        <md>
+            <mrow>\text{*2·36.}\quad \vdash :. q \supset r \mathpunct{.} \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} r \vee p</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp [\text{Perm}] \amp\amp \vdash : p \vee r \mathpunct{.} \supset \mathpunct{.} r \vee p :</mrow>
+            <mrow>\amp \left[\text{Syll}\,\frac{p \vee q,\ p \vee r,\ r \vee p}{p,\qquad q,\qquad r}\right] \amp\amp \supset \vdash :. p \vee q \mathpunct{.} \supset \mathpunct{.} p \vee r : \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} r \vee p \tag{1}</mrow>
+            <mrow>\amp [\text{Sum}] \amp\amp \vdash :. q \supset r \mathpunct{.} \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} p \vee r \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{Syll} \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·37 -->
+    <p xml:id="star-2-prop-2-37">
+        <md>
+            <mrow>\amp \text{*2·37.}\quad \vdash :. q \supset r \mathpunct{.} \supset : q \vee p \mathpunct{.} \supset \mathpunct{.} p \vee r</mrow>
+            <mrow>\amp \hspace{10em} [\text{Syll} \mathpunct{.} \text{Perm} \mathpunct{.} \text{Sum}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·38 -->
+    <p xml:id="star-2-prop-2-38">
+        <md>
+            <mrow>\amp \text{*2·38.}\quad \vdash :. q \supset r \mathpunct{.} \supset : q \vee p \mathpunct{.} \supset \mathpunct{.} r \vee p</mrow>
+            <mrow>\amp \hspace{10em} [\text{Syll} \mathpunct{.} \text{Perm} \mathpunct{.} \text{Sum}]</mrow>
+        </md>
+    </p>
+    <!-- page 106 (PDF 158) -->
+    <p>
+        The proofs of <xref ref="star-2-prop-2-37" text="custom">*2·37</xref>·<xref ref="star-2-prop-2-38" text="custom">38</xref> are exactly analogous to that of <xref ref="star-2-prop-2-36" text="custom">*2·36</xref>. (We use
+        <q>*2·37·38</q> as an abbreviation for <q><xref ref="star-2-prop-2-37" text="custom">*2·37</xref> and <xref ref="star-2-prop-2-38" text="custom">*2·38</xref>.</q> Such abbreviations will
+        be used throughout.)
+    </p>
+    <p>
+        The use of a general principle of deduction, such as either form of <q>Syll,</q>
+        in a proof, is different from the use of the particular premisses to which the
+        principle of deduction is applied. The principle of deduction gives the general
+        rule according to which the inference is made, but is not itself a premiss in
+        the inference. If we treated it as a premiss, we should need either it or some
+        other general rule to enable us to infer the desired conclusion, and thus we
+        should gradually acquire an increasing accumulation of premisses without
+        ever being able to make any inference. Thus when a general rule is adduced
+        in drawing an inference, as when we write <q><m>[\text{Syll}] \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</m>,</q> the
+        mention of <q>Syll</q> is only required in order to remind the reader how the
+        inference is drawn.
+    </p>
+    <p>
+        The rule of inference may, however, also occur as one of the ordinary
+        premisses, that is to say, in the case of <q>Syll</q> for example, the proposition
+        <q><m>p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r</m></q> may be one of those to which our rules of deduction
+        are applied, and it is then an ordinary premiss. The distinction between the
+        two uses of principles of deduction is of some philosophical importance, and
+        in the above proofs we have indicated it by putting the rule of inference in
+        square brackets. It is, however, practically inconvenient to continue to distinguish
+        in the manner of the reference. We shall therefore henceforth both
+        adduce ordinary premisses in square brackets where convenient, and adduce
+        rules of inference, along with other propositions, in asserted premisses, <em>i.e.</em> we
+        shall write <em>e.g.</em>
+        <!-- The display is printed inside quotation marks, which MathJax and LaTeX set here as text. -->
+        <md>
+            <mrow>\text{“}\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{Syll} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}\text{”}</mrow>
+        </md>
+        rather than
+        <!-- The display is printed inside quotation marks, which MathJax and LaTeX set here as text. -->
+        <!-- "rather than" is printed at the left margin on the line of this display. -->
+        <md>
+            <mrow>\text{“}[\text{Syll}] \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}\text{”}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·4 -->
+    <p xml:id="star-2-prop-2-4">
+        <md>
+            <mrow>\text{*2·4.}\quad \vdash :. p \mathpunct{.} \vee \mathpunct{.} p \vee q : \supset \mathpunct{.} p \vee q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- Line 1: the dot after the second "v" carries a stray mark above it on the page ("v'."); read as a single dot. -->
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*2·31} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} \vee \mathpunct{.} p \vee q : \supset : p \vee p \mathpunct{.} \vee \mathpunct{.} q :</mrow>
+            <mrow>\amp [\text{Taut} \mathpunct{.} \text{*2·38}] \amp\amp \qquad \supset : p \vee q :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·41 -->
+    <p xml:id="star-2-prop-2-41">
+        <md>
+            <mrow>\text{*2·41.}\quad \vdash :. q \mathpunct{.} \vee \mathpunct{.} p \vee q : \supset \mathpunct{.} p \vee q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{Assoc}\,\frac{q,\ p,\ q}{p,\ q,\ r}\right] \amp\amp \vdash :. q \mathpunct{.} \vee \mathpunct{.} p \vee q : \supset : p \mathpunct{.} \vee \mathpunct{.} q \vee q :</mrow>
+            <mrow>\amp [\text{Taut} \mathpunct{.} \text{Sum}] \amp\amp \qquad \supset : p \vee q :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·42 -->
+    <p xml:id="star-2-prop-2-42">
+        <md>
+            <mrow>\text{*2·42.}\quad \vdash :. {\sim}p \mathpunct{.} \vee \mathpunct{.} p \supset q : \supset \mathpunct{.} p \supset q \quad \left[\text{*2·4}\,\frac{{\sim}p}{p}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·43 -->
+    <p xml:id="star-2-prop-2-43">
+        <md>
+            <mrow>\text{*2·43.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} p \supset q : \supset \mathpunct{.} p \supset q \quad [\text{*2·42}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·45 -->
+    <p xml:id="star-2-prop-2-45">
+        <md>
+            <mrow>\text{*2·45.}\quad \vdash : {\sim}(p \vee q) \mathpunct{.} \supset \mathpunct{.} {\sim}p \quad [\text{*2·2} \mathpunct{.} \text{Transp}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·46 -->
+    <p xml:id="star-2-prop-2-46">
+        <md>
+            <mrow>\text{*2·46.}\quad \vdash : {\sim}(p \vee q) \mathpunct{.} \supset \mathpunct{.} {\sim}q \quad [\text{*1·3} \mathpunct{.} \text{Transp}]</mrow>
+        </md>
+    </p>
+    <!-- page 107 (PDF 159) -->
+    <!-- Original: *2·47 -->
+    <p xml:id="star-2-prop-2-47">
+        <md>
+            <mrow>\text{*2·47.}\quad \vdash : {\sim}(p \vee q) \mathpunct{.} \supset \mathpunct{.} {\sim}p \vee q \quad \left[\text{*2·45} \mathpunct{.} \text{*2·2}\,\frac{{\sim}p}{p} \mathpunct{.} \text{Syll}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·48 -->
+    <p xml:id="star-2-prop-2-48">
+        <md>
+            <mrow>\text{*2·48.}\quad \vdash : {\sim}(p \vee q) \mathpunct{.} \supset \mathpunct{.} p \vee {\sim}q \quad \left[\text{*2·46} \mathpunct{.} \text{*1·3}\,\frac{{\sim}q}{q} \mathpunct{.} \text{Syll}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·49 -->
+    <p xml:id="star-2-prop-2-49">
+        <md>
+            <mrow>\text{*2·49.}\quad \vdash : {\sim}(p \vee q) \mathpunct{.} \supset \mathpunct{.} {\sim}p \vee {\sim}q \quad \left[\text{*2·45} \mathpunct{.} \text{*2·2}\,\frac{{\sim}p,\ {\sim}q}{p,\quad q} \mathpunct{.} \text{Syll}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·5 -->
+    <p xml:id="star-2-prop-2-5">
+        <md>
+            <mrow>\text{*2·5.}\quad \vdash : {\sim}(p \supset q) \mathpunct{.} \supset \mathpunct{.} {\sim}p \supset q \quad \left[\text{*2·47}\,\frac{{\sim}p}{p}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·51 -->
+    <p xml:id="star-2-prop-2-51">
+        <md>
+            <mrow>\text{*2·51.}\quad \vdash : {\sim}(p \supset q) \mathpunct{.} \supset \mathpunct{.} p \supset {\sim}q \quad \left[\text{*2·48}\,\frac{{\sim}p}{p}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·52 -->
+    <p xml:id="star-2-prop-2-52">
+        <md>
+            <mrow>\text{*2·52.}\quad \vdash : {\sim}(p \supset q) \mathpunct{.} \supset \mathpunct{.} {\sim}p \supset {\sim}q \quad \left[\text{*2·49}\,\frac{{\sim}p}{p}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·521 -->
+    <p xml:id="star-2-prop-2-521">
+        <md>
+            <mrow>\text{*2·521.}\quad \vdash : {\sim}(p \supset q) \mathpunct{.} \supset \mathpunct{.} q \supset p \quad [\text{*2·52·17}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·53 -->
+    <p xml:id="star-2-prop-2-53">
+        <md>
+            <mrow>\text{*2·53.}\quad \vdash : p \vee q \mathpunct{.} \supset \mathpunct{.} {\sim}p \supset q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash \mathpunct{.} \text{*2·12·38} \mathpunct{.} \supset \vdash : p \vee q \mathpunct{.} \supset \mathpunct{.} {\sim}({\sim}p) \vee q : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·54 -->
+    <p xml:id="star-2-prop-2-54">
+        <md>
+            <mrow>\text{*2·54.}\quad \vdash : {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} p \vee q \quad [\text{*2·14·38}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·55 -->
+    <p xml:id="star-2-prop-2-55">
+        <md>
+            <mrow>\text{*2·55.}\quad \vdash :. {\sim}p \mathpunct{.} \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} q \quad [\text{*2·53} \mathpunct{.} \text{Comm}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·56 -->
+    <p xml:id="star-2-prop-2-56">
+        <md>
+            <mrow>\text{*2·56.}\quad \vdash :. {\sim}q \mathpunct{.} \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} p \quad \left[\text{*2·55}\,\frac{q,\ p}{p,\ q} \mathpunct{.} \text{Perm}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·6 -->
+    <p xml:id="star-2-prop-2-6">
+        <md>
+            <mrow>\text{*2·6.}\quad \vdash :. {\sim}p \supset q \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp [\text{*2·38}] \amp\amp \vdash :. {\sim}p \supset q \mathpunct{.} \supset : {\sim}p \vee q \mathpunct{.} \supset \mathpunct{.} q \vee q \tag{1}</mrow>
+            <mrow>\amp [\text{Taut} \mathpunct{.} \text{Syll}] \amp\amp \vdash :. {\sim}p \vee q \mathpunct{.} \supset \mathpunct{.} q \vee q : \supset : {\sim}p \vee q \mathpunct{.} \supset \mathpunct{.} q \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{Syll} \mathpunct{.} \amp\amp \supset \vdash :. {\sim}p \supset q \mathpunct{.} \supset : {\sim}p \vee q \mathpunct{.} \supset \mathpunct{.} q :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·61 -->
+    <p xml:id="star-2-prop-2-61">
+        <md>
+            <mrow>\text{*2·61.}\quad \vdash :. p \supset q \mathpunct{.} \supset : {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} q \quad [\text{*2·6} \mathpunct{.} \text{Comm}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·62 -->
+    <p xml:id="star-2-prop-2-62">
+        <md>
+            <mrow>\text{*2·62.}\quad \vdash :. p \vee q \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} q \quad [\text{*2·53·6} \mathpunct{.} \text{Syll}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·621 -->
+    <p xml:id="star-2-prop-2-621">
+        <md>
+            <mrow>\text{*2·621.}\quad \vdash :. p \supset q \mathpunct{.} \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} q \quad [\text{*2·62} \mathpunct{.} \text{Comm}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·63 -->
+    <p xml:id="star-2-prop-2-63">
+        <md>
+            <mrow>\text{*2·63.}\quad \vdash :. p \vee q \mathpunct{.} \supset : {\sim}p \vee q \mathpunct{.} \supset \mathpunct{.} q \quad [\text{*2·62}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·64 -->
+    <p xml:id="star-2-prop-2-64">
+        <md>
+            <mrow>\text{*2·64.}\quad \vdash :. p \vee q \mathpunct{.} \supset : p \vee {\sim}q \mathpunct{.} \supset \mathpunct{.} p \quad \left[\text{*2·63}\,\frac{q,\ p}{p,\ q} \mathpunct{.} \text{Perm}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·65 -->
+    <p xml:id="star-2-prop-2-65">
+        <md>
+            <mrow>\text{*2·65.}\quad \vdash :. p \supset q \mathpunct{.} \supset : p \supset {\sim}q \mathpunct{.} \supset \mathpunct{.} {\sim}p \quad \left[\text{*2·64}\,\frac{{\sim}p}{p}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·67 -->
+    <p xml:id="star-2-prop-2-67">
+        <md>
+            <mrow>\text{*2·67.}\quad \vdash :. p \vee q \mathpunct{.} \supset \mathpunct{.} q : \supset \mathpunct{.} p \supset q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp [\text{*2·54} \mathpunct{.} \text{Syll}] \amp\amp \vdash :. p \vee q \mathpunct{.} \supset \mathpunct{.} q : \supset : {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} q \tag{1}</mrow>
+            <mrow>\amp [\text{*2·24} \mathpunct{.} \text{Syll}] \amp\amp \vdash :. {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} q : \supset \mathpunct{.} p \supset q \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{Syll} \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- page 108 (PDF 160) -->
+    <!-- Original: *2·68 -->
+    <p xml:id="star-2-prop-2-68">
+        <md>
+            <mrow>\text{*2·68.}\quad \vdash :. p \supset q \mathpunct{.} \supset \mathpunct{.} q : \supset \mathpunct{.} p \vee q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{*2·67}\,\frac{{\sim}p}{p}\right] \amp\amp \vdash :. p \supset q \mathpunct{.} \supset \mathpunct{.} q : \supset \mathpunct{.} {\sim}p \supset q \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*2·54} \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·69 -->
+    <p xml:id="star-2-prop-2-69">
+        <md>
+            <mrow>\text{*2·69.}\quad \vdash :. p \supset q \mathpunct{.} \supset \mathpunct{.} q : \supset : q \supset p \mathpunct{.} \supset \mathpunct{.} p \quad \left[\text{*2·68} \mathpunct{.} \text{Perm} \mathpunct{.} \text{*2·62}\,\frac{q,\ p}{p,\ q}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·73 -->
+    <p xml:id="star-2-prop-2-73">
+        <md>
+            <mrow>\text{*2·73.}\quad \vdash :. p \supset q \mathpunct{.} \supset : p \vee q \vee r \mathpunct{.} \supset \mathpunct{.} q \vee r \quad [\text{*2·621·38}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·74 -->
+    <p xml:id="star-2-prop-2-74">
+        <md>
+            <mrow>\text{*2·74.}\quad \vdash :. q \supset p \mathpunct{.} \supset : p \vee q \vee r \mathpunct{.} \supset \mathpunct{.} p \vee r \quad \left[\text{*2·73}\,\frac{q,\ p}{p,\ q} \mathpunct{.} \text{Assoc} \mathpunct{.} \text{Syll}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·75 -->
+    <p xml:id="star-2-prop-2-75">
+        <md>
+            <mrow>\text{*2·75.}\quad \vdash :: p \vee q \mathpunct{.} \supset :. p \mathpunct{.} \vee \mathpunct{.} q \supset r : \supset \mathpunct{.} p \vee r \quad \left[\text{*2·74}\,\frac{{\sim}q}{q} \mathpunct{.} \text{*2·53·31}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·76 -->
+    <p xml:id="star-2-prop-2-76">
+        <md>
+            <mrow>\text{*2·76.}\quad \vdash :. p \mathpunct{.} \vee \mathpunct{.} q \supset r : \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} p \vee r \quad [\text{*2·75} \mathpunct{.} \text{Comm}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·77 -->
+    <p xml:id="star-2-prop-2-77">
+        <md>
+            <mrow>\text{*2·77.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r \quad \left[\text{*2·76}\,\frac{{\sim}p}{p}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·8 -->
+    <p xml:id="star-2-prop-2-8">
+        <md>
+            <mrow>\text{*2·8.}\quad \vdash :. q \vee r \mathpunct{.} \supset : {\sim}r \vee s \mathpunct{.} \supset \mathpunct{.} q \vee s</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*2·53} \mathpunct{.} \text{Perm} \mathpunct{.} \amp\amp \supset \vdash :. q \vee r \mathpunct{.} \supset : {\sim}r \supset q :</mrow>
+            <mrow>\amp [\text{*2·38}] \amp\amp \qquad \supset : {\sim}r \vee s \mathpunct{.} \supset \mathpunct{.} q \vee s :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·81 -->
+    <p xml:id="star-2-prop-2-81">
+        <md>
+            <mrow>\text{*2·81.}\quad \vdash :: q \mathpunct{.} \supset \mathpunct{.} r \supset s : \supset :. p \vee q \mathpunct{.} \supset : p \vee r \mathpunct{.} \supset \mathpunct{.} p \vee s</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{Sum} \mathpunct{.} \amp\amp \supset \vdash :: q \mathpunct{.} \supset \mathpunct{.} r \supset s : \supset :. p \vee q \mathpunct{.} \supset : p \mathpunct{.} \vee \mathpunct{.} r \supset s \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*2·76} \mathpunct{.} \text{Syll} \mathpunct{.} \amp\amp \supset \vdash :: p \vee q \mathpunct{.} \supset : p \mathpunct{.} \vee \mathpunct{.} r \supset s :. \supset :.</mrow>
+            <mrow>\amp \amp\amp \qquad p \vee q \mathpunct{.} \supset : p \vee r \mathpunct{.} \supset \mathpunct{.} p \vee s \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·82 -->
+    <p xml:id="star-2-prop-2-82">
+        <md>
+            <mrow>\amp \text{*2·82.}\quad \vdash :. p \vee q \vee r \mathpunct{.} \supset : p \vee {\sim}r \vee s \mathpunct{.} \supset \mathpunct{.} p \vee q \vee s</mrow>
+            <mrow>\amp \hspace{10em} \left[\text{*2·8} \mathpunct{.} \text{*2·81}\,\frac{q \vee r,\ {\sim}r \vee s,\ q \vee s}{q,\qquad r,\qquad s}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·83 -->
+    <p xml:id="star-2-prop-2-83">
+        <md>
+            <mrow>\amp \text{*2·83.}\quad \vdash :: p \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset :. p \mathpunct{.} \supset \mathpunct{.} r \supset s : \supset : p \mathpunct{.} \supset \mathpunct{.} q \supset s</mrow>
+            <mrow>\amp \hspace{10em} \left[\text{*2·82}\,\frac{{\sim}p,\ {\sim}q}{p,\quad q}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·85 -->
+    <p xml:id="star-2-prop-2-85">
+        <md>
+            <mrow>\text{*2·85.}\quad \vdash :. p \vee q \mathpunct{.} \supset \mathpunct{.} p \vee r : \supset : p \mathpunct{.} \vee \mathpunct{.} q \supset r</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp [\text{Add} \mathpunct{.} \text{Syll}] \amp\amp \vdash :. p \vee q \mathpunct{.} \supset \mathpunct{.} r : \supset \mathpunct{.} q \supset r \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*2·55} \mathpunct{.} \amp\amp \supset \vdash :: {\sim}p \mathpunct{.} \supset :. p \vee r \mathpunct{.} \supset \mathpunct{.} r :.</mrow>
+            <mrow>\amp [\text{Syll}] \amp\amp \qquad \supset :. p \vee q \mathpunct{.} \supset \mathpunct{.} p \vee r : \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} r :.</mrow>
+            <mrow>\amp [(1) \mathpunct{.} \text{*2·83}] \amp\amp \qquad \supset :. p \vee q \mathpunct{.} \supset \mathpunct{.} p \vee r : \supset : q \supset r \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{Comm} \mathpunct{.} \amp\amp \supset \vdash :. p \vee q \mathpunct{.} \supset \mathpunct{.} p \vee r : \supset : {\sim}p \mathpunct{.} \supset \mathpunct{.} q \supset r :</mrow>
+            <mrow>\amp [\text{*2·54}] \amp\amp \qquad \supset : p \mathpunct{.} \vee \mathpunct{.} q \supset r :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *2·86 -->
+    <p xml:id="star-2-prop-2-86">
+        <md>
+            <mrow>\text{*2·86.}\quad \vdash :. p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r : \supset : p \mathpunct{.} \supset \mathpunct{.} q \supset r \quad \left[\text{*2·85}\,\frac{{\sim}p}{p}\right]</mrow>
+        </md>
     </p>
 </chapter>
