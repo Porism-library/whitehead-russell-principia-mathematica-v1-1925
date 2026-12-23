@@ -1,8 +1,615 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *32. Referents and Relata of a Given Term with Respect to a Given Relation -->
 <chapter xml:id="star-32" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*32. REFERENTS AND RELATA OF A GIVEN TERM WITH RESPECT TO A GIVEN RELATION"; -->
+    <!-- the star number is the chapter's label. -->
     <title>Referents and Relata of a Given Term with Respect to a Given Relation</title>
+    <!-- Notation, after transcription/conventions.md and the house style of *30 and *31: the arrows   -->
+    <!-- over R are \overrightarrow{R} and \overleftarrow{R}; the inverted comma is \text{‘}; sg and gs   -->
+    <!-- are \mathrm{sg}, \mathrm{gs}, set as a relation (\mathrel) when they stand between two letters    -->
+    <!-- ("A sg R"), as Cnv in *31; dotted signs \mathbin{\dot\cap}, \mathbin{\dot\cup}, \dot{-},          -->
+    <!-- \mathrel{\dot\subset}; membership \in; dot groups \mathpunct{.}, :, :., ::.  Each numbered        -->
+    <!-- definition or proposition after the rule on page 243 is a titled paragraphs element with the     -->
+    <!-- printed star number as its title and an xml:id star-32-prop-32-NNN; PreTeXt numbers none.  The   -->
+    <!-- propositions restated in the Summary are plain paragraphs.  Every formula the page sets on a      -->
+    <!-- line of its own is an md; the labels (1), (2), (3) of the demonstrations are hand tags.           -->
+
+    <!-- page 242 (PDF 294) -->
+    <!-- Original: unnumbered italic heading "Summary of *32.", running to the rule on page 243 -->
+    <paragraphs xml:id="star-32-summary">
+        <title>Summary of *32</title>
+        <p>
+            Given any relation <m>R</m>, the class of terms which have the relation <m>R</m> to a
+            given term <m>y</m> are called the <em>referents</em> of <m>y</m>, and the class of terms to which a
+            given term <m>x</m> has the relation <m>R</m> are called the <em>relata</em> of <m>x</m>. We shall denote by
+            <m>\overrightarrow{R}</m> the relation of the class of referents of <m>y</m> to <m>y</m>, and by <m>\overleftarrow{R}</m> the relation of the
+            class of relata of <m>x</m> to <m>x</m>. It is convenient also to have a notation for the relations
+            of <m>\overrightarrow{R}</m> and <m>\overleftarrow{R}</m> to <m>R</m>. We shall denote the relation of <m>\overrightarrow{R}</m> to <m>R</m> by <q>sg,</q> where
+            <q>sg</q> stands for <q>sagitta.</q> Similarly we shall denote by <q>gs</q> the relation of <m>\overleftarrow{R}</m>
+            to <m>R</m>, to suggest an arrow running from right to left instead of from left to right.
+            <m>\overrightarrow{R}</m> and <m>\overleftarrow{R}</m> are chiefly useful for the sake of the descriptive functions to which
+            they give rise; thus <m>\overrightarrow{R}\text{‘}y = \hat{x} (xRy)</m> and <m>\overleftarrow{R}\text{‘}x = \hat{y} (xRy)</m>. Thus <em>e.g.</em> if <m>R</m> is the
+            relation of parent to son, <m>\overrightarrow{R}\text{‘}y =</m> the parents of <m>y</m>, <m>\overleftarrow{R}\text{‘}x =</m> the sons of <m>x</m>. If <m>R</m> is
+            the relation of less to greater among numbers of any kind, <m>\overrightarrow{R}\text{‘}y =</m> numbers less
+            than <m>y</m>, and <m>\overleftarrow{R}\text{‘}x =</m> numbers greater than <m>x</m>. When <m>R\text{‘}y</m> exists, <m>\overrightarrow{R}\text{‘}y</m> is the class
+            whose only member is <m>R\text{‘}y</m>. But when there are many terms having the
+            relation <m>R</m> to <m>y</m>, <m>\overrightarrow{R}\text{‘}y</m>, which is the class of those terms, supplies a notation
+            which cannot be supplied by <m>R\text{‘}y</m>. And similarly if there are many terms to
+            which <m>x</m> has the relation <m>R</m>, <m>\overleftarrow{R}\text{‘}x</m> supplies the notation for these terms. Thus
+            for example let <m>R</m> be the relation <q>sin,</q> <em>i.e.</em> the relation which <m>x</m> has to <m>y</m> when
+            <m>x = \sin y</m>. Then <q><m>\overleftarrow{\sin}\text{‘}x</m></q> represents all values of <m>y</m> such that <m>x = \sin y</m>, <em>i.e.</em> all
+            values of <m>\sin^{-1} x</m> or <m>\arcsin x</m>. Unlike the usual symbol, it is not ambiguous,
+            since instead of representing some one of these values, it represents the class
+            of them.
+        </p>
+        <p>
+            The definitions of <m>\overrightarrow{R}</m>, <m>\overleftarrow{R}</m>, sg, gs are as follows:
+        </p>
+        <!-- Original: *32·01, stated in the summary -->
+        <p>
+            *32·01.
+            <md>
+                <mrow>\overrightarrow{R} = \hat{\alpha} \hat{y} \{\alpha = \hat{x} (xRy)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <!-- Original: *32·02, stated in the summary -->
+        <p>
+            *32·02.
+            <md>
+                <mrow>\overleftarrow{R} = \hat{\beta} \hat{x} \{\beta = \hat{y} (xRy)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <!-- Original: *32·03, stated in the summary -->
+        <p>
+            *32·03.
+            <md>
+                <mrow>\mathrm{sg} = \hat{A} \hat{R} (A = \overrightarrow{R}) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <!-- Original: *32·04, stated in the summary -->
+        <p>
+            *32·04.
+            <md>
+                <mrow>\mathrm{gs} = \hat{A} \hat{R} (A = \overleftarrow{R}) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            In virtue of the above definitions, we shall have <m>\mathrm{sg}\text{‘}R = \overrightarrow{R}</m>, <m>\mathrm{gs}\text{‘}R = \overleftarrow{R}</m>. This
+            gives an alternative notation which is convenient in dealing with a relation
+            not represented by a single letter.
+        </p>
+        <!-- page 243 (PDF 295) -->
+        <p>
+            It should be observed that if <m>R</m> is a homogeneous relation (<em>i.e.</em> one in
+            which referents and relata are of the same type), then <m>\overrightarrow{R}</m> and <m>\overleftarrow{R}</m> are not
+            homogeneous, but relate a class to objects of the type of its members.
+        </p>
+        <p>
+            In virtue of the definitions of <m>\overrightarrow{R}</m> and <m>\overleftarrow{R}</m>, we shall have
+        </p>
+        <!-- Original: *32·13, stated in the summary -->
+        <p>
+            *32·13.
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}\text{‘}y = \hat{x} (xRy)</mrow>
+            </md>
+        </p>
+        <!-- Original: *32·131, stated in the summary -->
+        <p>
+            *32·131.
+            <md>
+                <mrow>\vdash \mathpunct{.} \overleftarrow{R}\text{‘}x = \hat{y} (xRy)</mrow>
+            </md>
+        </p>
+        <p>
+            Thus by <xref ref="star-14-prop-14-21" text="custom">*14·21</xref>, we always have <m>E! \overrightarrow{R}\text{‘}y</m> and <m>E! \overleftarrow{R}\text{‘}x</m>. Thus whatever
+            relation <m>R</m> may be, we have <m>(y) \mathpunct{.} E! \overrightarrow{R}\text{‘}y</m> and <m>(x) \mathpunct{.} E! \overleftarrow{R}\text{‘}x</m>. We do not in
+            general have <m>(y) \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}y</m> or <m>(x) \mathpunct{.} \exists ! \overleftarrow{R}\text{‘}x</m>. Thus taking <m>R</m> to be the relation
+            of parent and child, <m>\overrightarrow{R}\text{‘}y =</m> the parents of <m>y</m> and <m>\overleftarrow{R}\text{‘}x =</m> the children of <m>x</m>.
+            <!-- As printed: "i.e" with no second point (PDF 295, confirmed at 600 dpi). -->
+            Thus <m>\overleftarrow{R}\text{‘}x = \Lambda</m>, <em>i.e</em> <m>\sim \exists ! \overleftarrow{R}\text{‘}x</m>, when <m>x</m> is childless, and <m>\overrightarrow{R}\text{‘}y = \Lambda</m>, <em>i.e.</em> <m>\sim \exists ! \overrightarrow{R}\text{‘}y</m>,
+            when <m>y</m> is Adam or Eve. The two sorts of existence, <m>E! \overrightarrow{R}\text{‘}y</m> and <m>\exists ! \overrightarrow{R}\text{‘}y</m>,
+            can both be <em>significantly</em> predicated of <m>\overrightarrow{R}\text{‘}y</m>, because <q><m>\overrightarrow{R}\text{‘}y</m></q> is a descriptive
+            function whose value is a class; and the same applies to <m>\overleftarrow{R}\text{‘}x</m>. It will be seen
+            that (by <xref ref="star-14-prop-14-21" text="custom">*14·21</xref>) <m>\exists ! \overrightarrow{R}\text{‘}y \mathpunct{.} \supset \mathpunct{.} E! \overrightarrow{R}\text{‘}y</m>, but the converse implication does not
+            hold in general.
+        </p>
+        <p>
+            We have
+        </p>
+        <!-- Original: *32·16, stated in the summary -->
+        <p>
+            *32·16.
+            <md>
+                <mrow>\vdash : \overrightarrow{R} = \overrightarrow{S} \mathpunct{.} \equiv \mathpunct{.} \overleftarrow{R} = \overleftarrow{S} \mathpunct{.} \equiv \mathpunct{.} R = S</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- As printed: "Aso" (PDF 295, confirmed at 600 dpi). -->
+            Aso by <xref ref="star-32-prop-32-18" text="custom">*32·18</xref><xref ref="star-32-prop-32-181" text="custom">·181</xref>,
+            <md>
+                <mrow>\vdash : x \in \overrightarrow{R}\text{‘}y \mathpunct{.} \equiv \mathpunct{.} xRy \mathpunct{.} \equiv \mathpunct{.} y \in \overleftarrow{R}\text{‘}x \mathpunct{.}</mrow>
+            </md>
+        </p>
+        <p>
+            Thus by the use of <m>\overrightarrow{R}\text{‘}y</m> or <m>\overleftarrow{R}\text{‘}x</m>, every statement of the form <q><m>xRy</m></q> can
+            be reduced to a statement asserting membership of a class. Since, however,
+            the class in question is given by a descriptive function, and descriptive
+            functions are defined by means of relations, we do not thus obtain a method
+            of reducing the theory of relations to the theory of classes.
+        </p>
+    </paragraphs>
+
+    <!-- Original: a short rule on page 243 ends the summary; the numbered definitions and propositions follow -->
+    <!-- Original: *32·01 (definition) -->
+    <paragraphs xml:id="star-32-prop-32-01">
+        <title>*32·01</title>
+        <p>
+            <md>
+                <mrow>\overrightarrow{R} = \hat{\alpha} \hat{y} \{\alpha = \hat{x} (xRy)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·02 (definition) -->
+    <paragraphs xml:id="star-32-prop-32-02">
+        <title>*32·02</title>
+        <p>
+            <md>
+                <mrow>\overleftarrow{R} = \hat{\beta} \hat{x} \{\beta = \hat{y} (xRy)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·03 (definition) -->
+    <paragraphs xml:id="star-32-prop-32-03">
+        <title>*32·03</title>
+        <p>
+            <md>
+                <mrow>\mathrm{sg} = \hat{A} \hat{R} (A = \overrightarrow{R}) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·04 (definition) -->
+    <paragraphs xml:id="star-32-prop-32-04">
+        <title>*32·04</title>
+        <p>
+            <md>
+                <mrow>\mathrm{gs} = \hat{A} \hat{R} (A = \overleftarrow{R}) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·1 -->
+    <paragraphs xml:id="star-32-prop-32-1">
+        <title>*32·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \overrightarrow{R} y \mathpunct{.} \equiv \mathpunct{.} \alpha = \hat{x} (xRy) \qquad \text{[*21·3 . (*32·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·101 -->
+    <paragraphs xml:id="star-32-prop-32-101">
+        <title>*32·101</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \overleftarrow{R} x \mathpunct{.} \equiv \mathpunct{.} \beta = \hat{y} (xRy) \qquad \text{[*21·3 . (*32·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·11 -->
+    <paragraphs xml:id="star-32-prop-32-11">
+        <title>*32·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{x} (xRy) = \overrightarrow{R}\text{‘}y \qquad \text{[*32·1 . *30·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 244 (PDF 296) -->
+    <!-- Original: *32·111 -->
+    <paragraphs xml:id="star-32-prop-32-111">
+        <title>*32·111</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{y} (xRy) = \overleftarrow{R}\text{‘}x \qquad \text{[*32·101 . *30·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·12 -->
+    <paragraphs xml:id="star-32-prop-32-12">
+        <title>*32·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! \overrightarrow{R}\text{‘}y \qquad \text{[*32·11 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·121 -->
+    <paragraphs xml:id="star-32-prop-32-121">
+        <title>*32·121</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! \overleftarrow{R}\text{‘}x \qquad \text{[*32·111 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 242-246).
+        <q><m>E! \overrightarrow{R}\text{‘}y</m></q> must not be confounded with <q><m>\exists ! \overrightarrow{R}\text{‘}y</m>.</q> The former means
+        that there is such a class as <m>\overrightarrow{R}\text{‘}y</m>, which, as we have just seen, is always true;
+        the latter means that <m>\overrightarrow{R}\text{‘}y</m> is not null, which is only true if <m>y</m> is a term to
+        which some other term has the relation <m>R</m>. Note that, by <xref ref="star-14-prop-14-21" text="custom">*14·21</xref>, both <m>\exists ! \overrightarrow{R}\text{‘}y</m>
+        and <m>\sim \exists ! \overrightarrow{R}\text{‘}y</m> imply <m>E! \overrightarrow{R}\text{‘}y</m>. The contradictory of <m>\exists ! \overrightarrow{R}\text{‘}y</m> is not <m>\sim \exists ! \overrightarrow{R}\text{‘}y</m>,
+        but <m>\sim \{[\overrightarrow{R}\text{‘}y] \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}y\}</m>. This last would not imply <m>E! \overrightarrow{R}\text{‘}y</m>, but for the fact
+        that <m>E! \overrightarrow{R}\text{‘}y</m> is always true.
     </p>
+    <!-- Original: *32·13 -->
+    <paragraphs xml:id="star-32-prop-32-13">
+        <title>*32·13</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}\text{‘}y = \hat{x} (xRy) \qquad \text{[*32·11 . *20·59]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·131 -->
+    <paragraphs xml:id="star-32-prop-32-131">
+        <title>*32·131</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overleftarrow{R}\text{‘}x = \hat{y} (xRy) \qquad \text{[*32·111 . *20·59]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·132 -->
+    <paragraphs xml:id="star-32-prop-32-132">
+        <title>*32·132</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \overrightarrow{R} y \mathpunct{.} \equiv \mathpunct{.} \alpha = \overrightarrow{R}\text{‘}y \mathpunct{.} \equiv \mathpunct{.} \alpha = \hat{x} (xRy) \qquad \text{[*32·1·13 . *20·57]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·133 -->
+    <paragraphs xml:id="star-32-prop-32-133">
+        <title>*32·133</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \overleftarrow{R} x \mathpunct{.} \equiv \mathpunct{.} \beta = \overleftarrow{R}\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \beta = \hat{y} (xRy) \qquad \text{[*32·101·131 . *20·57]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The use of <xref ref="star-20-prop-20-57" text="custom">*20·57</xref> will in general be tacit. It happens constantly that we
+        have propositions such as <xref ref="star-32-prop-32-13" text="custom">*32·13</xref>, in which a descriptive expression is shown
+        to be identical with a class. In such cases, whenever the properties of the
+        class are asserted of the descriptive expression, <xref ref="star-20-prop-20-57" text="custom">*20·57</xref> is relevant.
+    </p>
+    <!-- Original: *32·14 -->
+    <paragraphs xml:id="star-32-prop-32-14">
+        <title>*32·14</title>
+        <p>
+            <md>
+                <mrow>\vdash : \overrightarrow{R} = \overrightarrow{S} \mathpunct{.} \equiv \mathpunct{.} R = S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*21·43} \mathpunct{.} \supset \vdash :: \overrightarrow{R} = \overrightarrow{S} \mathpunct{.} \amp \equiv :. \alpha \overrightarrow{R} y \mathpunct{.} \equiv_{\alpha, y} \mathpunct{.} \alpha \overrightarrow{S} y :.</mrow>
+                <mrow>\text{[*32·1]} \amp \equiv :. \alpha = \hat{x} (xRy) \mathpunct{.} \equiv_{\alpha, y} \mathpunct{.} \alpha = \hat{x} (xSy) :.</mrow>
+                <mrow>\text{[*11·2]} \amp \equiv :. (y) :. \alpha = \hat{x} (xRy) \mathpunct{.} \equiv_{\alpha} \mathpunct{.} \alpha = \hat{x} (xSy) :.</mrow>
+                <mrow>\text{[*20·25]} \amp \equiv :. (y) : \hat{x} (xRy) = \hat{x} (xSy) :.</mrow>
+                <mrow>\text{[*20·15]} \amp \equiv :. (y) :. (x) : xRy \mathpunct{.} \equiv \mathpunct{.} xSy :.</mrow>
+                <mrow>\text{[*11·2]} \amp \equiv :. (x, y) : xRy \mathpunct{.} \equiv \mathpunct{.} xSy :.</mrow>
+                <mrow>\text{[*21·43]} \amp \equiv :. R = S :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·15 -->
+    <paragraphs xml:id="star-32-prop-32-15">
+        <title>*32·15</title>
+        <p>
+            <md>
+                <mrow>\vdash : \overleftarrow{R} = \overleftarrow{S} \mathpunct{.} \equiv \mathpunct{.} R = S \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·16 -->
+    <paragraphs xml:id="star-32-prop-32-16">
+        <title>*32·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : \overrightarrow{R} = \overrightarrow{S} \mathpunct{.} \equiv \mathpunct{.} \overleftarrow{R} = \overleftarrow{S} \mathpunct{.} \equiv \mathpunct{.} R = S \qquad \text{[*32·14·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·18 -->
+    <paragraphs xml:id="star-32-prop-32-18">
+        <title>*32·18</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in \overrightarrow{R}\text{‘}y \mathpunct{.} \equiv \mathpunct{.} xRy \qquad \text{[*32·13 . *20·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·181 -->
+    <paragraphs xml:id="star-32-prop-32-181">
+        <title>*32·181</title>
+        <p>
+            <md>
+                <mrow>\vdash : y \in \overleftarrow{R}\text{‘}x \mathpunct{.} \equiv \mathpunct{.} xRy \qquad \text{[*32·131 . *20·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·182 -->
+    <paragraphs xml:id="star-32-prop-32-182">
+        <title>*32·182</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in \overrightarrow{R}\text{‘}y \mathpunct{.} \equiv \mathpunct{.} y \in \overleftarrow{R}\text{‘}x \qquad \text{[*32·18·181]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 245 (PDF 297) -->
+    <p>
+        The transformation from <q><m>xRy</m></q> to <q><m>x \in \overrightarrow{R}\text{‘}y</m></q> is one commonly effected in
+        language. <em>E.g.</em> suppose <q><m>xRy</m></q> is <q><m>x</m> loves <m>y</m>,</q> then <q><m>x \in \overrightarrow{R}\text{‘}y</m></q> is <q><m>x</m> is a lover
+        of <m>y</m>.</q>
+    </p>
+    <!-- Original: *32·19 -->
+    <paragraphs xml:id="star-32-prop-32-19">
+        <title>*32·19</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{‘}y \subset \overrightarrow{S}\text{‘}y \mathpunct{.} \overleftarrow{R}\text{‘}x \subset \overleftarrow{S}\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·18} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \amp \supset : x \in \overrightarrow{R}\text{‘}y \mathpunct{.} \supset_x \mathpunct{.} x \in \overrightarrow{S}\text{‘}y :</mrow>
+                <mrow>\text{[*22·1]} \amp \supset : \overrightarrow{R}\text{‘}y \subset \overrightarrow{S}\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*32·181} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \amp \supset : y \in \overleftarrow{R}\text{‘}x \mathpunct{.} \supset_y \mathpunct{.} y \in \overleftarrow{S}\text{‘}x :</mrow>
+                <mrow>\text{[*22·1]} \amp \supset : \overleftarrow{R}\text{‘}x \subset \overleftarrow{S}\text{‘}x \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·2 -->
+    <paragraphs xml:id="star-32-prop-32-2">
+        <title>*32·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : A \mathrel{\mathrm{sg}} R \mathpunct{.} \equiv \mathpunct{.} A = \overrightarrow{R} \qquad \text{[*21·3 . (*32·03)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·201 -->
+    <paragraphs xml:id="star-32-prop-32-201">
+        <title>*32·201</title>
+        <p>
+            <md>
+                <mrow>\vdash : A \mathrel{\mathrm{gs}} R \mathpunct{.} \equiv \mathpunct{.} A = \overleftarrow{R} \qquad \text{[*21·3 . (*32·04)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·21 -->
+    <paragraphs xml:id="star-32-prop-32-21">
+        <title>*32·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R} = \mathrm{sg}\text{‘}R \qquad \text{[*32·2 . *30·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·211 -->
+    <paragraphs xml:id="star-32-prop-32-211">
+        <title>*32·211</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overleftarrow{R} = \mathrm{gs}\text{‘}R \qquad \text{[*32·201 . *30·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·22 -->
+    <paragraphs xml:id="star-32-prop-32-22">
+        <title>*32·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! \mathrm{sg}\text{‘}R \qquad \text{[*32·21 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·221 -->
+    <paragraphs xml:id="star-32-prop-32-221">
+        <title>*32·221</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! \mathrm{gs}\text{‘}R \qquad \text{[*32·211 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·23 -->
+    <paragraphs xml:id="star-32-prop-32-23">
+        <title>*32·23</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{sg}\text{‘}R = \overrightarrow{R} \qquad \text{[*32·21 . *21·2·57]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·231 -->
+    <paragraphs xml:id="star-32-prop-32-231">
+        <title>*32·231</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{gs}\text{‘}R = \overleftarrow{R} \qquad \text{[*32·211 . *21·2·57]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·24 -->
+    <paragraphs xml:id="star-32-prop-32-24">
+        <title>*32·24</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{sg}\text{‘}\breve{R} = \mathrm{gs}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·23} \mathpunct{.} \text{(*32·01)} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \mathrm{sg}\text{‘}\breve{R} = \hat{\alpha} \hat{y} \{\alpha = \hat{x} (x \breve{R} y)\} \mathpunct{.}</mrow>
+                <mrow>\text{[*21·33]} \amp \supset \vdash : \alpha (\mathrm{sg}\text{‘}\breve{R}) y \mathpunct{.} \equiv \mathpunct{.} \alpha = \hat{x} (x \breve{R} y) \mathpunct{.}</mrow>
+                <mrow>\text{[*31·11 . *20·15]} \amp \phantom{\supset \vdash : \alpha (\mathrm{sg}\text{‘}\breve{R}) y \mathpunct{.}} \equiv \mathpunct{.} \alpha = \hat{x} (yRx) \mathpunct{.}</mrow>
+                <mrow>\text{[*32·101]} \amp \phantom{\supset \vdash : \alpha (\mathrm{sg}\text{‘}\breve{R}) y \mathpunct{.}} \equiv \mathpunct{.} \alpha \overleftarrow{R} x \mathpunct{.}</mrow>
+                <mrow>\text{[*32·211]} \amp \phantom{\supset \vdash : \alpha (\mathrm{sg}\text{‘}\breve{R}) y \mathpunct{.}} \equiv \mathpunct{.} \alpha (\mathrm{gs}\text{‘}R) x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11} \mathpunct{.} \text{*21·43} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·241 -->
+    <paragraphs xml:id="star-32-prop-32-241">
+        <title>*32·241</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{gs}\text{‘}\breve{R} = \mathrm{sg}\text{‘}R \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·25 -->
+    <paragraphs xml:id="star-32-prop-32-25">
+        <title>*32·25</title>
+        <p>
+            <md>
+                <mrow>\vdash : A \mathrel{\mathrm{sg}} R \mathpunct{.} \equiv \mathpunct{.} A = \mathrm{sg}\text{‘}R \qquad \text{[*30·4 . *32·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·251 -->
+    <paragraphs xml:id="star-32-prop-32-251">
+        <title>*32·251</title>
+        <p>
+            <md>
+                <mrow>\vdash : A \mathrel{\mathrm{gs}} R \mathpunct{.} \equiv \mathpunct{.} A = \mathrm{gs}\text{‘}R \qquad \text{[*30·4 . *32·221]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·3 -->
+    <paragraphs xml:id="star-32-prop-32-3">
+        <title>*32·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \{\mathrm{sg}\text{‘}(R \mathbin{\dot\cap} S)\}\text{‘}y = \overrightarrow{R}\text{‘}y \cap \overrightarrow{S}\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            Note that we do <em>not</em> have
+            <md>
+                <mrow>\mathrm{sg}\text{‘}(R \mathbin{\dot\cap} S) = \mathrm{sg}\text{‘}R \mathbin{\dot\cap} \mathrm{sg}\text{‘}S \mathpunct{.}</mrow>
+            </md>
+        </p>
+        <!-- page 246 (PDF 298) -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·23·13} \mathpunct{.} \supset \vdash \mathpunct{.} \{\mathrm{sg}\text{‘}(R \mathbin{\dot\cap} S)\}\text{‘}y \amp = \hat{x} \{x (R \mathbin{\dot\cap} S) y\}</mrow>
+                <mrow>\text{[*23·33]} \amp = \hat{x} (xRy \mathpunct{.} xSy)</mrow>
+                <mrow>\text{[*22·39]} \amp = \hat{x} (xRy) \cap \hat{x} (xSy)</mrow>
+                <mrow>\text{[*32·13]} \amp = \overrightarrow{R}\text{‘}y \cap \overrightarrow{S}\text{‘}y \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·31 -->
+    <paragraphs xml:id="star-32-prop-32-31">
+        <title>*32·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \{\mathrm{gs}\text{‘}(R \mathbin{\dot\cap} S)\}\text{‘}x = \overleftarrow{R}\text{‘}x \cap \overleftarrow{S}\text{‘}x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·32 -->
+    <paragraphs xml:id="star-32-prop-32-32">
+        <title>*32·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \{\mathrm{sg}\text{‘}(R \mathbin{\dot\cup} S)\}\text{‘}y = \overrightarrow{R}\text{‘}y \cup \overrightarrow{S}\text{‘}y</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·33 -->
+    <paragraphs xml:id="star-32-prop-32-33">
+        <title>*32·33</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \{\mathrm{gs}\text{‘}(R \mathbin{\dot\cup} S)\}\text{‘}x = \overleftarrow{R}\text{‘}x \cup \overleftarrow{S}\text{‘}x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·34 -->
+    <paragraphs xml:id="star-32-prop-32-34">
+        <title>*32·34</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \{\mathrm{sg}\text{‘}(\dot{-} R)\}\text{‘}y = - \overrightarrow{R}\text{‘}y</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·35 -->
+    <paragraphs xml:id="star-32-prop-32-35">
+        <title>*32·35</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \{\mathrm{gs}\text{‘}(\dot{-} R)\}\text{‘}x = - \overleftarrow{R}\text{‘}x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The proofs of the above propositions are similar to that of <xref ref="star-32-prop-32-3" text="custom">*32·3</xref>.
+    </p>
+    <!-- Original: *32·4 -->
+    <paragraphs xml:id="star-32-prop-32-4">
+        <title>*32·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :. E! R\text{‘}z \mathpunct{.} \equiv : \exists ! \overrightarrow{R}\text{‘}z : x, y \in \overrightarrow{R}\text{‘}z \mathpunct{.} \supset_{x, y} \mathpunct{.} x = y \qquad \text{[*30·21 . *32·18]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·41 -->
+    <paragraphs xml:id="star-32-prop-32-41">
+        <title>*32·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :. E! S\text{‘}y \mathpunct{.} \supset : \overrightarrow{R}\text{‘}y = \overrightarrow{S}\text{‘}y \mathpunct{.} \equiv \mathpunct{.} R\text{‘}y = S\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The page sets the line beginning "⊢ :. (∃b)" in one piece from the left margin; it is broken -->
+            <!-- here before its ":≡:" so that it stays within the text block (typography only).              -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·86} \mathpunct{.} \amp \supset \vdash :: xSy \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset :.</mrow>
+                <mrow>\amp \qquad xRy \mathpunct{.} \equiv_x \mathpunct{.} xSy : \equiv : xRy \mathpunct{.} \equiv_x \mathpunct{.} x = b \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*5·32} \mathpunct{.} \amp \supset \vdash :. xSy \mathpunct{.} \equiv_x \mathpunct{.} x = b : xRy \mathpunct{.} \equiv_x \mathpunct{.} xSy : \equiv :</mrow>
+                <mrow>\amp \qquad xSy \mathpunct{.} \equiv_x \mathpunct{.} x = b : xRy \mathpunct{.} \equiv_x \mathpunct{.} x = b \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·281} \mathpunct{.} \text{*32·18·181} \mathpunct{.} \amp \supset</mrow>
+                <mrow>\amp \vdash :. (\exists b) : xSy \mathpunct{.} \equiv_x \mathpunct{.} x = b : \overrightarrow{R}\text{‘}y = \overrightarrow{S}\text{‘}y :</mrow>
+                <mrow>\amp \qquad \equiv : (\exists b) : xSy \mathpunct{.} \equiv_x \mathpunct{.} x = b : xRy \mathpunct{.} \equiv_x \mathpunct{.} x = b :</mrow>
+                <mrow>\text{[*30·3 . *14·13]} \amp \qquad \equiv : (\exists b) : xSy \mathpunct{.} \equiv_x \mathpunct{.} x = b : R\text{‘}y = b :</mrow>
+                <mrow>\text{[*14·101]} \amp \qquad \equiv : R\text{‘}y = S\text{‘}y \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*30·2} \mathpunct{.} \amp \supset \vdash :. E! S\text{‘}y \mathpunct{.} \overrightarrow{R}\text{‘}y = \overrightarrow{S}\text{‘}y \mathpunct{.} \equiv \mathpunct{.} R\text{‘}y = S\text{‘}y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *32·42 -->
+    <paragraphs xml:id="star-32-prop-32-42">
+        <title>*32·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \overrightarrow{R}\text{‘}y = \overrightarrow{S}\text{‘}y \mathpunct{.} \supset : E! R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} E! S\text{‘}y \qquad \text{[*30·34 . *32·18]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
