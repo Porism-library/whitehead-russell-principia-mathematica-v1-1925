@@ -1,0 +1,10 @@
+entry: star-14
+decisions:
+  - pdf_page: 229
+    where: "*14·123, statement, third line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the page clearly prints a semicolon in φ(z; w), a misprint for φ(z, w). The transcription had changed it to a comma. It is now kept as printed, with an XML comment that marks it as a misprint."
+summary: "The one finding was right: *14·123 prints φ(z; w), and that misprint is now kept as printed with a comment. Nothing else was changed."
