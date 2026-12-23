@@ -1,0 +1,25 @@
+entry: intro-ch1
+decisions:
+  - pdf_page: 61
+    pdf_pages: [61, 62, 68, 69, 70]
+    where: "Inference, quoted displays (and the other quoted displays of the chapter)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page sets these quoted formulae as displays with the inverted commas inside the display line; PreTeXt's q cannot enclose an md, so the marks stay as \\text{“}…\\text{”} in the mrow."
+  - pdf_page: 86
+    where: "p. 34, second line of the display after 'with regard to the logical product, we have only'"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "The file already reads (Q|P) \\dot\\cap (Q|R), as the page prints; it does not have (R|P)."
+  - pdf_page: 86
+    where: "p. 34, same display, misprint comment"
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The printed (Q|R) is a misprint for (R|P) and is kept as printed, but lacked the XML comment saying so; added."
+summary: "Neither reviewer finding was an error: quoted displays cannot take q markup, and the PDF 86 formula already matches the printed (Q|R). Added the missing misprint comment for that formula."

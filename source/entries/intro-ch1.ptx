@@ -2,7 +2,2088 @@
 <!-- Original: I. Preliminary Explanations of Ideas and Notations -->
 <chapter xml:id="intro-ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preliminary Explanations of Ideas and Notations</title>
+    <!-- The chapter has no sections: it is continuous prose divided by italic run-in    -->
+    <!-- headings ("Variables.", "Definitions.", ...), each set here as a paragraphs     -->
+    <!-- element with the heading as its title.  The chapter has no numbered items of    -->
+    <!-- its own; star numbers at the left of displays ("(*4·1)") are references to the  -->
+    <!-- body of the work, written as printed.                                            -->
+
+    <!-- page 4 (PDF 56) -->
     <p>
-        Not yet transcribed (printed pages 4-36).
+        The notation adopted in the present work is based upon that of Peano,
+        and the following explanations are to some extent modelled on those which
+        he prefixes to his <pubtitle>Formulario Mathematico</pubtitle>.  His use of dots as brackets is
+        adopted, and so are many of his symbols.
     </p>
+
+    <paragraphs xml:id="intro-ch1-variables">
+        <title>Variables</title>
+        <p>
+            The idea of a variable, as it occurs in the present work, is
+            more general than that which is explicitly used in ordinary mathematics.
+            In ordinary mathematics, a variable generally stands for an undetermined
+            number or quantity.  In mathematical logic, any symbol whose meaning is not
+            determinate is called a <em>variable</em>, and the various determinations of which its
+            meaning is susceptible are called the <em>values</em> of the variable.  The values may
+            be any set of entities, propositions, functions, classes or relations, according
+            to circumstances.  If a statement is made about <q>Mr A and Mr B,</q> <q>Mr A</q>
+            and <q>Mr B</q> are variables whose values are confined to men.  A variable may
+            either have a conventionally-assigned range of values, or may (in the absence
+            of any indication of the range of values) have as the range of its values all
+            determinations which render the statement in which it occurs significant.
+            Thus when a text-book of logic asserts that <q><m>A</m> is <m>A</m>,</q> without any indication
+            as to what <m>A</m> may be, what is meant is that <em>any</em> statement of the form
+            <q><m>A</m> is <m>A</m></q> is true.  We may call a variable <em>restricted</em> when its values are
+            confined to some only of those of which it is capable; otherwise, we shall call
+            it <em>unrestricted</em>.  Thus when an unrestricted variable occurs, it represents any
+            object such that the statement concerned can be made significantly (<em>i.e.</em> either
+            truly or falsely) concerning that object.  For the purposes of logic, the
+            unrestricted variable is more convenient than the restricted variable, and we
+            shall always employ it.  We shall find that the unrestricted variable is still
+            subject to limitations imposed by the manner of its occurrence, <em>i.e.</em> things
+            which can be said significantly concerning a proposition cannot be said
+            significantly concerning a class or a relation, and so on.  But the limitations
+            to which the unrestricted variable is subject do not need to be explicitly
+            indicated, since they are the limits of significance of the statement in which
+            the variable occurs, and are therefore intrinsically determined by this
+            statement.  This will be more fully explained later<fn>Cf. <xref ref="intro-ch2" text="custom">Chapter II</xref> of the Introduction.</fn>.
+        </p>
+        <p>
+            To sum up, the three salient facts connected with the use of the variable
+            are: (1) that a variable is ambiguous in its denotation and accordingly undefined;
+            (2) that a variable preserves a recognizable identity in various occurrences
+            throughout the same context, so that many variables can occur together in the
+            <!-- page 5 (PDF 57) -->
+            same context each with its separate identity; and (3) that either the range of
+            possible determinations of two variables may be the same, so that a possible
+            determination of one variable is also a possible determination of the other, or
+            the ranges of two variables may be different, so that, if a possible
+            determination of one variable is given to the other, the resulting complete phrase is
+            meaningless instead of becoming a complete unambiguous proposition (true
+            or false) as would be the case if all variables in it had been given any <em>suitable</em>
+            determinations.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-letters">
+        <title>The uses of various letters</title>
+        <p>
+            Variables will be denoted by single letters, and
+            so will certain constants; but a letter which has once been assigned to a constant
+            by a definition must not afterwards be used to denote a variable.  The small
+            letters of the ordinary alphabet will all be used for variables, except <m>p</m> and <m>s</m>
+            after <xref ref="star-40" text="custom">*40</xref>, in which constant meanings are assigned to these two letters.  The
+            following capital letters will receive constant meanings: <m>B</m>, <m>C</m>, <m>D</m>, <m>E</m>, <m>F</m>, <m>I</m> and <m>J</m>.
+            Among small Greek letters, we shall give constant meanings to <m>\in</m>, <m>\iota</m> and (at a
+            later stage) to <m>\eta</m>, <m>\theta</m> and <m>\omega</m>.  Certain Greek capitals will from time to time be
+            introduced for constants, but Greek capitals will not be used for variables.  Of
+            the remaining letters, <m>p</m>, <m>q</m>, <m>r</m> will be called <em>propositional letters</em>, and will stand
+            for variable propositions (except that, from <xref ref="star-40" text="custom">*40</xref> onwards, <m>p</m> must not be used
+            for a variable); <m>f</m>, <m>g</m>, <m>\phi</m>, <m>\psi</m>, <m>\chi</m>, <m>\theta</m> and (until <xref ref="star-33" text="custom">*33</xref>) <m>F</m> will be called <em>functional
+            letters</em>, and will be used for variable functions.
+        </p>
+        <p>
+            The small Greek letters not already mentioned will be used for variables
+            whose values are classes, and will be referred to simply as <em>Greek letters</em>.  Ordinary
+            capital letters not already mentioned will be used for variables whose values
+            are relations, and will be referred to simply as <em>capital letters</em>.  Ordinary small
+            letters other than <m>p</m>, <m>q</m>, <m>r</m>, <m>s</m>, <m>f</m>, <m>g</m> will be used for variables whose values are not
+            known to be functions, classes, or relations; these letters will be referred to
+            simply as <em>small Latin letters</em>.
+        </p>
+        <p>
+            After the early part of the work, variable propositions and variable functions
+            will hardly ever occur.  We shall then have three main kinds of variables:
+            variable classes, denoted by small Greek letters; variable relations, denoted by
+            capitals; and variables not given as necessarily classes or relations, which will
+            be denoted by small Latin letters.
+        </p>
+        <p>
+            In addition to this usage of small Greek letters for variable classes, capital
+            letters for variable relations, small Latin letters for variables of type wholly
+            undetermined by the context (these arise from the possibility of <q>systematic
+            ambiguity,</q> explained later in the explanations of the theory of types), the
+            reader need only remember that all letters represent variables, unless they have
+            been defined as constants in some previous place in the book.  In general the
+            structure of the context determines the scope of the variables contained in it;
+            but the special indication of the nature of the variables employed, as here
+            proposed, saves considerable labour of thought.
+        </p>
+    </paragraphs>
+
+    <!-- page 6 (PDF 58) -->
+    <paragraphs xml:id="intro-ch1-fundamental-functions">
+        <title>The fundamental functions of propositions</title>
+        <p>
+            An aggregation of propositions,
+            considered as wholes not necessarily unambiguously determined, into a single
+            proposition more complex than its constituents, is a function <em>with propositions
+            as arguments</em>.  The general idea of such an aggregation of propositions, or of
+            variables representing propositions, will not be employed in this work.  But
+            there are four special cases which are of fundamental importance, since all the
+            aggregations of subordinate propositions into one complex proposition which
+            occur in the sequel are formed out of them step by step.
+        </p>
+        <p>
+            They are (1) the Contradictory Function, (2) the Logical Sum, or
+            Disjunctive Function, (3) the Logical Product, or Conjunctive Function, (4) the
+            Implicative Function.  These functions in the sense in which they are required
+            in this work are not all independent; and if two of them are taken as primitive
+            undefined ideas, the other two can be defined in terms of them.  It is to some
+            extent<mdash/>though not entirely<mdash/>arbitrary as to which functions are taken as
+            primitive.  Simplicity of primitive ideas and symmetry of treatment seem to
+            be gained by taking the first two functions as primitive ideas.
+        </p>
+        <p>
+            The Contradictory Function with argument <m>p</m>, where <m>p</m> is any proposition,
+            is the proposition which is the contradictory of <m>p</m>, that is, the proposition
+            asserting that <m>p</m> is not true.  This is denoted by <m>{\sim}p</m>.  Thus <m>{\sim}p</m> is the
+            contradictory function with <m>p</m> as argument and means the negation of the
+            proposition <m>p</m>.  It will also be referred to as the proposition not-<m>p</m>.  Thus <m>{\sim}p</m>
+            means not-<m>p</m>, which means the negation of <m>p</m>.
+        </p>
+        <p>
+            The Logical Sum is a propositional function with two arguments <m>p</m> and <m>q</m>,
+            and is the proposition asserting <m>p</m> or <m>q</m> disjunctively, that is, asserting that at
+            least one of the two <m>p</m> and <m>q</m> is true.  This is denoted by <m>p \vee q</m>.  Thus <m>p \vee q</m> is
+            the logical sum with <m>p</m> and <m>q</m> as arguments.  It is also called the logical sum of
+            <m>p</m> and <m>q</m>.  Accordingly <m>p \vee q</m> means that at least <m>p</m> or <m>q</m> is true, not excluding the
+            case in which both are true.
+        </p>
+        <p>
+            The Logical Product is a propositional function with two arguments <m>p</m> and
+            <m>q</m>, and is the proposition asserting <m>p</m> and <m>q</m> conjunctively, that is, asserting that
+            both <m>p</m> and <m>q</m> are true.  This is denoted by <m>p \mathpunct{.} q</m>, or<mdash/>in order to make the dots
+            act as brackets in a way to be explained immediately<mdash/>by <m>p : q</m>, or by <m>p :. q</m>,
+            or by <m>p :: q</m>.  Thus <m>p \mathpunct{.} q</m> is the logical product with <m>p</m> and <m>q</m> as arguments.  It
+            is also called the logical product of <m>p</m> and <m>q</m>.  Accordingly <m>p \mathpunct{.} q</m> means that both
+            <m>p</m> and <m>q</m> are true.  It is easily seen that this function can be defined in terms
+            of the two preceding functions.  For when <m>p</m> and <m>q</m> are both true it must be
+            false that either <m>{\sim}p</m> or <m>{\sim}q</m> is true.  Hence in this book <m>p \mathpunct{.} q</m> is merely a
+            shortened form of symbolism for
+            <md>
+                <mrow>{\sim}({\sim}p \vee {\sim}q).</mrow>
+            </md>
+            If any further idea attaches to the proposition <q>both <m>p</m> and <m>q</m> are true,</q> it is
+            not required here.
+        </p>
+
+        <!-- page 7 (PDF 59) -->
+        <p>
+            The Implicative Function is a propositional function with two arguments
+            <m>p</m> and <m>q</m>, and is the proposition that either not-<m>p</m> or <m>q</m> is true, that is, it is the
+            proposition <m>{\sim}p \vee q</m>.  Thus if <m>p</m> is true, <m>{\sim}p</m> is false, and accordingly the only
+            alternative left by the proposition <m>{\sim}p \vee q</m> is that <m>q</m> is true.  In other words
+            if <m>p</m> and <m>{\sim}p \vee q</m> are both true, then <m>q</m> is true.  In this sense the proposition
+            <m>{\sim}p \vee q</m> will be quoted as stating that <m>p</m> implies <m>q</m>.  The idea contained in
+            this propositional function is so important that it requires a symbolism which
+            with direct simplicity represents the proposition as connecting <m>p</m> and <m>q</m>
+            without the intervention of <m>{\sim}p</m>.  But <q>implies</q> as used here expresses
+            nothing else than the connection between <m>p</m> and <m>q</m> also expressed by the
+            disjunction <q>not-<m>p</m> or <m>q</m>.</q>  The symbol employed for <q><m>p</m> implies <m>q</m>,</q> <em>i.e.</em> for
+            <q><m>{\sim}p \vee q</m>,</q> is <q><m>p \supset q</m>.</q>  This symbol may also be read <q>if <m>p</m>, then <m>q</m>.</q>  The
+            association of implication with the use of an apparent variable produces
+            an extension called <q>formal implication.</q>  This is explained later: it is an
+            idea derivative from <q>implication</q> as here defined.  When it is necessary
+            explicitly to discriminate <q>implication</q> from <q>formal implication,</q> it is called
+            <q>material implication.</q>  Thus <q>material implication</q> is simply <q>implication</q>
+            as here defined.  The process of inference, which in common usage is often
+            confused with implication, is explained immediately.
+        </p>
+        <p>
+            These four functions of propositions are the fundamental constant (<em>i.e.</em>
+            definite) propositional functions with <em>propositions as arguments</em>, and all other
+            constant propositional functions with propositions as arguments, so far as they
+            are required in the present work, are formed out of them by successive steps.
+            No <em>variable</em> propositional functions of this kind occur in this work.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-equivalence">
+        <title>Equivalence</title>
+        <p>
+            The simplest example of the formation of a more complex
+            function of propositions by the use of these four fundamental forms is furnished
+            by <q>equivalence.</q>  Two propositions <m>p</m> and <m>q</m> are said to be <q>equivalent</q>
+            when <m>p</m> implies <m>q</m> and <m>q</m> implies <m>p</m>.  This relation between <m>p</m> and <m>q</m> is denoted
+            by <q><m>p \equiv q</m>.</q>  Thus <q><m>p \equiv q</m></q> stands for <q><m>(p \supset q) \mathpunct{.} (q \supset p)</m>.</q>  It is easily seen that
+            two propositions are equivalent when, and only when, they are both true or
+            are both false.  Equivalence rises in the scale of importance when we come
+            to <q>formal implication</q> and thus to <q>formal equivalence.</q>  It must not
+            be supposed that two propositions which are equivalent are in any sense
+            identical or even remotely concerned with the same topic.  Thus <q>Newton
+            was a man</q> and <q>the sun is hot</q> are equivalent as being both true, and
+            <q>Newton was not a man</q> and <q>the sun is cold</q> are equivalent as being both
+            false.  But here we have anticipated deductions which follow later from our
+            formal reasoning.  Equivalence in its origin is merely mutual implication as
+            stated above.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-truth-values">
+        <title>Truth-values</title>
+        <p>
+            The <q>truth-value</q> of a proposition is <em>truth</em> if it is true,
+            and <em>falsehood</em> if it is false<fn>This phrase is due to Frege.</fn>.  It will be observed that the truth-values of
+            <!-- page 8 (PDF 60) -->
+            <m>p \vee q</m>, <m>p \mathpunct{.} q</m>, <m>p \supset q</m>, <m>{\sim}p</m>, <m>p \equiv q</m> depend only upon those of <m>p</m> and <m>q</m>, namely the
+            truth-value of <q><m>p \vee q</m></q> is truth if the truth-value of either <m>p</m> or <m>q</m> is truth,
+            and is falsehood otherwise; that of <q><m>p \mathpunct{.} q</m></q> is truth if that of both <m>p</m> and <m>q</m> is
+            truth, and is falsehood otherwise; that of <q><m>p \supset q</m></q> is truth if either that of <m>p</m>
+            is falsehood or that of <m>q</m> is truth; that of <q><m>{\sim}p</m></q> is the opposite of that of <m>p</m>;
+            and that of <q><m>p \equiv q</m></q> is truth if <m>p</m> and <m>q</m> have the same truth-value, and is
+            falsehood otherwise.  Now the only ways in which propositions will occur
+            in the present work are ways derived from the above by combinations and
+            repetitions.  Hence it is easy to see (though it cannot be formally proved
+            except in each particular case) that if a proposition <m>p</m> occurs in any
+            proposition <m>f(p)</m> which we shall ever have occasion to deal with, the truth-value
+            of <m>f(p)</m> will depend, not upon the particular proposition <m>p</m>, but only upon
+            its truth-value; <em>i.e.</em> if <m>p \equiv q</m>, we shall have <m>f(p) \equiv f(q)</m>.  Thus whenever two
+            propositions are known to be equivalent, either may be substituted for the
+            other in any formula with which we shall have occasion to deal.
+        </p>
+        <p>
+            We may call a function <m>f(p)</m> a <q>truth-function</q> when its argument <m>p</m> is
+            a proposition, and the truth-value of <m>f(p)</m> depends only upon the
+            truth-value of <m>p</m>.  Such functions are by no means the only common functions of
+            propositions.  For example, <q><m>A</m> believes <m>p</m></q> is a function of <m>p</m> which will
+            vary its truth-value for different arguments having the same truth-value:
+            <m>A</m> may believe one true proposition without believing another, and may
+            believe one false proposition without believing another.  Such functions
+            are not excluded from our consideration, and are included in the scope of
+            any general propositions we may make about functions; but the particular
+            functions of propositions which we shall have occasion to construct or to
+            consider explicitly are all truth-functions.  This fact is closely connected with a
+            characteristic of mathematics, namely, that mathematics is always concerned
+            with extensions rather than intensions.  The connection, if not now obvious, will
+            become more so when we have considered the theory of classes and relations.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-assertion-sign">
+        <title>Assertion-sign</title>
+        <p>
+            The sign <q><m>\vdash</m>,</q> called the <q>assertion-sign,</q> means that
+            what follows is asserted.  It is required for distinguishing a complete
+            proposition, which we assert, from any subordinate propositions contained in it but
+            not asserted.  In ordinary written language a sentence contained between full
+            stops denotes an asserted proposition, and if it is false the book is in error.
+            The sign <q><m>\vdash</m></q> prefixed to a proposition serves this same purpose in our
+            symbolism.  For example, if <q><m>\vdash (p \supset p)</m></q> occurs, it is to be taken as a complete
+            assertion convicting the authors of error unless the proposition <q><m>p \supset p</m></q> is
+            true (as it is).  Also a proposition stated in symbols without this sign <q><m>\vdash</m></q>
+            prefixed is not asserted, and is merely put forward for consideration, or as a
+            subordinate part of an asserted proposition.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-inference">
+        <title>Inference</title>
+        <p>
+            The process of inference is as follows: a proposition <q><m>p</m></q> is
+            asserted, and a proposition <q><m>p</m> implies <m>q</m></q> is asserted, and then as a sequel
+            <!-- page 9 (PDF 61) -->
+            the proposition <q><m>q</m></q> is asserted.  The trust in inference is the belief that if the
+            two former assertions are not in error, the final assertion is not in error.
+            Accordingly whenever, in symbols, where <m>p</m> and <m>q</m> have of course special
+            determinations,
+            <!-- In the three displays of this page the quotation marks are part of the display, -->
+            <!-- written as the characters themselves, since a display can hold no q element.    -->
+            <md>
+                <mrow>\text{“}\vdash p\text{”} \text{ and } \text{“}\vdash (p \supset q)\text{”}</mrow>
+            </md>
+            have occurred, then <q><m>\vdash q</m></q> will occur if it is desired to put it on record.  The
+            process of the inference cannot be reduced to symbols.  Its sole record is the
+            occurrence of <q><m>\vdash q</m>.</q>  It is of course convenient, even at the risk of repetition,
+            to write <q><m>\vdash p</m></q> and <q><m>\vdash (p \supset q)</m></q> in close juxtaposition before proceeding to
+            <q><m>\vdash q</m></q> as the result of an inference.  When this is to be done, for the sake of
+            drawing attention to the inference which is being made, we shall write
+            instead
+            <md>
+                <mrow>\text{“}\vdash p \supset \vdash q,\text{”}</mrow>
+            </md>
+            which is to be considered as a mere abbreviation of the threefold statement
+            <md>
+                <mrow>\text{“}\vdash p\text{”} \text{ and } \text{“}\vdash (p \supset q)\text{”} \text{ and } \text{“}\vdash q.\text{”}</mrow>
+            </md>
+            Thus <q><m>\vdash p \supset \vdash q</m></q> may be read <q><m>p</m>, therefore <m>q</m>,</q> being in fact the same
+            abbreviation, essentially, as this is; for <q><m>p</m>, therefore <m>q</m></q> does not explicitly
+            state, what is part of its meaning, that <m>p</m> implies <m>q</m>.  An inference is the
+            dropping of a true premiss; it is the dissolution of an implication.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-dots">
+        <title>The use of dots</title>
+        <p xml:id="intro-ch1-dots-rule">
+            Dots on the line of the symbols have two uses, one to
+            bracket off propositions, the other to indicate the logical product of two
+            propositions.  Dots immediately preceded or followed by <q><m>\vee</m></q> or <q><m>\supset</m></q> or
+            <q><m>\equiv</m></q> or <q><m>\vdash</m>,</q> or by <q><m>(x)</m>,</q> <q><m>(x, y)</m>,</q> <q><m>(x, y, z)</m></q><ellipsis/> or <q><m>(\exists x)</m>,</q> <q><m>(\exists x, y)</m>,</q> <q><m>(\exists x, y, z)</m></q><ellipsis/>
+            <!-- The page shows a speck over the z of the first "(x, y, z)" (PDF 61); read as z. -->
+            or <q><m>[(\text{℩}x) (\phi x)]</m></q> or <q><m>[R\text{‘}y]</m></q> or analogous expressions, serve to bracket off a
+            proposition; dots occurring otherwise serve to mark a logical product.  The
+            general principle is that a larger number of dots indicates an outside bracket,
+            a smaller number indicates an inside bracket.  The exact rule as to the scope
+            of the bracket indicated by dots is arrived at by dividing the occurrences of
+            dots into three groups which we will name I, II, and III.  Group I consists of
+            dots adjoining a sign of implication (<m>\supset</m>) or of equivalence (<m>\equiv</m>) or of disjunction
+            (<m>\vee</m>) or of equality by definition (<m>= \text{Df}</m>).  Group II consists of dots following
+            brackets indicative of an apparent variable, such as <m>(x)</m> or <m>(x, y)</m> or <m>(\exists x)</m> or
+            <m>(\exists x, y)</m> or <m>[(\text{℩}x) (\phi x)]</m> or analogous expressions<fn>The meaning of these expressions will be explained later, and examples of the use of dots in
+            connection with them will be given on <xref ref="intro-ch1-dots-examples-2" text="custom">pp. 16, 17</xref>.</fn>.  Group III consists of dots
+            which stand between propositions in order to indicate a logical product.
+            Group I is of greater force than Group II, and Group II than Group III.
+            The scope of the bracket indicated by any collection of dots extends backwards
+            or forwards beyond any <em>smaller</em> number of dots, or any <em>equal</em> number from a
+            group of less force, until we reach either the end of the asserted proposition
+            or a <em>greater</em> number of dots or an <em>equal</em> number belonging to a group of
+            equal or superior force.  Dots indicating a logical product have a scope which
+            works both backwards and forwards; other dots only work away from the
+            <!-- page 10 (PDF 62) -->
+            adjacent sign of disjunction, implication, or equivalence, or forward from the
+            adjacent symbol of one of the other kinds enumerated in Group II.
+        </p>
+        <p>
+            Some examples will serve to illustrate the use of dots.
+        </p>
+        <p>
+            <q><m>p \vee q \mathpunct{.} \supset \mathpunct{.} q \vee p</m></q> means the proposition <q><sq><m>p</m> or <m>q</m></sq> implies <sq><m>q</m> or <m>p</m>.</sq></q>  When
+            we <em>assert</em> this proposition, instead of merely considering it, we write
+            <md>
+                <mrow>\text{“}\vdash : p \vee q \mathpunct{.} \supset \mathpunct{.} q \vee p,\text{”}</mrow>
+            </md>
+            where the two dots after the assertion-sign show that what is asserted is the
+            whole of what follows the assertion-sign, since there are not as many as two
+            dots anywhere else.  If we had written <q><m>p : \vee : q \mathpunct{.} \supset \mathpunct{.} q \vee p</m>,</q> that would mean
+            the proposition <q>either <m>p</m> is true, or <m>q</m> implies <sq><m>q</m> or <m>p</m>.</sq></q>  If we wished to assert
+            this, we should have to put three dots after the assertion-sign.  If we had
+            written <q><m>p \vee q \mathpunct{.} \supset \mathpunct{.} q : \vee : p</m>,</q> that would mean the proposition <q>either <sq><m>p</m> or <m>q</m></sq>
+            implies <m>q</m>, or <m>p</m> is true.</q>  The forms <q><m>p \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} q \vee p</m></q> and <q><m>p \vee q \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} p</m></q>
+            have no meaning.
+        </p>
+        <p>
+            <q><m>p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r</m></q> will mean <q>if <m>p</m> implies <m>q</m>, then if <m>q</m> implies <m>r</m>,
+            <m>p</m> implies <m>r</m>.</q>  If we wish to assert this (which is true) we write
+            <md>
+                <mrow>\text{“}\vdash :. p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r.\text{”}</mrow>
+            </md>
+            Again <q><m>p \supset q \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset \mathpunct{.} p \supset r</m></q> will mean <q>if <sq><m>p</m> implies <m>q</m></sq> implies <sq><m>q</m>
+            implies <m>r</m>,</sq> then <m>p</m> implies <m>r</m>.</q>  This is in general untrue.  (Observe that
+            <q><m>p \supset q</m></q> is sometimes most conveniently read as <q><m>p</m> implies <m>q</m>,</q> and sometimes
+            as <q>if <m>p</m>, then <m>q</m>.</q>)  <q><m>p \supset q \mathpunct{.} q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r</m></q> will mean <q>if <m>p</m> implies <m>q</m>, and
+            <m>q</m> implies <m>r</m>, then <m>p</m> implies <m>r</m>.</q>  In this formula, the first dot indicates a logical
+            product; hence the scope of the second dot extends backwards to the
+            beginning of the proposition.  <q><m>p \supset q : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r</m></q> will mean <q><m>p</m> implies <m>q</m>; and
+            if <m>q</m> implies <m>r</m>, then <m>p</m> implies <m>r</m>.</q>  (This is not true in general.)  Here the two
+            dots indicate a logical product; since two dots do not occur anywhere else, the
+            scope of these two dots extends backwards to the beginning of the proposition,
+            and forwards to the end.
+        </p>
+        <p>
+            <q><m>p \vee q \mathpunct{.} \supset :. p \mathpunct{.} \vee \mathpunct{.} q \supset r : \supset \mathpunct{.} p \vee r</m></q> will mean <q>if either <m>p</m> or <m>q</m> is true, then
+            if either <m>p</m> or <sq><m>q</m> implies <m>r</m></sq> is true, it follows that either <m>p</m> or <m>r</m> is true.</q>  If
+            this is to be asserted, we must put four dots after the assertion-sign, thus:
+            <md>
+                <mrow>\text{“}\vdash :: p \vee q \mathpunct{.} \supset :. p \mathpunct{.} \vee \mathpunct{.} q \supset r : \supset \mathpunct{.} p \vee r.\text{”}</mrow>
+            </md>
+            (This proposition is proved in the body of the work; it is *2·75.<!-- XREF: *2·75 in star-2 -->)  If we wish
+            to assert (what is equivalent to the above) the proposition: <q>if either <m>p</m> or <m>q</m>
+            is true, and either <m>p</m> or <sq><m>q</m> implies <m>r</m></sq> is true, then either <m>p</m> or <m>r</m> is true,</q> we
+            write
+            <md>
+                <mrow>\text{“}\vdash :. p \vee q : p \mathpunct{.} \vee \mathpunct{.} q \supset r : \supset \mathpunct{.} p \vee r.\text{”}</mrow>
+            </md>
+            Here the first pair of dots indicates a logical product, while the second pair
+            does not.  Thus the scope of the second pair of dots passes over the first pair,
+            and back until we reach the three dots after the assertion-sign.
+        </p>
+        <p>
+            Other uses of dots follow the same principles, and will be explained as
+            they are introduced.  In reading a proposition, the dots should be noticed
+            <!-- page 11 (PDF 63) -->
+            first, as they show its structure.  In a proposition containing several signs of
+            implication or equivalence, the one with the greatest number of dots before
+            or after it is the <em>principal</em> one: everything that goes before this one is stated
+            by the proposition to imply or be equivalent to everything that comes after it.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-definitions">
+        <title>Definitions</title>
+        <p>
+            A definition is a declaration that a certain newly-introduced
+            <!-- The page shows a speck over the first e of "declaration" (PDF 63). -->
+            symbol or combination of symbols is to mean the same as a certain other
+            combination of symbols of which the meaning is already known.  Or, if the
+            defining combination of symbols is one which only acquires meaning when
+            combined in a suitable manner with other symbols<fn>This case will be fully considered in <xref ref="intro-ch3" text="custom">Chapter III</xref> of the Introduction.  It need not further
+            concern us at present.</fn>, what is meant is that
+            any combination of symbols in which the newly-defined symbol or combination
+            of symbols occurs is to have that meaning (if any) which results from
+            substituting the defining combination of symbols for the newly-defined symbol or
+            combination of symbols wherever the latter occurs.  We will give the names
+            of <em>definiendum</em> and <em>definiens</em> respectively to what is defined and to that which
+            it is defined as meaning.  We express a definition by putting the <em>definiendum</em>
+            to the left and the <em>definiens</em> to the right, with the sign <q><m>=</m></q> between, and the
+            letters <q>Df</q> to the right of the <em>definiens</em>.  It is to be understood that the
+            sign <q><m>=</m></q> and the letters <q>Df</q> are to be regarded as together forming one
+            symbol.  The sign <q><m>=</m></q> without the letters <q>Df</q> will have a different meaning,
+            to be explained shortly.
+        </p>
+        <p>
+            An example of a definition is
+            <md>
+                <mrow>p \supset q \mathpunct{.} = \mathpunct{.} {\sim}p \vee q \quad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            It is to be observed that a definition is, strictly speaking, no part of the
+            subject in which it occurs.  For a definition is concerned wholly with the
+            symbols, not with what they symbolise.  Moreover it is not true or false,
+            being the expression of a volition, not of a proposition.  (For this reason,
+            definitions are not preceded by the assertion-sign.)  Theoretically, it is
+            unnecessary ever to give a definition: we might always use the <em>definiens</em>
+            instead, and thus wholly dispense with the <em>definiendum</em>.  Thus although we
+            employ definitions and do not define <q>definition,</q> yet <q>definition</q> does not
+            appear among our primitive ideas, because the definitions are no part of our
+            subject, but are, strictly speaking, mere typographical conveniences.
+            Practically, of course, if we introduced no definitions, our formulae would very soon
+            become so lengthy as to be unmanageable; but theoretically, all definitions are
+            superfluous.
+        </p>
+        <p>
+            In spite of the fact that definitions are theoretically superfluous, it is
+            nevertheless true that they often convey more important information than is
+            contained in the propositions in which they are used.  This arises from two
+            causes.  First, a definition usually implies that the <em>definiens</em> is worthy of
+            careful consideration.  Hence the collection of definitions embodies our choice
+            <!-- page 12 (PDF 64) -->
+            of subjects and our judgment as to what is most important.  Secondly, when
+            what is defined is (as often occurs) something already familiar, such as cardinal
+            or ordinal numbers, the definition contains an analysis of a common idea, and
+            may therefore express a notable advance.  Cantor's definition of the continuum
+            illustrates this: his definition amounts to the statement that what he is
+            defining is the object which has the properties commonly associated with the
+            word <q>continuum,</q> though what precisely constitutes these properties had
+            not before been known.  In such cases, a definition is a <q>making definite</q>: it
+            gives definiteness to an idea which had previously been more or less vague.
+        </p>
+        <p>
+            For these reasons, it will be found, in what follows, that the definitions
+            <!-- After "follows" the page shows a comma with a faint speck above it, like a semicolon (PDF 64); read as a comma. -->
+            are what is most important, and what most deserves the reader's prolonged
+            attention.
+        </p>
+        <p>
+            Some important remarks must be made respecting the variables occurring
+            in the <em>definiens</em> and the <em>definiendum</em>.  But these will be deferred till the
+            notion of an <q>apparent variable</q> has been introduced, when the subject can be
+            considered as a whole.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-summary">
+        <title>Summary of preceding statements</title>
+        <p>
+            There are, in the above, three
+            primitive ideas which are not <q>defined</q> but only descriptively explained.  Their
+            primitiveness is only relative to our exposition of logical connection and is
+            not absolute; though of course such an exposition gains in importance
+            according to the simplicity of its primitive ideas.  These ideas are symbolised
+            by <q><m>{\sim}p</m></q> and <q><m>p \vee q</m>,</q> and by <q><m>\vdash</m></q> prefixed to a proposition.
+        </p>
+        <p>
+            Three definitions have been introduced:
+            <md>
+                <mrow>\amp p \mathpunct{.} q \mathpunct{.} = \mathpunct{.} {\sim}({\sim}p \vee {\sim}q) \quad \amp \text{Df,}</mrow>
+                <mrow>\amp p \supset q \mathpunct{.} = \mathpunct{.} {\sim}p \vee q \quad \amp \text{Df,}</mrow>
+                <mrow>\amp p \equiv q \mathpunct{.} = \mathpunct{.} p \supset q \mathpunct{.} q \supset p \quad \amp \text{Df.}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-primitive-propositions">
+        <title>Primitive propositions</title>
+        <p>
+            Some propositions must be assumed without proof,
+            since all inference proceeds from propositions previously asserted.  These, as
+            far as they concern the functions of propositions mentioned above, will be
+            found stated in <xref ref="star-1" text="custom">*1</xref>, where the formal and continuous exposition of the subject
+            commences.  Such propositions will be called <q>primitive propositions.</q>  These,
+            like the primitive ideas, are to some extent a matter of arbitrary choice; though,
+            as in the previous case, a logical system grows in importance according as the
+            primitive propositions are few and simple.  It will be found that owing to the
+            weakness of the imagination in dealing with simple abstract ideas no very
+            great stress can be laid upon their obviousness.  They are obvious to the
+            instructed mind, but then so are many propositions which cannot be quite true,
+            as being disproved by their contradictory consequences.  The proof of a logical
+            system is its adequacy and its coherence.  That is: (1) the system must embrace
+            among its deductions all those propositions which we believe to be true and
+            capable of deduction from logical premisses alone, though possibly they may
+            <!-- page 13 (PDF 65) -->
+            require some slight limitation in the form of an increased stringency of
+            enunciation; and (2) the system must lead to no contradictions, namely in pursuing
+            our inferences we must never be led to assert both <m>p</m> and not-<m>p</m>, <em>i.e.</em> both <q><m>\vdash \mathpunct{.} p</m></q>
+            and <q><m>\vdash \mathpunct{.} {\sim}p</m></q> cannot legitimately appear.
+        </p>
+        <p>
+            The following are the primitive propositions employed in the calculus of
+            propositions.  The letters <q>Pp</q> stand for <q>primitive proposition.</q>
+        </p>
+        <!-- The primitive propositions (2) to (6) stand each on a line of its own, beginning  -->
+        <!-- at the paragraph indent; they are displays here, with the label inside.            -->
+        <p xml:id="intro-ch1-pp-1">
+            (1) Anything implied by a true premiss is true Pp.
+        </p>
+        <p>
+            This is the rule which justifies inference.
+        </p>
+        <p xml:id="intro-ch1-pp-2">
+            <md>
+                <mrow>\text{(2)}\quad \vdash : p \vee p \mathpunct{.} \supset \mathpunct{.} p \quad \text{Pp,}</mrow>
+            </md>
+            <em>i.e.</em> if <m>p</m> or <m>p</m> is true, then <m>p</m> is true.
+        </p>
+        <p xml:id="intro-ch1-pp-3">
+            <md>
+                <mrow>\text{(3)}\quad \vdash : q \mathpunct{.} \supset \mathpunct{.} p \vee q \quad \text{Pp,}</mrow>
+            </md>
+            <em>i.e.</em> if <m>q</m> is true, then <m>p</m> or <m>q</m> is true.
+        </p>
+        <p xml:id="intro-ch1-pp-4">
+            <md>
+                <mrow>\text{(4)}\quad \vdash : p \vee q \mathpunct{.} \supset \mathpunct{.} q \vee p \quad \text{Pp,}</mrow>
+            </md>
+            <em>i.e.</em> if <m>p</m> or <m>q</m> is true, then <m>q</m> or <m>p</m> is true.
+        </p>
+        <p xml:id="intro-ch1-pp-5">
+            <md>
+                <mrow>\text{(5)}\quad \vdash : p \vee (q \vee r) \mathpunct{.} \supset \mathpunct{.} q \vee (p \vee r) \quad \text{Pp,}</mrow>
+            </md>
+            <em>i.e.</em> if either <m>p</m> is true or <q><m>q</m> or <m>r</m></q> is true, then either <m>q</m> is true or <q><m>p</m> or <m>r</m></q> is
+            true.
+        </p>
+        <p xml:id="intro-ch1-pp-6">
+            <md>
+                <mrow>\text{(6)}\quad \vdash :. q \supset r \mathpunct{.} \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} p \vee r \quad \text{Pp,}</mrow>
+            </md>
+            <em>i.e.</em> if <m>q</m> implies <m>r</m>, then <q><m>p</m> or <m>q</m></q> implies <q><m>p</m> or <m>r</m>.</q>
+        </p>
+        <p xml:id="intro-ch1-pp-7">
+            (7) Besides the above primitive propositions, we require a primitive
+            proposition called <q>the axiom of identification of real variables.</q>  When we have
+            separately asserted two different functions of <m>x</m>, where <m>x</m> is undetermined, it
+            is often important to know whether we can identify the <m>x</m> in one assertion
+            with the <m>x</m> in the other.  This will be the case<mdash/>so our axiom allows us to
+            infer<mdash/>if both assertions present <m>x</m> as the argument to some one function, that
+            is to say, if <m>\phi x</m> is a constituent in both assertions (whatever propositional
+            function <m>\phi</m> may be), or, more generally, if <m>\phi (x, y, z, \ldots)</m> is a constituent in one
+            assertion, and <m>\phi (x, u, v, \ldots)</m> is a constituent in the other.  This axiom introduces
+            notions which have not yet been explained; for a fuller account, see the remarks
+            accompanying *3·03, *1·7, *1·71, and *1·72<!-- XREF: *3·03 in star-3; *1·7, *1·71, *1·72 in star-1 --> (which is the statement of this
+            axiom) in the body of the work, as well as the explanation of propositional
+            functions and ambiguous assertion to be given shortly.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-simple-propositions">
+        <title>Some simple propositions</title>
+        <p>
+            In addition to the primitive propositions we
+            have already mentioned, the following are among the most important of the
+            elementary properties of propositions appearing among the deductions.
+        </p>
+        <p>
+            The law of excluded middle:
+            <md>
+                <mrow>\vdash \mathpunct{.} p \vee {\sim}p.</mrow>
+            </md>
+            This is *2·11<!-- XREF: *2·11 in star-2 --> below.  We shall indicate in brackets the numbers given to the
+            following propositions in the body of the work.
+        </p>
+        <p>
+            The law of contradiction (*3·24<!-- XREF: *3·24 in star-3 -->).
+            <md>
+                <mrow>\vdash \mathpunct{.} {\sim}(p \mathpunct{.} {\sim}p).</mrow>
+            </md>
+        </p>
+        <!-- page 14 (PDF 66) -->
+        <!-- The bracketed star numbers at the left of the displays on this page refer to   -->
+        <!-- propositions of *4 (star-4); a display cannot hold a link, so they are written -->
+        <!-- as printed.                                                                     -->
+        <p>
+            The law of double negation (*4·13<!-- XREF: *4·13 in star-4 -->):
+            <md>
+                <mrow>\vdash \mathpunct{.} p \equiv {\sim}({\sim}p).</mrow>
+            </md>
+        </p>
+        <p>
+            The principle of <em>transposition</em>, <em>i.e.</em> <q>if <m>p</m> implies <m>q</m>, then not-<m>q</m> implies not-<m>p</m>,</q>
+            and vice versa: this principle has various forms, namely
+            <md>
+                <mrow>\text{(*4·1)} \amp \vdash : p \supset q \mathpunct{.} \equiv \mathpunct{.} {\sim}q \supset {\sim}p,</mrow>
+                <mrow>\text{(*4·11)} \amp \vdash : p \equiv q \mathpunct{.} \equiv \mathpunct{.} {\sim}p \equiv {\sim}q,</mrow>
+                <mrow>\text{(*4·14)} \amp \vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r : \equiv : p \mathpunct{.} {\sim}r \mathpunct{.} \supset \mathpunct{.} {\sim}q,</mrow>
+            </md>
+            as well as others which are variants of these.
+        </p>
+        <p>
+            The law of tautology, in the two forms:
+            <md>
+                <mrow>\text{(*4·24)} \amp \vdash : p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} p,</mrow>
+                <mrow>\text{(*4·25)} \amp \vdash : p \mathpunct{.} \equiv \mathpunct{.} p \vee p,</mrow>
+            </md>
+            <em>i.e.</em> <q><m>p</m> is true</q> is equivalent to <q><m>p</m> is true and <m>p</m> is true,</q> as well as to <q><m>p</m> is true
+            or <m>p</m> is true.</q>  From a formal point of view, it is through the law of tautology
+            and its consequences that the algebra of logic is chiefly distinguished from
+            ordinary algebra.
+        </p>
+        <p>
+            The law of absorption:
+            <md>
+                <mrow>\text{(*4·71)}\quad \vdash :. p \supset q \mathpunct{.} \equiv : p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} q,</mrow>
+            </md>
+            <em>i.e.</em> <q><m>p</m> implies <m>q</m></q> is equivalent to <q><m>p</m> is equivalent to <m>p \mathpunct{.} q</m>.</q>  This is called the
+            law of absorption because it shows that the factor <m>q</m> in the product is absorbed
+            by the factor <m>p</m>, if <m>p</m> implies <m>q</m>.  This principle enables us to replace an
+            implication <m>(p \supset q)</m> by an equivalence <m>(p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} q)</m> whenever it is convenient to
+            do so.
+        </p>
+        <p>
+            An analogous and very important principle is the following:
+            <md>
+                <mrow>\text{(*4·73)}\quad \vdash :. q \mathpunct{.} \supset : p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} q.</mrow>
+            </md>
+        </p>
+        <p>
+            Logical addition and multiplication of propositions obey the associative
+            and commutative laws, and the distributive law in two forms, namely
+            <md>
+                <mrow>\text{(*4·4)} \amp \vdash :. p \mathpunct{.} q \vee r \mathpunct{.} \equiv : p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} r,</mrow>
+                <mrow>\text{(*4·41)} \amp \vdash :. p \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} r : \equiv : p \vee q \mathpunct{.} p \vee r.</mrow>
+            </md>
+            The second of these distinguishes the relations of logical addition and
+            multiplication from those of arithmetical addition and multiplication.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-propositional-functions">
+        <title>Propositional functions</title>
+        <p>
+            Let <m>\phi x</m> be a statement containing a variable <m>x</m>
+            and such that it becomes a proposition when <m>x</m> is given any fixed determined
+            meaning.  Then <m>\phi x</m> is called a <q>propositional function</q>; it is not a proposition,
+            since owing to the ambiguity of <m>x</m> it really makes no assertion at all.  Thus
+            <q><m>x</m> is hurt</q> really makes no assertion at all, till we have settled who <m>x</m> is.  Yet
+            owing to the individuality retained by the ambiguous variable <m>x</m>, it is an
+            ambiguous example from the collection of propositions arrived at by giving all
+            possible determinations to <m>x</m> in <q><m>x</m> is hurt</q> which yield a proposition, true or
+            false.  Also if <q><m>x</m> is hurt</q> and <q><m>y</m> is hurt</q> occur <em>in the same context</em>, where <m>y</m> is
+            <!-- page 15 (PDF 67) -->
+            another variable, then according to the determinations given to <m>x</m> and <m>y</m>, they
+            can be settled to be (possibly) the same proposition or (possibly) different
+            propositions.  But apart from some determination given to <m>x</m> and <m>y</m>, they retain
+            in that context their ambiguous differentiation.  Thus <q><m>x</m> is hurt</q> is an
+            ambiguous <q>value</q> of a propositional function.  When we wish to speak of the
+            propositional function corresponding to <q><m>x</m> is hurt,</q> we shall write <q><m>\hat{x}</m> is hurt.</q>
+            Thus <q><m>\hat{x}</m> is hurt</q> is the propositional function and <q><m>x</m> is hurt</q> is an ambiguous
+            value of that function.  Accordingly though <q><m>x</m> is hurt</q> and <q><m>y</m> is hurt</q> <em>occurring
+            in the same context</em> can be distinguished, <q><m>\hat{x}</m> is hurt</q> and <q><m>\hat{y}</m> is hurt</q> convey
+            no distinction of meaning at all.  More generally, <m>\phi x</m> is an ambiguous value of
+            the propositional function <m>\phi \hat{x}</m>, and when a definite signification <m>a</m> is substituted
+            for <m>x</m>, <m>\phi a</m> is an unambiguous value of <m>\phi \hat{x}</m>.
+        </p>
+        <p>
+            Propositional functions are the fundamental kind from which the more usual
+            kinds of function, such as <q><m>\sin x</m></q> or <q><m>\log x</m></q> or <q>the father of <m>x</m>,</q> are derived.
+            These derivative functions are considered later, and are called <q>descriptive
+            functions.</q>  The functions of propositions considered above are a particular
+            case of propositional functions.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-range">
+        <title>The range of values and total variation</title>
+        <p>
+            Thus corresponding to any
+            propositional function <m>\phi \hat{x}</m>, there is a range, or collection, of values, consisting of all
+            the propositions (true or false) which can be obtained by giving every possible
+            determination to <m>x</m> in <m>\phi x</m>.  A value of <m>x</m> for which <m>\phi x</m> is true will be said to
+            <q>satisfy</q> <m>\phi \hat{x}</m>.  Now in respect to the truth or falsehood of propositions of this
+            range three important cases must be noted and symbolised.  These cases are
+            given by three propositions of which one at least must be true.  Either (1) all
+            propositions of the range are true, or (2) some propositions of the range are
+            true, or (3) no proposition of the range is true.  The statement (1) is symbolised
+            by <q><m>(x) \mathpunct{.} \phi x</m>,</q> and (2) is symbolised by <q><m>(\exists x) \mathpunct{.} \phi x</m>.</q>  No definition is given of
+            these two symbols, which accordingly embody two new primitive ideas in our
+            system.  The symbol <q><m>(x) \mathpunct{.} \phi x</m></q> may be read <q><m>\phi x</m> always,</q> or <q><m>\phi x</m> is always true,</q>
+            or <q><m>\phi x</m> is true for all possible values of <m>x</m>.</q>  The symbol <q><m>(\exists x) \mathpunct{.} \phi x</m></q> may be
+            read <q>there exists an <m>x</m> for which <m>\phi x</m> is true,</q> or <q>there exists an <m>x</m> satisfying
+            <m>\phi \hat{x}</m>,</q> and thus conforms to the natural form of the expression of thought.
+        </p>
+        <p>
+            Proposition (3) can be expressed in terms of the fundamental ideas now on
+            hand.  In order to do this, note that <q><m>{\sim}\phi x</m></q> stands for the contradictory of <m>\phi x</m>.
+            Accordingly <m>{\sim}\phi \hat{x}</m> is another propositional function such that each value of <m>\phi \hat{x}</m>
+            contradicts a value of <m>{\sim}\phi \hat{x}</m>, and vice versa.  Hence <q><m>(x) \mathpunct{.} {\sim}\phi x</m></q> symbolises the
+            proposition that every value of <m>\phi \hat{x}</m> is untrue.  This is number (3) as stated above.
+        </p>
+        <p>
+            It is an obvious error, though one easy to commit, to assume that cases
+            (1) and (3) are each other's contradictories.  The symbolism exposes this fallacy
+            at once, for (1) is <m>(x) \mathpunct{.} \phi x</m>, and (3) is <m>(x) \mathpunct{.} {\sim}\phi x</m>, while the contradictory of (1) is
+            <m>{\sim}\{(x) \mathpunct{.} \phi x\}</m>.  For the sake of brevity of symbolism a definition is made, namely
+            <md>
+                <mrow>{\sim}(x) \mathpunct{.} \phi x \mathpunct{.} = \mathpunct{.} {\sim}\{(x) \mathpunct{.} \phi x\} \quad \text{Df.}</mrow>
+            </md>
+        </p>
+        <!-- page 16 (PDF 68) -->
+        <p>
+            Definitions of which the object is to gain some trivial advantage in brevity
+            by a slight adjustment of symbols will be said to be of <q>merely symbolic import,</q>
+            in contradistinction to those definitions which invite consideration of an
+            important idea.
+        </p>
+        <p>
+            The proposition <m>(x) \mathpunct{.} \phi x</m> is called the <q>total variation</q> of the function <m>\phi \hat{x}</m>.
+        </p>
+        <p>
+            For reasons which will be explained in <xref ref="intro-ch2" text="custom">Chapter II</xref>, we do not take negation
+            as a primitive idea when propositions of the forms <m>(x) \mathpunct{.} \phi x</m> and <m>(\exists x) \mathpunct{.} \phi x</m> are
+            concerned, but we <em>define</em> the negation of <m>(x) \mathpunct{.} \phi x</m>, <em>i.e.</em> of <q><m>\phi x</m> is always true,</q> as
+            being <q><m>\phi x</m> is sometimes false,</q> <em>i.e.</em> <q><m>(\exists x) \mathpunct{.} {\sim}\phi x</m>,</q> and similarly we <em>define</em> the
+            negation of <m>(\exists x) \mathpunct{.} \phi x</m> as being <m>(x) \mathpunct{.} {\sim}\phi x</m>.  Thus we put
+            <md>
+                <mrow>{\sim}\{(x) \mathpunct{.} \phi x\} \mathpunct{.} = \mathpunct{.} (\exists x) \mathpunct{.} {\sim}\phi x \amp \quad \text{Df,}</mrow>
+                <mrow>{\sim}\{(\exists x) \mathpunct{.} \phi x\} \mathpunct{.} = \mathpunct{.} (x) \mathpunct{.} {\sim}\phi x \amp \quad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            In like manner we define a disjunction in which one of the propositions is
+            of the form <q><m>(x) \mathpunct{.} \phi x</m></q> or <q><m>(\exists x) \mathpunct{.} \phi x</m></q> in terms of a disjunction of propositions
+            not of this form, putting
+            <md>
+                <mrow>(x) \mathpunct{.} \phi x \mathpunct{.} \vee \mathpunct{.} p : = \mathpunct{.} (x) \mathpunct{.} \phi x \vee p \quad \text{Df,}</mrow>
+            </md>
+            <em>i.e.</em> <q>either <m>\phi x</m> is always true, or <m>p</m> is true</q> is to mean <q><sq><m>\phi x</m> or <m>p</m></sq> is always true,</q>
+            with similar definitions in other cases.  This subject is resumed in <xref ref="intro-ch2" text="custom">Chapter II</xref>,
+            and in <xref ref="star-9" text="custom">*9</xref> in the body of the work.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-apparent-variables">
+        <title>Apparent variables</title>
+        <p>
+            The symbol <q><m>(x) \mathpunct{.} \phi x</m></q> denotes one definite proposition,
+            and there is no distinction in meaning between <q><m>(x) \mathpunct{.} \phi x</m></q> and <q><m>(y) \mathpunct{.} \phi y</m></q> when
+            they occur in the same context.  Thus the <q><m>x</m></q> in <q><m>(x) \mathpunct{.} \phi x</m></q> is not an ambiguous
+            constituent of any expression in which <q><m>(x) \mathpunct{.} \phi x</m></q> occurs; and such an
+            expression does not cease to convey a determinate meaning by reason of the
+            ambiguity of the <m>x</m> in the <q><m>\phi x</m>.</q>  The symbol <q><m>(x) \mathpunct{.} \phi x</m></q> has some analogy to
+            the symbol
+            <md>
+                <mrow>\text{“}\int_a^b \phi (x)\, dx\text{”}</mrow>
+            </md>
+            for definite integration, since in neither case is the expression a function of <m>x</m>.
+        </p>
+        <p>
+            The range of <m>x</m> in <q><m>(x) \mathpunct{.} \phi x</m></q> or <q><m>(\exists x) \mathpunct{.} \phi x</m></q> extends over the complete
+            field of the values of <m>x</m> for which <q><m>\phi x</m></q> has meaning, and accordingly the
+            meaning of <q><m>(x) \mathpunct{.} \phi x</m></q> or <q><m>(\exists x) \mathpunct{.} \phi x</m></q> involves the supposition that such a field
+            is determinate.  The <m>x</m> which occurs in <q><m>(x) \mathpunct{.} \phi x</m></q> or <q><m>(\exists x) \mathpunct{.} \phi x</m></q> is called
+            (following Peano) an <q>apparent variable.</q>  It follows from the meaning of
+            <q><m>(\exists x) \mathpunct{.} \phi x</m></q> that the <m>x</m> in this expression is also an apparent variable.  A
+            proposition in which <m>x</m> occurs as an apparent variable is not a function of <m>x</m>.
+            Thus <em>e.g.</em> <q><m>(x) \mathpunct{.} x = x</m></q> will mean <q>everything is equal to itself.</q>  This is an
+            absolute constant, not a function of a variable <m>x</m>.  This is why the <m>x</m> is called
+            an <em>apparent</em> variable in such cases.
+        </p>
+        <p xml:id="intro-ch1-dots-examples-2">
+            Besides the <q><em>range</em></q> of <m>x</m> in <q><m>(x) \mathpunct{.} \phi x</m></q> or <q><m>(\exists x) \mathpunct{.} \phi x</m>,</q> which is the field
+            of the values that <m>x</m> may have, we shall speak of the <q><em>scope</em></q> of <m>x</m>, meaning
+            <!-- page 17 (PDF 69) -->
+            the function of which all values or some value are being affirmed.  If we are
+            asserting all values (or some value) of <q><m>\phi x</m>,</q> <q><m>\phi x</m></q> is the scope of <m>x</m>; if we are
+            asserting all values (or some value) of <q><m>\phi x \supset p</m>,</q> <q><m>\phi x \supset p</m></q> is the scope of <m>x</m>;
+            if we are asserting all values (or some value) of <q><m>\phi x \supset \psi x</m>,</q> <q><m>\phi x \supset \psi x</m></q> will be
+            the scope of <m>x</m>, and so on.  The scope of <m>x</m> is indicated by the number of dots
+            after the <q><m>(x)</m></q> or <q><m>(\exists x)</m></q>; that is to say, the scope extends forwards until
+            we reach an equal number of dots not indicating a logical product, or a greater
+            number indicating a logical product, or the end of the asserted proposition in
+            which the <q><m>(x)</m></q> or <q><m>(\exists x)</m></q> occurs, whichever of these happens first<fn>This agrees with the rules for the occurrences of dots of the type of Group II as explained
+            above, <xref ref="intro-ch1-dots-rule" text="custom">pp. 9 and 10</xref>.</fn>.  Thus <em>e.g.</em>
+            <md>
+                <mrow>\text{“}(x) : \phi x \mathpunct{.} \supset \mathpunct{.} \psi x\text{”}</mrow>
+            </md>
+            will mean <q><m>\phi x</m> always implies <m>\psi x</m>,</q> but
+            <md>
+                <mrow>\text{“}(x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} \psi x\text{”}</mrow>
+            </md>
+            will mean <q>if <m>\phi x</m> is always true, then <m>\psi x</m> is true for the argument <m>x</m>.</q>
+        </p>
+        <p>
+            Note that in the proposition
+            <md>
+                <mrow>(x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} \psi x</mrow>
+            </md>
+            the two <m>x</m>'s have no connection with each other.  Since only one dot follows
+            the <m>x</m> in brackets, the scope of the first <m>x</m> is limited to the <q><m>\phi x</m></q> immediately
+            following the <m>x</m> in brackets.  It usually conduces to clearness to write
+            <md>
+                <mrow>(x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} \psi y</mrow>
+            </md>
+            <!-- "rather than" stands at the left margin of the line of the second formula (PDF 69). -->
+            rather than
+            <md>
+                <mrow>(x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} \psi x,</mrow>
+            </md>
+            since the use of different letters emphasises the absence of connection between
+            the two variables; but there is no logical necessity to use different letters,
+            and it is <em>sometimes</em> convenient to use the same letter.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-ambiguous-assertion">
+        <title>Ambiguous assertion and the real variable</title>
+        <p>
+            Any value <q><m>\phi x</m></q> of the function
+            <m>\phi \hat{x}</m> can be asserted.  Such an assertion of an ambiguous member of the values
+            of <m>\phi \hat{x}</m> is symbolised by
+            <md>
+                <mrow>\text{“}\vdash \mathpunct{.} \phi x.\text{”}</mrow>
+            </md>
+        </p>
+        <p>
+            Ambiguous assertion of this kind is a primitive idea, which cannot be defined
+            in terms of the assertion of propositions.  This primitive idea is the one which
+            embodies the use of the variable.  Apart from ambiguous assertion, the
+            consideration of <q><m>\phi x</m>,</q> which is an ambiguous member of the values of <m>\phi \hat{x}</m>, would
+            be of little consequence.  When we are considering or asserting <q><m>\phi x</m>,</q> the
+            variable <m>x</m> is called a <q>real variable.</q>  Take, for example, the law of excluded
+            middle in the form which it has in traditional formal logic:
+            <md>
+                <mrow>\text{“}a \text{ is either } b \text{ or not } b.\text{”}</mrow>
+            </md>
+            Here <m>a</m> and <m>b</m> are real variables: as they vary, different propositions are
+            expressed, though all of them are true.  While <m>a</m> and <m>b</m> are undetermined, as in
+            the above enunciation, no one definite proposition is asserted, but what is
+            asserted is <em>any</em> value of the propositional function in question.  This can only
+            <!-- page 18 (PDF 70) -->
+            be legitimately asserted if, whatever value may be chosen, that value is true,
+            <em>i.e.</em> if all the values are true.  Thus the above form of the law of excluded
+            middle is equivalent to
+            <md>
+                <mrow>\text{“}(a, b) \mathpunct{.} a \text{ is either } b \text{ or not } b,\text{”}</mrow>
+            </md>
+            <em>i.e.</em> to <q>it is always true that <m>a</m> is either <m>b</m> or not <m>b</m>.</q>  But these two, though
+            equivalent, are not identical, and we shall find it necessary to keep them
+            distinguished.
+        </p>
+        <p>
+            When we assert something containing a real variable, as in <em>e.g.</em>
+            <md>
+                <mrow>\text{“}\vdash \mathpunct{.} x = x,\text{”}</mrow>
+            </md>
+            we are asserting <em>any</em> value of a propositional function.  When we assert
+            something containing an apparent variable, as in
+            <md>
+                <mrow>\text{“}\vdash \mathpunct{.} (x) \mathpunct{.} x = x\text{”}</mrow>
+            </md>
+            <!-- "or" and, below, "we may infer" stand at the left margin of the line of the following formula (PDF 70). -->
+            or
+            <md>
+                <mrow>\text{“}\vdash \mathpunct{.} (\exists x) \mathpunct{.} x = x,\text{”}</mrow>
+            </md>
+            we are asserting, in the first case <em>all</em> values, in the second case <em>some</em> value
+            (undetermined), of the propositional function in question.  It is plain that
+            we can only legitimately assert <q><em>any</em> value</q> if <em>all</em> values are true; for
+            otherwise, since the value of the variable remains to be determined, it might be so
+            determined as to give a false proposition.  Thus in the above instance, since
+            we have
+            <md>
+                <mrow>\vdash \mathpunct{.} x = x</mrow>
+            </md>
+            we may infer
+            <md>
+                <mrow>\vdash \mathpunct{.} (x) \mathpunct{.} x = x.</mrow>
+            </md>
+            And generally, given an assertion containing a real variable <m>x</m>, we may
+            transform the real variable into an apparent one by placing the <m>x</m> in brackets at
+            the beginning, followed by as many dots as there are after the assertion-sign.
+        </p>
+        <p>
+            When we assert something containing a real variable, we cannot strictly
+            be said to be asserting a <em>proposition</em>, for we only obtain a definite proposition
+            by assigning a value to the variable, and then our assertion only applies to
+            one definite case, so that it has not at all the same force as before.  When what
+            we assert contains a real variable, we are asserting a wholly undetermined one
+            of all the propositions that result from giving various values to the variable.
+            It will be convenient to speak of such assertions as <em>asserting a propositional
+            function</em>.  The ordinary formulae of mathematics contain such assertions; for
+            example
+            <md>
+                <mrow>\text{“}\sin^2 x + \cos^2 x = 1\text{”}</mrow>
+            </md>
+            does not assert this or that particular case of the formula, nor does it assert
+            that the formula holds for <em>all</em> possible values of <m>x</m>, though it is equivalent to
+            this latter assertion; it simply asserts that the formula holds, leaving <m>x</m> wholly
+            undetermined; and it is able to do this legitimately, because, however <m>x</m> may
+            be determined, a true proposition results.
+        </p>
+        <p>
+            Although an assertion containing a real variable does not, in strictness,
+            assert a proposition, yet it will be spoken of as asserting a proposition except
+            when the nature of the ambiguous assertion involved is under discussion.
+        </p>
+    </paragraphs>
+
+    <!-- page 19 (PDF 71) -->
+    <paragraphs xml:id="intro-ch1-definition-real-variables">
+        <title>Definition and real variables</title>
+        <p>
+            When the <em>definiens</em> contains one or more
+            real variables, the <em>definiendum</em> must also contain them.  For in this case we
+            have a function of the real variables, and the <em>definiendum</em> must have the same
+            meaning as the <em>definiens</em> for all values of these variables, which requires that
+            the symbol which is the <em>definiendum</em> should contain the letters representing
+            the real variables.  This rule is not always observed by mathematicians, and
+            its infringement has sometimes caused important confusions of thought,
+            notably in geometry and the philosophy of space.
+        </p>
+        <p>
+            In the definitions given above of <q><m>p \mathpunct{.} q</m></q> and <q><m>p \supset q</m></q> and <q><m>p \equiv q</m>,</q> <m>p</m> and <m>q</m>
+            are real variables, and therefore appear on both sides of the definition.  In
+            the definition of <q><m>{\sim}\{(x) \mathpunct{.} \phi x\}</m></q> only the function considered, namely <m>\phi \hat{z}</m>, is a
+            <!-- As printed: "φẑ", with z, where the sentence speaks of x (PDF 71). -->
+            real variable; thus so far as concerns the rule in question, <m>x</m> need not appear
+            on the left.  But when a real variable is a function, it is necessary to indicate
+            how the argument is to be supplied, and therefore there are objections to
+            omitting an apparent variable where (as in the case before us) this is the
+            argument to the function which is the real variable.  This appears more
+            plainly if, instead of a general function <m>\phi \hat{x}</m>, we take some particular function,
+            say <q><m>\hat{x} = a</m>,</q> and consider the definition of <m>{\sim}\{(x) \mathpunct{.} x = a\}</m>.  Our definition gives
+            <md>
+                <mrow>{\sim}\{(x) \mathpunct{.} x = a\} \mathpunct{.} = \mathpunct{.} (\exists x) \mathpunct{.} {\sim}(x = a) \quad \text{Df.}</mrow>
+            </md>
+            But if we had adopted a notation in which the ambiguous value <q><m>x = a</m>,</q>
+            containing the apparent variable <m>x</m>, did not occur in the <em>definiendum</em>, we
+            should have had to construct a notation employing the function itself, namely
+            <q><m>\hat{x} = a</m>.</q>  This does not involve an apparent variable, but would be clumsy in
+            practice.  In fact we have found it convenient and possible<mdash/>except in the
+            explanatory portions<mdash/>to keep the explicit use of symbols of the type <q><m>\phi \hat{x}</m>,</q>
+            either as constants [<em>e.g.</em> <m>\hat{x} = a</m>] or as real variables, almost entirely out of this
+            work.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-real-apparent">
+        <title>Propositions connecting real and apparent variables</title>
+        <p>
+            The most important
+            propositions connecting real and apparent variables are the following:
+        </p>
+        <p>
+            (1) <q>When a propositional function can be asserted, so can the proposition
+            that all values of the function are true.</q>  More briefly, if less exactly, <q>what
+            holds of any, however chosen, holds of all.</q>  This translates itself into the rule
+            that when a real variable occurs in an assertion, we may turn it into an apparent
+            variable by putting the letter representing it in brackets immediately after
+            the assertion-sign.
+        </p>
+        <p>
+            (2) <q>What holds of all, holds of any,</q> <em>i.e.</em>
+            <md>
+                <mrow>\vdash : (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} \phi y.</mrow>
+            </md>
+            This states <q>if <m>\phi x</m> is always true, then <m>\phi y</m> is true.</q>
+        </p>
+        <p>
+            (3) <q>If <m>\phi y</m> is true, then <m>\phi x</m> is sometimes true,</q> <em>i.e.</em>
+            <md>
+                <mrow>\vdash : \phi y \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x.</mrow>
+            </md>
+            <!-- page 20 (PDF 72) -->
+            An asserted proposition of the form <q><m>(\exists x) \mathpunct{.} \phi x</m></q> expresses an <q>existence-theorem,</q>
+            namely <q>there exists an <m>x</m> for which <m>\phi x</m> is true.</q>  The above
+            proposition gives what is in practice the only way of proving existence-theorems:
+            we always have to find some particular <m>y</m> for which <m>\phi y</m> holds, and thence to
+            infer <q><m>(\exists x) \mathpunct{.} \phi x</m>.</q>  If we were to assume what is called the multiplicative
+            axiom, or the equivalent axiom enunciated by Zermelo, that would, in an
+            important class of cases, give an existence-theorem where no particular instance
+            of its truth can be found.
+        </p>
+        <p>
+            In virtue of <q><m>\vdash : (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} \phi y</m></q> and <q><m>\vdash : \phi y \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</m>,</q> we have
+            <q><m>\vdash : (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</m>,</q> <em>i.e.</em> <q>what is always true is sometimes true.</q>  This
+            would not be the case if nothing existed; thus our assumptions contain the
+            assumption that there is something.  This is involved in the principle that
+            what holds of all, holds of any; for this would not be true if there were no
+            <q>any.</q>
+        </p>
+        <p>
+            (4) <q>If <m>\phi x</m> is always true, and <m>\psi x</m> is always true, then <sq><m>\phi x \mathpunct{.} \psi x</m></sq> is always
+            true,</q> <em>i.e.</em>
+            <md>
+                <mrow>\vdash :. (x) \mathpunct{.} \phi x : (x) \mathpunct{.} \psi x : \supset \mathpunct{.} (x) \mathpunct{.} \phi x \mathpunct{.} \psi x.</mrow>
+            </md>
+            (This requires that <m>\phi</m> and <m>\psi</m> should be functions which take arguments of the
+            same <em>type</em>.  We shall explain this requirement at a later stage.)  The converse
+            also holds; <em>i.e.</em> we have
+            <md>
+                <mrow>\vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \psi x \mathpunct{.} \supset : (x) \mathpunct{.} \phi x : (x) \mathpunct{.} \psi x.</mrow>
+            </md>
+        </p>
+        <p>
+            It is to some extent optional which of the propositions connecting real
+            and apparent variables are taken as primitive propositions.  The primitive
+            propositions assumed, on this subject, in the body of the work (<xref ref="star-9" text="custom">*9</xref>), are the
+            following:
+            <md>
+                <mrow>\text{(1)} \amp \qquad \vdash : \phi x \mathpunct{.} \supset \mathpunct{.} (\exists z) \mathpunct{.} \phi z.</mrow>
+                <mrow>\text{(2)} \amp \qquad \vdash : \phi x \vee \phi y \mathpunct{.} \supset \mathpunct{.} (\exists z) \mathpunct{.} \phi z,</mrow>
+            </md>
+            <em>i.e.</em> if either <m>\phi x</m> is true, or <m>\phi y</m> is true, then <m>(\exists z) \mathpunct{.} \phi z</m> is true.  (On the necessity
+            for this primitive proposition, see remarks on *9·11<!-- XREF: *9·11 in star-9 --> in the body of the work.)
+        </p>
+        <p>
+            (3) If we can assert <m>\phi y</m>, where <m>y</m> is a real variable, then we can assert
+            <m>(x) \mathpunct{.} \phi x</m>; <em>i.e.</em> what holds of any, however chosen, holds of all.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-formal-implication">
+        <title>Formal implication and formal equivalence</title>
+        <p>
+            When an implication, say
+            <m>\phi x \mathpunct{.} \supset \mathpunct{.} \psi x</m>, is said to hold always, <em>i.e.</em> when <m>(x) : \phi x \mathpunct{.} \supset \mathpunct{.} \psi x</m>, we shall say that
+            <m>\phi x</m> <em>formally implies</em> <m>\psi x</m>; and propositions of the form <q><m>(x) : \phi x \mathpunct{.} \supset \mathpunct{.} \psi x</m></q> will
+            <!-- After "ψx" the page shows a small comma-like mark before the semicolon (PDF 72); read as the semicolon alone. -->
+            be said to state <em>formal implications</em>.  In the usual instances of implication,
+            such as <q><sq>Socrates is a man</sq> implies <sq>Socrates is mortal,</sq></q> we have a
+            proposition of the form <q><m>\phi x \mathpunct{.} \supset \mathpunct{.} \psi x</m></q> in a case in which <q><m>(x) : \phi x \mathpunct{.} \supset \mathpunct{.} \psi x</m></q> is true.
+            In such a case, we feel the implication as a particular case of a formal
+            implication.  Thus it has come about that implications which are not particular
+            cases of formal implications have not been regarded as implications at all.
+            There is also a practical ground for the neglect of such implications, for, speaking
+            <!-- page 21 (PDF 73) -->
+            generally, they can only be <em>known</em> when it is already known either that their
+            hypothesis is false or that their conclusion is true; and in neither of these
+            cases do they serve to make us know the conclusion, since in the first case the
+            conclusion need not be true, and in the second it is known already.  Thus
+            such implications do not serve the purpose for which implications are chiefly
+            useful, namely that of making us know, by deduction, conclusions of which we
+            were previously ignorant.  <em>Formal</em> implications, on the contrary, do serve this
+            purpose, owing to the psychological fact that we often know <q><m>(x) : \phi x \mathpunct{.} \supset \mathpunct{.} \psi x</m></q>
+            and <m>\phi y</m>, in cases where <m>\psi y</m> (which follows from these premisses) cannot easily
+            be known directly.
+        </p>
+        <p>
+            These reasons, though they do not warrant the complete neglect of
+            implications that are not instances of formal implications, are reasons which make
+            formal implication very important.  A formal implication states that, for all
+            possible values of <m>x</m>, if the hypothesis <m>\phi x</m> is true, the conclusion <m>\psi x</m> is true.
+            Since <q><m>\phi x \mathpunct{.} \supset \mathpunct{.} \psi x</m></q> will always be true when <m>\phi x</m> is false, it is only the values
+            of <m>x</m> that make <m>\phi x</m> true that are <em>important</em> in a formal implication; what is
+            effectively stated is that, for all these values, <m>\psi x</m> is true.  Thus propositions
+            of the form <q>all <m>\alpha</m> is <m>\beta</m>,</q> <q>no <m>\alpha</m> is <m>\beta</m></q> state formal implications, since the first
+            (as appears by what has just been said) states
+            <md>
+                <mrow>(x) : x \text{ is an } \alpha \mathpunct{.} \supset \mathpunct{.} x \text{ is a } \beta,</mrow>
+            </md>
+            while the second states
+            <md>
+                <mrow>(x) : x \text{ is an } \alpha \mathpunct{.} \supset \mathpunct{.} x \text{ is not a } \beta.</mrow>
+            </md>
+            And any formal implication <q><m>(x) : \phi x \mathpunct{.} \supset \mathpunct{.} \psi x</m></q> may be interpreted as: <q>All
+            values of <m>x</m> which satisfy <m>\phi x</m> satisfy <m>\psi x</m>,</q><!-- The footnote mark is printed after "satisfy", inside the quotation (PDF 73); PreTeXt allows no footnote inside q. --><fn>A value of <m>x</m> is said to <em>satisfy</em> <m>\phi x</m> or <m>\phi \hat{x}</m> when <m>\phi x</m> is true for that value of <m>x</m>.</fn> while the formal implication
+            <q><m>(x) : \phi x \mathpunct{.} \supset \mathpunct{.} {\sim}\psi x</m></q> may be interpreted as: <q>No values of <m>x</m> which satisfy <m>\phi x</m>
+            satisfy <m>\psi x</m>.</q>
+        </p>
+        <p>
+            We have similarly for <q>some <m>\alpha</m> is <m>\beta</m></q> the formula
+            <md>
+                <mrow>(\exists x) \mathpunct{.} x \text{ is an } \alpha \mathpunct{.} x \text{ is a } \beta,</mrow>
+            </md>
+            and for <q>some <m>\alpha</m> is not <m>\beta</m></q> the formula
+            <md>
+                <mrow>(\exists x) \mathpunct{.} x \text{ is an } \alpha \mathpunct{.} x \text{ is not a } \beta.</mrow>
+            </md>
+        </p>
+        <p>
+            Two functions <m>\phi x</m>, <m>\psi x</m> are called <em>formally equivalent</em> when each always
+            implies the other, <em>i.e.</em> when
+            <md>
+                <mrow>(x) : \phi x \mathpunct{.} \equiv \mathpunct{.} \psi x,</mrow>
+            </md>
+            and a proposition of this form is called a <em>formal equivalence</em>.  In virtue of
+            what was said about truth-values, if <m>\phi x</m> and <m>\psi x</m> are formally equivalent, either
+            may replace the other in any truth-function.  Hence for all the purposes of
+            mathematics or of the present work, <m>\phi \hat{z}</m> may replace <m>\psi \hat{z}</m> or vice versa in any
+            proposition with which we shall be concerned.  Now to say that <m>\phi x</m> and <m>\psi x</m>
+            are formally equivalent is the same thing as to say that <m>\phi \hat{z}</m> and <m>\psi \hat{z}</m> have the
+            same <em>extension</em>, <em>i.e.</em> that any value of <m>x</m> which satisfies either satisfies the other.
+            <!-- page 22 (PDF 74) -->
+            Thus whenever a constant function occurs in our work, the truth-value of the
+            proposition in which it occurs depends only upon the extension of the function.
+            A proposition containing a function <m>\phi \hat{z}</m> and having this property (<em>i.e.</em> that its
+            truth-value depends only upon the extension of <m>\phi \hat{z}</m>) will be called an <em>extensional</em>
+            function of <m>\phi \hat{z}</m>.  Thus the functions of functions with which we shall be
+            specially concerned will all be extensional functions of functions.
+        </p>
+        <p>
+            What has just been said explains the connection (noted above) between
+            the fact that the functions of propositions with which mathematics is specially
+            concerned are all truth-functions and the fact that mathematics is concerned
+            with extensions rather than intensions.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-abbreviation">
+        <title>Convenient abbreviation</title>
+        <p>
+            The following definitions give alternative and often
+            more convenient notations:
+            <md>
+                <mrow>\phi x \mathpunct{.} \supset_x \mathpunct{.} \psi x : = : (x) : \phi x \mathpunct{.} \supset \mathpunct{.} \psi x \quad \amp \text{Df,}</mrow>
+                <mrow>\phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : = : (x) : \phi x \mathpunct{.} \equiv \mathpunct{.} \psi x \quad \amp \text{Df.}</mrow>
+            </md>
+            This notation <q><m>\phi x \mathpunct{.} \supset_x \mathpunct{.} \psi x</m></q> is due to Peano, who, however, has no notation
+            for the general idea <q><m>(x) \mathpunct{.} \phi x</m>.</q>  It may be noticed as an exercise in the use
+            of dots as brackets that we might have written
+            <md>
+                <mrow>\phi x \supset_x \psi x \mathpunct{.} = \mathpunct{.} (x) \mathpunct{.} \phi x \supset \psi x \quad \amp \text{Df,}</mrow>
+                <mrow>\phi x \equiv_x \psi x \mathpunct{.} = \mathpunct{.} (x) \mathpunct{.} \phi x \equiv \psi x \quad \amp \text{Df.}</mrow>
+            </md>
+            In practice however, when <m>\phi \hat{x}</m> and <m>\psi \hat{x}</m> are special functions, it is not possible
+            to employ fewer dots than in the first form, and often more are required.
+        </p>
+        <p>
+            The following definitions give abbreviated notations for functions of two
+            or more variables:
+            <md>
+                <mrow>(x, y) \mathpunct{.} \phi (x, y) \mathpunct{.} = : (x) : (y) \mathpunct{.} \phi (x, y) \quad \text{Df,}</mrow>
+            </md>
+            and so on for any number of variables;
+            <md>
+                <mrow>\phi (x, y) \mathpunct{.} \supset_{x, y} \mathpunct{.} \psi (x, y) : = : (x, y) : \phi (x, y) \mathpunct{.} \supset \mathpunct{.} \psi (x, y) \quad \text{Df,}</mrow>
+            </md>
+            and so on for any number of variables.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-identity">
+        <title>Identity</title>
+        <p>
+            The propositional function <q><m>x</m> is identical with <m>y</m></q> is expressed by
+            <md>
+                <mrow>x = y.</mrow>
+            </md>
+            This will be defined (cf. *13·01<!-- XREF: *13·01 in star-13 -->), but, owing to certain difficult points involved
+            in the definition, we shall here omit it (cf. <xref ref="intro-ch2" text="custom">Chapter II</xref>).  We have, of course,
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} x = x \quad \text{(the law of identity),}</mrow>
+                <mrow>\amp \vdash : x = y \mathpunct{.} \equiv \mathpunct{.} y = x,</mrow>
+                <mrow>\amp \vdash : x = y \mathpunct{.} y = z \mathpunct{.} \supset \mathpunct{.} x = z.</mrow>
+            </md>
+            The first of these expresses the <em>reflexive</em> property of identity: a relation is
+            called <em>reflexive</em> when it holds between a term and itself, either universally, or
+            whenever it holds between that term and some term.  The second of the
+            above propositions expresses that identity is a <em>symmetrical</em> relation: a relation
+            is called <em>symmetrical</em> if, whenever it holds between <m>x</m> and <m>y</m>, it also holds
+            <!-- page 23 (PDF 75) -->
+            between <m>y</m> and <m>x</m>.  The third proposition expresses that identity is a <em>transitive</em>
+            relation: a relation is called <em>transitive</em> if, whenever it holds between <m>x</m> and <m>y</m>
+            and between <m>y</m> and <m>z</m>, it holds also between <m>x</m> and <m>z</m>.
+        </p>
+        <p>
+            We shall find that no new definition of the sign of equality is required in
+            mathematics: all mathematical equations in which the sign of equality is used
+            in the ordinary way express some identity, and thus use the sign of equality
+            in the above sense.
+        </p>
+        <p>
+            If <m>x</m> and <m>y</m> are identical, either can replace the other in any proposition
+            without altering the truth-value of the proposition; thus we have
+            <md>
+                <mrow>\vdash : x = y \mathpunct{.} \supset \mathpunct{.} \phi x \equiv \phi y.</mrow>
+            </md>
+            This is a fundamental property of identity, from which the remaining properties
+            mostly follow.
+        </p>
+        <p>
+            It might be thought that identity would not have much importance, since
+            it can only hold between <m>x</m> and <m>y</m> if <m>x</m> and <m>y</m> are different symbols for the same
+            object.  This view, however, does not apply to what we shall call <q>descriptive
+            phrases,</q> <em>i.e.</em> <q>the so-and-so.</q>  It is in regard to such phrases that identity is
+            important, as we shall shortly explain.  A proposition such as <q>Scott was the
+            author of <pubtitle>Waverley</pubtitle></q> expresses an identity in which there is a descriptive
+            phrase (namely <q>the author of <pubtitle>Waverley</pubtitle></q>); this illustrates how, in such cases,
+            the assertion of identity may be important.  It is essentially the same case
+            when the newspapers say <q>the identity of the criminal has not transpired.</q>
+            In such a case, the criminal is known by a descriptive phrase, namely <q>the
+            man who did the deed,</q> and we wish to find an <m>x</m> of whom it is true that
+            <q><m>x =</m> the man who did the deed.</q>  When such an <m>x</m> has been found, the identity
+            of the criminal has transpired.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-classes-relations">
+        <title>Classes and relations</title>
+        <p>
+            A <em>class</em> (which is the same as a <em>manifold</em> or <em>aggregate</em>)
+            is all the objects satisfying some propositional function.  If <m>\alpha</m> is the class
+            composed of the objects satisfying <m>\phi \hat{x}</m>, we shall say that <m>\alpha</m> is the class <em>determined</em>
+            by <m>\phi \hat{x}</m>.  Every propositional function thus determines a class, though if the
+            propositional function is one which is always false, the class will be <em>null</em>,
+            <em>i.e.</em> will have no members.  The class determined by the function <m>\phi \hat{x}</m> will be
+            represented by <m>\hat{z} (\phi z)</m><fn>Any other letter may be used instead of <m>z</m>.</fn>.  Thus for example if <m>\phi x</m> is an equation, <m>\hat{z} (\phi z)</m> will be
+            the class of its roots; if <m>\phi x</m> is <q><m>x</m> has two legs and no feathers,</q> <m>\hat{z} (\phi z)</m> will
+            be the class of men; if <m>\phi x</m> is <q><m>0 \lt x \lt 1</m>,</q> <m>\hat{z} (\phi z)</m> will be the class of proper
+            fractions, and so on.
+        </p>
+        <p>
+            It is obvious that the same class of objects will have many determining
+            functions.  When it is not necessary to specify a determining function of a
+            class, the class may be conveniently represented by a single Greek letter.
+            Thus Greek letters, other than those to which some constant meaning is
+            assigned, will be exclusively used for classes.
+        </p>
+        <!-- page 24 (PDF 76) -->
+        <p>
+            There are two kinds of difficulties which arise in formal logic; one kind
+            arises in connection with classes and relations and the other in connection
+            with descriptive functions.  The point of the difficulty for classes and relations,
+            so far as it concerns classes, is that a class cannot be an object suitable as an
+            argument to any of its determining functions.  If <m>\alpha</m> represents a class and <m>\phi \hat{x}</m>
+            one of its determining functions [so that <m>\alpha = \hat{z} (\phi z)</m>], it is not sufficient that
+            <m>\phi \alpha</m> be a false proposition, it must be nonsense.  Thus a certain classification
+            of what appear to be objects into things of essentially different types seems
+            to be rendered necessary.  This whole question is discussed in <xref ref="intro-ch2" text="custom">Chapter II</xref>, on
+            the theory of types, and the formal treatment in the systematic exposition,
+            which forms the main body of this work, is guided by this discussion.  The
+            part of the systematic exposition which is specially concerned with the theory
+            of classes is <xref ref="star-20" text="custom">*20</xref>, and in this Introduction it is discussed in <xref ref="intro-ch3" text="custom">Chapter III</xref>.  It is
+            sufficient to note here that, in the complete treatment of <xref ref="star-20" text="custom">*20</xref>, we have avoided
+            the decision as to whether a class of things has in any sense an existence as
+            one object.  A decision of this question in either way is indifferent to our logic,
+            though perhaps, if we had regarded some solution which held classes and
+            relations to be in some real sense objects as both true and likely to be universally
+            received, we might have simplified one or two definitions and a few preliminary
+            propositions.  Our symbols, such as <q><m>\hat{x} (\phi x)</m></q> and <m>\alpha</m> and others, which represent
+            classes and relations, are merely defined in their use, just as <m>\nabla^2</m>, standing for
+            <md>
+                <mrow>\frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2},</mrow>
+            </md>
+            has no meaning apart from a suitable function of <m>x</m>, <m>y</m>, <m>z</m> on which to operate.
+            The result of our definitions is that the way in which we use classes
+            corresponds in general to their use in ordinary thought and speech; and whatever
+            may be the ultimate interpretation of the one is also the interpretation of
+            the other.  Thus in fact our classification of types in <xref ref="intro-ch2" text="custom">Chapter II</xref> really
+            performs the single, though essential, service of justifying us in refraining
+            from entering on trains of reasoning which lead to contradictory conclusions.
+            The justification is that what seem to be propositions are really nonsense.
+        </p>
+        <p>
+            The definitions which occur in the theory of classes, by which the idea of
+            a class (at least in use) is based on the other ideas assumed as primitive,
+            cannot be understood without a fuller discussion than can be given now
+            (cf. <xref ref="intro-ch2" text="custom">Chapter II</xref> of this Introduction and also <xref ref="star-20" text="custom">*20</xref>).  Accordingly, in this
+            preliminary survey, we proceed to state the more important simple propositions
+            which result from those definitions, leaving the reader to employ in his mind
+            the ordinary unanalysed idea of a class of things.  Our symbols in their usage
+            conform to the ordinary usage of this idea in language.  It is to be noticed
+            that in the systematic exposition our treatment of classes and relations requires
+            no new primitive ideas and only two new primitive propositions, namely the
+            two forms of the <q>Axiom of Reducibility</q> (cf. <xref ref="intro-ch2" text="custom">next Chapter</xref>) for one and two
+            variables respectively.
+        </p>
+        <!-- page 25 (PDF 77) -->
+        <p>
+            The propositional function <q><m>x</m> is a member of the class <m>\alpha</m></q> will be expressed,
+            following Peano, by the notation
+            <md>
+                <mrow>x \in \alpha.</mrow>
+            </md>
+            Here <m>\in</m> is chosen as the initial of the word <foreign xml:lang="el">ἐστί</foreign>.  <q><m>x \in \alpha</m></q> may be read <q><m>x</m> is
+            an <m>\alpha</m>.</q>  Thus <q><m>x \in \text{man}</m></q> will mean <q><m>x</m> is a man,</q> and so on.  For typographical
+            convenience we shall put
+            <md>
+                <mrow>x \mathrel{{\sim}\in} \alpha \mathpunct{.} = \mathpunct{.} {\sim}(x \in \alpha) \quad \amp \text{Df,}</mrow>
+                <mrow>x, y \in \alpha \mathpunct{.} = \mathpunct{.} x \in \alpha \mathpunct{.} y \in \alpha \quad \amp \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            For <q>class</q> we shall write <q>Cls</q>; thus <q><m>\alpha \in \mathrm{Cls}</m></q> means <q><m>\alpha</m> is a class.</q>
+        </p>
+        <p>
+            We have
+            <md>
+                <mrow>\vdash : x \in \hat{z} (\phi z) \mathpunct{.} \equiv \mathpunct{.} \phi x,</mrow>
+            </md>
+            <em>i.e.</em> <q><sq><m>x</m> is a member of the class determined by <m>\phi \hat{z}</m></sq> is equivalent to <sq><m>x</m>
+            satisfies <m>\phi \hat{z}</m>,</sq> or to <sq><m>\phi x</m> is true.</sq></q>
+        </p>
+        <p>
+            A class is wholly determinate when its membership is known, that is, there
+            cannot be two different classes having the same membership.  Thus if <m>\phi x</m>, <m>\psi x</m>
+            are formally equivalent functions, they determine the same class; for in that
+            case, if <m>x</m> is a member of the class determined by <m>\phi \hat{x}</m>, and therefore satisfies <m>\phi x</m>,
+            it also satisfies <m>\psi x</m>, and is therefore a member of the class determined by <m>\psi \hat{x}</m>.
+            Thus we have
+            <md>
+                <mrow>\vdash :. \hat{z} (\phi z) = \hat{z} (\psi z) \mathpunct{.} \equiv : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi x.</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions are obvious and important:
+            <md>
+                <mrow>\vdash :. \alpha = \hat{z} (\phi z) \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} \equiv_x \mathpunct{.} \phi x,</mrow>
+            </md>
+            <em>i.e.</em> <m>\alpha</m> is identical with the class determined by <m>\phi \hat{z}</m> when, and only when, <q><m>x</m> is
+            an <m>\alpha</m></q> is formally equivalent to <m>\phi x</m>;
+            <md>
+                <mrow>\vdash :. \alpha = \beta \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} \equiv_x \mathpunct{.} x \in \beta,</mrow>
+            </md>
+            <em>i.e.</em> two classes <m>\alpha</m> and <m>\beta</m> are identical when, and only when, they have the same
+            membership;
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{x} (x \in \alpha) = \alpha,</mrow>
+            </md>
+            <em>i.e.</em> the class whose determining function is <q><m>x</m> is an <m>\alpha</m></q> is <m>\alpha</m>, in other words,
+            <m>\alpha</m> is the class of objects which are members of <m>\alpha</m>;
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{z} (\phi z) \in \mathrm{Cls},</mrow>
+            </md>
+            <em>i.e.</em> the class determined by the function <m>\phi \hat{z}</m> is a class.
+        </p>
+        <p>
+            It will be seen that, according to the above, any function of one variable
+            can be replaced by an equivalent function of the form <q><m>x \in \alpha</m>.</q>  Hence any
+            extensional function of functions which holds when its argument is a function
+            of the form <q><m>\hat{z} \in \alpha</m>,</q> whatever possible value <m>\alpha</m> may have, will hold also when
+            its argument is any function <m>\phi \hat{z}</m>.  Thus variation of classes can replace
+            variation of functions of one variable in all the propositions of the sort with which
+            we are concerned.
+        </p>
+        <!-- page 26 (PDF 78) -->
+        <p>
+            In an exactly analogous manner we introduce dual or dyadic relations,
+            <em>i.e.</em> relations between two terms.  Such relations will be called simply
+            <q>relations</q>; relations between more than two terms will be distinguished as
+            <em>multiple</em> relations, or (when the number of their terms is specified) as triple,
+            quadruple,<ellipsis/> relations, or as triadic, tetradic,<ellipsis/> relations.  Such relations will
+            not concern us until we come to Geometry.  For the present, the only relations
+            we are concerned with are <em>dual</em> relations.
+        </p>
+        <p>
+            Relations, like classes, are to be taken in <em>extension</em>, <em>i.e.</em> if <m>R</m> and <m>S</m> are
+            relations which hold between the same pairs of terms, <m>R</m> and <m>S</m> are to be
+            identical.  We may regard a relation, in the sense in which it is required for
+            our purposes, as a class of couples; <em>i.e.</em> the couple <m>(x, y)</m> is to be one of the
+            class of couples constituting the relation <m>R</m> if <m>x</m> has the relation <m>R</m> to <m>y</m><fn>Such a couple has a <em>sense</em>, <em>i.e.</em> the couple <m>(x, y)</m> is different from the couple <m>(y, x)</m>, unless
+            <m>x = y</m>.  We shall call it a <q>couple with sense,</q> to distinguish it from the class consisting of <m>x</m>
+            and <m>y</m>.  It may also be called an <em>ordered</em> couple.</fn>.
+            This view of relations as classes of couples will not, however, be introduced
+            into our symbolic treatment, and is only mentioned in order to show that it
+            is possible so to understand the meaning of the word <em>relation</em> that a relation
+            shall be determined by its extension.
+        </p>
+        <p>
+            Any function <m>\phi (x, y)</m> determines a relation <m>R</m> between <m>x</m> and <m>y</m>.  If we
+            regard a relation as a class of couples, the relation determined by <m>\phi (x, y)</m> is
+            the class of couples <m>(x, y)</m> for which <m>\phi (x, y)</m> is true.  The relation determined
+            by the function <m>\phi (x, y)</m> will be denoted by
+            <md>
+                <mrow>\hat{x}\hat{y} \phi (x, y).</mrow>
+            </md>
+            We shall use a capital letter for a relation when it is not necessary to specify
+            the determining function.  Thus whenever a capital letter occurs, it is to be
+            understood that it stands for a relation.
+        </p>
+        <p>
+            The propositional function <q><m>x</m> has the relation <m>R</m> to <m>y</m></q> will be expressed
+            by the notation
+            <md>
+                <mrow>xRy.</mrow>
+            </md>
+            This notation is designed to keep as near as possible to common language,
+            which, when it has to express a relation, generally mentions it between its
+            terms, as in <q><m>x</m> loves <m>y</m>,</q> <q><m>x</m> equals <m>y</m>,</q> <q><m>x</m> is greater than <m>y</m>,</q> and so on.  For
+            <q>relation</q> we shall write <q>Rel</q>; thus <q><m>R \in \mathrm{Rel}</m></q> means <q><m>R</m> is a relation.</q>
+        </p>
+        <p>
+            Owing to our taking relations in extension, we shall have
+            <md>
+                <mrow>\vdash :. \hat{x}\hat{y} \phi (x, y) = \hat{x}\hat{y} \psi (x, y) \mathpunct{.} \equiv : \phi (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \psi (x, y),</mrow>
+            </md>
+            <em>i.e.</em> two functions of two variables determine the same relation when, and only
+            when, the two functions are formally equivalent.
+        </p>
+        <p>
+            <!-- "We have" stands at the left margin of the line of the formula (PDF 78). -->
+            We have
+            <md>
+                <mrow>\vdash \mathpunct{.} z \{\hat{x}\hat{y} \phi (x, y)\} w \mathpunct{.} \equiv \mathpunct{.} \phi (z, w),</mrow>
+            </md>
+            <!-- page 27 (PDF 79) -->
+            <em>i.e.</em> <q><m>z</m> has to <m>w</m> the relation determined by the function <m>\phi (x, y)</m></q> is equivalent
+            to <m>\phi (z, w)</m>;
+            <md>
+                <mrow>\amp \vdash :. R = \hat{x}\hat{y} \phi (x, y) \mathpunct{.} \equiv : xRy \mathpunct{.} \equiv_{x, y} \mathpunct{.} \phi (x, y),</mrow>
+                <mrow>\amp \vdash :. R = S \mathpunct{.} \equiv : xRy \mathpunct{.} \equiv_{x, y} \mathpunct{.} xSy,</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \hat{x}\hat{y} (xRy) = R,</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \{\hat{x}\hat{y} \phi (x, y)\} \in \mathrm{Rel}.</mrow>
+            </md>
+        </p>
+        <p>
+            These propositions are analogous to those previously given for classes.  It
+            results from them that any function of two variables is formally equivalent to
+            some function of the form <m>xRy</m>; hence, in extensional functions of two variables,
+            variation of relations can replace variation of functions of two variables.
+        </p>
+        <p>
+            Both classes and relations have properties analogous to most of those of
+            propositions that result from negation and the logical sum.  The <em>logical product</em>
+            of two classes <m>\alpha</m> and <m>\beta</m> is their common part, <em>i.e.</em> the class of terms which are
+            members of both.  This is represented by <m>\alpha \cap \beta</m>.  Thus we put
+            <md>
+                <mrow>\alpha \cap \beta = \hat{x} (x \in \alpha \mathpunct{.} x \in \beta) \quad \text{Df.}</mrow>
+            </md>
+            <!-- "This gives us" stands at the left of the line of the formula (PDF 79). -->
+            This gives us
+            <md>
+                <mrow>\vdash : x \in \alpha \cap \beta \mathpunct{.} \equiv \mathpunct{.} x \in \alpha \mathpunct{.} x \in \beta,</mrow>
+            </md>
+            <em>i.e.</em> <q><m>x</m> is a member of the logical product of <m>\alpha</m> and <m>\beta</m></q> is equivalent to the
+            logical product of <q><m>x</m> is a member of <m>\alpha</m></q> and <q><m>x</m> is a member of <m>\beta</m>.</q>
+        </p>
+        <p>
+            Similarly the <em>logical sum</em> of two classes <m>\alpha</m> and <m>\beta</m> is the class of terms which
+            are members of either; we denote it by <m>\alpha \cup \beta</m>.  The definition is
+            <md>
+                <mrow>\alpha \cup \beta = \hat{x} (x \in \alpha \mathpunct{.} \vee \mathpunct{.} x \in \beta) \quad \text{Df,}</mrow>
+            </md>
+            and the connection with the logical sum of propositions is given by
+            <md>
+                <mrow>\vdash :. x \in \alpha \cup \beta \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} \vee \mathpunct{.} x \in \beta.</mrow>
+            </md>
+        </p>
+        <p>
+            The <em>negation</em> of a class <m>\alpha</m> consists of those terms <m>x</m> for which <q><m>x \in \alpha</m></q> can
+            be <em>significantly and truly</em> denied.  We shall find that there are terms of other
+            types for which <q><m>x \in \alpha</m></q> is neither true nor false, but nonsense.  These terms
+            are not members of the negation of <m>\alpha</m>.
+        </p>
+        <p>
+            Thus the <em>negation</em> of a class <m>\alpha</m> is the class of terms of suitable type which
+            are not members of it, <em>i.e.</em> the class <m>\hat{x} (x \mathrel{{\sim}\in} \alpha)</m>.  We call this class <q><m>-\alpha</m></q> (read
+            <q>not-<m>\alpha</m></q>); thus the definition is
+            <md>
+                <mrow>-\alpha = \hat{x} (x \mathrel{{\sim}\in} \alpha) \quad \text{Df,}</mrow>
+            </md>
+            and the connection with the negation of propositions is given by
+            <md>
+                <mrow>\vdash : x \in -\alpha \mathpunct{.} \equiv \mathpunct{.} x \mathrel{{\sim}\in} \alpha.</mrow>
+            </md>
+        </p>
+        <p>
+            In place of implication we have the relation of <em>inclusion</em>.  A class <m>\alpha</m> is said
+            to be included or contained in a class <m>\beta</m> if all members of <m>\alpha</m> are members of <m>\beta</m>,
+            <em>i.e.</em> if <m>x \in \alpha \mathpunct{.} \supset_x \mathpunct{.} x \in \beta</m>.  We write <q><m>\alpha \subset \beta</m></q> for <q><m>\alpha</m> is contained in <m>\beta</m>.</q>  Thus we
+            put
+            <md>
+                <mrow>\alpha \subset \beta \mathpunct{.} = : x \in \alpha \mathpunct{.} \supset_x \mathpunct{.} x \in \beta \quad \text{Df.}</mrow>
+            </md>
+        </p>
+        <!-- page 28 (PDF 80) -->
+        <p>
+            Most of the formulae concerning <m>p \mathpunct{.} q</m>, <m>p \vee q</m>, <m>{\sim}p</m>, <m>p \supset q</m> remain true if we
+            substitute <m>\alpha \cap \beta</m>, <m>\alpha \cup \beta</m>, <m>-\alpha</m>, <m>\alpha \subset \beta</m>.  In place of equivalence, we substitute
+            identity; for <q><m>p \equiv q</m></q> was defined as <q><m>p \supset q \mathpunct{.} q \supset p</m>,</q> but <q><m>\alpha \subset \beta \mathpunct{.} \beta \subset \alpha</m></q> gives
+            <q><m>x \in \alpha \mathpunct{.} \equiv_x \mathpunct{.} x \in \beta</m>,</q> whence <m>\alpha = \beta</m>.
+        </p>
+        <p>
+            The following are some propositions concerning classes which are analogues
+            of propositions previously given concerning propositions:
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \cap \beta = -(-\alpha \cup -\beta),</mrow>
+            </md>
+            <em>i.e.</em> the common part of <m>\alpha</m> and <m>\beta</m> is the negation of <q>not-<m>\alpha</m> or not-<m>\beta</m></q>;
+            <md>
+                <mrow>\vdash \mathpunct{.} x \in (\alpha \cup -\alpha),</mrow>
+            </md>
+            <em>i.e.</em> <q><m>x</m> is a member of <m>\alpha</m> or not-<m>\alpha</m></q>;
+            <md>
+                <mrow>\vdash \mathpunct{.} x \mathrel{{\sim}\in} (\alpha \cap -\alpha),</mrow>
+            </md>
+            <em>i.e.</em> <q><m>x</m> is not a member of both <m>\alpha</m> and not-<m>\alpha</m></q>;
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \alpha = -(-\alpha),</mrow>
+                <mrow>\amp \vdash : \alpha \subset \beta \mathpunct{.} \equiv \mathpunct{.} -\beta \subset -\alpha,</mrow>
+                <mrow>\amp \vdash : \alpha = \beta \mathpunct{.} \equiv \mathpunct{.} -\alpha = -\beta,</mrow>
+                <mrow>\amp \vdash : \alpha = \alpha \cap \alpha,</mrow>
+                <mrow>\amp \vdash : \alpha = \alpha \cup \alpha.</mrow>
+            </md>
+        </p>
+        <p>
+            The two last are the two forms of the law of tautology.
+        </p>
+        <p>
+            The law of absorption holds in the form
+            <md>
+                <mrow>\vdash : \alpha \subset \beta \mathpunct{.} \equiv \mathpunct{.} \alpha = \alpha \cap \beta.</mrow>
+            </md>
+        </p>
+        <p>
+            Thus for example <q>all Cretans are liars</q> is equivalent to <q>Cretans are
+            identical with lying Cretans.</q>
+        </p>
+        <p>
+            <!-- "Just as we have" and "so we have" stand at the left of the lines of the two formulae (PDF 80). -->
+            Just as we have
+            <md>
+                <mrow>\vdash : p \supset q \mathpunct{.} q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r,</mrow>
+            </md>
+            so we have
+            <md>
+                <mrow>\vdash : \alpha \subset \beta \mathpunct{.} \beta \subset \gamma \mathpunct{.} \supset \mathpunct{.} \alpha \subset \gamma.</mrow>
+            </md>
+            This expresses the ordinary syllogism in Barbara (with the premisses
+            interchanged); for <q><m>\alpha \subset \beta</m></q> means the same as <q>all <m>\alpha</m>'s are <m>\beta</m>'s,</q> so that the
+            above proposition states: <q>If all <m>\alpha</m>'s are <m>\beta</m>'s, and all <m>\beta</m>'s are <m>\gamma</m>'s, then all <m>\alpha</m>'s
+            are <m>\gamma</m>'s.</q>  (It should be observed that syllogisms are traditionally expressed
+            with <q>therefore,</q> as if they asserted both premisses and conclusion.  This is,
+            of course, merely a slipshod way of speaking, since what is really asserted is
+            only the connection of premisses with conclusion.)
+        </p>
+        <p>
+            The syllogism in Barbara when the minor premiss has an individual
+            subject is
+            <md>
+                <mrow>\vdash : x \in \beta \mathpunct{.} \beta \subset \gamma \mathpunct{.} \supset \mathpunct{.} x \in \gamma,</mrow>
+            </md>
+            <em>e.g.</em> <q>if Socrates is a man, and all men are mortals, then Socrates is a
+            mortal.</q>  This, as was pointed out by Peano, is not a particular case of
+            <q><m>\alpha \subset \beta \mathpunct{.} \beta \subset \gamma \mathpunct{.} \supset \mathpunct{.} \alpha \subset \gamma</m>,</q> since <q><m>x \in \beta</m></q> is not a particular case of <q><m>\alpha \subset \beta</m>.</q>
+            This point is important, since traditional logic is here mistaken.  The nature
+            and magnitude of its mistake will become clearer at a later stage.
+        </p>
+        <!-- page 29 (PDF 81) -->
+        <!-- "which leads to" and "Similarly" stand at the left of the lines of their formulae (PDF 81). -->
+        <p>
+            For relations, we have precisely analogous definitions and propositions.
+            We put
+            <md>
+                <mrow>R \mathbin{\dot\cap} S = \hat{x}\hat{y} (xRy \mathpunct{.} xSy) \quad \text{Df,}</mrow>
+            </md>
+            which leads to
+            <md>
+                <mrow>\vdash : x (R \mathbin{\dot\cap} S) y \mathpunct{.} \equiv \mathpunct{.} xRy \mathpunct{.} xSy.</mrow>
+            </md>
+            Similarly
+            <md>
+                <mrow>R \mathbin{\dot\cup} S \amp = \hat{x}\hat{y} (xRy \mathpunct{.} \vee \mathpunct{.} xSy) \quad \amp \amp \text{Df,}</mrow>
+                <mrow>\dot{-} R \amp = \hat{x}\hat{y} \{{\sim}(xRy)\} \quad \amp \amp \text{Df,}</mrow>
+                <mrow>R \mathrel{\dot\subset} S \mathpunct{.} \amp = : xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} xSy \quad \amp \amp \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            Generally, when we require analogous but different symbols for relations
+            and for classes, we shall choose for relations the symbol obtained by adding
+            a dot, in some convenient position, to the corresponding symbol for classes.
+            (The dot must not be put on the line, since that would cause confusion with
+            the use of dots as brackets.)  But such symbols require and receive a special
+            definition in each case.
+        </p>
+        <p>
+            A class is said to <em>exist</em> when it has at least one member: <q><m>\alpha</m> exists</q> is
+            denoted by <q><m>\exists ! \alpha</m>.</q>  Thus we put
+            <md>
+                <mrow>\exists ! \alpha \mathpunct{.} = \mathpunct{.} (\exists x) \mathpunct{.} x \in \alpha \quad \text{Df.}</mrow>
+            </md>
+            The class which has no members is called the <q>null-class,</q> and is denoted by
+            <q><m>\Lambda</m>.</q>  Any propositional function which is always false determines the
+            null-class.  One such function is known to us already, namely <q><m>x</m> is not identical
+            with <m>x</m>,</q> which we denote by <q><m>x \neq x</m>.</q>  Thus we may use this function for
+            defining <m>\Lambda</m>, and put
+            <!-- Not-equal is printed as an equals sign crossed by a vertical stroke; written \neq. -->
+            <md>
+                <mrow>\Lambda = \hat{x} (x \neq x) \quad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            The class determined by a function which is always true is called the
+            <em>universal class</em>, and is represented by <m>V</m>; thus
+            <md>
+                <mrow>V = \hat{x} (x = x) \quad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            Thus <m>\Lambda</m> is the negation of <m>V</m>.  We have
+            <md>
+                <mrow>\vdash \mathpunct{.} (x) \mathpunct{.} x \in V,</mrow>
+            </md>
+            <em>i.e.</em> <q><sq><m>x</m> is a member of <m>V</m></sq> is always true</q>; and
+            <md>
+                <mrow>\vdash \mathpunct{.} (x) \mathpunct{.} x \mathrel{{\sim}\in} \Lambda,</mrow>
+            </md>
+            <em>i.e.</em> <q><sq><m>x</m> is a member of <m>\Lambda</m></sq> is always false.</q>  Also
+            <md>
+                <mrow>\vdash : \alpha = \Lambda \mathpunct{.} \equiv \mathpunct{.} {\sim}\exists ! \alpha,</mrow>
+            </md>
+            <em>i.e.</em> <q><m>\alpha</m> is the null-class</q> is equivalent to <q><m>\alpha</m> does not exist.</q>
+        </p>
+        <p>
+            For relations we use similar notations.  We put
+            <md>
+                <mrow>\dot\exists ! R \mathpunct{.} = \mathpunct{.} (\exists x, y) \mathpunct{.} xRy,</mrow>
+            </md>
+            <em>i.e.</em> <q><m>\dot\exists ! R</m></q> means that there is at least one couple <m>x</m>, <m>y</m> between which
+            the relation <m>R</m> holds.  <m>\dot\Lambda</m> will be the relation which never holds, and <m>\dot{V}</m> the
+            relation which always holds.  <m>\dot{V}</m> is practically never required; <m>\dot\Lambda</m> will be the
+            relation <m>\hat{x}\hat{y} (x \neq x \mathpunct{.} y \neq y)</m>.  We have
+            <md>
+                <mrow>\vdash \mathpunct{.} (x, y) \mathpunct{.} {\sim}(x \dot\Lambda y),</mrow>
+            </md>
+            <!-- "and" stands at the left of the line of the formula (PDF 81). -->
+            and
+            <md>
+                <mrow>\vdash : R = \dot\Lambda \mathpunct{.} \equiv \mathpunct{.} {\sim}\dot\exists ! R.</mrow>
+            </md>
+        </p>
+        <!-- page 30 (PDF 82) -->
+        <p>
+            There are no classes which contain objects of more than one type.
+            Accordingly there is a universal class and a null-class proper to each type of
+            object.  But these symbols need not be distinguished, since it will be found
+            that there is no possibility of confusion.  Similar remarks apply to relations.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-descriptions">
+        <title>Descriptions</title>
+        <p>
+            By a <q>description</q> we mean a phrase of the form <q><em>the</em>
+            so-and-so</q> or of some equivalent form.  For the present, we confine our
+            attention to <em>the</em> in the singular.  We shall use this word strictly, so as to
+            imply uniqueness; <em>e.g.</em> we should not say <q><m>A</m> is <em>the</em> son of <m>B</m></q> if <m>B</m> had other
+            sons besides <m>A</m>.  Thus a description of the form <q>the so-and-so</q> will only
+            have an application in the event of there being one so-and-so and no more.
+            Hence a description requires some propositional function <m>\phi \hat{x}</m> which is satisfied
+            by one value of <m>x</m> and by no other values; then <q>the <m>x</m> which satisfies <m>\phi \hat{x}</m></q>
+            is a description which definitely describes a certain object, though we may
+            not know what object it describes.  For example, if <m>y</m> is a man, <q><m>x</m> is the
+            father of <m>y</m></q> must be true for one, and only one, value of <m>x</m>.  Hence <q>the
+            father of <m>y</m></q> is a description of a certain man, though we may not know <em>what</em>
+            man it describes.  A phrase containing <q>the</q> always presupposes some initial
+            propositional function not containing <q>the</q>; thus instead of <q><m>x</m> is the father
+            of <m>y</m></q> we ought to take as our initial function <q><m>x</m> begot <m>y</m></q>; then <q>the father
+            of <m>y</m></q> means the one value of <m>x</m> which satisfies this propositional function.
+        </p>
+        <p>
+            If <m>\phi \hat{x}</m> is a propositional function, the symbol <q><m>(\text{℩}x) (\phi x)</m></q> is used in our
+            symbolism in such a way that it can always be read as <q>the <m>x</m> which satisfies
+            <m>\phi \hat{x}</m>.</q>  But we do not define <q><m>(\text{℩}x) (\phi x)</m></q> as standing for <q>the <m>x</m> which satisfies
+            <m>\phi \hat{x}</m>,</q> thus treating this last phrase as embodying a primitive idea.  Every use
+            of <q><m>(\text{℩}x) (\phi x)</m>,</q> where it apparently occurs as a constituent of a proposition
+            in the place of an object, is defined in terms of the primitive ideas already
+            on hand.  An example of this definition in use is given by the proposition
+            <q><m>E! (\text{℩}x) (\phi x)</m></q> which is considered immediately.  The whole subject is treated
+            more fully in <xref ref="intro-ch3" text="custom">Chapter III</xref>.
+        </p>
+        <p>
+            The symbol should be compared and contrasted with <q><m>\hat{x} (\phi x)</m></q> which in
+            use can always be read as <q>the <m>x</m>'s which satisfy <m>\phi \hat{x}</m>.</q>  Both symbols are
+            incomplete symbols defined only in use, and as such are discussed in <xref ref="intro-ch3" text="custom">Chapter III</xref>.
+            The symbol <q><m>\hat{x} (\phi x)</m></q> always has an application, namely to the class determined
+            by <m>\phi x</m>; but <q><m>(\text{℩}x) (\phi x)</m></q> only has an application when <m>\phi \hat{x}</m> is only satisfied by
+            one value of <m>x</m>, neither more nor less.  It should also be observed that the
+            meaning given to the symbol by the definition, given immediately below, of
+            <m>E! (\text{℩}x) (\phi x)</m> does not presuppose that we know the meaning of <q>one.</q>  This is
+            also characteristic of the definition of any other use of <m>(\text{℩}x) (\phi x)</m>.
+        </p>
+        <p>
+            We now proceed to define <q><m>E! (\text{℩}x) (\phi x)</m></q> so that it can be read <q>the <m>x</m>
+            satisfying <m>\phi x</m> exists.</q>  (It will be observed that this is a different meaning of
+            existence from that which we express by <q><m>\exists</m>.</q>)  Its definition is
+            <md>
+                <mrow>E! (\text{℩}x) (\phi x) \mathpunct{.} = : (\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c \quad \text{Df,}</mrow>
+            </md>
+            <!-- page 31 (PDF 83) -->
+            <em>i.e.</em> <q>the <m>x</m> satisfying <m>\phi \hat{x}</m> exists</q> is to mean <q>there is an object <m>c</m> such that <m>\phi x</m>
+            is true when <m>x</m> is <m>c</m> but not otherwise.</q>
+        </p>
+        <p>
+            The following are equivalent forms:
+            <md>
+                <mrow>\amp \vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv : (\exists c) : \phi c : \phi x \mathpunct{.} \supset_x \mathpunct{.} x = c,</mrow>
+                <mrow>\amp \vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv : (\exists c) \mathpunct{.} \phi c : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset_{x, y} \mathpunct{.} x = y,</mrow>
+                <mrow>\amp \vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv : (\exists c) : \phi c : x \neq c \mathpunct{.} \supset_x \mathpunct{.} {\sim}\phi x.</mrow>
+            </md>
+            The last of these states that <q>the <m>x</m> satisfying <m>\phi \hat{x}</m> exists</q> is equivalent to
+            <q>there is an object <m>c</m> satisfying <m>\phi \hat{x}</m>, and every object other than <m>c</m> does not
+            satisfy <m>\phi \hat{x}</m>.</q>
+        </p>
+        <p>
+            The kind of existence just defined covers a great many cases.  Thus for
+            example <q>the most perfect Being exists</q> will mean:
+            <md>
+                <mrow>(\exists c) : x \text{ is most perfect} \mathpunct{.} \equiv_x \mathpunct{.} x = c,</mrow>
+            </md>
+            which, taking the last of the above equivalences, is equivalent to
+            <md>
+                <mrow>(\exists c) : c \text{ is most perfect} : x \neq c \mathpunct{.} \supset_x \mathpunct{.} x \text{ is not most perfect.}</mrow>
+            </md>
+        </p>
+        <p>
+            A proposition such as <q>Apollo exists</q> is really of the same logical form,
+            although it does not explicitly contain the word <em>the</em>.  For <q>Apollo</q> means
+            really <q>the object having such-and-such properties,</q> say <q>the object having
+            the properties enumerated in the <pubtitle>Classical Dictionary</pubtitle>.</q><!-- The footnote mark is printed after "Dictionary", before the full stop, inside the quotation (PDF 83); PreTeXt allows no footnote inside q. --><fn>The same principle applies to many uses of the proper names of existent objects, <em>e.g.</em> to all
+            uses of proper names for objects known to the speaker only by report, and not by personal
+            acquaintance.</fn>  If these properties
+            make up the propositional function <m>\phi x</m>, then <q>Apollo</q> means <q><m>(\text{℩}x) (\phi x)</m>,</q>
+            and <q>Apollo exists</q> means <q><m>E! (\text{℩}x) (\phi x)</m>.</q>  To take another illustration,
+            <q>the author of <pubtitle>Waverley</pubtitle></q> means <q>the man who (or rather, the object which)
+            wrote <pubtitle>Waverley</pubtitle>.</q>  Thus <q>Scott is the author of <pubtitle>Waverley</pubtitle></q> is
+            <md>
+                <mrow>\text{Scott} = (\text{℩}x) (x \text{ wrote Waverley}).</mrow>
+            </md>
+            Here (as we observed before) the importance of <em>identity</em> in connection with
+            descriptions plainly appears.
+        </p>
+        <p>
+            The notation <q><m>(\text{℩}x) (\phi x)</m>,</q> which is long and inconvenient, is seldom used,
+            being chiefly required to lead up to another notation, namely <q><m>R\text{‘}y</m>,</q> meaning
+            <q>the object having the relation <m>R</m> to <m>y</m>.</q>  That is, we put
+            <md>
+                <mrow>R\text{‘}y = (\text{℩}x) (xRy) \quad \text{Df.}</mrow>
+            </md>
+            The inverted comma may be read <q>of.</q>  Thus <q><m>R\text{‘}y</m></q> is read <q>the <m>R</m> of <m>y</m>.</q>
+            Thus if <m>R</m> is the relation of father to son, <q><m>R\text{‘}y</m></q> means <q>the father of <m>y</m></q>;
+            if <m>R</m> is the relation of son to father, <q><m>R\text{‘}y</m></q> means <q>the son of <m>y</m>,</q> which will
+            only <q>exist</q> if <m>y</m> has one son and no more.  <m>R\text{‘}y</m> is a function of <m>y</m>, but not
+            a propositional function; we shall call it a <em>descriptive</em> function.  All the
+            ordinary functions of mathematics are of this kind, as will appear more fully
+            in the sequel.  Thus in our notation, <q><m>\sin y</m></q> would be written <q><m>\sin \text{‘}y</m>,</q> and
+            <q><m>\sin</m></q> would stand for the relation which <m>\sin \text{‘}y</m> has to <m>y</m>.  Instead of a variable
+            descriptive function <m>fy</m>, we put <m>R\text{‘}y</m>, where the variable relation <m>R</m> takes the
+            <!-- page 32 (PDF 84) -->
+            place of the variable function <m>f</m>.  A descriptive function will in general exist
+            while <m>y</m> belongs to a certain domain, but not outside that domain; thus if we
+            are dealing with positive rationals, <m>\sqrt{y}</m> will be significant if <m>y</m> is a perfect
+            square, but not otherwise; if we are dealing with real numbers, and agree
+            that <q><m>\sqrt{y}</m></q> is to mean the <em>positive</em> square root (or, is to mean the negative
+            square root), <m>\sqrt{y}</m> will be significant provided <m>y</m> is positive, but not otherwise;
+            and so on.  Thus every descriptive function has what we may call a <q>domain
+            of definition</q> or a <q>domain of existence,</q> which may be thus defined: If the
+            function in question is <m>R\text{‘}y</m>, its domain of definition or of existence will be
+            the class of those arguments <m>y</m> for which we have <m>E! R\text{‘}y</m>, <em>i.e.</em> for which
+            <m>E! (\text{℩}x) (xRy)</m>, <em>i.e.</em> for which there is one <m>x</m>, and no more, having the relation
+            <m>R</m> to <m>y</m>.
+        </p>
+        <p>
+            If <m>R</m> is any relation, we will speak of <m>R\text{‘}y</m> as the <q>associated descriptive
+            function.</q>  A great many of the constant relations which we shall have occasion
+            to introduce are only or chiefly important on account of their associated
+            descriptive functions.  In such cases, it is easier (though less correct) to begin by
+            assigning the meaning of the descriptive function, and to deduce the meaning
+            of the relation from that of the descriptive function.  This will be done in the
+            following explanations of notation.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-descriptive-functions-relations">
+        <title>Various descriptive functions of relations</title>
+        <p>
+            If <m>R</m> is any relation, the <em>converse</em>
+            of <m>R</m> is the relation which holds between <m>y</m> and <m>x</m> whenever <m>R</m> holds between
+            <m>x</m> and <m>y</m>.  Thus <em>greater</em> is the converse of <em>less</em>, <em>before</em> of <em>after</em>, <em>cause</em> of <em>effect</em>
+            <!-- As printed: no comma after "effect", at the end of the line (PDF 84). -->
+            <em>husband</em> of <em>wife</em>, etc.  The converse of <m>R</m> is written<fn>The second of these notations is taken from Schröder's <pubtitle>Algebra und Logik der Relative</pubtitle>.</fn> <m>\mathrm{Cnv}\text{‘}R</m> or <m>\breve{R}</m>.  The
+            definition is
+            <md>
+                <mrow>\breve{R} \amp = \hat{x}\hat{y} (yRx) \quad \amp \amp \text{Df,}</mrow>
+                <mrow>\mathrm{Cnv}\text{‘}R \amp = \breve{R} \quad \amp \amp \text{Df.}</mrow>
+            </md>
+            The second of these is not a formally correct definition, since we ought to
+            define <q>Cnv</q> and deduce the meaning of <m>\mathrm{Cnv}\text{‘}R</m>.  But it is not worth while
+            to adopt this plan in our present introductory account, which aims at simplicity
+            rather than formal correctness.
+        </p>
+        <p>
+            A relation is called <em>symmetrical</em> if <m>R = \breve{R}</m>, <em>i.e.</em> if it holds between <m>y</m> and <m>x</m>
+            whenever it holds between <m>x</m> and <m>y</m> (and therefore vice versa).  Identity,
+            diversity, agreement or disagreement in any respect, are symmetrical relations.
+            A relation is called <em>asymmetrical</em> when it is incompatible with its converse,
+            <em>i.e.</em> when <m>R \mathbin{\dot\cap} \breve{R} = \dot\Lambda</m>, or, what is equivalent,
+            <md>
+                <mrow>xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} {\sim}(yRx).</mrow>
+            </md>
+        </p>
+        <p>
+            Before and after, greater and less, ancestor and descendant, are
+            asymmetrical, as are all other relations of the sort that lead to <em>series</em>.  But there are
+            many asymmetrical relations which do not lead to series, for instance, that of
+            <!-- page 33 (PDF 85) -->
+            wife's brother<fn>This relation is not strictly asymmetrical, but is so except when the wife's brother is also
+            the sister's husband.  In the Greek Church the relation is strictly asymmetrical.</fn>.  A relation may be neither symmetrical nor asymmetrical;
+            for example, this holds of the relation of inclusion between classes: <m>\alpha \subset \beta</m> and
+            <m>\beta \subset \alpha</m> will both be true if <m>\alpha = \beta</m>, but otherwise only one of them, at most, will
+            be true.  The relation <em>brother</em> is neither symmetrical nor asymmetrical, for if
+            <m>x</m> is the brother of <m>y</m>, <m>y</m> may be either the brother or the sister of <m>x</m>.
+        </p>
+        <p>
+            In the propositional function <m>xRy</m>, we call <m>x</m> the <em>referent</em> and <m>y</m> the <em>relatum</em>.
+            The class <m>\hat{x} (xRy)</m>, consisting of all the <m>x</m>'s which have the relation <m>R</m> to <m>y</m>, is
+            called the class of referents of <m>y</m> with respect to <m>R</m>; the class <m>\hat{y} (xRy)</m>, consisting
+            of all the <m>y</m>'s to which <m>x</m> has the relation <m>R</m>, is called the class of relata of <m>x</m>
+            with respect to <m>R</m>.  These two classes are denoted respectively by <m>\overrightarrow{R}\text{‘}y</m> and <m>\overleftarrow{R}\text{‘}x</m>.
+            Thus
+            <md>
+                <mrow>\overrightarrow{R}\text{‘}y \amp = \hat{x} (xRy) \quad \text{Df,}</mrow>
+                <mrow>\overleftarrow{R}\text{‘}x \amp = \hat{y} (xRy) \quad \text{Df.}</mrow>
+            </md>
+            The arrow runs towards <m>y</m> in the first case, to show that we are concerned
+            with things having the relation <m>R</m> <em>to</em> <m>y</m>; it runs away from <m>x</m> in the second
+            case, to show that the relation <m>R</m> goes <em>from</em> <m>x</m> to the members of <m>\overleftarrow{R}\text{‘}x</m>.  It runs
+            in fact <em>from</em> a referent and <em>towards</em> a relatum.
+        </p>
+        <p>
+            The notations <m>\overrightarrow{R}\text{‘}y</m>, <m>\overleftarrow{R}\text{‘}x</m> are very important, and are used constantly.  If
+            <m>R</m> is the relation of parent to child, <m>\overrightarrow{R}\text{‘}y =</m> the parents of <m>y</m>, <m>\overleftarrow{R}\text{‘}x =</m> the children
+            of <m>x</m>.  We have
+            <md>
+                <mrow>\vdash : x \in \overrightarrow{R}\text{‘}y \mathpunct{.} \equiv \mathpunct{.} xRy</mrow>
+            </md>
+            <!-- "and" stands at the left of the line of the formula (PDF 85). -->
+            and
+            <md>
+                <mrow>\vdash : y \in \overleftarrow{R}\text{‘}x \mathpunct{.} \equiv \mathpunct{.} xRy.</mrow>
+            </md>
+            These equivalences are often embodied in common language.  For example,
+            we say indiscriminately <q><m>x</m> is an inhabitant of London</q> or <q><m>x</m> inhabits London.</q>
+            If we put <q><m>R</m></q> for <q>inhabits,</q> <q><m>x</m> inhabits London</q> is <q><m>xR</m> London,</q> while <q><m>x</m>
+            is an inhabitant of London</q> is <q><m>x \in \overrightarrow{R}\text{‘}</m> London.</q>
+        </p>
+        <p>
+            Instead of <m>\overrightarrow{R}</m> and <m>\overleftarrow{R}</m> we sometimes use <m>\mathrm{sg}\text{‘}R</m>, <m>\mathrm{gs}\text{‘}R</m>, where <q>sg</q> stands for
+            <q>sagitta,</q> and <q>gs</q> is <q>sg</q> backwards.  Thus we put
+            <md>
+                <mrow>\mathrm{sg}\text{‘}R \amp = \overrightarrow{R} \quad \text{Df,}</mrow>
+                <mrow>\mathrm{gs}\text{‘}R \amp = \overleftarrow{R} \quad \text{Df.}</mrow>
+            </md>
+            These notations are sometimes more convenient than an arrow when the
+            relation concerned is represented by a combination of letters, instead of a
+            single letter such as <m>R</m>.  Thus <em>e.g.</em> we should write <m>\mathrm{sg}\text{‘}(R \mathbin{\dot\cap} S)</m>, rather than put
+            an arrow over the whole length of <m>(R \mathbin{\dot\cap} S)</m>.
+        </p>
+        <p>
+            The class of all terms that have the relation <m>R</m> to something or other is
+            called the <em>domain</em> of <m>R</m>.  Thus if <m>R</m> is the relation of parent and child, the
+            <!-- page 34 (PDF 86) -->
+            domain of <m>R</m> will be the class of parents.  We represent the domain of <m>R</m> by
+            <q><m>\mathrm{D}\text{‘}R</m>.</q>  Thus we put
+            <md>
+                <mrow>\mathrm{D}\text{‘}R = \hat{x} \{(\exists y) \mathpunct{.} xRy\} \quad \text{Df.}</mrow>
+            </md>
+            Similarly the class of all terms to which something or other has the relation
+            <m>R</m> is called the <em>converse domain</em> of <m>R</m>; it is the same as the domain of the
+            converse of <m>R</m>.  The converse domain of <m>R</m> is represented by <q><m>\convdom\text{‘}R</m></q>; thus
+            <md>
+                <mrow>\convdom\text{‘}R = \hat{y} \{(\exists x) \mathpunct{.} xRy\} \quad \text{Df.}</mrow>
+            </md>
+            The sum of the domain and the converse domain is called the <em>field</em>, and is
+            represented by <m>C\text{‘}R</m>: thus
+            <md>
+                <mrow>C\text{‘}R = \mathrm{D}\text{‘}R \cup \convdom\text{‘}R \quad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            The <em>field</em> is chiefly important in connection with series.  If <m>R</m> is the ordering
+            relation of a series, <m>C\text{‘}R</m> will be the class of terms of the series, <m>\mathrm{D}\text{‘}R</m> will be all
+            the terms except the last (if any), and <m>\convdom\text{‘}R</m> will be all the terms except the
+            first (if any).  The first term, if it exists, is the only member of <m>\mathrm{D}\text{‘}R \cap -\convdom\text{‘}R</m>,
+            since it is the only term which is a predecessor but not a follower.  Similarly
+            the last term (if any) is the only member of <m>\convdom\text{‘}R \cap -\mathrm{D}\text{‘}R</m>.  The condition
+            that a series should have no end is <m>\convdom\text{‘}R \subset \mathrm{D}\text{‘}R</m>, <em>i.e.</em> <q>every follower is a
+            predecessor</q>; the condition for no beginning is <m>\mathrm{D}\text{‘}R \subset \convdom\text{‘}R</m>.  These conditions
+            are equivalent respectively to <m>\mathrm{D}\text{‘}R = C\text{‘}R</m> and <m>\convdom\text{‘}R = C\text{‘}R</m>.
+        </p>
+        <p>
+            The <em>relative product</em> of two relations <m>R</m> and <m>S</m> is the relation which holds
+            between <m>x</m> and <m>z</m> when there is an intermediate term <m>y</m> such that <m>x</m> has the
+            relation <m>R</m> to <m>y</m> and <m>y</m> has the relation <m>S</m> to <m>z</m>.  The relative product of <m>R</m> and
+            <m>S</m> is represented by <m>R|S</m>; thus we put
+            <md>
+                <mrow>R|S = \hat{x}\hat{z} \{(\exists y) \mathpunct{.} xRy \mathpunct{.} ySz\} \quad \text{Df,}</mrow>
+            </md>
+            <!-- "whence" stands at the left of the line of the formula (PDF 86). -->
+            whence
+            <md>
+                <mrow>\vdash : x (R|S) z \mathpunct{.} \equiv \mathpunct{.} (\exists y) \mathpunct{.} xRy \mathpunct{.} ySz.</mrow>
+            </md>
+            Thus <q>paternal aunt</q> is the relative product of <em>sister</em> and <em>father</em>; <q>paternal
+            grandmother</q> is the relative product of <em>mother</em> and <em>father</em>; <q>maternal
+            grandfather</q> is the relative product of <em>father</em> and <em>mother</em>.  The relative product is
+            not commutative, but it obeys the associative law, <em>i.e.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P|Q)|R = P|(Q|R).</mrow>
+            </md>
+            It also obeys the distributive law with regard to the logical addition of
+            relations, <em>i.e.</em> we have
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} P|(Q \mathbin{\dot\cup} R) = (P|Q) \mathbin{\dot\cup} (P|R),</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (Q \mathbin{\dot\cup} R)|P = (Q|P) \mathbin{\dot\cup} (R|P).</mrow>
+            </md>
+        </p>
+        <p>
+            But with regard to the logical <em>product</em>, we have only
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} P|(Q \mathbin{\dot\cap} R) \mathrel{\dot\subset} (P|Q) \mathbin{\dot\cap} (P|R),</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (Q \mathbin{\dot\cap} R)|P \mathrel{\dot\subset} (Q|P) \mathbin{\dot\cap} (Q|R).</mrow>
+            </md>
+            <!-- As printed: the last factor of the second line is "(Q|R)" (PDF 86); the sense, by symmetry with the line above, requires (R|P). -->
+        </p>
+        <p>
+            The relative product does not obey the law of tautology, <em>i.e.</em> we do not
+            have in general <m>R \;\; R = R</m>.  We put
+            <!-- As printed: "R  R = R", with a space and no stroke between the two R's (PDF 86, checked at 600 dpi); the sense requires R|R. -->
+            <md>
+                <mrow>R^2 = R|R \quad \text{Df.}</mrow>
+            </md>
+            <!-- page 35 (PDF 87) -->
+            <!-- "Thus" begins the first of two lines; the second is indented so that the -->
+            <!-- signs of equality stand one above the other (PDF 87).                     -->
+            Thus
+            <md>
+                <mrow>\text{paternal grandfather} \amp = (\text{father})^2,</mrow>
+                <mrow>\text{maternal grandmother} \amp = (\text{mother})^2.</mrow>
+            </md>
+        </p>
+        <p>
+            A relation is called <em>transitive</em> when <m>R^2 \mathrel{\dot\subset} R</m>, <em>i.e.</em> when, if <m>xRy</m> and <m>yRz</m>, we
+            always have <m>xRz</m>, <em>i.e.</em> when
+            <md>
+                <mrow>xRy \mathpunct{.} yRz \mathpunct{.} \supset_{x, y, z} \mathpunct{.} xRz.</mrow>
+            </md>
+            Relations which generate series are always transitive; thus <em>e.g.</em>
+            <md>
+                <mrow>x \gt y \mathpunct{.} y \gt z \mathpunct{.} \supset_{x, y, z} \mathpunct{.} x \gt z.</mrow>
+            </md>
+            If <m>P</m> is a relation which generates a series, <m>P</m> may conveniently be read
+            <q>precedes</q>; thus <q><m>xPy \mathpunct{.} yPz \mathpunct{.} \supset_{x, y, z} \mathpunct{.} xPz</m></q> becomes <q>if <m>x</m> precedes <m>y</m> and <m>y</m>
+            precedes <m>z</m>, then <m>x</m> always precedes <m>z</m>.</q>  The class of relations which generate
+            series are partially characterized by the fact that they are transitive and
+            asymmetrical, and never relate a term to itself.
+        </p>
+        <p>
+            If <m>P</m> is a relation which generates a series, and if we have not merely <m>P^2 \mathrel{\dot\subset} P</m>,
+            but <m>P^2 = P</m>, then <m>P</m> generates a series which is <em>compact</em> (<em>überall dicht</em>), <em>i.e.</em> such
+            that there are terms between any two.  For in this case we have
+            <md>
+                <mrow>xPz \mathpunct{.} \supset \mathpunct{.} (\exists y) \mathpunct{.} xPy \mathpunct{.} yPz,</mrow>
+            </md>
+            <em>i.e.</em> if <m>x</m> precedes <m>z</m>, there is a term <m>y</m> such that <m>x</m> precedes <m>y</m> and <m>y</m> precedes <m>z</m>,
+            <em>i.e.</em> there is a term between <m>x</m> and <m>z</m>.  Thus among relations which generate
+            series, those which generate compact series are those for which <m>P^2 = P</m>.
+        </p>
+        <p>
+            Many relations which do not generate series are transitive, for example,
+            identity, or the relation of inclusion between classes.  Such cases arise when
+            the relations are not asymmetrical.  Relations which are transitive and
+            symmetrical are an important class: they may be regarded as consisting in the
+            possession of some common property.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-plural-descriptive-functions">
+        <title>Plural descriptive functions</title>
+        <p>
+            The class of terms <m>x</m> which have the relation
+            <m>R</m> to some member of a class <m>\alpha</m> is denoted by <m>R\text{“}\alpha</m> or <m>R_{\in}\text{‘}\alpha</m>.  The definition is
+            <md>
+                <mrow>R\text{“}\alpha = \hat{x} \{(\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} xRy\} \quad \text{Df.}</mrow>
+            </md>
+            Thus for example let <m>R</m> be the relation of <em>inhabiting</em>, and <m>\alpha</m> the class of towns;
+            then <m>R\text{“}\alpha =</m> inhabitants of towns.  Let <m>R</m> be the relation <q>less than</q> among
+            rationals, and <m>\alpha</m> the class of those rationals which are of the form <m>1 - 2^{-n}</m>, for
+            integral values of <m>n</m>; then <m>R\text{“}\alpha</m> will be all rationals less than some member
+            of <m>\alpha</m>, <em>i.e.</em> all rationals less than 1.  If <m>P</m> is the generating relation of a series,
+            and <m>\alpha</m> is any class of members of the series, <m>P\text{“}\alpha</m> will be predecessors of <m>\alpha</m>'s, <em>i.e.</em> the
+            segment defined by <m>\alpha</m>.  If <m>P</m> is a relation such that <m>P\text{‘}y</m> always exists when
+            <m>y \in \alpha</m>, <m>P\text{“}\alpha</m> will be the class of all terms of the form <m>P\text{‘}y</m> for values of <m>y</m> which
+            are members of <m>\alpha</m>; <em>i.e.</em>
+            <md>
+                <mrow>P\text{“}\alpha = \hat{x} \{(\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} x = P\text{‘}y\}.</mrow>
+            </md>
+            Thus a member of the class <q>fathers of great men</q> will be the father of <m>y</m>,
+            where <m>y</m> is some great man.  In other cases, this will not hold; for instance,
+            let <m>P</m> be the relation of a number to any number of which it is a factor; then
+            <!-- page 36 (PDF 88) -->
+            <m>P\text{“}(\text{even numbers}) =</m> factors of even numbers, but this class is not composed
+            of terms of the form <q><em>the</em> factor of <m>x</m>,</q> where <m>x</m> is an even number, because
+            numbers do not have only one factor apiece.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="intro-ch1-unit-classes">
+        <title>Unit classes</title>
+        <p>
+            The class whose only member is <m>x</m> might be thought to be
+            identical with <m>x</m>, but Peano and Frege have shown that this is not the case.
+            (The reasons why this is not the case will be explained in a preliminary way
+            in <xref ref="intro-ch2" text="custom">Chapter II</xref> of the Introduction.)  We denote by <q><m>\iota\text{‘}x</m></q> the class whose only
+            member is <m>x</m>: thus
+            <md>
+                <mrow>\iota\text{‘}x = \hat{y} (y = x) \quad \text{Df,}</mrow>
+            </md>
+            <em>i.e.</em> <q><m>\iota\text{‘}x</m></q> means <q>the class of objects which are identical with <m>x</m>.</q>
+        </p>
+        <p>
+            The class consisting of <m>x</m> and <m>y</m> will be <m>\iota\text{‘}x \cup \iota\text{‘}y</m>; the class got by adding
+            <m>x</m> to a class <m>\alpha</m> will be <m>\alpha \cup \iota\text{‘}x</m>; the class got by taking away <m>x</m> from a class <m>\alpha</m>
+            will be <m>\alpha - \iota\text{‘}x</m>.  (We write <m>\alpha - \beta</m> as an abbreviation for <m>\alpha \cap -\beta</m>.)
+        </p>
+        <p>
+            It will be observed that unit classes have been defined without reference
+            to the number 1; in fact, we use unit classes to define the number 1.  This
+            number is defined as the class of unit classes, <em>i.e.</em>
+            <md>
+                <mrow>1 = \hat{\alpha} \{(\exists x) \mathpunct{.} \alpha = \iota\text{‘}x\} \quad \text{Df.}</mrow>
+            </md>
+            <!-- "This leads to" and "whence" stand at the left of the lines of their formulae (PDF 88). -->
+            This leads to
+            <md>
+                <mrow>\vdash :. \alpha \in 1 \mathpunct{.} \equiv : (\exists x) : y \in \alpha \mathpunct{.} \equiv_y \mathpunct{.} y = x.</mrow>
+            </md>
+        </p>
+        <p>
+            From this it appears further that
+            <md>
+                <mrow>\vdash : \alpha \in 1 \mathpunct{.} \equiv \mathpunct{.} E! (\text{℩}x) (x \in \alpha),</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>\vdash : \hat{z} (\phi z) \in 1 \mathpunct{.} \equiv \mathpunct{.} E! (\text{℩}x) (\phi x),</mrow>
+            </md>
+            <em>i.e.</em> <q><m>\hat{z} (\phi z)</m> is a unit class</q> is equivalent to <q>the <m>x</m> satisfying <m>\phi \hat{x}</m> exists.</q>
+        </p>
+        <p>
+            If <m>\alpha \in 1</m>, <m>\breve{\iota}\text{‘}\alpha</m> is the only member of <m>\alpha</m>, for the only member of <m>\alpha</m> is the only
+            term to which <m>\alpha</m> has the relation <m>\iota</m>.  Thus <q><m>\breve{\iota}\text{‘}\alpha</m></q> takes the place of <q><m>(\text{℩}x) (\phi x)</m>,</q>
+            if <m>\alpha</m> stands for <m>\hat{z} (\phi z)</m>.  In practice, <q><m>\breve{\iota}\text{‘}\alpha</m></q> is a more convenient notation than
+            <q><m>(\text{℩}x) (\phi x)</m>,</q> and is generally used instead of <q><m>(\text{℩}x) (\phi x)</m>.</q>
+        </p>
+        <p>
+            The above account has explained most of the logical notation employed
+            in the present work.  In the applications to various parts of mathematics,
+            other definitions are introduced; but the objects defined by these later
+            definitions belong, for the most part, rather to mathematics than to logic.  The
+            reader who has mastered the symbols explained above will find that any
+            later formulae can be deciphered by the help of comparatively few additional
+            definitions.
+        </p>
+    </paragraphs>
 </chapter>
