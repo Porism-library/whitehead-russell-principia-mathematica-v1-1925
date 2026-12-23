@@ -1,8 +1,655 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *30. Descriptive Functions -->
 <chapter xml:id="star-30" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*30. DESCRIPTIVE FUNCTIONS"; the star number is the chapter's label. -->
     <title>Descriptive Functions</title>
+    <!-- Notation, after transcription/conventions.md and the house style of *14 and *24: the       -->
+    <!-- inverted comma of R‘y is R\text{‘}y; the inverted iota of descriptions is \text{℩}; E! is    -->
+    <!-- "exists"; dot groups \mathpunct{.}, :, :., ::; implication \supset, disjunction \vee,        -->
+    <!-- negation \sim, the existential sign \exists.  Each numbered definition or proposition after -->
+    <!-- the rule on page 235 is a titled paragraphs element with the printed star number as its     -->
+    <!-- title and an xml:id star-30-prop-30-NNN; PreTeXt numbers none.  The propositions restated   -->
+    <!-- in the Summary are plain paragraphs, as in *14 and *24.  Every formula the page sets on a   -->
+    <!-- line of its own, propositions included, is an md.                                            -->
+
+    <!-- page 232 (PDF 284) -->
+    <!-- Original: unnumbered italic heading "Summary of *30.", running to the rule on page 235 -->
+    <paragraphs xml:id="star-30-summary">
+        <title>Summary of *30</title>
+        <p>
+            The functions hitherto considered, with the exception of a few particular
+            functions such as <m>\alpha \cap \beta</m>, have been propositional, <em>i.e.</em> have had propositions for
+            their values. But the ordinary functions of mathematics, such as <m>x^2</m>, <m>\sin x</m>,
+            <m>\log x</m>, are not propositional. Functions of this kind always mean <q>the term
+            having such and such a relation to <m>x</m>.</q> For this reason they may be called
+            <em>descriptive</em> functions, because they <em>describe</em> a certain term by means of its
+            relation to their argument. Thus <q><m>\sin \pi/2</m></q> describes the number 1; yet
+            propositions in which <m>\sin \pi/2</m> occurs are not the same as they would be
+            if 1 were substituted for <m>\sin \pi/2</m>. This appears <em>e.g.</em> from the proposition
+            <q><m>\sin \pi/2 = 1</m>,</q> which conveys valuable information, whereas <q><m>1 = 1</m></q> is trivial.
+            Descriptive functions, like descriptions in general, have no meaning by themselves,
+            but only as constituents of propositions<fn xml:id="star-30-fn-1">Cf. <xref ref="star-14" text="custom">*14</xref>, above.</fn>.
+        </p>
+        <p>
+            The general definition of a descriptive function is:
+        </p>
+        <!-- Original: *30·01, stated in the summary; it is repeated after the rule on page 235 -->
+        <p>
+            *30·01.
+            <md>
+                <mrow>R\text{‘}y = (\text{℩}x) (xRy) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            That is, <q><m>R\text{‘}y</m></q> is to mean <q>the term <m>x</m> which has the relation <m>R</m> to <m>y</m>.</q>
+            If there are several terms or none having the relation <m>R</m> to <m>y</m>, all propositions
+            about <m>R\text{‘}y</m>, <em>i.e.</em> all propositions of the form <q><m>\phi (R\text{‘}y)</m>,</q> will be false. The
+            apostrophe in <q><m>R\text{‘}y</m></q> may be read <q>of.</q> Thus if <m>R</m> is the relation of father
+            to son, <q><m>R\text{‘}y</m></q> means <q>the father of <m>y</m>.</q> If <m>R</m> is the relation of son to father,
+            <q><m>R\text{‘}y</m></q> means <q>the son of <m>y</m></q>; in this case, all propositions of the form
+            <q><m>\phi (R\text{‘}y)</m></q> will be false unless <m>y</m> has one son and no more.
+        </p>
+        <p>
+            All the functions that occur in ordinary mathematics are instances of the
+            above definition; all are obtained in the above manner from some relation.
+            Thus in our notation <q><m>R\text{‘}y</m></q> takes the place of what would commonly be
+            <q><m>fy</m>,</q> this latter notation being reserved for <em>propositional</em> functions. We
+            should write <q><m>\sin \text{‘}y</m></q> in place of <q><m>\sin y</m>,</q> using <q><m>\sin</m></q> to express the relation
+            of <m>x</m> to <m>y</m> when <m>x = \sin y</m>.
+        </p>
+        <p>
+            A definition such as <m>R\text{‘}y = (\text{℩}x) (xRy)</m>, where the meaning given to the
+            term defined is a description, must be understood to mean that the term
+            defined (in this case <m>R\text{‘}y</m>) and the description assigned as its meaning (in this
+            case <m>(\text{℩}x) (xRy)</m>) are to be interchangeable in use: the definition is, in a sense,
+            more purely symbolic than other definitions, since the description assigned as
+            the meaning has itself no meaning except in use. It would perhaps be more
+            formally correct to write
+            <md>
+                <mrow>f (R\text{‘}y) \mathpunct{.} = \mathpunct{.} f \{(\text{℩}x) (xRy)\} \qquad \text{Df.}</mrow>
+            </md>
+        </p>
+
+        <!-- page 233 (PDF 285) -->
+        <p>
+            But even this definition would not be quite complete, because it omits
+            mention of the <em>scope</em> of the two descriptions <m>R\text{‘}y</m> and <m>(\text{℩}x) (xRy)</m>. Thus the
+            complete form would be
+            <md>
+                <mrow>[R\text{‘}y] \mathpunct{.} f (R\text{‘}y) \mathpunct{.} = \mathpunct{.} [(\text{℩}x) (xRy)] \mathpunct{.} f \{(\text{℩}x) (xRy)\} \qquad \text{Df.}</mrow>
+            </md>
+            But it is unnecessary to adopt this form of definition, provided it is understood
+            that the definition <xref ref="star-30-prop-30-01" text="custom">*30·01</xref> means that <q><m>R\text{‘}y</m></q> may be written for
+            <q><m>(\text{℩}x) (xRy)</m></q> <em>everywhere, i.e.</em> in indications of scope as well as elsewhere. The
+            <em>use</em> of the definition occurs always in accordance with the proposition:
+            <md>
+                <mrow>\vdash : [R\text{‘}y] \mathpunct{.} f (R\text{‘}y) \mathpunct{.} \equiv \mathpunct{.} [(\text{℩}x) (xRy)] \mathpunct{.} f (\text{℩}x) (xRy),</mrow>
+            </md>
+            which is <xref ref="star-30-prop-30-1" text="custom">*30·1</xref>, below.
+        </p>
+        <p>
+            It is to be observed that <xref ref="star-30-prop-30-01" text="custom">*30·01</xref> does not necessarily involve
+            <md>
+                <mrow>R\text{‘}y = (\text{℩}x) (xRy).</mrow>
+            </md>
+            For this, by the definition, is equivalent to
+            <md>
+                <mrow>(\text{℩}x) (xRy) = (\text{℩}x) (xRy),</mrow>
+            </md>
+            which, by <xref ref="star-14-prop-14-28" text="custom">*14·28</xref>, only holds when <m>E! (\text{℩}x) (xRy)</m>, <em>i.e.</em> when there is one term,
+            and no more, which has the relation <m>R</m> to <m>y</m>.
+        </p>
+        <p>
+            All the conventions as to scope explained in <xref ref="star-14" text="custom">*14</xref> are to be transferred to
+            <m>R\text{‘}x</m>, <em>i.e.</em>, in the absence of any contrary indication, the scope of <m>R\text{‘}x</m> is to be
+            the smallest proposition, enclosed in dots or other brackets, in which the <m>R\text{‘}x</m>
+            in question occurs.
+        </p>
+        <p>
+            We put
+        </p>
+        <!-- Original: *30·02, stated in the summary; it is repeated after the rule on page 235 -->
+        <p>
+            *30·02.
+            <md>
+                <mrow>R\text{‘}S\text{‘}y = R\text{‘}(S\text{‘}y) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            This definition serves merely for the avoidance of brackets. It is to be interpreted
+            as meaning
+            <md>
+                <mrow>[R\text{‘}S\text{‘}y] \mathpunct{.} f (R\text{‘}S\text{‘}y) \mathpunct{.} = \mathpunct{.} [R\text{‘}(S\text{‘}y)] \mathpunct{.} f \{R\text{‘}(S\text{‘}y)\} \qquad \text{Df.}</mrow>
+            </md>
+            In future, we shall often define a new expression as having a descriptive phrase
+            for its meaning; in such a case, the definition is always to be interpreted as
+            above. That is, any proposition in which the new expression occurs is to be
+            the proposition which is obtained by substituting the old expression for the
+            new one wherever the latter occurs.
+        </p>
+        <p>
+            <m>R\text{‘}(S\text{‘}y)</m>, in the above, is to be interpreted by first treating <m>S\text{‘}y</m> as if it
+            were not a descriptive symbol, and applying <xref ref="star-30-prop-30-01" text="custom">*30·01</xref> and <xref ref="star-14-prop-14-01" text="custom">*14·01</xref> or <xref ref="star-14-prop-14-02" text="custom">*14·02</xref> to
+            <m>R\text{‘}(S\text{‘}y)</m>, and by then applying <xref ref="star-30-prop-30-01" text="custom">*30·01</xref> and <xref ref="star-14-prop-14-01" text="custom">*14·01</xref> or <xref ref="star-14-prop-14-02" text="custom">*14·02</xref> to <m>S\text{‘}y</m>.
+        </p>
+        <p>
+            The majority of the propositions of the present number are immediate
+            consequences of the corresponding propositions in <xref ref="star-14" text="custom">*14</xref>. Thus <xref ref="star-14-prop-14-31" text="custom">*14·31</xref><mdash/><xref ref="star-14-prop-14-34" text="custom">·34</xref> and
+            <xref ref="star-14-prop-14-113" text="custom">*14·113</xref> lead immediately to <xref ref="star-30-prop-30-12" text="custom">*30·12</xref><mdash/><xref ref="star-30-prop-30-16" text="custom">·16</xref>, which show that, either always or
+            when <m>R\text{‘}y</m> exists, the <q>scope</q> of <m>R\text{‘}y</m> or of <m>R\text{‘}y</m> and <m>S\text{‘}y</m> makes no difference
+            to the truth-values of such propositions as we are concerned with. We have
+        </p>
+        <!-- Original: *30·18, stated in the summary -->
+        <p>
+            *30·18.
+            <md>
+                <mrow>\vdash :. E! R\text{‘}y : (z) \mathpunct{.} \phi z : \supset \mathpunct{.} \phi (R\text{‘}y)</mrow>
+            </md>
+        </p>
+
+        <!-- page 234 (PDF 286) -->
+        <p>
+            so that what holds of everything holds of <m>R\text{‘}y</m>, provided <m>R\text{‘}y</m> exists. This
+            results immediately from <xref ref="star-14-prop-14-18" text="custom">*14·18</xref>, and shows that, provided <m>R\text{‘}y</m> exists, the fact
+            that <q><m>R\text{‘}y</m></q> is an incomplete symbol does not prevent its being substituted
+            as a value of <m>z</m> whenever we have <m>(z) \mathpunct{.} \phi z</m>, or an assertion of the propositional
+            function <m>\phi z</m>.
+        </p>
+        <p>
+            One of the most used propositions of this number is:
+        </p>
+        <!-- Original: *30·3, stated in the summary -->
+        <p>
+            *30·3.
+            <md>
+                <mrow>\vdash :. x = R\text{‘}y \mathpunct{.} \equiv : zRy \mathpunct{.} \equiv_z \mathpunct{.} z = x</mrow>
+            </md>
+        </p>
+        <p>
+            which results immediately from <xref ref="star-14-prop-14-202" text="custom">*14·202</xref>. The following analogous proposition
+            results from the above by means of <xref ref="star-14-prop-14-122" text="custom">*14·122</xref>:
+        </p>
+        <!-- Original: *30·31, stated in the summary -->
+        <p>
+            *30·31.
+            <md>
+                <mrow>\vdash :. x = R\text{‘}y \mathpunct{.} \equiv : xRy : zRy \mathpunct{.} \supset_z \mathpunct{.} z = x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <q><m>x = R\text{‘}y</m></q> involves, in addition to <q><m>xRy</m>,</q> the statement that whatever
+            has the relation <m>R</m> to <m>y</m> is identical with <m>x</m>.
+        </p>
+        <p>
+            A proposition constantly referred to is:
+        </p>
+        <!-- Original: *30·37, stated in the summary -->
+        <p>
+            *30·37.
+            <md>
+                <mrow>\vdash : E! R\text{‘}y \mathpunct{.} y = z \mathpunct{.} \supset \mathpunct{.} R\text{‘}y = R\text{‘}z</mrow>
+            </md>
+        </p>
+        <p>
+            In the hypothesis, <m>E! R\text{‘}y</m> might be replaced by <m>E! R\text{‘}z</m>, but one or other
+            of them is essential. For, by <xref ref="star-14-prop-14-21" text="custom">*14·21</xref>, <q><m>R\text{‘}y = R\text{‘}z</m></q> implies <m>E! R\text{‘}y</m> and <m>E! R\text{‘}z</m>
+            (these are equivalent when <m>y = z</m>), and therefore cannot be true when <m>R\text{‘}y</m> and
+            <m>R\text{‘}z</m> do not exist.
+        </p>
+        <p>
+            The use of <xref ref="star-30-prop-30-37" text="custom">*30·37</xref> is chiefly in cases where <m>y</m> or <m>z</m> or both are replaced by
+            descriptive functions. Suppose, for example, that <m>z</m> is replaced by <m>S\text{‘}w</m>. By
+            <xref ref="star-30-prop-30-18" text="custom">*30·18</xref>, we may substitute <m>S\text{‘}w</m> for <m>z</m> if <m>S\text{‘}w</m> exists. By <xref ref="star-14-prop-14-21" text="custom">*14·21</xref>, both sides of
+            the implication in <xref ref="star-30-prop-30-37" text="custom">*30·37</xref> will become false if <m>S\text{‘}w</m> does not exist, and therefore
+            the implication will still hold. Hence whether <m>S\text{‘}w</m> exists or not, we may
+            substitute it for <m>z</m> and obtain
+            <md>
+                <mrow>\vdash : E! R\text{‘}y \mathpunct{.} y = S\text{‘}w \mathpunct{.} \supset \mathpunct{.} R\text{‘}y = R\text{‘}S\text{‘}w.</mrow>
+            </md>
+            In like manner, if we replace <m>y</m> by <m>T\text{‘}v</m>, we obtain
+            <md>
+                <mrow>\vdash : E! R\text{‘}T\text{‘}v \mathpunct{.} T\text{‘}v = S\text{‘}w \mathpunct{.} \supset \mathpunct{.} R\text{‘}T\text{‘}v = R\text{‘}S\text{‘}w.</mrow>
+            </md>
+        </p>
+        <p>
+            A very important proposition is:
+        </p>
+        <!-- Original: *30·4, stated in the summary -->
+        <p>
+            *30·4.
+            <md>
+                <mrow>\vdash :. E! R\text{‘}y \mathpunct{.} \supset : a = R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} aRy</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition states that, provided <m>R\text{‘}y</m> exists, to say that <m>a</m> is <em>the</em> term
+            which has the relation <m>R</m> to <m>y</m> is equivalent to saying that <m>a</m> has the relation
+            <m>R</m> to <m>y</m>. Thus for example <q><m>a</m> is the occupier of the house <m>y</m></q> is equivalent
+            to <q><m>a</m> occupies the house <m>y</m>,</q> <q><m>a</m> is the writer of Waverley</q> is equivalent to
+            <q><m>a</m> wrote Waverley,</q> <q><m>a</m> is the father of <m>y</m></q> is equivalent to <q><m>a</m> begot <m>y</m>.</q> But
+            we cannot argue from <q>John Smith inhabits London</q> to <q>John Smith is <em>the</em>
+            inhabitant of London.</q>
+        </p>
+        <p>
+            We shall introduce in this and subsequent sections many constant relations
+            for which <m>E! R\text{‘}y</m> is always true. When <m>R</m> is such that <m>E! R\text{‘}y</m> is always true,
+            we have, in virtue of <xref ref="star-30-prop-30-4" text="custom">*30·4</xref>,
+            <md>
+                <mrow>a = R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} aRy</mrow>
+            </md>
+            <!-- page 235 (PDF 287) -->
+            for every possible value of <m>y</m>. The following proposition is useful in cases where
+            both <m>R</m> and <m>S</m> are such that <m>R\text{‘}y</m> and <m>S\text{‘}y</m> always exist:
+        </p>
+        <!-- Original: *30·41, stated in the summary -->
+        <p>
+            *30·41.
+            <md>
+                <mrow>\vdash :. (y) \mathpunct{.} R\text{‘}y = S\text{‘}y \mathpunct{.} \equiv : (y) \mathpunct{.} E! R\text{‘}y : R = S</mrow>
+            </md>
+        </p>
+        <p>
+            Thus if we know that <m>R\text{‘}y</m> and <m>S\text{‘}y</m> are always identical, we know not only
+            that <m>R</m> and <m>S</m> are identical, but also that <m>R\text{‘}y</m> (and therefore <m>S\text{‘}y</m>) always exists.
+        </p>
+    </paragraphs>
+
+    <!-- Original: a short rule on page 235 ends the summary; the numbered definitions and propositions follow -->
+    <!-- Original: *30·01 (definition) -->
+    <paragraphs xml:id="star-30-prop-30-01">
+        <title>*30·01</title>
+        <p>
+            <md>
+                <mrow>R\text{‘}y = (\text{℩}x) (xRy) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·02 (definition) -->
+    <paragraphs xml:id="star-30-prop-30-02">
+        <title>*30·02</title>
+        <p>
+            <md>
+                <mrow>R\text{‘}S\text{‘}y = R\text{‘}(S\text{‘}y) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 232-237).
+        In interpreting <m>R\text{‘}(S\text{‘}y)</m>, <m>S\text{‘}y</m> is to be treated as an ordinary symbol until
+        <m>R\text{‘}(S\text{‘}y)</m> has been eliminated by <xref ref="star-30-prop-30-01" text="custom">*30·01</xref> and <xref ref="star-14-prop-14-01" text="custom">*14·01</xref> or <xref ref="star-14-prop-14-02" text="custom">*14·02</xref>, and then the
+        above definitions are to be applied to <m>S\text{‘}y</m>.
     </p>
+    <!-- Original: *30·1 -->
+    <paragraphs xml:id="star-30-prop-30-1">
+        <title>*30·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : [R\text{‘}y] \mathpunct{.} f (R\text{‘}y) \mathpunct{.} \equiv \mathpunct{.} [(\text{℩}x) (xRy)] \mathpunct{.} f (\text{℩}x) (xRy) \qquad \text{[*4·2 . (*30·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·11 -->
+    <paragraphs xml:id="star-30-prop-30-11">
+        <title>*30·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :. [R\text{‘}y] \mathpunct{.} f (R\text{‘}y) \mathpunct{.} \equiv : (\exists b) : xRy \mathpunct{.} \equiv_x \mathpunct{.} x = b : fb \qquad \text{[*30·1 . *14·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The following propositions are immediate applications of <xref ref="star-14-prop-14-31" text="custom">*14·31</xref> ff., made
+        in accordance with <xref ref="star-30-prop-30-1" text="custom">*30·1</xref>.
+    </p>
+    <!-- Original: *30·12 -->
+    <paragraphs xml:id="star-30-prop-30-12">
+        <title>*30·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :: E! R\text{‘}y \mathpunct{.} \supset :. [R\text{‘}y] \mathpunct{.} p \vee \chi (R\text{‘}y) \mathpunct{.} \equiv : p \mathpunct{.} \vee \mathpunct{.} [R\text{‘}y] \mathpunct{.} \chi (R\text{‘}y)</mrow>
+                <mrow>\qquad \text{[*14·31]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·13 -->
+    <paragraphs xml:id="star-30-prop-30-13">
+        <title>*30·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :: E! R\text{‘}y \mathpunct{.} \supset :. [R\text{‘}y] \mathpunct{.} \sim \chi (R\text{‘}y) \mathpunct{.} \equiv \mathpunct{.} \sim \{[R\text{‘}y] \mathpunct{.} \chi (R\text{‘}y)\} \qquad \text{[*14·32]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·14 -->
+    <paragraphs xml:id="star-30-prop-30-14">
+        <title>*30·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :: E! R\text{‘}y \mathpunct{.} \supset :. [R\text{‘}y] \mathpunct{.} p \supset \chi (R\text{‘}y) \mathpunct{.} \equiv : p \mathpunct{.} \supset \mathpunct{.} [R\text{‘}y] \mathpunct{.} \chi (R\text{‘}y)</mrow>
+                <mrow>\qquad \text{[*14·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·141 -->
+    <paragraphs xml:id="star-30-prop-30-141">
+        <title>*30·141</title>
+        <p>
+            <md>
+                <mrow>\vdash :: E! R\text{‘}y \mathpunct{.} \supset :. [R\text{‘}y] \mathpunct{.} \chi (R\text{‘}y) \supset p \mathpunct{.} \equiv : [R\text{‘}y] \mathpunct{.} \chi (R\text{‘}y) \mathpunct{.} \supset \mathpunct{.} p</mrow>
+                <mrow>\qquad \text{[*14·331]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·142 -->
+    <paragraphs xml:id="star-30-prop-30-142">
+        <title>*30·142</title>
+        <p>
+            <md>
+                <mrow>\vdash :: E! R\text{‘}y \mathpunct{.} \supset :. [R\text{‘}y] \mathpunct{.} p \equiv \chi (R\text{‘}y) \mathpunct{.} \equiv : p \mathpunct{.} \equiv \mathpunct{.} [R\text{‘}y] \mathpunct{.} \chi (R\text{‘}y)</mrow>
+                <mrow>\qquad \text{[*14·332]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·15 -->
+    <paragraphs xml:id="star-30-prop-30-15">
+        <title>*30·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :. p : [R\text{‘}y] \mathpunct{.} \chi (R\text{‘}y) : \equiv : [R\text{‘}y] \mathpunct{.} p \mathpunct{.} \chi (R\text{‘}y) \qquad \text{[*14·34]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The following two propositions are immediate consequences of <xref ref="star-14-prop-14-113" text="custom">*14·113</xref><xref ref="star-14-prop-14-112" text="custom">·112</xref>.
+    </p>
+    <!-- Original: *30·16 -->
+    <paragraphs xml:id="star-30-prop-30-16">
+        <title>*30·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : [R\text{‘}y] \mathpunct{.} f (R\text{‘}y, S\text{‘}z) \mathpunct{.} \equiv \mathpunct{.} [S\text{‘}z] \mathpunct{.} f (R\text{‘}y, S\text{‘}z) \qquad \text{[*14·113]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·17 -->
+    <paragraphs xml:id="star-30-prop-30-17">
+        <title>*30·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :. [R\text{‘}y] \mathpunct{.} f (R\text{‘}y, S\text{‘}z) \mathpunct{.} \equiv :</mrow>
+                <mrow>\qquad\qquad (\exists b, c) : xRy \mathpunct{.} \equiv_x \mathpunct{.} x = b : xSz \mathpunct{.} \equiv_x \mathpunct{.} x = c : f (b, c) \qquad \text{[*14·112]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·18 -->
+    <paragraphs xml:id="star-30-prop-30-18">
+        <title>*30·18</title>
+        <p>
+            <md>
+                <mrow>\vdash :. E! R\text{‘}y : (z) \mathpunct{.} \phi z : \supset \mathpunct{.} \phi (R\text{‘}y) \qquad \text{[*14·18]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·19 -->
+    <paragraphs xml:id="star-30-prop-30-19">
+        <title>*30·19</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R\text{‘}y = b \mathpunct{.} \supset : \psi (R\text{‘}y) \mathpunct{.} \equiv \mathpunct{.} \psi b \qquad \text{[*14·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·2 -->
+    <paragraphs xml:id="star-30-prop-30-2">
+        <title>*30·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :. E! R\text{‘}y \mathpunct{.} \equiv : (\exists b) : xRy \mathpunct{.} \equiv_x \mathpunct{.} x = b \qquad \text{[*4·2 . *14·11 . (*30·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        In proving <xref ref="star-30-prop-30-2" text="custom">*30·2</xref>, we have to use the definition <xref ref="star-30-prop-30-01" text="custom">*30·01</xref>, not <xref ref="star-30-prop-30-1" text="custom">*30·1</xref>, because
+        <m>E! (\text{℩}x) (\phi x)</m> is not of the form <m>f (\text{℩}x) (\phi x)</m>. This appears if we attempt to apply
+        the definition <xref ref="star-14-prop-14-01" text="custom">*14·01</xref> to <m>E! (\text{℩}x) (\phi x)</m>, which leads to an expression containing
+        the meaningless constituent <m>E! b</m>. But by the definition <xref ref="star-30-prop-30-01" text="custom">*30·01</xref>, every typographical
+        occurrence of the symbol <q><m>R\text{‘}y</m></q> means what results when this
+        symbol is replaced by <q><m>(\text{℩}x) (xRy)</m>,</q> hence <q><m>E! R\text{‘}y</m></q> means <q><m>E! (\text{℩}x) (xRy)</m>.</q>
+    </p>
+
+    <!-- page 236 (PDF 288) -->
+    <!-- Original: *30·21 -->
+    <paragraphs xml:id="star-30-prop-30-21">
+        <title>*30·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :: E! R\text{‘}y \mathpunct{.} \equiv :. (\exists x) \mathpunct{.} xRy : xRy \mathpunct{.} zRy \mathpunct{.} \supset_{x, z} \mathpunct{.} x = z</mrow>
+                <mrow>\qquad \text{[*14·203 . (*30·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·22 -->
+    <paragraphs xml:id="star-30-prop-30-22">
+        <title>*30·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : E! R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} R\text{‘}y = (\text{℩}x) (xRy) \qquad \text{[*14·28 . (*30·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        Note that we do not necessarily have
+        <md>
+            <mrow>R\text{‘}y = (\text{℩}x) (xRy),</mrow>
+        </md>
+        which is only true when <m>E! R\text{‘}y</m>.
+    </p>
+    <!-- Original: *30·3 -->
+    <paragraphs xml:id="star-30-prop-30-3">
+        <title>*30·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x = R\text{‘}y \mathpunct{.} \equiv : zRy \mathpunct{.} \equiv_z \mathpunct{.} z = x \qquad \text{[*14·202]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·31 -->
+    <paragraphs xml:id="star-30-prop-30-31">
+        <title>*30·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x = R\text{‘}y \mathpunct{.} \equiv : xRy : zRy \mathpunct{.} \supset_z \mathpunct{.} z = x \qquad \text{[*14·122 . *30·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·32 -->
+    <paragraphs xml:id="star-30-prop-30-32">
+        <title>*30·32</title>
+        <p>
+            <md>
+                <mrow>\vdash : E! R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} (R\text{‘}y) Ry \qquad \text{[*14·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·33 -->
+    <paragraphs xml:id="star-30-prop-30-33">
+        <title>*30·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :: E! R\text{‘}y \mathpunct{.} \supset :. \psi (R\text{‘}y) : \equiv : (\exists x) \mathpunct{.} xRy \mathpunct{.} \psi x : \equiv : xRy \mathpunct{.} \supset_x \mathpunct{.} \psi x</mrow>
+                <mrow>\qquad \text{[*14·26]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·34 -->
+    <paragraphs xml:id="star-30-prop-30-34">
+        <title>*30·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :. xRy \mathpunct{.} \equiv_x \mathpunct{.} xSy : \supset : E! R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} E! S\text{‘}y \qquad \text{[*14·271]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·341 -->
+    <paragraphs xml:id="star-30-prop-30-341">
+        <title>*30·341</title>
+        <p>
+            <md>
+                <mrow>\vdash :. xRy \mathpunct{.} \equiv_x \mathpunct{.} xSy : \supset : E! R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} R\text{‘}y = S\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \amp \supset \vdash : R\text{‘}y = S\text{‘}y \mathpunct{.} \supset \mathpunct{.} E! R\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*14·27} \mathpunct{.} \text{Comm} \mathpunct{.} \amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : E! R\text{‘}y \mathpunct{.} \supset \mathpunct{.} R\text{‘}y = S\text{‘}y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·35 -->
+    <paragraphs xml:id="star-30-prop-30-35">
+        <title>*30·35</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R = S \mathpunct{.} \supset : E! R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} E! S\text{‘}y \qquad \text{[*30·34 . *21·43]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·36 -->
+    <paragraphs xml:id="star-30-prop-30-36">
+        <title>*30·36</title>
+        <p>
+            <md>
+                <mrow>\vdash : E! R\text{‘}y \mathpunct{.} R = S \mathpunct{.} \supset \mathpunct{.} R\text{‘}y = S\text{‘}y \qquad \text{[*14·27 . Imp . *21·43]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·37 -->
+    <paragraphs xml:id="star-30-prop-30-37">
+        <title>*30·37</title>
+        <p>
+            <md>
+                <mrow>\vdash : E! R\text{‘}y \mathpunct{.} y = z \mathpunct{.} \supset \mathpunct{.} R\text{‘}y = R\text{‘}z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·28} \mathpunct{.} \amp \supset \vdash : E! R\text{‘}y \mathpunct{.} \supset \mathpunct{.} R\text{‘}y = R\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*13·12} \mathpunct{.} \amp \supset \vdash :. y = z \mathpunct{.} \supset : R\text{‘}y = R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} R\text{‘}y = R\text{‘}z \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{Ass} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition is very frequently used.
+    </p>
+    <!-- Original: *30·4 -->
+    <paragraphs xml:id="star-30-prop-30-4">
+        <title>*30·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :. E! R\text{‘}y \mathpunct{.} \supset : a = R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} aRy \qquad \text{[*14·241]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This is a very important proposition, of which the use is constant.
+    </p>
+    <!-- Original: *30·41 -->
+    <paragraphs xml:id="star-30-prop-30-41">
+        <title>*30·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (y) \mathpunct{.} R\text{‘}y = S\text{‘}y \mathpunct{.} \equiv : (y) \mathpunct{.} E! R\text{‘}y : R = S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \text{*10·11·27} \mathpunct{.} \amp \supset \vdash : (y) \mathpunct{.} R\text{‘}y = S\text{‘}y \mathpunct{.} \supset \mathpunct{.} (y) \mathpunct{.} E! R\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*14·13·142} \mathpunct{.} \amp \supset \vdash :. (y) \mathpunct{.} R\text{‘}y = S\text{‘}y \mathpunct{.} \supset : (x, y) : x = R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} x = S\text{‘}y :</mrow>
+                <mrow>\text{[(1) . *30·4]} \amp \supset : (x, y) : xRy \mathpunct{.} \equiv \mathpunct{.} xSy :</mrow>
+                <mrow>\text{[*21·43]} \amp \supset : R = S \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*30·36} \mathpunct{.} \amp \supset \vdash : E! R\text{‘}y \mathpunct{.} R = S \mathpunct{.} \supset \mathpunct{.} R\text{‘}y = S\text{‘}y :</mrow>
+                <mrow>\text{[*10·11·27·35]} \amp \supset \vdash :. (y) \mathpunct{.} E! R\text{‘}y : R = S : \supset \mathpunct{.} (y) \mathpunct{.} R\text{‘}y = S\text{‘}y \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 237 (PDF 289) -->
+    <!-- Original: *30·42 -->
+    <paragraphs xml:id="star-30-prop-30-42">
+        <title>*30·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (y) \mathpunct{.} E! R\text{‘}y \mathpunct{.} \supset : (y) \mathpunct{.} R\text{‘}y = S\text{‘}y \mathpunct{.} \equiv \mathpunct{.} R = S \qquad \text{[*30·41]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The hypothesis <m>(y) \mathpunct{.} E! R\text{‘}y</m> is fulfilled by a number of important special
+        relations, of which examples will occur in the subsequent numbers of the
+        present section.
+    </p>
+    <!-- Original: *30·5 -->
+    <paragraphs xml:id="star-30-prop-30-5">
+        <title>*30·5</title>
+        <p>
+            <md>
+                <mrow>\vdash : E! P\text{‘}Q\text{‘}z \mathpunct{.} \supset \mathpunct{.} E! Q\text{‘}z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*30·2} \mathpunct{.} \supset \amp \vdash :. E! P\text{‘}Q\text{‘}z \mathpunct{.} \equiv : (\exists b) : xP (Q\text{‘}z) \mathpunct{.} \equiv_x \mathpunct{.} x = b :</mrow>
+                <mrow>\text{[*10·1]} \amp \supset : (\exists b) : bP (Q\text{‘}z) \mathpunct{.} \equiv \mathpunct{.} b = b :</mrow>
+                <mrow>\text{[*13·15]} \amp \supset : (\exists b) \mathpunct{.} bP (Q\text{‘}z) :</mrow>
+                <mrow>\text{[*14·21]} \amp \supset : E! Q\text{‘}z :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·501 -->
+    <paragraphs xml:id="star-30-prop-30-501">
+        <title>*30·501</title>
+        <p>
+            <md>
+                <mrow>\vdash : \phi (P\text{‘}Q\text{‘}z) \mathpunct{.} \equiv \mathpunct{.} (\exists b, c) \mathpunct{.} c = Q\text{‘}z \mathpunct{.} b = P\text{‘}c \mathpunct{.} \phi b</mrow>
+            </md>
+        </p>
+        <p>
+            On the meaning of <q><m>\phi (P\text{‘}Q\text{‘}z)</m>,</q> see note to the definition <xref ref="star-30-prop-30-02" text="custom">*30·02</xref>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <!-- PDF 289 (600-dpi zoom): the sign after the second "(Q‘z)" in this line is a solid lower dot -->
+                <!-- with a fainter mark above it and to the right; read as a single dot, as in the next line   -->
+                <!-- ("xPc . \supset_x").                                                                        -->
+                <mrow>\vdash \mathpunct{.} \text{*14·1·122} \mathpunct{.} \supset \vdash :: \phi (P\text{‘}Q\text{‘}z) \mathpunct{.} \amp \equiv :. (\exists b) : bP (Q\text{‘}z) : xP (Q\text{‘}z) \mathpunct{.} \supset_x \mathpunct{.} x = b : \phi b :.</mrow>
+                <mrow>\text{[*14·205]} \amp \equiv :. (\exists b) :. (\exists c) : c = Q\text{‘}z : bPc : xPc \mathpunct{.} \supset_x \mathpunct{.} x = b : \phi b :.</mrow>
+                <mrow>\text{[*14·122·202]} \amp \equiv :. (\exists b, c) \mathpunct{.} c = Q\text{‘}z \mathpunct{.} b = P\text{‘}c \mathpunct{.} \phi b :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·51 -->
+    <paragraphs xml:id="star-30-prop-30-51">
+        <title>*30·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : b = P\text{‘}Q\text{‘}z \mathpunct{.} \equiv \mathpunct{.} (\exists c) \mathpunct{.} b = P\text{‘}c \mathpunct{.} c = Q\text{‘}z \qquad \text{[*30·501 . *13·195]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *30·52 -->
+    <paragraphs xml:id="star-30-prop-30-52">
+        <title>*30·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : E! P\text{‘}Q\text{‘}z \mathpunct{.} \equiv \mathpunct{.} (\exists b, c) \mathpunct{.} b = P\text{‘}c \mathpunct{.} c = Q\text{‘}z \qquad \text{[*30·51 . *14·204]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
