@@ -2,7 +2,1300 @@
 <!-- Original: A. *8. The Theory of Deduction for Propositions Containing Apparent Variables -->
 <appendix xml:id="appendix-a" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>*8. The Theory of Deduction for Propositions Containing Apparent Variables</title>
+    <!-- The printed propositions keep their printed numbers (*8·01, *8·1, ...), written by  -->
+    <!-- hand at the head of each display, as transcription/conventions.md asks; PreTeXt     -->
+    <!-- numbers none of them.  Each proposition is a paragraph with an xml:id of the form   -->
+    <!-- appendix-a-8-NNN, so that prose references can link to it.  References inside a    -->
+    <!-- display (the hints in square brackets) cannot be links and are written as printed. -->
+    <!-- The italic "Dem." that opens a proof is printed as a word, not as a PreTeXt proof.  -->
+
+    <!-- page 635 (PDF 687) -->
+    <!-- The heading's footnote mark (after "VARIABLES") is moved to the first words of the  -->
+    <!-- text, since PreTeXt allows no footnote in a title. -->
     <p>
-        Not yet transcribed (printed pages 635-649).
+        All propositions,<!-- Original: footnote * on the heading --><fn>This chapter is to replace <xref ref="star-9" text="custom">*9</xref> of the text.</fn> of whatever order, are derived from a matrix composed of
+        elementary propositions combined by means of the stroke.  Given such a
+        matrix, any constituent may be left constant or turned into an apparent
+        variable; the latter may be done in two ways, by taking <q>all values</q> or
+        <q>some values.</q>  Thus, if <m>p</m> and <m>q</m> are elementary propositions, giving rise to
+        <m>p | q</m>, we may replace <m>p</m> by <m>\phi x</m> or <m>q</m> by <m>\psi y</m> or both, where <m>\phi x</m>, <m>\psi y</m> are
+        propositional functions whose values are elementary propositions.  We thus
+        arrive, to begin with, at four new propositions:
+        <md>
+            <mrow>(x) \mathpunct{.} (\phi x | q), \quad (\exists x) \mathpunct{.} (\phi x | q), \quad (y) \mathpunct{.} (p | \psi y), \quad (\exists y) \mathpunct{.} (p | \psi y).</mrow>
+        </md>
+        By means of definitions, we can separate out the constant and the variable
+        part in these expressions; we put
     </p>
+    <p xml:id="appendix-a-8-01">
+        <md>
+            <mrow>\text{*8·01.}\quad \{(x) \mathpunct{.} \phi x\} | q \mathpunct{.} = \mathpunct{.} (\exists x) \mathpunct{.} (\phi x | q) \qquad \text{Df}</mrow>
+        </md>
+    </p>
+    <p xml:id="appendix-a-8-011">
+        <md>
+            <mrow>\text{*8·011.}\quad \{(\exists x) \mathpunct{.} \phi x\} | q \mathpunct{.} = \mathpunct{.} (x) \mathpunct{.} (\phi x | q) \qquad \text{Df}</mrow>
+        </md>
+    </p>
+    <p xml:id="appendix-a-8-012">
+        <md>
+            <mrow>\text{*8·012.}\quad p | \{(y) \mathpunct{.} \psi y\} \mathpunct{.} = \mathpunct{.} (\exists y) \mathpunct{.} (p | \psi y) \qquad \text{Df}</mrow>
+        </md>
+    </p>
+    <p xml:id="appendix-a-8-013">
+        <md>
+            <mrow>\text{*8·013.}\quad p | \{(\exists y) \mathpunct{.} \psi y\} \mathpunct{.} = \mathpunct{.} (y) \mathpunct{.} (p | \psi y) \qquad \text{Df}</mrow>
+        </md>
+    </p>
+    <p>
+        These definitions define the meaning of the stroke when it occurs between
+        two propositions of which one is elementary while the other is of the first
+        order.
+    </p>
+    <p>
+        When the stroke occurs between two propositions which are both of the
+        first order, we shall adopt the rule that the above definitions are to be applied
+        first to the one on the left, treating the one on the right as if it were
+        elementary, and are then to be applied to the one on the right.  Thus
+        <md>
+            <mrow>\{(x) \mathpunct{.} \phi x\} | \{(y) \mathpunct{.} \psi y\} \mathpunct{.} = : (\exists x) : \phi x | \{(y) \mathpunct{.} \psi y\} :</mrow>
+            <mrow>= : (\exists x) : (\exists y) \mathpunct{.} (\phi x | \psi y).</mrow>
+        </md>
+        The same rule can be applied to <m>n</m> propositions; they are to be eliminated
+        from left to right.  If a proposition occurs more than once, its occurrences
+        must be eliminated successively as if they were different propositions.  These
+        rules are only required for the sake of definiteness, as different orders of
+        elimination give equivalent results.  This is only true because we are dealing
+        with various functions each containing one variable, and no variable occurs on
+        both sides of the stroke; it would not be true if we were dealing with
+        functions of several variables.  We have <em>e.g.</em>
+        <md>
+            <mrow>(\exists x) : (y) \mathpunct{.} (\phi x | \psi y) : \equiv : (y) : (\exists x) \mathpunct{.} (\phi x | \psi y).</mrow>
+        </md>
+    </p>
+
+    <!-- page 636 (PDF 688) -->
+    <p>
+        But we do not have in general
+        <md>
+            <mrow>(\exists x) : (y) \mathpunct{.} \chi(x, y) : \equiv : (y) : (\exists x) \mathpunct{.} \chi(x, y);</mrow>
+        </md>
+        here the right-hand side is more likely to be true than the left-hand side.
+        For the present, however, we are not concerned with variable functions of two
+        variables.
+    </p>
+    <p>
+        It should be observed that this possibility of changing the order of the
+        variables is a merit of the stroke.  We have
+        <md>
+            <mrow>(\exists x) : (y) \mathpunct{.} \phi x | \psi y : \equiv : (y) : (\exists x) \mathpunct{.} \phi x | \psi y : \equiv : (\exists x) \mathpunct{.} {\sim}\phi x \mathpunct{.} \vee \mathpunct{.} (y) \mathpunct{.} {\sim}\psi y.</mrow>
+        </md>
+        That is, these equivalent propositions are true when, and only when, either <m>\phi</m>
+        is sometimes false or <m>\psi</m> is always false.  But if we take <em>e.g.</em>
+        <md>
+            <mrow>\phi x \vee \psi y \mathpunct{.} {\sim}\phi x \vee {\sim}\psi y</mrow>
+        </md>
+        we shall not get the same result.  For
+        <md>
+            <mrow>(\exists x) : (y) \mathpunct{.} \phi x \vee \psi y \mathpunct{.} {\sim}\phi x \vee {\sim}\psi y : \supset : (y) \mathpunct{.} \psi y \mathpunct{.} \vee \mathpunct{.} (y) \mathpunct{.} {\sim}\psi y,</mrow>
+        </md>
+        whereas <m>(y) : (\exists x) \mathpunct{.} \phi x \vee \psi y \mathpunct{.} {\sim}\phi x \vee {\sim}\psi y</m> does not imply this.
+    </p>
+    <p>
+        Written in stroke notation, after some reduction, the above matrix is
+        <md>
+            <mrow>\{\phi x | (\psi y | \psi y)\} | \{\psi y | (\phi x | \phi x)\}.</mrow>
+        </md>
+        Here both <m>x</m> and <m>y</m> occur on both sides of the principal matrix.  Thus in order
+        to be able to change the order of <q><m>(\exists x)</m></q> and <q><m>(y)</m>,</q> it is sufficient (though
+        not <em>always</em> necessary) that the matrix should contain some part of the form
+        <m>\phi x | \psi y</m>, and that <m>x</m> and <m>y</m> should not occur in any other part of the matrix.
+        (This part may of course be the whole matrix.)  We assume the legitimacy ot<!-- As printed: "ot" for "of" (PDF 688); the second letter is a whole t, not a broken f. -->
+        this interchange by a primitive proposition, and in practice arrange to have
+        all the <m>\exists</m>-prefixes as far to the right as possible, because this facilitates proofs.
+    </p>
+    <p>
+        Our primitive propositions are the following:
+    </p>
+    <p xml:id="appendix-a-8-1">
+        <md>
+            <mrow>\text{*8·1.}\quad \vdash \mathpunct{.} (\exists x, y) \mathpunct{.} \phi a | (\phi x | \phi y) \qquad \text{Pp}</mrow>
+        </md>
+    </p>
+    <p>
+        On applying the definitions, this is seen to be
+        <md>
+            <mrow>\vdash : \phi a \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x.</mrow>
+        </md>
+    </p>
+    <p xml:id="appendix-a-8-11">
+        <md>
+            <mrow>\text{*8·11.}\quad \vdash \mathpunct{.} (\exists x) \mathpunct{.} \phi x | (\phi a | \phi b) \qquad \text{Pp}</mrow>
+        </md>
+    </p>
+    <p>
+        On applying the definitions, this becomes
+        <md>
+            <mrow>\vdash : (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} \phi a \mathpunct{.} \phi b.</mrow>
+        </md>
+        We have
+        <md>
+            <mrow>\phi a | (\phi a | \phi b) \mathpunct{.} \vee \mathpunct{.} \phi b | (\phi a | \phi b)</mrow>
+        </md>
+        and by <xref ref="appendix-a-8-1" text="custom">*8·1</xref>
+        <md>
+            <mrow>\amp \vdash : \phi a | (\phi a | \phi b) \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x | (\phi a | \phi b) :</mrow>
+            <mrow>\amp \phantom{\vdash :} \phi b | (\phi a | \phi b) \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x | (\phi a | \phi b),</mrow>
+        </md>
+        but we cannot deduce <m>(\exists x) \mathpunct{.} \phi x | (\phi a | \phi b)</m> without <xref ref="appendix-a-8-11" text="custom">*8·11</xref> or an equivalent.
+    </p>
+    <p xml:id="appendix-a-8-12">
+        *8·12.  From <q><m>(x) \mathpunct{.} \phi x</m></q> and <q><m>(x) \mathpunct{.} \phi x \supset \psi x</m></q> we can infer <q><m>(x) \mathpunct{.} \psi x</m>,</q> even
+        when <m>\phi</m> and <m>\psi</m> are not elementary.  Pp
+    </p>
+    <p xml:id="appendix-a-8-13">
+        *8·13.  If all occurrences of <m>x</m> are separated from all occurrences of <m>y</m> by a
+        certain stroke, we can change the order of <m>x</m> and <m>y</m> in the prefix, <em>i.e.</em> we can
+        replace <q><m>(y) : (\exists x) \mathpunct{.} \phi x | \psi y</m></q> by <q><m>(\exists x) : (y) \mathpunct{.} \phi x | \psi y</m></q> and <em>vice versa</em>.  Pp
+    </p>
+
+    <!-- page 637 (PDF 689) -->
+    <p>
+        The above primitive propositions are to be assumed, not only for one or
+        two variables, but for any number.  Thus <em>e.g.</em> <xref ref="appendix-a-8-1" text="custom">*8·1</xref> allows us to assert
+        <md>
+            <mrow>\vdash : \phi(a_1, a_2, \ldots a_n) \mathpunct{.} \supset \mathpunct{.} (\exists x_1, x_2, \ldots x_n) \mathpunct{.} \phi(x_1, x_2, \ldots x_n).</mrow>
+        </md>
+    </p>
+    <p xml:id="appendix-a-8-2">
+        <md>
+            <mrow>\text{*8·2.}\quad \vdash : (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} \phi a \qquad \left[\text{*8·11}\, \dfrac{a}{b}\right]</mrow>
+        </md>
+    </p>
+    <p>
+        In what follows, the method of proof is invariably the same.  We first
+        apply the definitions until the whole asserted proposition is brought into the
+        form of a matrix with a prefix.  If necessary, we apply <xref ref="appendix-a-8-13" text="custom">*8·13</xref> to change the
+        order of the variables in the prefix.  When the proposition to be proved has
+        been brought into this form, we deduce it by means of *8·1·11<!-- XREF: *8·1 and *8·11 of this entry (appendix-a-8-1, appendix-a-8-11) -->, using <xref ref="appendix-a-8-12" text="custom">*8·12</xref> in
+        the deduction if necessary.  It will be observed that <xref ref="appendix-a-8-1" text="custom">*8·1</xref> is <m>\vdash : \phi a \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</m>.
+        Hence, by <xref ref="appendix-a-8-12" text="custom">*8·12</xref>, whenever we know <m>\phi a</m>, we can assert <m>(\exists x) \mathpunct{.} \phi x</m>; <xref ref="appendix-a-8-1" text="custom">*8·1</xref> is often
+        used in this way.
+    </p>
+    <p xml:id="appendix-a-8-21">
+        <md>
+            <mrow>\text{*8·21.}\quad \vdash :. (x) \mathpunct{.} \phi x \supset \psi x \mathpunct{.} \supset : (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        Applying the definitions, and using <xref ref="appendix-a-8-13" text="custom">*8·13</xref>, the proposition to be proved
+        becomes
+        <md>
+            <mrow>(y, y') : (\exists x, z, w, z', w') \mathpunct{.} \{\phi x | (\psi x | \psi x)\} | [\{\phi y | (\psi z | \psi w)\} | \{\phi y' | (\psi z' | \psi w')\}].</mrow>
+        </md>
+        Putting <m>z = w = z' = w' = x</m>, the above becomes
+        <md>
+            <mrow>(y, y') : (\exists x) \mathpunct{.} \{\phi x | (\psi x | \psi x)\} | [\{\phi y | (\psi x | \psi x)\} | \{\phi y' | (\psi x | \psi x)\}].</mrow>
+        </md>
+        By <xref ref="appendix-a-8-1" text="custom">*8·1</xref>, the proposition to be proved is true if this is true.  But this is true
+        by <xref ref="appendix-a-8-11" text="custom">*8·11</xref>, putting <m>y, y'</m> for <m>a, b</m> and <m>\phi y | (\psi x | \psi x)</m> for <m>\phi a</m>.  Hence the proposition
+        is true.
+    </p>
+    <p xml:id="appendix-a-8-22">
+        <md>
+            <mrow>\text{*8·22.}\quad \vdash : \phi a \vee \phi b \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*8·11} \mathpunct{.} \supset \vdash \mathpunct{.} (\exists z) \mathpunct{.} ({\sim}\phi z) | ({\sim}\phi a | {\sim}\phi b) \tag{1}</mrow>
+            <mrow>\amp \text{Transp} \mathpunct{.} \quad \supset \vdash : ({\sim}\phi z) | ({\sim}\phi a | {\sim}\phi b) \mathpunct{.} \supset \mathpunct{.} (\phi a \vee \phi b) | (\phi z | \phi z) \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*8·21} \mathpunct{.} \supset \vdash \mathpunct{.} (\exists z) \mathpunct{.} (\phi a \vee \phi b) | (\phi z | \phi z) \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \text{*8·1·21} \mathpunct{.} \quad \supset \vdash \mathpunct{.} (\exists z, w) \mathpunct{.} (\phi a \vee \phi b) | (\phi z | \phi w) \mathpunct{.}</mrow>
+            <mrow>\amp [(\text{*8·012·013})] \quad \supset \vdash : \phi a \vee \phi b \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+        <!-- XREF: Transp, a proposition of star-2 or star-4 cited by name; see the Alphabetical List (alphabetical-list) -->
+    </p>
+    <p>
+        These propositions, as well as all the others in *8, apply to any number of
+        variables, since the primitive propositions do so.
+    </p>
+    <p xml:id="appendix-a-8-23">
+        <md>
+            <mrow>\text{*8·23.}\quad \vdash : (\exists x) \mathpunct{.} \phi x \vee \phi c \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        Applying the definitions, this proposition is
+        <md>
+            <mrow>(x) : (\exists y, z) \mathpunct{.} (\phi x \vee \phi c) | (\phi y | \phi z),</mrow>
+        </md>
+        <em>i.e.</em>
+        <md>
+            <mrow>(x) : \phi x \vee \phi c \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x,</mrow>
+        </md>
+        which follows from <xref ref="appendix-a-8-22" text="custom">*8·22</xref>.
+    </p>
+
+    <!-- page 638 (PDF 690) -->
+    <p>
+        The following propositions are concerned with forms of the syllogism.
+    </p>
+    <p xml:id="appendix-a-8-24">
+        <md>
+            <mrow>\text{*8·24.}\quad \vdash :: p \supset q \mathpunct{.} \supset :. q \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x : \supset : p \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        Applying the definitions, we obtain a matrix
+        <md>
+            <mrow>\amp (p \supset q) | [\{(q | (\phi x | \phi y)) | (p | (\phi z | \phi w) | p | (\phi u | \phi v))\} |</mrow>
+            <mrow>\amp \hphantom{(p \supset q) | [\{(q | (\phi x | \phi y)) | (p | (\phi z | \phi w)}\{\text{the same with accented letters}\}]</mrow>
+        </md>
+        with a prefix
+        <md>
+            <mrow>(x, y, x', y') : (\exists z, w, u, v, z', w', u', v').</mrow>
+        </md>
+        By <xref ref="appendix-a-8-1" text="custom">*8·1</xref>, this will be true if it is true for chosen values of <m>z, w, u, v, z', w', u', v'</m>.
+        Put <m>z = u = x \mathpunct{.} w = v = y \mathpunct{.} z' = u' = x' \mathpunct{.} w' = v' = y'</m>.  Then what has to be proved
+        becomes
+        <md>
+            <mrow>p \supset q \mathpunct{.} \supset :. q \mathpunct{.} \supset \mathpunct{.} \phi x \mathpunct{.} \phi y : \supset : p \mathpunct{.} \supset \mathpunct{.} \phi x \mathpunct{.} \phi y :. q \mathpunct{.} \supset \mathpunct{.} \phi x' \mathpunct{.} \phi y' : \supset : p \mathpunct{.} \supset \mathpunct{.} \phi x' \mathpunct{.} \phi y',</mrow>
+        </md>
+        which is true by Syll.  Hence the proposition follows.
+        <!-- XREF: Syll, propositions of star-2 and star-3 cited by name; see the Alphabetical List (alphabetical-list) -->
+    </p>
+    <p xml:id="appendix-a-8-241">
+        <md>
+            <mrow>\text{*8·241.}\quad \vdash :: (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} p : \supset :. p \supset q \mathpunct{.} \supset : (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} q</mrow>
+        </md>
+    </p>
+    <!-- No "Dem." is printed for *8·241 (PDF 690). -->
+    <p>
+        Putting
+        <md>
+            <mrow>f(y, z) \mathpunct{.} = \mathpunct{.} \{p | (q | q)\} | [\{\phi y | (q | q)\} | \{\phi z | (q | q)\}],</mrow>
+        </md>
+        the matrix of the proposition to be proved is
+        <md>
+            <mrow>\{\phi x | (p | p)\} | \{f(y, z) | f(y', z')\}</mrow>
+        </md>
+        and the prefix is <m>(x) : (\exists y, z, y', z')</m>.  Putting <m>y = z = y' = z' = x</m>, the matrix
+        reduces to <m>\phi x \supset p \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} \phi x \supset q</m>, which is true by Syll.  Hence the
+        proposition is true by <xref ref="appendix-a-8-1" text="custom">*8·1</xref>.
+    </p>
+    <p xml:id="appendix-a-8-25">
+        <!-- A speck over the x of the second "φx" (PDF 690) is taken for a flaw in the print. -->
+        <md>
+            <mrow>\text{*8·25.}\quad \vdash :: p \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x : \supset :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x : \supset : p \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        Put <m>f(x, y, z, u, v, m, n) \mathpunct{.} = \mathpunct{.} \{\phi x | (\psi y | \psi z)\} | [\{p | (\psi u | \psi v)\} | \{p | (\psi m | \psi n)\}]</m>.
+        Then the proposition to be proved, on applying the definitions, is found to
+        have a matrix
+        <md>
+            <mrow>\{p | (\phi a | \phi b)\} | \{f(x, y, z, u, v, m, n) | f(x', y', z', u', v', m', n')\}</mrow>
+        </md>
+        with the prefix
+        <md>
+            <mrow>(a, b, y, z, y', z') : (\exists x, u, v, m, n, x', u', v', m', n').</mrow>
+        </md>
+    </p>
+    <p>
+        Put <m>x = a \mathpunct{.} x' = b \mathpunct{.} u = v = y \mathpunct{.} m = n = z \mathpunct{.} u' = v' = y' \mathpunct{.} m' = n' = z'</m>.
+        Then the matrix reduces to
+        <md>
+            <mrow>\amp p \mathpunct{.} \supset \mathpunct{.} \phi a \mathpunct{.} \phi b : \supset :. \phi a \mathpunct{.} \supset \mathpunct{.} \psi y \mathpunct{.} \psi z : \supset : p \mathpunct{.} \supset \mathpunct{.} \psi y \mathpunct{.} \psi z :.</mrow>
+            <mrow>\amp \hphantom{p \mathpunct{.} \supset \mathpunct{.} \phi a \mathpunct{.} \phi b : \supset :.} \phi b \mathpunct{.} \supset \mathpunct{.} \psi y' \mathpunct{.} \psi z' : \supset : p \mathpunct{.} \supset \mathpunct{.} \psi y' \mathpunct{.} \psi z',</mrow>
+        </md>
+        which is true by Syll.  Hence our proposition results by repeated applications
+        of *8·1·13<!-- XREF: *8·1 and *8·13 of this entry (appendix-a-8-1, appendix-a-8-13) -->.
+    </p>
+    <p>
+        Analogous proofs apply to other forms of the syllogism.
+    </p>
+    <p xml:id="appendix-a-8-26">
+        <md>
+            <mrow>\text{*8·26.}\quad \vdash : \phi a \vee \phi b \vee \phi c \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x \vee \phi c</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash : \phi a \vee \phi b \vee \phi c \mathpunct{.} \supset \mathpunct{.} (\phi a \vee \phi c) \vee (\phi b \vee \phi c) \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*8·22} \mathpunct{.} \supset \vdash : (\phi a \vee \phi c) \vee (\phi b \vee \phi c) \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x \vee \phi c \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*8·24} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 639 (PDF 691) -->
+    <p xml:id="appendix-a-8-261">
+        <md>
+            <mrow>\amp \text{*8·261.}\quad \vdash : \phi a \vee \phi b \vee \phi c \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</mrow>
+            <mrow>\amp \hphantom{\text{*8·261.}\quad} [\text{*8·25·26·23}]</mrow>
+        </md>
+    </p>
+    <p>
+        It is obvious that we can prove in like manner
+        <md>
+            <mrow>\phi a \vee \phi b \vee \phi c \vee \phi d \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</mrow>
+        </md>
+        and so on.
+    </p>
+    <p xml:id="appendix-a-8-27">
+        <md>
+            <mrow>\text{*8·27.}\quad \vdash :: q \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x : \supset :. p \supset q \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        Put
+        <md>
+            <mrow>f(x, y, u, v) \mathpunct{.} = \mathpunct{.} \{p | (\phi x | \phi y)\} | \{p | (\phi u | \phi v)\}.</mrow>
+        </md>
+        Then the matrix is
+        <md>
+            <mrow>\{q | (\phi a | \phi b)\} | [\{(p \supset q) | f(x, y, u, v)\} | \{(p \supset q) | f(x', y', u', v')\}]</mrow>
+        </md>
+        and the prefix is
+        <md>
+            <mrow>(a, b) : (\exists x, y, u, v, x', y', u', v').</mrow>
+        </md>
+        Putting <m>x = u = x' = u' = a \mathpunct{.} y = v = y' = v' = b</m>, the matrix becomes
+        <md>
+            <mrow>q \mathpunct{.} \supset \mathpunct{.} \phi a \mathpunct{.} \phi b : \supset :. p \supset q \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} \phi a \mathpunct{.} \phi b,</mrow>
+        </md>
+        which is true.  Hence the proposition.
+    </p>
+    <p xml:id="appendix-a-8-271">
+        <md>
+            <mrow>\amp \text{*8·271.}\quad \vdash :: q \mathpunct{.} \supset \mathpunct{.} (\exists x, y) \mathpunct{.} \phi(x, y) : \supset :. p \supset q \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} (\exists x, y) \mathpunct{.} \phi(x, y)</mrow>
+            <mrow>\amp \hphantom{\text{*8·271.}\quad} [\text{Proof as in *8·27}]</mrow>
+        </md>
+    </p>
+    <p>
+        It is obvious that we can prove similarly the analogous proposition with
+        <m>\phi(x_1, x_2, \ldots x_n)</m> in place of <m>\phi(x, y)</m>.
+    </p>
+    <p xml:id="appendix-a-8-272">
+        <md>
+            <mrow>\text{*8·272.}\quad \vdash ::. p \mathpunct{.} \supset : q \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x :. \supset :: r \supset p \mathpunct{.} \supset :. r \mathpunct{.} \supset : q \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        <m>q \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</m> is <m>(\exists x, y) \mathpunct{.} q | (\phi x | \phi y)</m>.  Hence the proposition results from
+        <xref ref="appendix-a-8-271" text="custom">*8·271</xref> by the substitution of <m>p</m> for <m>q</m>, <m>r</m> for <m>p</m>, and <m>q | (\phi x | \phi y)</m> for <m>\phi(x, y)</m>.
+    </p>
+    <p xml:id="appendix-a-8-28">
+        <md>
+            <mrow>\text{*8·28.}\quad \vdash :: p \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x : \supset :. q \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x : \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        Put
+        <md>
+            <mrow>f(x, y, z, w) \mathpunct{.} = \mathpunct{.} \{(p \vee q) | (\phi x | \phi y)\} | \{(p \vee q) | (\phi z | \phi w)\}.</mrow>
+        </md>
+        Then the matrix is
+        <md>
+            <mrow>\{p | (\phi a | \phi b)\} | [\{(q | (\phi c | \phi d)) | f(x, y, z, w)\} | \{(q | (\phi c' | \phi d')) | f(x', y', z', w')\}]</mrow>
+        </md>
+        and the prefix is
+        <md>
+            <mrow>(a, b, c, d, c', d') : (\exists x, y, z, w, x', y', z', w').</mrow>
+        </md>
+        The matrix is
+        <md>
+            <mrow>\amp p \mathpunct{.} \supset \mathpunct{.} \phi a \mathpunct{.} \phi b : \supset :. q \mathpunct{.} \supset \mathpunct{.} \phi c \mathpunct{.} \phi d : \supset \mathpunct{.} f(x, y, z, w) :.</mrow>
+            <mrow>\amp \hphantom{p \mathpunct{.} \supset \mathpunct{.} \phi a \mathpunct{.} \phi b : \supset :.} q \mathpunct{.} \supset \mathpunct{.} \phi c' \mathpunct{.} \phi d' \mathpunct{.} \supset \mathpunct{.} f(x', y', z', w'),</mrow>
+        </md>
+        while
+        <md>
+            <mrow>f(x, y, z, w) \mathpunct{.} \equiv : p \vee q \mathpunct{.} \supset \mathpunct{.} \phi x \mathpunct{.} \phi y \mathpunct{.} \phi z \mathpunct{.} \phi w.</mrow>
+        </md>
+        Call the matrix
+        <md>
+            <mrow>F(x, y, z, w, x', y', z', w').</mrow>
+        </md>
+        Then
+        <md>
+            <mrow>\amp \vdash : p \mathpunct{.} \supset \mathpunct{.} F(a, b, a, b, a, b, a, b),</mrow>
+            <mrow>\amp \vdash : {\sim}p \mathpunct{.} \supset \mathpunct{.} F(c, d, c, d, c', d', c', d').</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>\vdash : F(a, b, a, b, a, b, a, b) \mathpunct{.} \vee \mathpunct{.} F(c, d, c, d, c', d', c', d').</mrow>
+        </md>
+    </p>
+
+    <!-- page 640 (PDF 692) -->
+    <p>
+        Hence, by the extension of <xref ref="appendix-a-8-261" text="custom">*8·261</xref> to eight variables,
+        <md>
+            <mrow>\vdash \mathpunct{.} (\exists x, y, z, w, x', y', z', w') \mathpunct{.} F(x, y, z, w, x', y', z', w'),</mrow>
+        </md>
+        which was to be proved.
+    </p>
+    <p xml:id="appendix-a-8-29">
+        <md>
+            <mrow>\text{*8·29.}\quad \vdash :. (x) \mathpunct{.} \phi x \supset \psi x \mathpunct{.} \supset : (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \psi x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        Applying the definitions, our proposition is found to have a matrix
+        <md>
+            <mrow>(\phi x \supset \psi x) | [\{\phi y | (\psi u | \psi v)\} | \{\phi y' | (\psi u' | \psi v')\}]</mrow>
+        </md>
+        with a prefix (after using <xref ref="appendix-a-8-13" text="custom">*8·13</xref>)
+        <md>
+            <mrow>(u, v, u', v') : (\exists x, y, y').</mrow>
+        </md>
+        The matrix is equivalent to
+        <md>
+            <mrow>\phi x \supset \psi x \mathpunct{.} \supset : \phi y \mathpunct{.} \supset \mathpunct{.} \psi u \mathpunct{.} \psi v : \phi y' \mathpunct{.} \supset \mathpunct{.} \psi u' \mathpunct{.} \psi v'.</mrow>
+        </md>
+        Calling this <m>M(x, y, y')</m>, we have to prove
+        <md>
+            <mrow>(\exists x, y, y') \mathpunct{.} M(x, y, y').</mrow>
+        </md>
+    </p>
+    <!-- The label (1) is printed at the right margin of this line of prose (PDF 692). -->
+    <p>
+        If <m>\psi u \mathpunct{.} \psi v \mathpunct{.} \psi u' \mathpunct{.} \psi v'</m>, <m>M(x, y, y')</m> is always true.  (1)
+    </p>
+    <p>
+        If <m>{\sim}\psi u</m>, put <m>x = y = y' = u</m>.  Then if <m>\phi u</m> is true, <m>\phi u \supset \psi u</m> is false and
+        <m>M(u, u, u)</m> is true.  But if <m>\phi u</m> is false, <m>\phi u \mathpunct{.} \supset \mathpunct{.} \psi u \mathpunct{.} \psi v</m> and <m>\phi u \mathpunct{.} \supset \mathpunct{.} \psi u' \mathpunct{.} \psi v'</m> are
+        true, so that <m>M(u, u, u)</m> is true.  Hence
+        <md>
+            <mrow>{\sim}\psi u \mathpunct{.} \supset \mathpunct{.} M(u, u, u) \mathpunct{.} \supset \mathpunct{.} (\exists x, y, y') \mathpunct{.} M(x, y, y'). \tag{2}</mrow>
+        </md>
+        Similarly if
+        <md>
+            <mrow>{\sim}\psi v \vee {\sim}\psi u' \vee {\sim}\psi v'. \tag{3}</mrow>
+        </md>
+        (1), (2), and (3) exhaust possible cases.  Hence the result by <xref ref="appendix-a-8-28" text="custom">*8·28</xref>.
+    </p>
+    <p>
+        We are now in a position to prove that all the propositions of <xref ref="star-1" text="custom">*1</xref><mdash/><xref ref="star-5" text="custom">*5</xref>
+        remain true when one or more of the propositions <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldots</m> are first-order
+        propositions instead of being elementary propositions.  For this purpose, we
+        take, not the one primitive proposition which Nicod has shown to be sufficient,
+        but the two which he has shown to be equivalent to it, namely:
+        <md>
+            <mrow>p \supset p \quad \text{and} \quad p \supset q \mathpunct{.} \supset \mathpunct{.} s | q \supset p | s.</mrow>
+        </md>
+        We show that these are true when one, or two, or three, of the propositions
+        <m>p</m>, <m>q</m>, <m>s</m> are first-order propositions.  From this, the rest follows.  The first
+        of these primitive propositions, <m>p \supset p</m>, gives rise to two cases, according as we
+        substitute <m>(x) \mathpunct{.} \phi x</m> or <m>(\exists x) \mathpunct{.} \phi x</m> for <m>p</m>; the second primitive proposition gives
+        rise to 26 cases.  These have to be considered one by one.
+    </p>
+    <p xml:id="appendix-a-8-3">
+        <md>
+            <mrow>\text{*8·3.}\quad \vdash : (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \phi x</mrow>
+        </md>
+    </p>
+    <p>
+        Applying the definitions, this is <m>(\exists x) : (y, z) \mathpunct{.} \phi x | (\phi y | \phi z)</m>, which follows
+        from <xref ref="appendix-a-8-11" text="custom">*8·11</xref> by <xref ref="appendix-a-8-13" text="custom">*8·13</xref>.
+    </p>
+    <p xml:id="appendix-a-8-31">
+        <md>
+            <mrow>\text{*8·31.}\quad \vdash : (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</mrow>
+        </md>
+    </p>
+    <p>
+        Applying the definitions, this is <m>(x) : (\exists y, z) \mathpunct{.} \phi x | (\phi y | \phi z)</m>.  This is <xref ref="appendix-a-8-1" text="custom">*8·1</xref>.
+    </p>
+    <p>
+        This completes the proof of <m>p \supset p</m>.
+    </p>
+
+    <!-- page 641 (PDF 693) -->
+    <p xml:id="appendix-a-8-32">
+        <md>
+            <mrow>\text{*8·32.}\quad \vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} q : \supset : s | q \mathpunct{.} \supset \mathpunct{.} \{(x) \mathpunct{.} \phi x\} | s</mrow>
+        </md>
+    </p>
+    <p>
+        Putting <m>p \mathpunct{.} = \mathpunct{.} (x) \mathpunct{.} \phi x</m>, the proposition to be proved is
+        <md>
+            <mrow>(p | {\sim}q) | {\sim}\{(s | q) | {\sim}(p | s)\}.</mrow>
+        </md>
+        By the definitions,
+        <md>
+            <mrow>p | {\sim}q \amp \mathpunct{.} = \mathpunct{.} (\exists a) \mathpunct{.} \phi a | (q | q), \tag{1}</mrow>
+            <mrow>p | s \amp \mathpunct{.} = \mathpunct{.} (\exists x) \mathpunct{.} \phi x | s,</mrow>
+            <mrow>{\sim}(p | s) \amp \mathpunct{.} = \mathpunct{.} (x, y) \mathpunct{.} (\phi x | s) | (\phi y | s),</mrow>
+            <mrow>(s | q) | {\sim}(p | s) \amp \mathpunct{.} = \mathpunct{.} (\exists x, y) \mathpunct{.} (s | q) | \{(\phi x | s) | (\phi y | s)\}.</mrow>
+        </md>
+        Put
+        <md>
+            <mrow>f(x, y) \mathpunct{.} = \mathpunct{.} (s | q) | \{(\phi x | s) | (\phi y | s)\}.</mrow>
+        </md>
+        Then
+        <md>
+            <mrow>{\sim}\{(s | q) | {\sim}(p | s)\} \mathpunct{.} = \mathpunct{.} (x, y, x', y') \mathpunct{.} f(x, y) | f(x', y'). \tag{2}</mrow>
+        </md>
+        By (1) and (2), the proposition to be proved is
+        <md>
+            <mrow>(a) : (\exists x, y, x', y') \mathpunct{.} \{\phi a | (q | q)\} | \{f(x, y) | f(x', y')\}.</mrow>
+        </md>
+        Putting <m>x = y = x' = y' = a</m>, the matrix of this proposition reduces to
+        <md>
+            <mrow>\phi a \supset q \mathpunct{.} \supset \mathpunct{.} s | q \supset \phi a | s,</mrow>
+        </md>
+        which is our primitive proposition with <m>\phi a</m> substituted for <m>p</m>, and is therefore
+        true.  Hence the proposition follows by <xref ref="appendix-a-8-1" text="custom">*8·1</xref>.
+    </p>
+    <p>
+        In what follows, the reduction of the proposition to be proved to a matrix
+        and prefix, by means of the definitions, proceeds always by the same method,
+        and the steps will usually be omitted.
+    </p>
+    <p xml:id="appendix-a-8-321">
+        <md>
+            <mrow>\text{*8·321.}\quad \vdash :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} q : \supset : s | q \mathpunct{.} \supset \mathpunct{.} \{(\exists x) \mathpunct{.} \phi x\} | s</mrow>
+        </md>
+    </p>
+    <p>
+        We obtain the same matrix as in <xref ref="appendix-a-8-32" text="custom">*8·32</xref>, but the opposite prefix, <em>i.e.</em> the
+        prefix is
+        <md>
+            <mrow>(x, y, x', y') : (\exists a).</mrow>
+        </md>
+        The matrix is equivalent to
+        <md>
+            <mrow>\phi a \supset q \mathpunct{.} \supset : q \supset {\sim}s \mathpunct{.} \supset \mathpunct{.} \phi x \supset {\sim}s \mathpunct{.} \phi y \supset {\sim}s \mathpunct{.} \phi x' \supset {\sim}s \mathpunct{.} \phi y' \supset {\sim}s.</mrow>
+        </md>
+        Calling this <m>fa</m>, we have to prove <m>(\exists a) \mathpunct{.} fa</m>, for any <m>x, y, x', y'</m>.  We have
+        <md>
+            <mrow>\phi a \mathpunct{.} {\sim}q \mathpunct{.} \supset \mathpunct{.} fa.</mrow>
+        </md>
+        Also
+        <md>
+            <mrow>\amp \phi a \mathpunct{.} q \mathpunct{.} \supset :. fa \mathpunct{.} \equiv : {\sim}s \mathpunct{.} \supset \mathpunct{.} \phi x \supset {\sim}s \mathpunct{.} \phi y \supset {\sim}s \mathpunct{.} \phi x' \supset {\sim}s \mathpunct{.} \phi y' \supset {\sim}s :.</mrow>
+            <mrow>\amp \supset :. fa.</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>\phi a \mathpunct{.} \supset \mathpunct{.} fa.</mrow>
+        </md>
+        Hence by *8·1·24<!-- XREF: *8·1 and *8·24 of this entry (appendix-a-8-1, appendix-a-8-24) -->
+        <md>
+            <mrow>\phi x \mathpunct{.} \supset \mathpunct{.} (\exists a) \mathpunct{.} fa,</mrow>
+        </md>
+        and similarly for <m>\phi y</m>, <m>\phi x'</m>, <m>\phi y'</m>.  Hence by <xref ref="appendix-a-8-261" text="custom">*8·261</xref>
+        <md>
+            <mrow>\phi x \vee \phi y \vee \phi x' \vee \phi y' \mathpunct{.} \supset \mathpunct{.} (\exists a) \mathpunct{.} fa.</mrow>
+        </md>
+        Also
+        <md>
+            <mrow>\amp {\sim}\phi x \mathpunct{.} {\sim}\phi y \mathpunct{.} {\sim}\phi x' \mathpunct{.} {\sim}\phi y' \mathpunct{.} \supset \mathpunct{.} fa \mathpunct{.}</mrow>
+            <mrow>[\text{*8·1·24}] \quad \amp \hphantom{{\sim}\phi x \mathpunct{.} {\sim}\phi y \mathpunct{.} {\sim}\phi x' \mathpunct{.} {\sim}\phi y' \mathpunct{.}} \supset \mathpunct{.} (\exists a) \mathpunct{.} fa.</mrow>
+        </md>
+        Hence by <xref ref="appendix-a-8-28" text="custom">*8·28</xref>
+        <md>
+            <mrow>\phi x \vee \phi y \vee \phi x' \vee \phi y' \vee {\sim}\phi x \mathpunct{.} {\sim}\phi y \mathpunct{.} {\sim}\phi x' \mathpunct{.} {\sim}\phi y' : \supset \mathpunct{.} (\exists a) \mathpunct{.} fa.</mrow>
+        </md>
+        Hence, by <xref ref="appendix-a-8-12" text="custom">*8·12</xref>, <m>(\exists a) \mathpunct{.} fa</m>, which was to be proved.
+    </p>
+
+    <!-- page 642 (PDF 694) -->
+    <p xml:id="appendix-a-8-322">
+        <md>
+            <mrow>\text{*8·322.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \psi x : \supset : s | \{(x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} p | s</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        Put
+        <md>
+            <mrow>fy \mathpunct{.} = \mathpunct{.} (s | \psi y) | \{(p | s) | (p | s)\}.</mrow>
+        </md>
+        Then the proposition to be proved is
+        <md>
+            <mrow>(y, y') : (\exists b, c) \mathpunct{.} \{p | (\psi b | \psi c)\} | (fy | fy').</mrow>
+        </md>
+    </p>
+    <p>
+        The matrix here is equivalent to
+        <md>
+            <mrow>p \mathpunct{.} \supset \mathpunct{.} \psi b \mathpunct{.} \psi c : \supset : s | \psi y \mathpunct{.} \supset \mathpunct{.} p | s : s | \psi y' \mathpunct{.} \supset \mathpunct{.} p | s.</mrow>
+        </md>
+        Putting <m>b = y \mathpunct{.} c = y'</m>, this follows at once from the primitive proposition, which
+        gives
+        <md>
+            <mrow>p \supset \psi y \mathpunct{.} \supset : s | \psi y \mathpunct{.} \supset \mathpunct{.} p | s,</mrow>
+            <mrow>p \supset \psi y' \mathpunct{.} \supset : s | \psi y' \mathpunct{.} \supset \mathpunct{.} p | s.</mrow>
+        </md>
+        Hence the proposition.
+    </p>
+    <p xml:id="appendix-a-8-323">
+        <md>
+            <mrow>\text{*8·323.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x : \supset : s | \{(\exists x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} p | s</mrow>
+        </md>
+    </p>
+    <p>
+        We have the same matrix as in <xref ref="appendix-a-8-322" text="custom">*8·322</xref>, but the opposite prefix, <em>i.e.</em>
+        <md>
+            <mrow>(b, c) : (\exists y, y').</mrow>
+        </md>
+        Putting <m>y = b \mathpunct{.} y' = c</m>, the matrix is satisfied, as in <xref ref="appendix-a-8-322" text="custom">*8·322</xref>.
+    </p>
+    <p xml:id="appendix-a-8-324">
+        <md>
+            <mrow>\text{*8·324.}\quad \vdash :. p \supset q \mathpunct{.} \supset : \{(x) \mathpunct{.} \chi x\} | q \mathpunct{.} \supset \mathpunct{.} p | \{(x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        Put <m>f(x, y, z) \mathpunct{.} = \mathpunct{.} (\chi x | q) | \{(p | \chi y) | (p | \chi z)\}</m>.  Then the matrix is
+        <md>
+            <mrow>\{p | (q | q)\} | \{f(x, y, z) | f(x', y', z')\}</mrow>
+        </md>
+        and the prefix is <m>(x, x') : (\exists y, z, y', z')</m>.  Putting
+        <md>
+            <mrow>y = z = x \mathpunct{.} y' = z' = x',</mrow>
+        </md>
+        the matrix is equivalent to
+        <md>
+            <mrow>p \supset q \mathpunct{.} \supset : \chi x | q \mathpunct{.} \supset \mathpunct{.} p | \chi x : \chi x' | q \mathpunct{.} \supset \mathpunct{.} p | \chi x',</mrow>
+        </md>
+        which follows from our primitive proposition by Comp.
+        <!-- XREF: Comp, *3·43 in star-3, cited by name (alphabetical-list) -->
+    </p>
+    <p xml:id="appendix-a-8-325">
+        <md>
+            <mrow>\text{*8·325.}\quad \vdash :. p \supset q \mathpunct{.} \supset : \{(\exists x) \mathpunct{.} \chi x\} | q \mathpunct{.} \supset \mathpunct{.} p | \{(\exists x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        The matrix is the same as in <xref ref="appendix-a-8-324" text="custom">*8·324</xref>, but the prefix is the opposite, <em>i.e.</em>
+        <md>
+            <mrow>(y, z, y', z') : (\exists x, x').</mrow>
+        </md>
+        Calling the matrix <m>M(x, x')</m>, we have, if <m>\theta w \mathpunct{.} \equiv_w \mathpunct{.} {\sim}\chi w</m>,
+        <md>
+            <mrow>M(x, x') \mathpunct{.} \equiv :: p \supset q \mathpunct{.} \supset :. q \supset \theta x \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} \theta y \mathpunct{.} \theta z :. q \supset \theta x' \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} \theta y' \mathpunct{.} \theta z'.</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>\theta y \mathpunct{.} \theta z \mathpunct{.} \theta y' \mathpunct{.} \theta z' \mathpunct{.} \supset \mathpunct{.} M(x, x') \mathpunct{.} \supset \mathpunct{.} (\exists x, x') \mathpunct{.} M(x, x') \tag{1}</mrow>
+        </md>
+        But <m>{\sim}\theta x \mathpunct{.} {\sim}\theta x' \mathpunct{.} \supset \mathpunct{.} M(x, x')</m>.  Hence
+        <md>
+            <mrow>{\sim}\theta x \mathpunct{.} \supset \mathpunct{.} M(x, x) \mathpunct{.} \supset \mathpunct{.} (\exists x, x') \mathpunct{.} M(x, x') \tag{2}</mrow>
+        </md>
+        <!-- "M(x, x)" in (2) as printed (PDF 694, checked at 600 dpi). -->
+        Similarly with <m>\theta y, \theta x', \theta y'</m>.  Hence the result follows as in <xref ref="appendix-a-8-321" text="custom">*8·321</xref>.
+    </p>
+    <p>
+        This ends the cases in which only one of <m>p</m>, <m>q</m>, <m>r</m> in
+        <md>
+            <mrow>p \supset q \mathpunct{.} \supset : s | q \mathpunct{.} \supset \mathpunct{.} p | s</mrow>
+        </md>
+        is of the first order instead of being elementary.  We have now to deal with
+        the cases in which two, but not three, are of the first order.
+    </p>
+
+    <!-- page 643 (PDF 695) -->
+    <p xml:id="appendix-a-8-33">
+        <md>
+            <mrow>\text{*8·33.}\quad \vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \psi x : \supset : s | \{(x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} \{(x) \mathpunct{.} \phi x\} | s</mrow>
+        </md>
+    </p>
+    <p>
+        Putting <m>f(x, y, z) \mathpunct{.} = \mathpunct{.} (s | \psi x) | \{(\phi y | s) | (\phi z | s)\}</m>, the matrix is
+        <md>
+            <mrow>\{\phi a | (\psi b | \psi c)\} | \{f(x, y, z) | f(x', y', z')\}</mrow>
+        </md>
+        and the prefix is <m>(a, x, x') : (\exists b, c, y, z, y', z')</m>.  The matrix is satisfied by
+        <md>
+            <mrow>b = x \mathpunct{.} c = x' \mathpunct{.} y = z = y' = z' = a,</mrow>
+        </md>
+        in which case it is equivalent to
+        <md>
+            <mrow>\phi a \mathpunct{.} \supset \mathpunct{.} \psi x \mathpunct{.} \psi x' : \supset :. \psi x \supset {\sim}s \mathpunct{.} \supset \mathpunct{.} \phi a \supset {\sim}s : \psi x' \supset {\sim}s \mathpunct{.} \supset \mathpunct{.} \phi a \supset {\sim}s.</mrow>
+        </md>
+        Hence Prop.
+    </p>
+    <p>
+        We have the same matrix in the three following propositions, only with
+        different prefixes.
+    </p>
+    <p xml:id="appendix-a-8-331">
+        <md>
+            <mrow>\text{*8·331.}\quad \vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x : \supset : s | \{(\exists x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} \{(x) \mathpunct{.} \phi x\} | s</mrow>
+        </md>
+    </p>
+    <p>
+        Here the prefix to the matrix is <m>(a, b, c) : (\exists x, y, z, x', y', z')</m>.  The matrix
+        is satisfied by <m>x = b \mathpunct{.} x' = c \mathpunct{.} y = z = y' = z' = a</m>.  Hence Prop.
+    </p>
+    <p xml:id="appendix-a-8-332">
+        <md>
+            <mrow>\text{*8·332.}\quad \vdash :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \psi x : \supset : s | \{(x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} \{(\exists x) \mathpunct{.} \phi x\} | s</mrow>
+        </md>
+    </p>
+    <p>
+        The prefix here is <m>(x, y, z, x', y', z') : (\exists a, b, c)</m>.  Writing <m>r</m> for <m>{\sim}s</m>, matrix
+        becomes
+        <md>
+            <mrow>\phi a \mathpunct{.} \supset \mathpunct{.} \psi b \mathpunct{.} \psi c : \supset :. \psi x \supset r \mathpunct{.} \supset \mathpunct{.} \phi y \vee \phi z \supset r : \psi x' \supset r \mathpunct{.} \supset \mathpunct{.} \phi y' \vee \phi z' \supset r.</mrow>
+        </md>
+        (Here only <m>a</m>, <m>b</m>, <m>c</m> can be chosen arbitrarily.)  This is true if <m>\phi y</m>, <m>\phi z</m>, <m>\phi y'</m>, <m>\phi z'</m>
+        are all false.  Suppose <m>\phi y</m> is true.  Put <m>a = y</m>.  Then if <m>\psi b</m> or <m>\psi c</m> is false,
+        <m>\phi a \mathpunct{.} \supset \mathpunct{.} \psi b \mathpunct{.} \psi c</m> is false, and the matrix is true.  Therefore if <m>\psi x</m> is false, put
+        <m>b = c = x</m>; if <m>\psi x'</m> is false, put <m>b = c = x'</m>.  If <m>\psi x</m> and <m>\psi x'</m> are both true, putting
+        <m>a = y \mathpunct{.} b = c = x</m>, the matrix becomes equivalent to
+        <md>
+            <mrow>r \mathpunct{.} \supset \mathpunct{.} \phi y \vee \phi z \supset r : r \mathpunct{.} \supset \mathpunct{.} \phi y' \vee \phi z' \supset r,</mrow>
+        </md>
+        which is true.  Hence if <m>\phi y</m> is true, the matrix can be made true.  Similarly
+        for <m>z</m>, <m>y'</m>, <m>z'</m>.  This exhausts possible cases.  Hence Prop, by <xref ref="appendix-a-8-28" text="custom">*8·28</xref>.
+    </p>
+    <p xml:id="appendix-a-8-333">
+        <md>
+            <mrow>\text{*8·333.}\quad \vdash :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x : \supset : s | \{(\exists x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} \{(\exists x) \mathpunct{.} \phi x\} | s</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        The matrix is as before, and the prefix (after using <xref ref="appendix-a-8-13" text="custom">*8·13</xref>) is
+        <md>
+            <mrow>(b, c, y, z, y', z') : (\exists a, x, x').</mrow>
+        </md>
+        Call the matrix <m>M(a, x, x')</m>.  Then
+        <md>
+            <mrow>\amp \vdash : \psi b \mathpunct{.} \supset \mathpunct{.} M(a, b, b) \mathpunct{.} \supset \mathpunct{.} (\exists a, x, x') \mathpunct{.} M(a, x, x') \tag{1}</mrow>
+            <mrow>\amp \vdash : \psi c \mathpunct{.} \supset \mathpunct{.} M(a, c, c) \mathpunct{.} \supset \mathpunct{.} (\exists a, x, x') \mathpunct{.} M(a, x, x') \tag{2}</mrow>
+            <mrow>\amp \vdash : {\sim}\psi b \mathpunct{.} {\sim}\psi c \mathpunct{.} \phi y \mathpunct{.} \supset \mathpunct{.} M(y, b, c) \mathpunct{.} \supset \mathpunct{.} (\exists a, x, x') \mathpunct{.} M(a, x, x') \tag{3}</mrow>
+            <mrow>\amp (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash : \phi y \mathpunct{.} \supset \mathpunct{.} (\exists a, x, x') \mathpunct{.} M(a, x, x') \ [\text{using *8·28}] \tag{4}</mrow>
+        </md>
+        Similarly for <m>\phi y'</m>, <m>\phi z</m>, <m>\phi z'</m>.  Hence by <xref ref="appendix-a-8-28" text="custom">*8·28</xref>
+        <md>
+            <mrow>\vdash : \phi y \vee \phi y' \vee \phi z \vee \phi z' \mathpunct{.} \supset \mathpunct{.} (\exists a, x, x') \mathpunct{.} M(a, x, x') \tag{5}</mrow>
+        </md>
+        But
+        <md>
+            <mrow>\amp \vdash :. {\sim}\phi y \mathpunct{.} {\sim}\phi y' \mathpunct{.} {\sim}\phi z \mathpunct{.} {\sim}\phi z' \mathpunct{.} \supset : \phi y \vee \phi z \supset r \mathpunct{.} \phi y' \vee \phi z' \supset r :</mrow>
+            <mrow>\amp \hphantom{\vdash :. {\sim}\phi y \mathpunct{.} {\sim}\phi y' \mathpunct{.} {\sim}\phi z \mathpunct{.} {\sim}\phi z' \mathpunct{.}} \supset : M(a, x, x')</mrow>
+            <mrow>[\text{*8·1}] \quad \amp \hphantom{\vdash :. {\sim}\phi y \mathpunct{.} {\sim}\phi y' \mathpunct{.} {\sim}\phi z \mathpunct{.} {\sim}\phi z' \mathpunct{.}} \supset : (\exists a, x, x') \mathpunct{.} M(a, x, x') \tag{6}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (5) \mathpunct{.} (6) \mathpunct{.} \text{*8·28} \mathpunct{.} \supset \vdash \mathpunct{.} (\exists a, x, x') \mathpunct{.} M(a, x, x') \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 644 (PDF 696) -->
+    <p>
+        This ends the cases in which <m>p</m> and <m>q</m> but not <m>s</m> contain apparent variables.
+        We take next the four cases in which <m>p</m> and <m>s</m>, but not <m>q</m>, contain apparent
+        variables.
+    </p>
+    <p xml:id="appendix-a-8-34">
+        <md>
+            <mrow>\text{*8·34.}\quad \vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} q : \supset : \{(x) \mathpunct{.} \chi x\} | q \mathpunct{.} \supset \mathpunct{.} \{(x) \mathpunct{.} \phi x\} | \{(x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Putting <m>f(x, y, z, u, v) \mathpunct{.} = \mathpunct{.} (\chi x | q) | \{(\phi y | \chi z) | (\phi u | \chi v)\}</m>, the matrix is
+        <md>
+            <mrow>(\phi a | {\sim}q) | \{f(x, y, z, u, v) | f(x', y', z', u', v')\}.</mrow>
+        </md>
+        (This is also the matrix of the three following propositions.)
+    </p>
+    <p>
+        The prefix is <m>(a, x, x') : (\exists y, z, u, v, y', z', u', v')</m>.
+    </p>
+    <p>
+        The matrix is equivalent to
+        <md>
+            <mrow>\phi a \supset q \mathpunct{.} \supset \mathpunct{.} f(x, y, z, u, v) \mathpunct{.} f(x', y', z', u', v')</mrow>
+        </md>
+        and
+        <md>
+            <mrow>f(x, y, z, u, v) \mathpunct{.} \amp \equiv : \chi x | q \mathpunct{.} \supset \mathpunct{.} \phi y | \chi z \mathpunct{.} \phi u | \chi v :</mrow>
+            <mrow>\amp \equiv : q \supset {\sim}\chi x \mathpunct{.} \supset \mathpunct{.} \phi y \supset {\sim}\chi z \mathpunct{.} \phi u \supset {\sim}\chi v.</mrow>
+        </md>
+        Putting <m>y = u = y' = u' = a \mathpunct{.} z = v = x \mathpunct{.} z' = v' = x'</m>, the matrix is satisfied.  Hence
+        Prop.
+    </p>
+    <p xml:id="appendix-a-8-341">
+        <md>
+            <mrow>\text{*8·341.}\quad \vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} q : \supset : \{(\exists x) \mathpunct{.} \chi x\} | q \mathpunct{.} \supset \mathpunct{.} \{(x) \mathpunct{.} \phi x\} | \{(\exists x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Matrix as in <xref ref="appendix-a-8-34" text="custom">*8·34</xref>.  Prefix <m>(a, z, v, z', v') : (\exists x, y, u, x', y', u')</m>.
+    </p>
+    <p>
+        Matrix is equivalent to
+        <md>
+            <mrow>\amp \phi a \supset q \mathpunct{.} \supset :. q \supset {\sim}\chi x \mathpunct{.} \supset \mathpunct{.} \phi y \supset {\sim}\chi z \mathpunct{.} \phi u \supset {\sim}\chi v :</mrow>
+            <mrow>\amp \hphantom{\phi a \supset q \mathpunct{.} \supset :. q \supset {\sim}\chi x \mathpunct{.} \supset \mathpunct{.}} q \supset {\sim}\chi x' \mathpunct{.} \supset \mathpunct{.} \phi y' \supset {\sim}\chi z' \mathpunct{.} \phi u' \supset {\sim}\chi v'.</mrow>
+        </md>
+        If <m>\phi a</m> is false, this becomes true by putting <m>y = u = y' = u' = a</m>.  If <m>\phi a</m> is true,
+        the matrix is true if <m>q</m> is false.  Suppose <m>q</m> true.  Then the matrix is
+        equivalent to
+        <md>
+            <mrow>{\sim}\chi x \mathpunct{.} \supset \mathpunct{.} \phi y \supset {\sim}\chi z \mathpunct{.} \phi u \supset {\sim}\chi v : {\sim}\chi x' \mathpunct{.} \supset \mathpunct{.} \phi y' \supset {\sim}\chi z' \mathpunct{.} \phi u' \supset {\sim}\chi v'.</mrow>
+        </md>
+        This is true if <m>\chi z</m>, <m>\chi v</m>, <m>\chi z'</m>, <m>\chi v'</m> are false.  If one of them, say <m>\chi z</m>, is true, put
+        <m>x = x' = z</m>, and the matrix is true.  This exhausts possible cases.  Hence Prop,
+        by <xref ref="appendix-a-8-28" text="custom">*8·28</xref>.
+    </p>
+    <p xml:id="appendix-a-8-342">
+        <md>
+            <mrow>\text{*8·342.}\quad \vdash :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} q : \supset : \{(x) \mathpunct{.} \chi x\} | q \mathpunct{.} \supset \mathpunct{.} \{(\exists x) \mathpunct{.} \phi x\} | \{(x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Matrix as before.  Prefix (after using <xref ref="appendix-a-8-13" text="custom">*8·13</xref>) <m>(x, y, u, x', y', u') : (\exists a, z, v, z', v')</m>.
+        Call the matrix <m>M(a, z, v, z', v')</m>.  Then
+        <md>
+            <mrow>\vdash : {\sim}\chi x \mathpunct{.} \amp \supset \mathpunct{.} M(a, x, x, x, x) \tag{1}</mrow>
+            <mrow>\vdash : {\sim}\chi x' \mathpunct{.} \amp \supset \mathpunct{.} M(a, x', x', x', x') \tag{2}</mrow>
+            <mrow>\vdash : q \mathpunct{.} \chi x \mathpunct{.} \chi x' \mathpunct{.} \amp \supset \mathpunct{.} {\sim}(q \supset {\sim}\chi x) \mathpunct{.} {\sim}(q \supset {\sim}\chi x') \mathpunct{.}</mrow>
+            <mrow>\amp \supset \mathpunct{.} M(a, z, v, z', v') \tag{3}</mrow>
+            <mrow>\vdash : {\sim}q \mathpunct{.} \phi y \mathpunct{.} \amp \supset \mathpunct{.} {\sim}(\phi y \supset q) \mathpunct{.}</mrow>
+            <mrow>\amp \supset \mathpunct{.} M(y, z, v, z', v') \tag{4}</mrow>
+        </md>
+    </p>
+    <p>
+        Similarly if <m>{\sim}q \mathpunct{.} \phi u</m> or <m>{\sim}q \mathpunct{.} \phi y'</m> or <m>{\sim}q \mathpunct{.} \phi u'</m>.  Hence by *8·1·28<!-- XREF: *8·1 and *8·28 of this entry (appendix-a-8-1, appendix-a-8-28) -->
+        <md>
+            <mrow>\vdash : {\sim}q \mathpunct{.} \phi y \vee \phi u \vee \phi y' \vee \phi u' \mathpunct{.} \amp \supset \mathpunct{.} (\exists a, z, v, z', v') \mathpunct{.} M(a, z, v, z', v') \tag{5}</mrow>
+            <mrow>\vdash : {\sim}\phi y \mathpunct{.} {\sim}\phi u \mathpunct{.} {\sim}\phi y' \mathpunct{.} {\sim}\phi u' \mathpunct{.} \amp \supset \mathpunct{.} \phi y \supset {\sim}\chi z \mathpunct{.} \phi u \supset {\sim}\chi v \mathpunct{.} \phi y' \supset {\sim}\chi z' \mathpunct{.} \phi u' \supset {\sim}\chi v' \mathpunct{.}</mrow>
+            <mrow>\amp \supset \mathpunct{.} M(a, z, v, z', v') \tag{6}</mrow>
+            <mrow>(5) \mathpunct{.} (6) \mathpunct{.} \supset \vdash : {\sim}q \mathpunct{.} \amp \supset \mathpunct{.} (\exists a, z, v, z', v') \mathpunct{.} M(a, z, v, z', v') \tag{7}</mrow>
+            <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (7) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+        </md>
+    </p>
+
+    <!-- page 645 (PDF 697) -->
+    <p xml:id="appendix-a-8-343">
+        <md>
+            <mrow>\text{*8·343.}\quad \vdash :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} q : \supset : \{(\exists x) \mathpunct{.} \chi x\} | q \mathpunct{.} \supset \mathpunct{.} \{(\exists x) \mathpunct{.} \phi x\} | \{(\exists x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Prefix to matrix is <m>(y, z, u, v, y', z', u', v') : (\exists a, x, x')</m>.
+    </p>
+    <p>
+        Call the matrix
+        <md>
+            <mrow>f(a, x, x').</mrow>
+        </md>
+        It is true if
+        <md>
+            <mrow>{\sim}\chi z \mathpunct{.} {\sim}\chi v \mathpunct{.} {\sim}\chi z' \mathpunct{.} {\sim}\chi v' \tag{1}</mrow>
+        </md>
+        Also
+        <md>
+            <mrow>\chi z \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} f(a, z, z) \mathpunct{.} \supset \mathpunct{.} (\exists a, x, x') \mathpunct{.} f(a, x, x') \tag{2}</mrow>
+        </md>
+        Similarly if we have
+        <md>
+            <mrow>\chi v \mathpunct{.} q \quad \text{or} \quad \chi z' \mathpunct{.} q \quad \text{or} \quad \chi v' \mathpunct{.} q \tag{3}</mrow>
+        </md>
+        From <m>(1) \mathpunct{.} (2) \mathpunct{.} (3)</m>, by <xref ref="appendix-a-8-28" text="custom">*8·28</xref>,
+        <md>
+            <mrow>q \mathpunct{.} \supset \mathpunct{.} (\exists a, x, x') \mathpunct{.} f(a, x, x') \tag{4}</mrow>
+        </md>
+        Now <m>\phi a \mathpunct{.} {\sim}q \mathpunct{.} \supset \mathpunct{.} f(a, x, x')</m>.  Hence
+        <md>
+            <mrow>\phi y \mathpunct{.} {\sim}q \mathpunct{.} \supset \mathpunct{.} f(y, x, x') \mathpunct{.} \supset \mathpunct{.} (\exists a, x, x') \mathpunct{.} f(a, x, x')</mrow>
+        </md>
+        Similarly for <m>\phi z \mathpunct{.} {\sim}q</m>, <m>\phi y' \mathpunct{.} {\sim}q</m>, <m>\phi z' \mathpunct{.} {\sim}q</m>.  Hence
+        <md>
+            <mrow>\phi y \vee \phi z \vee \phi y' \vee \phi z' \mathpunct{.} {\sim}q \mathpunct{.} \supset \mathpunct{.} (\exists a, x, x') \mathpunct{.} f(a, x, x') \tag{5}</mrow>
+        </md>
+        But
+        <md>
+            <mrow>{\sim}\phi y \mathpunct{.} {\sim}\phi z \mathpunct{.} {\sim}\phi y' \mathpunct{.} {\sim}\phi z' \mathpunct{.} \supset \mathpunct{.} f(a, x, x') \tag{6}</mrow>
+        </md>
+        By (5) and (6),
+        <md>
+            <mrow>{\sim}q \mathpunct{.} \supset \mathpunct{.} (\exists a, x, x') \mathpunct{.} f(a, x, x') \tag{7}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} (7) \mathpunct{.} \text{*8·28} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <p>
+        In the next four propositions, <m>q</m> and <m>r</m> are replaced by propositions
+        containing apparent variables, while <m>p</m> remains elementary.
+    </p>
+    <p xml:id="appendix-a-8-35">
+        <md>
+            <mrow>\text{*8·35.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \psi x : \supset : \{(x) \mathpunct{.} \chi x\} | \{(x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} p | \{(x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        <!-- "s .=. (x) . ψx" as printed (PDF 697, checked at 600 dpi); the lines below use χ for s. -->
+        Putting <m>q \mathpunct{.} = \mathpunct{.} (x) \mathpunct{.} \psi x</m>, <m>s \mathpunct{.} = \mathpunct{.} (x) \mathpunct{.} \psi x</m>, the proposition is
+        <md>
+            <mrow>(p | {\sim}q) | {\sim}\{(s | q) | {\sim}(p | s)\}.</mrow>
+        </md>
+        We have by the definitions
+        <md>
+            <mrow>{\sim}q \amp \mathpunct{.} = \mathpunct{.} (\exists b, c) \mathpunct{.} \psi b | \psi c,</mrow>
+            <mrow>p | {\sim}q \amp \mathpunct{.} = \mathpunct{.} (b, c) \mathpunct{.} p | (\psi b | \psi c),</mrow>
+            <mrow>s | q \amp \mathpunct{.} = \mathpunct{.} (\exists x, y) \mathpunct{.} \chi y | \psi x,</mrow>
+            <mrow>p | s \amp \mathpunct{.} = \mathpunct{.} (\exists z) \mathpunct{.} p | \chi z,</mrow>
+            <mrow>{\sim}(p | s) \amp \mathpunct{.} = \mathpunct{.} (z, w) \mathpunct{.} (p | \chi z) | (p | \chi w),</mrow>
+            <mrow>(s | q) | {\sim}(p | s) \amp \mathpunct{.} = : (x, y) : (\exists z, w) \mathpunct{.} (\chi y | \psi x) | \{(p | \chi z) | (p | \chi w)\}.</mrow>
+        </md>
+        Put
+        <md>
+            <mrow>f(x, y, z, w) \mathpunct{.} = \mathpunct{.} (\chi y | \psi x) | \{(p | \chi z) | (p | \chi w)\}.</mrow>
+        </md>
+        Then
+        <md>
+            <mrow>{\sim}\{(s | q) | {\sim}(p | s)\} \amp \mathpunct{.} = : (\exists x, y, x', y') : (z, w, z', w') \mathpunct{.} f(x, y, z, w) | f(x', y', z', w'),</mrow>
+            <mrow>(p | {\sim}q) | {\sim}\{(s | q) | {\sim}(p | s)\} \amp \mathpunct{.} = : (x, y, x', y') : (\exists b, c, z, w, z', w') \mathpunct{.}</mrow>
+            <mrow>\amp \qquad \{p | (\psi b | \psi c)\} | \{f(x, y, z, w) | f(x', y', z', w')\}.</mrow>
+        </md>
+        Writing <m>\theta\hat{x}</m> for <m>{\sim}\chi\hat{x}</m>, the matrix is equivalent to
+        <md>
+            <mrow>p \mathpunct{.} \supset \mathpunct{.} \psi b \mathpunct{.} \psi c : \supset :. \psi x \supset \theta y \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} \theta z \mathpunct{.} \theta w :. \psi x' \supset \theta y' \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} \theta z' \mathpunct{.} \theta w'.</mrow>
+        </md>
+        This is satisfied by putting <m>b = x \mathpunct{.} c = x' \mathpunct{.} z = w = y \mathpunct{.} z' = w' = y'</m>.  Hence Prop.
+        The same matrix appears in the next three propositions; only the prefix
+        changes.
+    </p>
+    <p xml:id="appendix-a-8-351">
+        <md>
+            <mrow>\text{*8·351.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \psi x : \supset : \{(\exists x) \mathpunct{.} \chi x\} | \{(x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} p | \{(\exists x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Same matrix as in <xref ref="appendix-a-8-35" text="custom">*8·35</xref>, but prefix <m>(x, z, w, x', z', w') : (\exists b, c, y, y')</m>.
+    </p>
+    <p>
+        Matrix is true if
+        <md>
+            <mrow>\theta z \mathpunct{.} \theta w \mathpunct{.} \theta z' \mathpunct{.} \theta w'.</mrow>
+        </md>
+    </p>
+    <p>
+        Assume <m>{\sim}\theta z</m>, and put <m>y = y' = z \mathpunct{.} b = x \mathpunct{.} c = x'</m>.
+        <!-- page 646 (PDF 698) -->
+        We now have <m>\psi x \supset \theta y \mathpunct{.} \equiv \mathpunct{.} {\sim}\psi x</m> and <m>p \mathpunct{.} \supset \mathpunct{.} \theta z \mathpunct{.} \theta w : \equiv \mathpunct{.} {\sim}p</m>.  Hence matrix
+        is equivalent to
+        <md>
+            <mrow>p \mathpunct{.} \supset \mathpunct{.} \psi x \mathpunct{.} \psi x' : \supset :. {\sim}\psi x \mathpunct{.} \supset \mathpunct{.} {\sim}p :. {\sim}\psi x' \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} \theta z' \mathpunct{.} \theta w',</mrow>
+        </md>
+        which is true.  Similarly if <m>{\sim}\theta w \vee {\sim}\theta z' \vee {\sim}\theta w'</m>.  Hence Prop, by *8·1·28<!-- XREF: *8·1 and *8·28 of this entry (appendix-a-8-1, appendix-a-8-28) -->.
+    </p>
+    <p xml:id="appendix-a-8-352">
+        <md>
+            <mrow>\text{*8·352.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x : \supset : \{(x) \mathpunct{.} \chi x\} | \{(\exists x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} p | \{(x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Same matrix, but prefix <m>(b, c, y, y') : (\exists x, z, w, x', z', w')</m>.
+    </p>
+    <p>
+        Satisfied by <m>x = b \mathpunct{.} x' = c \mathpunct{.} z = w = y \mathpunct{.} z' = w' = y'</m>.  Hence Prop.
+    </p>
+    <p xml:id="appendix-a-8-353">
+        <md>
+            <mrow>\text{*8·353.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x : \supset : \{(\exists x) \mathpunct{.} \chi x\} | \{(\exists x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} p | \{(\exists x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Same matrix, with prefix <m>(b, c, z, w, z', w') : (\exists x, y, x', y')</m>.
+    </p>
+    <p>
+        If <m>\psi b</m> is true and <m>\theta z</m> false, matrix is satisfied by <m>x = x' = b \mathpunct{.} y = y' = z</m>,
+        because these values make <m>\psi x \supset \theta y</m> and <m>\psi x' \supset \theta y'</m> false.  Smilarly<!-- As printed (PDF 698, checked at 600 dpi). --> if <m>\psi b</m> is true
+        and <m>\theta w</m> or <m>\theta z'</m> or <m>\theta w'</m> is false, and if <m>\psi c</m> is true and <m>\theta z</m>, <m>\theta w</m>, <m>\theta z'</m> or <m>\theta w'</m> is false.
+        It remains to consider <m>{\sim}\psi b \mathpunct{.} {\sim}\psi c : \vee : \theta z \mathpunct{.} \theta w \mathpunct{.} \theta z' \mathpunct{.} \theta w'</m>.
+        The second alternative makes the matrix true, because it gives
+        <md>
+            <mrow>p \mathpunct{.} \supset \mathpunct{.} \theta z \mathpunct{.} \theta w : p \mathpunct{.} \supset \mathpunct{.} \theta z' \mathpunct{.} \theta w'.</mrow>
+        </md>
+        The first alternative gives
+        <md>
+            <mrow>\amp p \mathpunct{.} \supset \mathpunct{.} \psi b \mathpunct{.} \psi c : \supset : {\sim}p :</mrow>
+            <mrow>\amp \hphantom{p \mathpunct{.} \supset \mathpunct{.} \psi b \mathpunct{.} \psi c :} \supset : p \mathpunct{.} \supset \mathpunct{.} \theta z \mathpunct{.} \theta w : p \mathpunct{.} \supset \mathpunct{.} \theta z' \mathpunct{.} \theta w',</mrow>
+        </md>
+        so that again the matrix is true.  Hence Prop.
+    </p>
+    <p>
+        This finishes the cases in which one or two of the three constituents of
+        <m>p \supset q \mathpunct{.} \supset \mathpunct{.} s | q \supset p | s</m> remain elementary.  It remains to consider the eight cases
+        in which none remains elementary.  These all have the same matrix.
+    </p>
+    <p xml:id="appendix-a-8-36">
+        <md>
+            <mrow>\text{*8·36.}\quad \vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \psi x : \supset : \{(x) \mathpunct{.} \chi x\} | \{(x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} \{(x) \mathpunct{.} \phi x\} | \{(x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Putting <m>p \mathpunct{.} = \mathpunct{.} (x) \mathpunct{.} \phi x</m>, <m>q \mathpunct{.} = \mathpunct{.} (x) \mathpunct{.} \psi x</m>, <m>s \mathpunct{.} = \mathpunct{.} (x) \mathpunct{.} \chi x</m>, we have
+        <md>
+            <mrow>{\sim}q \amp \mathpunct{.} = \mathpunct{.} (\exists b, c) \mathpunct{.} \psi b | \psi c,</mrow>
+            <mrow>p | {\sim}q \amp \mathpunct{.} = : (\exists a) : (b, c) \mathpunct{.} \phi a | (\psi b | \psi c),</mrow>
+            <mrow>s | q \amp \mathpunct{.} = \mathpunct{.} (\exists x, y) \mathpunct{.} \chi y | \psi x,</mrow>
+            <mrow>p | s \amp \mathpunct{.} = \mathpunct{.} (\exists z, w) \mathpunct{.} \phi z | \chi w,</mrow>
+            <mrow>{\sim}(p | s) \amp \mathpunct{.} = \mathpunct{.} (z, w, u, v) \mathpunct{.} (\phi z | \chi w) | (\phi u | \chi v),</mrow>
+            <mrow>(s | q) | {\sim}(p | s) \amp \mathpunct{.} = : (x, y) : (\exists z, w, u, v) \mathpunct{.} (\chi y | \psi x) | \{(\phi z | \chi w) | (\phi u | \chi v)\}.</mrow>
+        </md>
+        Put <m>f(x, y, z, w, u, v) \mathpunct{.} = \mathpunct{.} (\chi y | \psi x) | \{(\phi z | \chi w) | (\phi u | \chi v)\}</m>.  Then
+        <md>
+            <mrow>{\sim}\{(s | q) | {\sim}(p | s)\} \amp \mathpunct{.} = : (\exists x, y, x', y') : (z, w, u, v, z', w', u', v') \mathpunct{.}</mrow>
+            <mrow>\amp \qquad f(x, y, z, w, u, v) | f(x', y', z', w', u', v'),</mrow>
+            <mrow>(p | {\sim}q) | {\sim}\{(s | q) | {\sim}(p | s)\} \amp \mathpunct{.} = : (a, x, y, x', y') : (\exists b, c, z, w, u, v, z', w', u', v') \mathpunct{.}</mrow>
+            <mrow>\amp \qquad \{\phi a | (\psi b | \psi c)\} | \{f(x, y, z, w, u, v) | f(x', y', z', w', u', v')\}.</mrow>
+        </md>
+        Writing <m>\theta\hat{x}</m> for <m>{\sim}\chi\hat{x}</m>, the matrix is equivalent to
+        <md>
+            <mrow>\amp \phi a \mathpunct{.} \supset \mathpunct{.} \psi b \mathpunct{.} \psi c : \supset :. \psi x \supset \theta y \mathpunct{.} \supset \mathpunct{.} \phi z \supset \theta w \mathpunct{.} \phi u \supset \theta v :</mrow>
+            <mrow>\amp \hphantom{\phi a \mathpunct{.} \supset \mathpunct{.} \psi b \mathpunct{.} \psi c : \supset :.} \psi x' \supset \theta y' \mathpunct{.} \supset \mathpunct{.} \phi z' \supset \theta w' \mathpunct{.} \phi u' \supset \theta v'.</mrow>
+        </md>
+        This is satisfied by <m>b = x \mathpunct{.} c = x' \mathpunct{.} z = u = z' = u' = a \mathpunct{.} w = v = y \mathpunct{.} w' = v' = y'</m>.
+        Hence Prop.
+    </p>
+
+    <!-- page 647 (PDF 699) -->
+    <p xml:id="appendix-a-8-361">
+        <md>
+            <mrow>\text{*8·361.}\quad \vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \psi x : \supset : \{(\exists x) \mathpunct{.} \chi x\} | \{(x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} \{(x) \mathpunct{.} \phi x\} | \{(\exists x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Same matrix, but <q>all</q> and <q>some</q> are interchanged in arguments to <m>\chi</m>,
+        <em>i.e.</em> in <m>y</m>, <m>w</m>, <m>v</m>, <m>y'</m>, <m>w'</m>, <m>v'</m>.  The <m>\exists</m>-variables are therefore <m>b</m>, <m>c</m>, <m>y</m>, <m>y'</m>, <m>z</m>, <m>z'</m>, <m>u</m>, <m>u'</m>.
+    </p>
+    <p>
+        If <m>{\sim}\phi a</m>, put <m>z = u = z' = u' = a</m>, and matrix is satisfied.
+    </p>
+    <p>
+        If <m>\phi a</m> is true, matrix is true if <m>{\sim}\psi b \vee {\sim}\psi c</m>, <em>i.e.</em> if <m>{\sim}\psi x \vee {\sim}\psi x'</m>, since <m>b</m>, <m>c</m>
+        are arbitrary.  Assume <m>\psi x \mathpunct{.} \psi x'</m>.  Then matrix reduces to
+        <md>
+            <mrow>\theta y \mathpunct{.} \supset \mathpunct{.} \phi z \supset \theta w \mathpunct{.} \phi u \supset \theta v : \theta y' \mathpunct{.} \supset \mathpunct{.} \phi z' \supset \theta w' \mathpunct{.} \phi u' \supset \theta v'.</mrow>
+        </md>
+    </p>
+    <p>
+        If <m>\theta w</m>, <m>\theta v</m>, <m>\theta w'</m>, <m>\theta v'</m> are all true, this is true.
+    </p>
+    <p>
+        If <m>{\sim}\theta w</m>, put <m>y = y' = w</m>, and matrix is satisfied.
+    </p>
+    <p>
+        Similarly if <m>{\sim}\theta v</m>, <m>{\sim}\theta w'</m> or <m>{\sim}\theta v'</m>.  Hence Prop.
+    </p>
+    <p xml:id="appendix-a-8-362">
+        <md>
+            <mrow>\text{*8·362.}\quad \vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x : \supset : \{(x) \mathpunct{.} \chi x\} | \{(\exists x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} \{(x) \mathpunct{.} \phi x\} | \{(x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Matrix as in <xref ref="appendix-a-8-36" text="custom">*8·36</xref>.  Prefix results from <xref ref="appendix-a-8-36" text="custom">*8·36</xref> by interchanging <q>all</q> and
+        <q>some</q> among <m>\psi</m>-arguments, <em>i.e.</em> <m>b</m>, <m>c</m>, <m>x</m>, <m>x'</m>.  Hence Prop results from same
+        substitutions as in <xref ref="appendix-a-8-36" text="custom">*8·36</xref>.
+    </p>
+    <p xml:id="appendix-a-8-363">
+        <md>
+            <mrow>\amp \text{*8·363.}\quad \vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x : \supset : \{(\exists x) \mathpunct{.} \chi x\} | \{(\exists x) \mathpunct{.} \psi x\} \mathpunct{.}</mrow>
+            <mrow>\amp \hphantom{\text{*8·363.}\quad \vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x : \supset :} \supset \mathpunct{.} \{(x) \mathpunct{.} \phi x\} | \{(\exists x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Results from interchanging <q>all</q> and <q>some,</q> in <xref ref="appendix-a-8-361" text="custom">*8·361</xref>, in the <m>\psi</m>-arguments,
+        viz. <m>b</m>, <m>c</m>, <m>x</m>, <m>x'</m>.  The <m>\exists</m>-variables are therefore <m>x</m>, <m>x'</m>, <m>y</m>, <m>y'</m>, <m>z</m>, <m>z'</m>, <m>u</m>, <m>u'</m>,
+        and the proof proceeds exactly as in <xref ref="appendix-a-8-361" text="custom">*8·361</xref>, interchanging <m>x</m>, <m>x'</m> and <m>b</m>, <m>c</m>.
+    </p>
+    <p xml:id="appendix-a-8-364">
+        <md>
+            <mrow>\text{*8·364.}\quad \vdash :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \psi x : \supset : \{(x) \mathpunct{.} \chi x\} | \{(x) \mathpunct{.} \psi x\} \mathpunct{.} \supset \mathpunct{.} \{(\exists x) \mathpunct{.} \phi x\} | \{(x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        The proposition is what results from <xref ref="appendix-a-8-36" text="custom">*8·36</xref> by interchanging <q>all</q> and
+        <q>some</q> in the <m>\phi</m>-arguments, viz. <m>a</m>, <m>z</m>, <m>u</m>, <m>z'</m>, <m>u'</m>.  Hence the <m>\exists</m>-arguments are
+        <m>a</m>, <m>b</m>, <m>c</m>, <m>w</m>, <m>v</m>, <m>w'</m>, <m>v'</m>.  If <m>\theta y</m> is true, put <m>w = v = w' = v' = y</m>, and the matrix is
+        satisfied.  If <m>\theta y'</m> is true, put <m>w = v = w' = v' = y'</m>, and the matrix is satisfied.
+        Assume <m>{\sim}\theta y \mathpunct{.} {\sim}\theta y'</m>:<!-- The mark after θy' (PDF 699) is read as a colon. -->  The matrix is true if <m>\psi x \supset \theta y</m> and <m>\psi x' \supset \theta y'</m> are false,
+        <em>i.e.</em>, since <m>\theta y</m>, <m>\theta y'</m> are false, if <m>\psi x</m> and <m>\psi x'</m> are true.  If <m>\psi x</m> is false, put <m>b = c = x</m>
+        and <m>a = y</m>; then <m>\phi a \mathpunct{.} \supset \mathpunct{.} \psi b \mathpunct{.} \psi c</m> is false, and the matrix is true.  If <m>\psi x'</m> is
+        false, similarly.  Hence Prop.
+    </p>
+    <p xml:id="appendix-a-8-365">
+        <md>
+            <mrow>\amp \text{*8·365.}\quad \vdash :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \psi x : \supset : \{(\exists x) \mathpunct{.} \chi x\} | \{(x) \mathpunct{.} \psi x\} \mathpunct{.}</mrow>
+            <mrow>\amp \hphantom{\text{*8·365.}\quad \vdash :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \psi x : \supset :} \supset \mathpunct{.} \{(\exists x) \mathpunct{.} \phi x\} | \{(\exists x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Prop is what results from <xref ref="appendix-a-8-364" text="custom">*8·364</xref> by interchanging <q>all</q> and <q>some</q> in
+        the <m>\chi</m>-arguments, viz. <m>y</m>, <m>w</m>, <m>v</m>, <m>y'</m>, <m>w'</m>, <m>v'</m>.  Hence the <m>\exists</m>-arguments are <m>a</m>, <m>b</m>, <m>c</m>, <m>y</m>, <m>y'</m>.
+        Matrix is true if <m>\theta w \mathpunct{.} \theta v \mathpunct{.} \theta w' \mathpunct{.} \theta v'</m>.  Assume <m>{\sim}\theta w</m>, and put <m>y = y' = w</m>.  Matrix
+        is true if <m>\psi x \supset \theta y</m> and <m>\psi x' \supset \theta y'</m> are false, <em>i.e.</em>, in the present case, if <m>\psi x</m> and
+        <m>\psi x'</m> are true.  Suppose one of them false, and put <m>b = x \mathpunct{.} c = x'</m>.  Then <m>\psi b \mathpunct{.} \psi c</m>
+        is false.  Therefore <m>\phi a \mathpunct{.} \supset \mathpunct{.} \psi b \mathpunct{.} \psi c</m> is false if <m>\phi a</m> is true; therefore the matrix
+        is true if <m>\phi a</m> is true.  Therefore if <m>\phi z</m> is true, the matrix is true for <m>a = z</m>.<!-- The full stop after "a = z" is printed raised (PDF 699). -->
+        Similarly if <m>\phi u</m>, <m>\phi z'</m> or <m>\phi u'</m> is true.  But if all are false, matrix is also true.
+        Hence matrix is true when we have <m>{\sim}\theta w</m> and <m>{\sim}\psi x \vee {\sim}\psi x'</m>.  Similarly for
+        <m>{\sim}\theta v</m>, <m>{\sim}\theta w'</m> or <m>{\sim}\theta v'</m> with <m>{\sim}\psi x \vee {\sim}\psi x'</m>.  We saw that matrix can be satisfied
+        <!-- page 648 (PDF 700) -->
+        for <m>{\sim}\theta w</m>, <m>{\sim}\theta v</m>, <m>{\sim}\theta w'</m> or <m>{\sim}\theta v'</m> with <m>\psi x \mathpunct{.} \psi x'</m>.  Hence it can be satisfied for
+        <m>{\sim}\theta w \vee {\sim}\theta v \vee {\sim}\theta w' \vee {\sim}\theta v'</m>.  And we saw that it is true for <m>\theta w \mathpunct{.} \theta v \mathpunct{.} \theta w' \mathpunct{.} \theta v'</m>.
+        This completes the cases.  Hence Prop.
+    </p>
+    <p xml:id="appendix-a-8-366">
+        <md>
+            <mrow>\amp \text{*8·366.}\quad \vdash :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x : \supset : \{(x) \mathpunct{.} \chi x\} | \{(\exists x) \mathpunct{.} \psi x\} \mathpunct{.}</mrow>
+            <mrow>\amp \hphantom{\text{*8·366.}\quad \vdash :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x : \supset :} \supset \mathpunct{.} \{(\exists x) \mathpunct{.} \phi x\} | \{(x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Prop is what results from <xref ref="appendix-a-8-364" text="custom">*8·364</xref> by interchanging <q>all</q> and <q>some</q>
+        among <m>\psi</m>-arguments, viz. <m>b</m>, <m>c</m>, <m>x</m>, <m>x'</m>.  Hence <m>\exists</m>-arguments are <m>a</m>, <m>x</m>, <m>x'</m>, <m>w</m>, <m>v</m>, <m>w'</m>, <m>v'</m>.
+        The proof proceeds as in <xref ref="appendix-a-8-364" text="custom">*8·364</xref>, interchanging <m>b</m>, <m>c</m> and <m>x</m>, <m>x'</m>.
+    </p>
+    <p xml:id="appendix-a-8-367">
+        <md>
+            <mrow>\amp \text{*8·367.}\quad \vdash :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x : \supset : \{(\exists x) \mathpunct{.} \chi x\} | \{(\exists x) \mathpunct{.} \psi x\} \mathpunct{.}</mrow>
+            <mrow>\amp \hphantom{\text{*8·367.}\quad \vdash :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \psi x : \supset :} \supset \mathpunct{.} \{(\exists x) \mathpunct{.} \phi x\} | \{(\exists x) \mathpunct{.} \chi x\}</mrow>
+        </md>
+    </p>
+    <p>
+        Prop is what results from <xref ref="appendix-a-8-365" text="custom">*8·365</xref> by interchanging <q>all</q> and <q>some</q>
+        among <m>\psi</m>-arguments, viz. <m>b</m>, <m>c</m>, <m>x</m>, <m>x'</m>.  Hence the <m>\exists</m>-arguments are <m>a</m>, <m>x</m>, <m>x'</m>, <m>y</m>, <m>y'</m>.
+        The proof proceeds as in <xref ref="appendix-a-8-365" text="custom">*8·365</xref>, interchanging <m>b</m>, <m>c</m> and <m>x</m>, <m>x'</m>.
+    </p>
+    <p>
+        This completes the 26 cases of <m>p \supset q \mathpunct{.} \supset \mathpunct{.} s | q \supset p | s</m>.  Hence in all the
+        propositions of <xref ref="star-1" text="custom">*1</xref><mdash/><xref ref="star-5" text="custom">*5</xref> we can substitute propositions containing one variable.
+        The proofs for propositions containing 2 or 3 or 4 or <m>\ldots</m> variables are step-by-step
+        the same.  Hence the propositions of <xref ref="star-1" text="custom">*1</xref><mdash/><xref ref="star-5" text="custom">*5</xref> hold of all first-order propositions.
+    </p>
+    <p>
+        The extension to second-order propositions, and thence to third-order
+        propositions, and so on, is made by exactly analogous steps.  Hence all
+        stroke-functions which can be demonstrated for elementary propositions can be
+        demonstrated for propositions of any order.
+    </p>
+    <p>
+        It remains to prove <m>{\sim}\{(x) \mathpunct{.} \phi x\} \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} {\sim}\phi x</m> and similar propositions.
+    </p>
+    <p xml:id="appendix-a-8-4">
+        <md>
+            <mrow>\text{*8·4.}\quad \vdash : {\sim}\{(x) \mathpunct{.} \phi x\} \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} {\sim}\phi x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash \mathpunct{.} \text{*8·1} \mathpunct{.} \amp \supset \vdash : \phi x | \phi x \mathpunct{.} \supset \mathpunct{.} (\exists y) \mathpunct{.} \phi x | \phi y \tag{1}</mrow>
+            <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*8·21} \mathpunct{.} \amp \supset \vdash : (\exists x) \mathpunct{.} \phi x | \phi x \mathpunct{.} \supset \mathpunct{.} (\exists x, y) \mathpunct{.} \phi x | \phi y :</mrow>
+            <mrow>[(\text{*8·01·012})] \amp \supset \vdash : (\exists x) \mathpunct{.} {\sim}\phi x \mathpunct{.} \supset \mathpunct{.} {\sim}\{(x) \mathpunct{.} \phi x\} \tag{2}</mrow>
+            <mrow>\text{We have} \amp \quad \vdash : p | q \mathpunct{.} \equiv \mathpunct{.} p | p \vee q | q \tag{3}</mrow>
+            <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash : \phi x | \phi y \mathpunct{.} \equiv \mathpunct{.} \phi x | \phi x \vee \phi y | \phi y \tag{4}</mrow>
+            <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} \text{*8·22·24} \mathpunct{.} \amp \supset \vdash : \phi x | \phi y \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x | \phi x \tag{5}</mrow>
+            <mrow>[(\text{*8·011})] \amp \quad \vdash :. (\exists x, y) \mathpunct{.} f(x, y) \mathpunct{.} \supset \mathpunct{.} p : \equiv : (x, y) \mathpunct{.} f(x, y) \supset p \tag{6}</mrow>
+            <mrow>\vdash \mathpunct{.} (5) \mathpunct{.} (6) \mathpunct{.} \amp \supset \vdash : (\exists x, y) \mathpunct{.} \phi x | \phi y \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x | \phi x :</mrow>
+            <mrow>[(\text{*8·01·012})] \amp \supset \vdash : {\sim}\{(x) \mathpunct{.} \phi x\} \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} {\sim}\phi x \tag{7}</mrow>
+            <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (7) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+        <!-- A speck under the ⊢ of the last line (PDF 700) is not part of the sign. -->
+    </p>
+    <p xml:id="appendix-a-8-41">
+        <md>
+            <mrow>\amp \text{*8·41.}\quad \vdash : {\sim}\{(\exists x) \mathpunct{.} \phi x\} \mathpunct{.} \equiv \mathpunct{.} (x) \mathpunct{.} {\sim}\phi x</mrow>
+            <mrow>\amp \hphantom{\text{*8·41.}\quad} [\text{Similar proof}]</mrow>
+        </md>
+    </p>
+    <p xml:id="appendix-a-8-42">
+        <md>
+            <mrow>\text{*8·42.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x : \equiv : (\exists x) \mathpunct{.} p \supset \phi x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash :. p \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x : \equiv : p | \{{\sim}(\exists x) \mathpunct{.} \phi x\} :</mrow>
+            <mrow>[\text{*8·41}] \amp \hphantom{\vdash :. p \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x :} \equiv : p | \{(x) \mathpunct{.} {\sim}\phi x\} :</mrow>
+            <mrow>[(\text{*8·011})] \amp \hphantom{\vdash :. p \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x :} \equiv : (\exists x) \mathpunct{.} p | {\sim}\phi x :</mrow>
+            <mrow>[\text{*8·21}] \amp \hphantom{\vdash :. p \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x :} \equiv : (\exists x) \mathpunct{.} p \supset \phi x :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 649 (PDF 701) -->
+    <p xml:id="appendix-a-8-43">
+        <md>
+            <mrow>\amp \text{*8·43.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \phi x : \equiv : (x) \mathpunct{.} p \supset \phi x</mrow>
+            <mrow>\amp \hphantom{\text{*8·43.}\quad} [\text{Similar proof}]</mrow>
+        </md>
+    </p>
+    <p>
+        Other propositions of this type may be taken for granted.
+    </p>
+    <p xml:id="appendix-a-8-44">
+        <md>
+            <mrow>\text{*8·44.}\quad \vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \supset : (x) \mathpunct{.} \psi x \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} \phi x \mathpunct{.} \psi x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash :. \phi z \mathpunct{.} \supset : \psi z \mathpunct{.} \supset \mathpunct{.} \phi z \mathpunct{.} \psi z \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*8·1} \mathpunct{.} \supset \vdash ::. (\exists x) ::. (\exists y) :: (z) :. \phi x \mathpunct{.} \supset : \psi y \mathpunct{.} \supset \mathpunct{.} \phi z \mathpunct{.} \psi z \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{*8·42·43} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+        <!-- Line (2) prints φx and ψy as given (PDF 701, checked at 600 dpi); a speck over the last ψ is not a mark. -->
+    </p>
+    <p xml:id="appendix-a-8-5">
+        *8·5.  If <m>F(p, q, r, \ldots)</m> is a stroke-function of elementary propositions, and
+        <m>p, q, r, \ldots</m> are replaced by first-order propositions <m>p_1, q_1, r_1, \ldots</m>, we shall have
+        <md>
+            <mrow>p \equiv p_1 \mathpunct{.} q \equiv q_1 \mathpunct{.} r \equiv r_1, \ldots \supset : F(p, q, r, \ldots) \mathpunct{.} \equiv \mathpunct{.} F(p_1, q_1, r_1, \ldots).</mrow>
+        </md>
+        This follows from
+        <md>
+            <mrow>p_1 \mathpunct{.} = \mathpunct{.} (x) \mathpunct{.} \phi x : \amp \supset : p \equiv p_1 \mathpunct{.} \supset \mathpunct{.} p_1 | q \equiv p | q \mathpunct{.} q | p_1 \equiv q | p,</mrow>
+            <mrow>p_1 \mathpunct{.} = \mathpunct{.} (\exists x) \mathpunct{.} \phi x : \amp \supset : p \equiv p_1 \mathpunct{.} \supset \mathpunct{.} p_1 | q \equiv p | q \mathpunct{.} q | p_1 \equiv q | p,</mrow>
+        </md>
+        both of which are very easily proved.
+    </p>
+
 </appendix>
