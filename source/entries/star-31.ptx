@@ -1,8 +1,439 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *31. Converses of Relations -->
 <chapter xml:id="star-31" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*31. CONVERSES OF RELATIONS"; the star number is the chapter's label. -->
     <title>Converses of Relations</title>
-    <p>
-        Not yet transcribed (printed pages 238-241).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *23, *25 and *30: the     -->
+    <!-- converse of P is \breve{P}; Cnv is \mathrm{Cnv} (as in Introduction, Chapter I), set as a     -->
+    <!-- relation (\mathrel) when it stands between two letters ("Q Cnv P"); the inverted comma of      -->
+    <!-- Cnv‘P is \text{‘}; dotted relation signs \mathbin{\dot\cap}, \mathbin{\dot\cup},              -->
+    <!-- \mathrel{\dot\subset}, \dot{-}, \dot{V}, \dot\Lambda, \dot\exists; dot groups \mathpunct{.},  -->
+    <!-- :, :.; implication \supset, negation \sim.  Each numbered definition or proposition after the -->
+    <!-- rule on page 238 is a titled paragraphs element with the printed star number as its title and -->
+    <!-- an xml:id star-31-prop-31-NNN; PreTeXt numbers none.  The propositions restated in the        -->
+    <!-- Summary are plain paragraphs, as in *30.  Every formula the page sets on a line of its own is -->
+    <!-- an md; the labels (1), (2) of the demonstrations are hand tags.                               -->
+
+    <!-- page 238 (PDF 290) -->
+    <!-- Original: unnumbered italic heading "Summary of *31.", running to the rule on page 238 -->
+    <paragraphs xml:id="star-31-summary">
+        <title>Summary of *31</title>
+        <p>
+            If <m>R</m> is a relation, the relation which <m>y</m> has to <m>x</m> when <m>xRy</m> is called the
+            <em>converse</em> of <m>R</m>. Thus <em>greater</em> is the converse of <em>less</em>, <em>before</em> of <em>after</em>, <em>husband</em> of
+            <em>wife</em>. The converse of identity is identity, and the converse of diversity is
+            diversity. The converse of <m>R</m> is written <m>\breve{R}</m> (read <q><m>R</m>-converse</q>). When
+            <m>R = \breve{R}</m>, <m>R</m> is called a <em>symmetrical</em> relation, otherwise it is called <em>not-symmetrical.</em>
+            When <m>R</m> is incompatible with <m>\breve{R}</m>, <m>R</m> is called <em>asymmetrical.</em> Thus <q>cousin</q> is
+            symmetrical, <q>brother</q> is not-symmetrical (because when <m>x</m> is the brother of
+            <m>y</m>, <m>y</m> may be either the brother or the sister of <m>x</m>), and <q>husband</q> is asymmetrical.
+        </p>
+        <p>
+            The relation of <m>\breve{R}</m> to <m>R</m> is called <q>Cnv.</q> It will be shown that every
+            relation has one, and only one, converse; hence, applying the notation of <xref ref="star-30" text="custom">*30</xref>,
+            that one is <m>\mathrm{Cnv}\text{‘}R</m>. Thus <m>\breve{R} = \mathrm{Cnv}\text{‘}R</m>. We have thus two notations for the
+            converse of <m>R</m>; the second is more convenient for the converse of a relation
+            not denoted by a single letter.
+        </p>
+        <p>
+            The more important propositions of the present number are the following:
+        </p>
+        <!-- Original: *31·13, stated in the summary -->
+        <p>
+            *31·13.
+            <md>
+                <mrow>\vdash \mathpunct{.} E! \mathrm{Cnv}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> any relation <m>P</m> has a converse. Hence the relation <q>Cnv</q> verifies the
+            hypothesis <m>(y) \mathpunct{.} E! R\text{‘}y</m>, <em>i.e.</em> we have <m>(P) \mathpunct{.} E! \mathrm{Cnv}\text{‘}P</m>.
+        </p>
+        <!-- Original: *31·32, stated in the summary -->
+        <p>
+            *31·32.
+            <md>
+                <mrow>\vdash : P = Q \mathpunct{.} \equiv \mathpunct{.} \breve{P} = \breve{Q}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> two relations are identical when, and only when, their converses are
+            identical.
+        </p>
+        <!-- Original: *31·33, stated in the summary -->
+        <p>
+            *31·33.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{‘}\mathrm{Cnv}\text{‘}P = P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> any relation is the converse of its converse.
+        </p>
+        <p>
+            Very many of the subsequent uses of the notion of the converse of a
+            relation require only the propositions which embody the definitions of <m>\breve{P}</m> and
+            Cnv, namely
+        </p>
+        <!-- Original: *31·11, stated in the summary -->
+        <p>
+            *31·11.
+            <md>
+                <mrow>\vdash : x \breve{P} y \mathpunct{.} \equiv \mathpunct{.} yPx</mrow>
+            </md>
+        </p>
+        <p>
+            and
+        </p>
+        <!-- Original: *31·131, stated in the summary -->
+        <p>
+            *31·131.
+            <md>
+                <mrow>\vdash : x (\mathrm{Cnv}\text{‘}P) y \mathpunct{.} \equiv \mathpunct{.} yPx</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: a short rule at the foot of page 238 ends the summary; the numbered definitions and propositions follow -->
+    <!-- page 239 (PDF 291) -->
+    <!-- Original: *31·01 (definition) -->
+    <paragraphs xml:id="star-31-prop-31-01">
+        <title>*31·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Cnv} = \hat{Q} \hat{P} \{xQy \mathpunct{.} \equiv_{x, y} \mathpunct{.} yPx\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·02 (definition) -->
+    <paragraphs xml:id="star-31-prop-31-02">
+        <title>*31·02</title>
+        <p>
+            <md>
+                <mrow>\breve{P} = \hat{x} \hat{y} (yPx) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·1 -->
+    <paragraphs xml:id="star-31-prop-31-1">
+        <title>*31·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :. Q \mathrel{\mathrm{Cnv}} P \mathpunct{.} \equiv : xQy \mathpunct{.} \equiv_{x, y} \mathpunct{.} yPx \qquad \text{[*21·3 . (*31·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·101 -->
+    <paragraphs xml:id="star-31-prop-31-101">
+        <title>*31·101</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \mathrel{\mathrm{Cnv}} P \mathpunct{.} R \mathrel{\mathrm{Cnv}} P \mathpunct{.} \supset \mathpunct{.} Q = R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*31·1} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \amp \supset : xQy \mathpunct{.} \equiv_{x, y} \mathpunct{.} yPx : xRy \mathpunct{.} \equiv_{x, y} \mathpunct{.} yPx :</mrow>
+                <mrow>\text{[*11·371]} \amp \supset : xQy \mathpunct{.} \equiv_{x, y} \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*21·43]} \amp \supset : Q = R :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·11 -->
+    <paragraphs xml:id="star-31-prop-31-11">
+        <title>*31·11</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \breve{P} y \mathpunct{.} \equiv \mathpunct{.} yPx \qquad \text{[*21·3 . (*31·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·111 -->
+    <paragraphs xml:id="star-31-prop-31-111">
+        <title>*31·111</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{P} \mathrel{\mathrm{Cnv}} P \qquad \text{[*31·1·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·12 -->
+    <paragraphs xml:id="star-31-prop-31-12">
+        <title>*31·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{P} = \mathrm{Cnv}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*31·101} \mathpunct{.} \amp \supset \vdash : Q \mathrel{\mathrm{Cnv}} P \mathpunct{.} \breve{P} \mathrel{\mathrm{Cnv}} P \mathpunct{.} \supset \mathpunct{.} Q = \breve{P} :</mrow>
+                <mrow>\text{[*31·111]} \amp \supset \vdash : Q \mathrel{\mathrm{Cnv}} P \mathpunct{.} \supset \mathpunct{.} Q = \breve{P} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11} \mathpunct{.} \text{*31·111} \mathpunct{.} \amp \supset</mrow>
+                <mrow>\amp \qquad \vdash : \breve{P} \mathrel{\mathrm{Cnv}} P : Q \mathrel{\mathrm{Cnv}} P \mathpunct{.} \supset_Q \mathpunct{.} Q = \breve{P} :</mrow>
+                <mrow>\text{[*30·31]} \amp \supset \vdash \mathpunct{.} \breve{P} = \mathrm{Cnv}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·13 -->
+    <paragraphs xml:id="star-31-prop-31-13">
+        <title>*31·13</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! \mathrm{Cnv}\text{‘}P \qquad \text{[*14·21 . *31·12]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·131 -->
+    <paragraphs xml:id="star-31-prop-31-131">
+        <title>*31·131</title>
+        <p>
+            <md>
+                <mrow>\vdash : x (\mathrm{Cnv}\text{‘}P) y \mathpunct{.} \equiv \mathpunct{.} yPx \qquad \text{[*31·11·12 . *21·43]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·132 -->
+    <paragraphs xml:id="star-31-prop-31-132">
+        <title>*31·132</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \mathrel{\mathrm{Cnv}} P \mathpunct{.} \equiv \mathpunct{.} Q = \mathrm{Cnv}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} Q = \breve{P} \qquad \text{[*30·4 . *31·13·12]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·14 -->
+    <paragraphs xml:id="star-31-prop-31-14">
+        <title>*31·14</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{‘}(P \mathbin{\dot\cap} Q) = \mathrm{Cnv}\text{‘}P \mathbin{\dot\cap} \mathrm{Cnv}\text{‘}Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*31·131} \mathpunct{.} \supset \vdash : x \{\mathrm{Cnv}\text{‘}(P \mathbin{\dot\cap} Q)\} y \mathpunct{.} \amp \equiv \mathpunct{.} y (P \mathbin{\dot\cap} Q) x \mathpunct{.}</mrow>
+                <mrow>\text{[*21·33]} \amp \equiv \mathpunct{.} yPx \mathpunct{.} yQx \mathpunct{.}</mrow>
+                <mrow>\text{[*31·131]} \amp \equiv \mathpunct{.} x (\mathrm{Cnv}\text{‘}P) y \mathpunct{.} x (\mathrm{Cnv}\text{‘}Q) y \mathpunct{.}</mrow>
+                <mrow>\text{[*21·33]} \amp \equiv \mathpunct{.} x \{\mathrm{Cnv}\text{‘}P \mathbin{\dot\cap} \mathrm{Cnv}\text{‘}Q\} y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11} \mathpunct{.} \text{*21·43} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·15 -->
+    <paragraphs xml:id="star-31-prop-31-15">
+        <title>*31·15</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{‘}(P \mathbin{\dot\cup} Q) = \mathrm{Cnv}\text{‘}P \mathbin{\dot\cup} \mathrm{Cnv}\text{‘}Q \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·16 -->
+    <paragraphs xml:id="star-31-prop-31-16">
+        <title>*31·16</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{‘}\dot{-}P = \dot{-}(\mathrm{Cnv}\text{‘}P)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*31·131} \mathpunct{.} \supset \vdash : x (\mathrm{Cnv}\text{‘}\dot{-}P) y \mathpunct{.} \amp \equiv \mathpunct{.} y \dot{-}P x \mathpunct{.}</mrow>
+                <mrow>\text{[*23·35]} \amp \equiv \mathpunct{.} \sim (yPx) \mathpunct{.}</mrow>
+                <mrow>\text{[*31·131]} \amp \equiv \mathpunct{.} \sim \{x (\mathrm{Cnv}\text{‘}P) y\} \mathpunct{.}</mrow>
+                <mrow>\text{[*23·35]} \amp \equiv \mathpunct{.} x \{\dot{-}(\mathrm{Cnv}\text{‘}P)\} y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11} \mathpunct{.} \text{*21·43} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 240 (PDF 292) -->
+    <!-- Original: *31·17 -->
+    <paragraphs xml:id="star-31-prop-31-17">
+        <title>*31·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :. y = \breve{P}\text{‘}x \mathpunct{.} \equiv : xPz \mathpunct{.} \equiv_z \mathpunct{.} z = y \qquad \text{[*30·3 . *31·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·18 -->
+    <paragraphs xml:id="star-31-prop-31-18">
+        <title>*31·18</title>
+        <p>
+            <md>
+                <mrow>\vdash :. E! \breve{P}\text{‘}x \mathpunct{.} \equiv : (\exists y) : xPz \mathpunct{.} \equiv_z \mathpunct{.} z = y \qquad \text{[*30·2 . *31·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·21 -->
+    <paragraphs xml:id="star-31-prop-31-21">
+        <title>*31·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{‘}\dot\Lambda = \dot\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*31·131} \mathpunct{.} \amp \supset \vdash : x (\mathrm{Cnv}\text{‘}\dot\Lambda) y \mathpunct{.} \equiv \mathpunct{.} y \dot\Lambda x :</mrow>
+                <mrow>\text{[*25·105]} \amp \supset \vdash \mathpunct{.} \sim x (\mathrm{Cnv}\text{‘}\dot\Lambda) y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11} \mathpunct{.} \text{*25·15} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·22 -->
+    <paragraphs xml:id="star-31-prop-31-22">
+        <title>*31·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{‘}\dot{V} = \dot{V} \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·23 -->
+    <paragraphs xml:id="star-31-prop-31-23">
+        <title>*31·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : \breve{P} = \dot{V} \mathpunct{.} \equiv \mathpunct{.} P = \dot{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*25·14} \mathpunct{.} \supset \vdash : \breve{P} = \dot{V} \mathpunct{.} \amp \equiv \mathpunct{.} (x, y) \mathpunct{.} x \breve{P} y \mathpunct{.}</mrow>
+                <mrow>\text{[*31·11 . *11·33]} \amp \equiv \mathpunct{.} (x, y) \mathpunct{.} yPx \mathpunct{.}</mrow>
+                <mrow>\text{[*11·2]} \amp \equiv \mathpunct{.} (y, x) \mathpunct{.} yPx \mathpunct{.}</mrow>
+                <mrow>\text{[*25·14]} \amp \equiv \mathpunct{.} P = \dot{V} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·24 -->
+    <paragraphs xml:id="star-31-prop-31-24">
+        <title>*31·24</title>
+        <p>
+            <md>
+                <mrow>\vdash : \breve{P} = \dot\Lambda \mathpunct{.} \equiv \mathpunct{.} P = \dot\Lambda \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·32 -->
+    <paragraphs xml:id="star-31-prop-31-32">
+        <title>*31·32</title>
+        <p>
+            <md>
+                <mrow>\vdash : P = Q \mathpunct{.} \equiv \mathpunct{.} \breve{P} = \breve{Q}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <!-- PDF 292: a speck stands above the dot before the first \equiv of this line; read as a single dot. -->
+                <mrow>\vdash \mathpunct{.} \text{*21·43} \mathpunct{.} \supset \vdash :. P = Q \mathpunct{.} \amp \equiv : xPy \mathpunct{.} \equiv_{x, y} \mathpunct{.} xQy :</mrow>
+                <mrow>\text{[*4·86·21 . *31·11]} \amp \equiv : y \breve{P} x \mathpunct{.} \equiv_{x, y} \mathpunct{.} y \breve{Q} x :</mrow>
+                <mrow>\text{[*11·2]} \amp \equiv : y \breve{P} x \mathpunct{.} \equiv_{y, x} \mathpunct{.} y \breve{Q} x :</mrow>
+                <mrow>\text{[*21·43]} \amp \equiv : \breve{P} = \breve{Q} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·33 -->
+    <paragraphs xml:id="star-31-prop-31-33">
+        <title>*31·33</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{‘}\mathrm{Cnv}\text{‘}P = P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*31·131} \mathpunct{.} \supset \vdash : x (\mathrm{Cnv}\text{‘}\mathrm{Cnv}\text{‘}P) y \mathpunct{.} \amp \equiv \mathpunct{.} y (\mathrm{Cnv}\text{‘}P) x \mathpunct{.}</mrow>
+                <mrow>\text{[*31·131]} \amp \equiv \mathpunct{.} xPy \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11} \mathpunct{.} \text{*21·43} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·34 -->
+    <paragraphs xml:id="star-31-prop-31-34">
+        <title>*31·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : P = \breve{Q} \mathpunct{.} \equiv \mathpunct{.} Q = \breve{P}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*31·32} \mathpunct{.} \supset \vdash : P = \breve{Q} \mathpunct{.} \equiv \mathpunct{.} \breve{P} \amp = \mathrm{Cnv}\text{‘}\breve{Q}</mrow>
+                <mrow>\text{[*31·12·32]} \amp = \mathrm{Cnv}\text{‘}\mathrm{Cnv}\text{‘}Q</mrow>
+                <mrow>\text{[*31·33]} \amp = Q : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·4 -->
+    <paragraphs xml:id="star-31-prop-31-4">
+        <title>*31·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathrel{\dot\subset} Q \mathpunct{.} \equiv \mathpunct{.} \breve{P} \mathrel{\dot\subset} \breve{Q} \qquad \text{[*31·11 . *11·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·41 -->
+    <paragraphs xml:id="star-31-prop-31-41">
+        <title>*31·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathrel{\dot\subset} \breve{Q} \mathpunct{.} \equiv \mathpunct{.} \breve{P} \mathrel{\dot\subset} Q \qquad \text{[*31·4·33·12]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·5 -->
+    <paragraphs xml:id="star-31-prop-31-5">
+        <title>*31·5</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! P \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! \breve{P} \qquad \text{[*31·24 . Transp . *25·54]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 241 (PDF 293) -->
+    <!-- Original: *31·51 -->
+    <paragraphs xml:id="star-31-prop-31-51">
+        <title>*31·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : (P) \mathpunct{.} f\breve{P} \mathpunct{.} \equiv \mathpunct{.} (P) \mathpunct{.} fP</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \amp \supset \vdash : (P) \mathpunct{.} fP \mathpunct{.} \supset \mathpunct{.} f\breve{P} :</mrow>
+                <mrow>\text{[*10·11·21]} \amp \supset \vdash : (P) \mathpunct{.} fP \mathpunct{.} \supset \mathpunct{.} (P) \mathpunct{.} f\breve{P} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \text{*31·12} \mathpunct{.} \amp \supset</mrow>
+                <mrow>\amp \qquad \vdash : (P) \mathpunct{.} f\breve{P} \mathpunct{.} \supset \mathpunct{.} f(\mathrm{Cnv}\text{‘}\breve{P}) \mathpunct{.}</mrow>
+                <mrow>\text{[*31·33·12]} \amp \qquad \phantom{\vdash : (P) \mathpunct{.} f\breve{P} \mathpunct{.}} \supset \mathpunct{.} fP :</mrow>
+                <mrow>\text{[*10·11·21]} \amp \supset \vdash : (P) \mathpunct{.} f\breve{P} \mathpunct{.} \supset \mathpunct{.} (P) \mathpunct{.} fP \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *31·52 -->
+    <paragraphs xml:id="star-31-prop-31-52">
+        <title>*31·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists P) \mathpunct{.} f\breve{P} \mathpunct{.} \equiv \mathpunct{.} (\exists P) \mathpunct{.} fP \qquad \text{[*31·51 . Transp]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
