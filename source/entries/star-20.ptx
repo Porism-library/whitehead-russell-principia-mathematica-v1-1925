@@ -1,8 +1,1394 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *20. General Theory of Classes -->
 <chapter xml:id="star-20" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*20. GENERAL THEORY OF CLASSES"; the star number is the chapter's label. -->
     <title>General Theory of Classes</title>
+    <!-- Notation, after transcription/conventions.md: membership epsilon is \in; the inverted  -->
+    <!-- iota of descriptions is \text{℩}; dot groups \mathpunct{.}, :, :., ::; negation \sim;  -->
+    <!-- a circumflex over a variable is \hat{...}.  Each numbered proposition after the rule   -->
+    <!-- on page 190 is a titled paragraphs element with the printed star number as its title  -->
+    <!-- and an xml:id star-20-prop-20-NNN; PreTeXt numbers none.  The propositions restated  -->
+    <!-- in the Summary are plain paragraphs, as in *13 and *14.  Every formula the page sets  -->
+    <!-- on a line of its own, propositions included, is an md.                                 -->
+
+    <!-- page 187 (PDF 239) -->
+    <!-- Original: the page opens with the heading of Part I, Section C ("SECTION C" and, below it, -->
+    <!-- "CLASSES AND RELATIONS", centred), which has no pages of its own; kept as the chapter's first line. -->
+    <p xml:id="star-20-section-c-heading">
+        Section C. Classes and Relations
+    </p>
+
+    <!-- Original: unnumbered italic heading "Summary of *20.", running to the rule on page 190 -->
+    <paragraphs xml:id="star-20-summary">
+        <title>Summary of *20</title>
+        <p>
+            The following theory of classes, although it provides a notation to represent
+            them, avoids the assumption that there are such things as classes. This it does
+            by merely defining propositions in whose expression the symbols representing
+            classes occur, just as, in <xref ref="star-14" text="custom">*14</xref>, we defined propositions containing descriptions.
+        </p>
+        <p>
+            The characteristics of a class are that it consists of all the terms satisfying
+            some propositional function, so that every propositional function determines a
+            class, and two functions which are formally equivalent (<em>i.e.</em> such that whenever
+            either is true, the other is true also) determine the same class, while conversely
+            two functions which determine the same class are formally equivalent. When
+            two functions are formally equivalent, we shall say that they have the same
+            <em>extension</em>. The incomplete symbols which take the place of classes serve the
+            purpose of technically providing something identical in the case of two functions
+            having the same extension; without something to represent classes, we cannot,
+            for example, count the combinations that can be formed out of a given set of
+            objects.
+        </p>
+        <p>
+            Propositions in which a function <m>\phi</m> occurs may depend, for their truth-value,
+            upon the particular function <m>\phi</m>, or they may depend only upon the
+            <em>extension</em> of <m>\phi</m>. In the former case, we will call the proposition concerned an
+            <em>intensional</em> function of <m>\phi</m>; in the latter case, an <em>extensional</em> function of <m>\phi</m>.
+            Thus, for example, <m>(x) \mathpunct{.} \phi x</m> or <m>(\exists x) \mathpunct{.} \phi x</m> is an extensional function of <m>\phi</m>,
+            because, if <m>\phi</m> is formally equivalent to <m>\psi</m>, <em>i.e.</em> if <m>\phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi x</m>, we have
+            <m>(x) \mathpunct{.} \phi x \mathpunct{.} \equiv \mathpunct{.} (x) \mathpunct{.} \psi x</m> and <m>(\exists x) \mathpunct{.} \phi x \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} \psi x</m>. But on the other hand
+            <q>I believe <m>(x) \mathpunct{.} \phi x</m></q> is an <em>intensional</em> function, because, even if <m>\phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi x</m>,
+            it by no means follows that I believe <m>(x) \mathpunct{.} \psi x</m> provided I believe <m>(x) \mathpunct{.} \phi x</m>. The
+            mark of an extensional function <m>f</m> of a function <m>\phi ! \hat{z}</m> is
+            <md>
+                <mrow>\phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : \supset_{\phi, \psi} : f (\phi ! \hat{z}) \mathpunct{.} \equiv \mathpunct{.} f (\psi ! \hat{z}).</mrow>
+            </md>
+            (We write <q><m>\phi ! \hat{z}</m></q> when we wish to speak of the function itself as opposed to
+            its argument.) The functions of functions with which mathematics is specially
+            concerned are all extensional.
+        </p>
+        <p>
+            When a function of <m>\phi ! \hat{z}</m> is extensional, it may be regarded as being
+            about the class determined by <m>\phi ! \hat{z}</m>, since its truth-value remains unchanged
+            so long as the class is unchanged. Hence we require, for the theory of classes,
+            a method of obtaining an extensional function from any given function of a
+            function. This is effected by the following definition:
+        </p>
+
+        <!-- page 188 (PDF 240) -->
+        <!-- Original: *20·01, stated in the summary; it is repeated after the rule on page 190 -->
+        <p>
+            *20·01.
+            <md>
+                <mrow>f \{\hat{z} (\psi z)\} \mathpunct{.} = : (\exists \phi) : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : f \{\phi ! \hat{z}\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            Here <m>f \{\hat{z} (\psi z)\}</m> is in reality a function of <m>\psi \hat{z}</m>, which is defined whenever
+            <m>f \{\phi ! \hat{z}\}</m> is significant for predicative functions <m>\phi ! \hat{z}</m>. But it is convenient to
+            regard <m>f \{\hat{z} (\psi z)\}</m> as though it had an argument <m>\hat{z} (\psi z)</m>, which we will call
+            <q>the class determined by the function <m>\psi \hat{z}</m>.</q> It will be proved shortly that
+            <m>f \{\hat{z} (\psi z)\}</m> is always an <em>extensional</em> function of <m>\psi \hat{z}</m>, and that, applying the
+            definition of identity (<xref ref="star-13-prop-13-01" text="custom">*13·01</xref>) to the fictitious objects <m>\hat{z} (\phi z)</m> and <m>\hat{z} (\psi z)</m>, we
+            have
+            <md>
+                <mrow>\hat{z} (\phi z) = \hat{z} (\psi z) \mathpunct{.} \equiv : (x) : \phi x \mathpunct{.} \equiv \mathpunct{.} \psi x.</mrow>
+            </md>
+            This last is the distinguishing characteristic of classes, and justifies us in
+            treating <m>\hat{z} (\psi z)</m> as the class determined by <m>\psi \hat{z}</m>.
+        </p>
+        <p>
+            With regard to the scope of <m>\hat{z} (\psi z)</m>, and to the order of elimination of two
+            such expressions, we shall adopt the same conventions as were explained in
+            <xref ref="star-14" text="custom">*14</xref> for <m>(\text{℩}x) (\phi x)</m>. The condition corresponding to
+            <md>
+                <mrow>E! (\text{℩}x) (\psi x) \quad \text{is} \quad (\exists \phi) : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi x,</mrow>
+            </md>
+            which is always satisfied because of <xref ref="star-12-prop-12-1" text="custom">*12·1</xref>.
+        </p>
+        <p>
+            Following Peano, we shall use the notation
+            <md>
+                <mrow>x \in \hat{z} (\psi z)</mrow>
+            </md>
+            to express <q><m>x</m> is a member of the class determined by <m>\psi \hat{z}</m>.</q> We therefore
+            introduce the following definition:
+        </p>
+        <!-- Original: *20·02, stated in the summary; it is repeated after the rule on page 190 -->
+        <p>
+            *20·02.
+            <md>
+                <mrow>x \in (\phi ! \hat{z}) \mathpunct{.} = \mathpunct{.} \phi ! x \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            In this form, the definition is never used; it is introduced for the sake of the
+            proposition
+            <md>
+                <mrow>\vdash :. x \in \hat{z} (\psi z) \mathpunct{.} \equiv : (\exists \phi) : \psi y \mathpunct{.} \equiv_y \mathpunct{.} \phi ! y : \phi ! x</mrow>
+            </md>
+            which results from <xref ref="star-20-prop-20-02" text="custom">*20·02</xref> and <xref ref="star-20-prop-20-01" text="custom">*20·01</xref>, and leads to
+            <md>
+                <mrow>\vdash : x \in \hat{z} (\psi z) \mathpunct{.} \equiv \mathpunct{.} \psi x</mrow>
+            </md>
+            by the help of <xref ref="star-12-prop-12-1" text="custom">*12·1</xref>.
+        </p>
+        <p>
+            <!-- The first letter of the list is the Greek letter epsilon itself (the sign of membership), -->
+            <!-- so it is written \epsilon here, not \in. -->
+            We shall use small Greek letters (other than <m>\epsilon, \iota, \pi, \phi, \psi, \chi, \theta</m>) to represent
+            classes, <em>i.e.</em> to stand for symbols of the form <m>\hat{z} (\phi z)</m> or <m>\hat{z} (\phi ! z)</m>. When a small
+            Greek letter occurs as apparent variable, it is to be understood to stand for a
+            symbol of the form <m>\hat{z} (\phi ! z)</m>, where <m>\phi</m> is properly the apparent variable concerned.
+            The use of single letters in place of such symbols as <m>\hat{z} (\phi z)</m> or <m>\hat{z} (\phi ! z)</m>
+            is practically almost indispensable, since otherwise the notation rapidly becomes
+            intolerably cumbrous. Thus <q><m>x \in \alpha</m></q> will mean <q><m>x</m> is a member of the class <m>\alpha</m>,</q>
+            and may be used wherever no special defining function of the class <m>\alpha</m> is in
+            question.
+        </p>
+        <p>
+            The following definition defines what is meant by a <em>class</em>.
+        </p>
+        <!-- Original: *20·03, stated in the summary; it is repeated after the rule on page 190 -->
+        <p>
+            *20·03.
+            <md>
+                <mrow>\text{Cls} = \hat{\alpha} \{(\exists \phi) \mathpunct{.} \alpha = \hat{z} (\phi ! z)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            Note that the expression <q><m>\hat{\alpha} \{(\exists \phi) \mathpunct{.} \alpha = \hat{z} (\phi ! z)\}</m></q> has no meaning in
+            isolation: we have merely defined (in <xref ref="star-20-prop-20-01" text="custom">*20·01</xref>) certain <em>uses</em> of such expressions.
+            What the above definition decides is that the symbol <q>Cls</q> may replace the
+            symbol <q><m>\hat{\alpha} \{(\exists \phi) \mathpunct{.} \alpha = \hat{z} (\phi ! z)\}</m>,</q> wherever the latter occurs, and that the
+            <!-- page 189 (PDF 241) -->
+            meaning of the combination of symbols concerned is to be unchanged thereby.
+            Thus <q>Cls,</q> also, has no meaning in isolation, but merely in certain uses.
+        </p>
+        <p>
+            The above definition, like many future definitions, is ambiguous as to
+            type. The Latin letter <m>z</m>, according to our conventions, is to represent the
+            lowest type concerned; thus <m>\phi</m> is of the type next above this. It is convenient
+            to speak of a class as being of the same type as its defining function; thus <m>\alpha</m>
+            is of the type next above that of <m>z</m>, and <q>Cls</q> is of the type next above that
+            of <m>\alpha</m>. Thus the type of <q>Cls</q> is fixed relatively to the lowest type concerned;
+            but if, in two different contexts, different types are the lowest concerned, the
+            meaning of <q>Cls</q> will be different in these two contexts. The meaning of <q>Cls</q>
+            only becomes definite when the lowest type concerned is specified.
+        </p>
+        <p>
+            Equality between classes is defined by applying <xref ref="star-13-prop-13-01" text="custom">*13·01</xref>, symbolically unchanged,
+            to their defining functions, and then using <xref ref="star-20-prop-20-01" text="custom">*20·01</xref>.
+        </p>
+        <p>
+            The propositions of the present number may be divided into three sets.
+            First, we have those that deal with the fundamental properties of classes;
+            these end with <xref ref="star-20-prop-20-43" text="custom">*20·43</xref>. Then we have a set of propositions dealing with both
+            classes and descriptions; these extend from <xref ref="star-20-prop-20-5" text="custom">*20·5</xref> to <xref ref="star-20-prop-20-59" text="custom">*20·59</xref> (with the exception
+            of <xref ref="star-20-prop-20-53" text="custom">*20·53</xref><xref ref="star-20-prop-20-54" text="custom">·54</xref>). Lastly, we have a set of propositions designed to prove
+            that classes of classes have all the same formal properties as classes of individuals.
+        </p>
+        <p>
+            In the first set, the principal propositions are the following.
+        </p>
+        <!-- Original: *20·15, *20·31, *20·43, *20·18, *20·3, restated in the summary -->
+        <p>
+            *20·15.
+            <md>
+                <mrow>\vdash :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} \chi x : \equiv \mathpunct{.} \hat{z} (\psi z) = \hat{z} (\chi z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> two classes are identical when, and only when, their defining functions
+            are formally equivalent. This is the principal property of classes.
+        </p>
+        <p>
+            *20·31.
+            <md>
+                <mrow>\vdash :. \hat{z} (\psi z) = \hat{z} (\chi z) \mathpunct{.} \equiv : x \in \hat{z} (\psi z) \mathpunct{.} \equiv_x \mathpunct{.} x \in \hat{z} (\chi z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> two classes are identical when, and only when, they have the same
+            members.
+        </p>
+        <p>
+            *20·43.
+            <md>
+                <mrow>\vdash :. \alpha = \beta \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} \equiv_x \mathpunct{.} x \in \beta</mrow>
+            </md>
+        </p>
+        <p>
+            This is the same proposition as <xref ref="star-20-prop-20-31" text="custom">*20·31</xref>, merely employing Greek letters
+            in place of <m>\hat{z} (\psi z)</m> and <m>\hat{z} (\chi z)</m>.
+        </p>
+        <p>
+            *20·18.
+            <md>
+                <mrow>\vdash :. \hat{z} (\phi z) = \hat{z} (\psi z) \mathpunct{.} \supset : f \{\hat{z} (\phi z)\} \mathpunct{.} \equiv \mathpunct{.} f \{\hat{z} (\psi z)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if two classes are identical, any property of either belongs also to the
+            other. This is the analogue of <xref ref="star-13-prop-13-12" text="custom">*13·12</xref>.
+        </p>
+        <p>
+            <xref ref="star-20-prop-20-2" text="custom">*20·2</xref><xref ref="star-20-prop-20-21" text="custom">·21</xref><xref ref="star-20-prop-20-22" text="custom">·22</xref>, which prove that identity between classes is reflexive, symmetrical
+            and transitive.
+        </p>
+        <p>
+            *20·3.
+            <md>
+                <mrow>\vdash : x \in \hat{z} (\psi z) \mathpunct{.} \equiv \mathpunct{.} \psi x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> a term belongs to a class when, and only when, it satisfies the defining
+            function of the class.
+        </p>
+        <p>
+            In the second set of propositions (<xref ref="star-20-prop-20-5" text="custom">*20·5</xref><mdash/><xref ref="star-20-prop-20-59" text="custom">·59</xref>), we show that, under suitable
+            circumstances, expressions such as <m>(\text{℩}x) (\phi x)</m> may be substituted for <m>x</m> in <xref ref="star-20-prop-20-3" text="custom">*20·3</xref>
+            <!-- page 190 (PDF 242) -->
+            and various other propositions of the first set, and we prove a few properties
+            of such expressions as <q><m>(\text{℩}\alpha) (f \alpha)</m>,</q> <em>i.e.</em> <q>the class which satisfies the function <m>f</m>.</q>
+            Here it is to be remembered that <q><m>\alpha</m></q> stands for <q><m>\hat{z} (\phi z)</m>,</q> and that <q><m>f \alpha</m></q>
+            therefore stands for <q><m>f \{\hat{z} (\phi z)\}</m>.</q> This is, in reality, a function of <m>\phi \hat{z}</m>, namely
+            the extensional function associated with <m>f (\psi ! \hat{z})</m> by means of <xref ref="star-20-prop-20-01" text="custom">*20·01</xref>. Thus
+            an expression containing a variable class is always an abbreviation for an
+            expression containing a variable function.
+        </p>
+        <p>
+            In the third set of propositions, we prove that variable classes satisfy all
+            the primitive propositions assumed for variable individuals or functions, whence
+            it follows, by merely repeating the proofs of the first set of propositions (<xref ref="star-20-prop-20-1" text="custom">*20·1</xref><mdash/><xref ref="star-20-prop-20-43" text="custom">·43</xref>),
+            that classes of classes have all the formal properties of classes of individuals
+            or functions. We shall never have occasion explicitly to consider
+            classes of functions, but classes of classes will occur constantly<mdash/>for example,
+            every cardinal number will be defined as a class of classes. Classes of relations,
+            which will also frequently occur, will be considered in *21<!-- XREF: star-21, chapter *21, General Theory of Relations -->.
+        </p>
+    </paragraphs>
+
+    <!-- Original: a short rule on page 190 ends the summary; the numbered propositions follow -->
+    <!-- Original: *20·01 (definition) -->
+    <paragraphs xml:id="star-20-prop-20-01">
+        <title>*20·01</title>
+        <p>
+            <md>
+                <mrow>f \{\hat{z} (\psi z)\} \mathpunct{.} = : (\exists \phi) : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : f \{\phi ! \hat{z}\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·02 (definition) -->
+    <paragraphs xml:id="star-20-prop-20-02">
+        <title>*20·02</title>
+        <p>
+            <md>
+                <mrow>x \in (\phi ! \hat{z}) \mathpunct{.} = \mathpunct{.} \phi ! x \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·03 (definition) -->
+    <paragraphs xml:id="star-20-prop-20-03">
+        <title>*20·03</title>
+        <p>
+            <md>
+                <mrow>\text{Cls} = \hat{\alpha} \{(\exists \phi) \mathpunct{.} \alpha = \hat{z} (\phi ! z)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 187-199).
+        The three following definitions serve merely for purposes of abbreviation.
+    </p>
+    <!-- Original: *20·04 (definition) -->
+    <paragraphs xml:id="star-20-prop-20-04">
+        <title>*20·04</title>
+        <p>
+            <md>
+                <mrow>x, y \in \alpha \mathpunct{.} = \mathpunct{.} x \in \alpha \mathpunct{.} y \in \alpha \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·05 (definition) -->
+    <paragraphs xml:id="star-20-prop-20-05">
+        <title>*20·05</title>
+        <p>
+            <md>
+                <mrow>x, y, z \in \alpha \mathpunct{.} = \mathpunct{.} x, y \in \alpha \mathpunct{.} z \in \alpha \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·06 (definition) -->
+    <paragraphs xml:id="star-20-prop-20-06">
+        <title>*20·06</title>
+        <p>
+            <md>
+                <mrow>x \sim\in \alpha \mathpunct{.} = \mathpunct{.} \sim (x \in \alpha) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The following definitions merely extend to symbols representing classes
+        the definitions which have already been given for other symbols, with the
+        smallest possible modifications.
+    </p>
+    <!-- Original: *20·07 (definition) -->
+    <paragraphs xml:id="star-20-prop-20-07">
+        <title>*20·07</title>
+        <p>
+            <md>
+                <mrow>(\alpha) \mathpunct{.} f \alpha \mathpunct{.} = \mathpunct{.} (\phi) \mathpunct{.} f \{\hat{z} (\phi ! z)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·071 (definition) -->
+    <paragraphs xml:id="star-20-prop-20-071">
+        <title>*20·071</title>
+        <p>
+            <md>
+                <mrow>(\exists \alpha) \mathpunct{.} f \alpha \mathpunct{.} = \mathpunct{.} (\exists \phi) \mathpunct{.} f \{\hat{z} (\phi ! z)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·072 (definition) -->
+    <paragraphs xml:id="star-20-prop-20-072">
+        <title>*20·072</title>
+        <p>
+            <md>
+                <mrow>[(\text{℩}\alpha) (\phi \alpha)] \mathpunct{.} f (\text{℩}\alpha) (\phi \alpha) \mathpunct{.} = : (\exists \gamma) : \phi \alpha \mathpunct{.} \equiv_{\alpha} \mathpunct{.} \alpha = \gamma : f \gamma \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·08 (definition) -->
+    <paragraphs xml:id="star-20-prop-20-08">
+        <title>*20·08</title>
+        <p>
+            <md>
+                <mrow>f \{\hat{\alpha} (\psi \alpha)\} \mathpunct{.} = : (\exists \phi) : \psi \alpha \mathpunct{.} \equiv_{\alpha} \mathpunct{.} \phi ! \alpha : f (\phi ! \hat{\alpha}) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·081 (definition) -->
+    <paragraphs xml:id="star-20-prop-20-081">
+        <title>*20·081</title>
+        <p>
+            <md>
+                <mrow>\alpha \in \psi ! \hat{\alpha} \mathpunct{.} = \mathpunct{.} \psi ! \alpha \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The propositions which follow give the most general properties of classes.
+    </p>
+    <!-- Original: *20·1 -->
+    <paragraphs xml:id="star-20-prop-20-1">
+        <title>*20·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :. f \{\hat{z} (\psi z)\} \mathpunct{.} \equiv : (\exists \phi) : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : f \{\phi ! \hat{z}\} \qquad \text{[*4·2 . (*20·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·11 -->
+    <paragraphs xml:id="star-20-prop-20-11">
+        <title>*20·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} \chi x : \supset : f \{\hat{z} (\psi z)\} \mathpunct{.} \equiv \mathpunct{.} f \{\hat{z} (\chi z)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*4·86} \mathpunct{.} \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : \equiv_{\phi} : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \chi x :.</mrow>
+                <mrow>\text{[*4·36]} \amp \supset :. \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : f \{\phi ! \hat{z}\} : \equiv_{\phi} : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \chi x : f \{\phi ! \hat{z}\} :.</mrow>
+                <mrow>\text{[*10·281]} \amp \supset :. (\exists \phi) : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : f \{\phi ! \hat{z}\} :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \equiv : (\exists \phi) : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \chi x : f \{\phi ! \hat{z}\} :.</mrow>
+                <mrow>\text{[*20·1]} \amp \supset :. f \{\hat{z} (\psi z)\} \mathpunct{.} \equiv \mathpunct{.} f \{\hat{z} (\chi z)\} :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 191 (PDF 243) -->
+    <p>
+        This proves that every proposition about a class expresses an extensional
+        property of the determining function of the class, and therefore does not
+        depend for its truth or falsehood upon the particular function selected for
+        determining the class, but only upon the extension of the determining function.
+    </p>
+    <!-- Original: *20·111 -->
+    <paragraphs xml:id="star-20-prop-20-111">
+        <title>*20·111</title>
+        <p>
+            <md>
+                <mrow>\vdash :. f (\phi ! \hat{z}) \mathpunct{.} \equiv_{\phi} \mathpunct{.} g (\phi ! \hat{z}) : \supset : f \{\hat{z} (\phi ! z)\} \mathpunct{.} \equiv_{\phi} \mathpunct{.} g \{\hat{z} (\phi ! z)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{Fact} \mathpunct{.} \quad \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : f (\psi ! \hat{z}) : \equiv : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : g (\psi ! \hat{z}) ::</mrow>
+                <mrow>\text{[*10·11·21]} \amp \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : f (\psi ! \hat{z}) : \equiv_{\psi} : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : g (\psi ! \hat{z}) :.</mrow>
+                <mrow>\text{[*10·281]} \amp \supset :. (\exists \psi) : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : f (\psi ! \hat{z}) : \equiv : (\exists \psi) : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : g (\psi ! \hat{z}) :.</mrow>
+                <!-- PDF 243: the page prints "ẑ (φ ! x)" twice in this line, where the proposition has "ẑ (φ ! z)"; checked at 464 dpi and kept as printed. -->
+                <mrow>\text{[*20·1]} \amp \supset :. f \{\hat{z} (\phi ! x)\} \mathpunct{.} \equiv \mathpunct{.} g \{\hat{z} (\phi ! x)\} \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·112 -->
+    <paragraphs xml:id="star-20-prop-20-112">
+        <title>*20·112</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (\exists g) :. f \{\hat{z} (\phi ! z)\} \mathpunct{.} \equiv_{\phi} \mathpunct{.} g ! \{\hat{z} (\phi ! z)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*12·1} \mathpunct{.} \supset \vdash :. (\exists g) : f (\phi ! \hat{z}) \mathpunct{.} \equiv_{\phi} \mathpunct{.} g ! (\phi ! \hat{z}) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*20·111} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        Thus the axiom of reducibility still holds for classes as arguments.
+    </p>
+    <!-- Original: *20·12 -->
+    <paragraphs xml:id="star-20-prop-20-12">
+        <title>*20·12</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists \phi) : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : f \{\hat{z} (\psi z)\} \mathpunct{.} \equiv \mathpunct{.} f \{\hat{z} (\phi ! z)\} \qquad \text{[*20·11 . *12·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·13 -->
+    <paragraphs xml:id="star-20-prop-20-13">
+        <title>*20·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} \chi x : \supset \mathpunct{.} \hat{z} (\psi z) = \hat{z} (\chi z)</mrow>
+            </md>
+        </p>
+        <p>
+            The meaning of <q><m>\hat{z} (\psi z) = \hat{z} (\chi z)</m></q> is obtained by a double application of
+            <xref ref="star-20-prop-20-01" text="custom">*20·01</xref> to <xref ref="star-13-prop-13-01" text="custom">*13·01</xref>, remembering the convention that <m>\hat{z} (\psi z)</m> is to have a larger
+            scope than <m>\hat{z} (\chi z)</m> because it occurs first.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·1} \mathpunct{.} \supset \vdash :: \hat{z} (\psi z) = \hat{z} (\chi z) \mathpunct{.} \equiv :. (\exists \phi) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} \phi ! x : \phi ! \hat{z} = \hat{z} (\chi z) :.</mrow>
+                <mrow>\text{[*20·1]} \amp \qquad \equiv :. (\exists \phi, \theta) :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} \phi ! x : \chi x \mathpunct{.} \equiv_x \mathpunct{.} \theta ! x : \phi ! \hat{z} = \theta ! \hat{z} \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*12·1} \mathpunct{.} \text{*10·321} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :: \text{Hp} \mathpunct{.} \supset :. (\exists \phi) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} \phi ! x : \chi x \mathpunct{.} \equiv_x \mathpunct{.} \phi ! x :.</mrow>
+                <mrow>\text{[*13·195]} \amp \supset :. (\exists \phi, \theta) :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} \phi ! x : \chi x \mathpunct{.} \equiv_x \mathpunct{.} \theta ! x : \phi ! \hat{z} = \theta ! \hat{z} \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·14 -->
+    <paragraphs xml:id="star-20-prop-20-14">
+        <title>*20·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \hat{z} (\psi z) = \hat{z} (\chi z) \mathpunct{.} \supset : \psi x \mathpunct{.} \equiv_x \mathpunct{.} \chi x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·1} \mathpunct{.} \supset \vdash :: \hat{z} (\psi z) = \hat{z} (\chi z) \mathpunct{.} \equiv :. (\exists \phi) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} \phi ! x : \phi ! \hat{z} = \hat{z} (\chi z) :.</mrow>
+                <mrow>\text{[*20·1]} \amp \equiv :. (\exists \phi, \theta) :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} \phi ! x : \chi x \mathpunct{.} \equiv_x \mathpunct{.} \theta ! x : \phi ! \hat{z} = \theta ! \hat{z} :.</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv :. (\exists \phi) :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} \phi ! x : \chi x \mathpunct{.} \equiv_x \mathpunct{.} \phi ! x :.</mrow>
+                <mrow>\text{[*10·322]} \amp \supset :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} \chi x :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is the converse of <xref ref="star-20-prop-20-13" text="custom">*20·13</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *20·15 -->
+    <paragraphs xml:id="star-20-prop-20-15">
+        <title>*20·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} \chi x : \equiv \mathpunct{.} \hat{z} (\psi z) = \hat{z} (\chi z) \qquad \text{[*20·13·14]}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition states that two functions determine the same class when,
+            and only when, they are formally equivalent, <em>i.e.</em> are satisfied by the same set
+            of values. This is the essential property of classes, and gives the justification
+            of the definition <xref ref="star-20-prop-20-01" text="custom">*20·01</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- page 192 (PDF 244) -->
+    <!-- Original: *20·151 -->
+    <paragraphs xml:id="star-20-prop-20-151">
+        <title>*20·151</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (\exists \phi) \mathpunct{.} \hat{z} (\psi z) = \hat{z} (\phi ! z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·15} \mathpunct{.} \quad \supset \vdash :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} \phi ! x : \supset \mathpunct{.} \hat{z} (\psi z) = \hat{z} (\phi ! z) :.</mrow>
+                <mrow>\text{[*10·11·28]} \amp \supset \vdash :. (\exists \phi) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} \phi ! x : \supset \mathpunct{.} (\exists \phi) \mathpunct{.} \hat{z} (\psi z) = \hat{z} (\phi ! z) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*12·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        In virtue of this proposition, all classes can be obtained from predicative
+        functions. This fact is especially important when classes are used as apparent
+        variables. For in that case, according to the definitions <xref ref="star-20-prop-20-07" text="custom">*20·07</xref><xref ref="star-20-prop-20-071" text="custom">·071</xref>, the apparent
+        variable really involved is a predicative function. In virtue of <xref ref="star-20-prop-20-151" text="custom">*20·151</xref>,
+        this places no limitation upon the classes concerned, except the limitation
+        which inevitably results from the nature of their membership. A class, therefore,
+        unlike a function, has its order completely determined by the order of
+        its possible members, <em>i.e.</em> of the arguments which render its defining function
+        significant.
+    </p>
+    <!-- Original: *20·16 -->
+    <paragraphs xml:id="star-20-prop-20-16">
+        <title>*20·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists \phi) : f \{\hat{z} (\psi z)\} \mathpunct{.} \equiv \mathpunct{.} f \{\hat{z} (\phi ! z)\} \qquad \text{[*20·12]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·17 -->
+    <paragraphs xml:id="star-20-prop-20-17">
+        <title>*20·17</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\phi) \mathpunct{.} f \{\hat{z} (\phi ! z)\} \mathpunct{.} \supset \mathpunct{.} f \{\hat{z} (\psi z)\} \qquad \text{[*20·16 . *10·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·18 -->
+    <paragraphs xml:id="star-20-prop-20-18">
+        <title>*20·18</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \hat{z} (\phi z) = \hat{z} (\psi z) \mathpunct{.} \supset : f \{\hat{z} (\phi z)\} \mathpunct{.} \equiv \mathpunct{.} f \{\hat{z} (\psi z)\} \qquad \text{[*20·11·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·19 -->
+    <paragraphs xml:id="star-20-prop-20-19">
+        <title>*20·19</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \hat{z} (\psi z) = \hat{z} (\chi z) \mathpunct{.} \equiv : (f) : f ! \hat{z} (\psi z) \mathpunct{.} \supset \mathpunct{.} f ! \hat{z} (\chi z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·18} \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset \vdash :. \hat{z} (\psi z) = \hat{z} (\chi z) \mathpunct{.} \supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad (f) : f ! \hat{z} (\psi z) \mathpunct{.} \supset \mathpunct{.} f ! \hat{z} (\chi z) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·18·15} \mathpunct{.} \supset \vdash :: \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : \theta ! x \mathpunct{.} \equiv_x \mathpunct{.} \chi x : f ! \hat{z} (\psi z) \mathpunct{.} \supset \mathpunct{.} f ! \hat{z} (\chi z) : \supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad f ! \hat{z} (\phi ! z) \mathpunct{.} \supset \mathpunct{.} f ! \hat{z} (\theta ! z) \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·27·33} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :: \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : \theta ! x \mathpunct{.} \equiv_x \mathpunct{.} \chi x :. (f) : f ! \hat{z} (\psi z) \mathpunct{.} \supset \mathpunct{.} f ! \hat{z} (\chi z) :. \supset :.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad (f) : f ! \hat{z} (\phi ! z) \mathpunct{.} \supset \mathpunct{.} f ! \hat{z} (\theta ! z) :.</mrow>
+                <mrow>\text{[*20·112.*10·1]} \amp \supset :. \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \phi ! x : \supset : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \theta ! x :.</mrow>
+                <mrow>\text{[*4·2]} \amp \supset :. \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \theta ! x :.</mrow>
+                <mrow>\text{[*10·301·32.Hp]} \amp \supset :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} \chi x :.</mrow>
+                <mrow>\text{[*20·15]} \amp \supset :. \hat{z} (\psi z) = \hat{z} (\chi z) \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \text{*10·11·23·35} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :: (\exists \phi, \theta) : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : \theta ! x \mathpunct{.} \equiv_x \mathpunct{.} \chi x :. (f) : f ! \hat{z} (\psi z) \mathpunct{.} \supset \mathpunct{.} f ! \hat{z} (\chi z) :.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \hat{z} (\psi z) = \hat{z} (\chi z) \tag{4}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (4) \mathpunct{.} \text{*12·1} \mathpunct{.} \supset \vdash :. (f) : f ! \hat{z} (\psi z) \mathpunct{.} \supset \mathpunct{.} f ! \hat{z} (\chi z) : \supset \mathpunct{.} \hat{z} (\psi z) = \hat{z} (\chi z) \tag{5}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (5) \mathpunct{.} \quad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·191 -->
+    <paragraphs xml:id="star-20-prop-20-191">
+        <title>*20·191</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \hat{z} (\psi z) = \hat{z} (\chi z) \mathpunct{.} \equiv : (f) : f ! \hat{z} (\psi z) \mathpunct{.} \equiv \mathpunct{.} f ! \hat{z} (\chi z)</mrow>
+                <mrow>\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \text{[*20·18·19 . *10·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·2 -->
+    <paragraphs xml:id="star-20-prop-20-2">
+        <title>*20·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{z} (\phi z) = \hat{z} (\phi z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·15} \mathpunct{.} \supset \vdash :. \hat{z} (\phi z) = \hat{z} (\phi z) \mathpunct{.} \equiv : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \phi x \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*4·2} \mathpunct{.} \text{*10·11} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 193 (PDF 245) -->
+    <!-- Original: *20·21 -->
+    <paragraphs xml:id="star-20-prop-20-21">
+        <title>*20·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : \hat{z} (\phi z) = \hat{z} (\psi z) \mathpunct{.} \equiv \mathpunct{.} \hat{z} (\psi z) = \hat{z} (\phi z) \qquad \text{[*20·15 . *10·32]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·22 -->
+    <paragraphs xml:id="star-20-prop-20-22">
+        <title>*20·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : \hat{z} (\phi z) = \hat{z} (\psi z) \mathpunct{.} \hat{z} (\psi z) = \hat{z} (\chi z) \mathpunct{.} \supset \mathpunct{.} \hat{z} (\phi z) = \hat{z} (\chi z)</mrow>
+                <mrow>\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \text{[*20·15 . *10·301]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The above propositions are not <em>immediate</em> consequences of <xref ref="star-13-prop-13-15" text="custom">*13·15</xref><xref ref="star-13-prop-13-16" text="custom">·16</xref><xref ref="star-13-prop-13-17" text="custom">·17</xref>,
+        for a reason analogous to that explained in the note to <xref ref="star-14-prop-14-13" text="custom">*14·13</xref>, namely because
+        <m>f \{\hat{z} (\phi z)\}</m> is not a value of <m>f x</m>, and therefore in particular <q><m>\hat{z} (\phi z) = \hat{z} (\psi z)</m></q> is
+        not a value of <q><m>x = y</m>.</q>
+    </p>
+    <!-- Original: *20·23 -->
+    <paragraphs xml:id="star-20-prop-20-23">
+        <title>*20·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : \hat{z} (\phi z) = \hat{z} (\psi z) \mathpunct{.} \hat{z} (\phi z) = \hat{z} (\chi z) \mathpunct{.} \supset \mathpunct{.} \hat{z} (\psi z) = \hat{z} (\chi z) \qquad \text{[*20·21·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·24 -->
+    <paragraphs xml:id="star-20-prop-20-24">
+        <title>*20·24</title>
+        <p>
+            <md>
+                <mrow>\vdash : \hat{z} (\psi z) = \hat{z} (\phi z) \mathpunct{.} \hat{z} (\chi z) = \hat{z} (\phi z) \mathpunct{.} \supset \mathpunct{.} \hat{z} (\psi z) = \hat{z} (\chi z) \qquad \text{[*20·21·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·25 -->
+    <paragraphs xml:id="star-20-prop-20-25">
+        <title>*20·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha = \hat{z} (\phi z) \mathpunct{.} \equiv_{\alpha} \mathpunct{.} \alpha = \hat{z} (\psi z) : \equiv \mathpunct{.} \hat{z} (\phi z) = \hat{z} (\psi z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \quad \supset \vdash :. \alpha = \hat{z} (\phi z) \mathpunct{.} \equiv_{\alpha} \mathpunct{.} \alpha = \hat{z} (\psi z) : \supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \hat{z} (\phi z) = \hat{z} (\phi z) \mathpunct{.} \equiv \mathpunct{.} \hat{z} (\phi z) = \hat{z} (\psi z) :</mrow>
+                <mrow>\text{[*20·2]} \amp \qquad\qquad\qquad\qquad\qquad \supset : \hat{z} (\phi z) = \hat{z} (\psi z) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·22} \mathpunct{.} \quad \supset \vdash : \alpha = \hat{z} (\phi z) \mathpunct{.} \hat{z} (\phi z) = \hat{z} (\psi z) \mathpunct{.} \supset \mathpunct{.} \alpha = \hat{z} (\psi z) :</mrow>
+                <mrow>\text{[Exp.Comm]} \amp \supset \vdash :. \hat{z} (\phi z) = \hat{z} (\psi z) \mathpunct{.} \supset : \alpha = \hat{z} (\phi z) \mathpunct{.} \supset \mathpunct{.} \alpha = \hat{z} (\psi z) \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·24} \mathpunct{.} \quad \supset \vdash :. \hat{z} (\phi z) = \hat{z} (\psi z) \mathpunct{.} \alpha = \hat{z} (\psi z) \mathpunct{.} \supset \mathpunct{.} \alpha = \hat{z} (\phi z) :.</mrow>
+                <mrow>\text{[Exp]} \amp \supset \vdash :. \hat{z} (\phi z) = \hat{z} (\psi z) \mathpunct{.} \supset : \alpha = \hat{z} (\psi z) \mathpunct{.} \supset \mathpunct{.} \alpha = \hat{z} (\phi z) \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \quad \supset \vdash :. \hat{z} (\phi z) = \hat{z} (\psi z) \mathpunct{.} \supset : \alpha = \hat{z} (\phi z) \mathpunct{.} \equiv \mathpunct{.} \alpha = \hat{z} (\psi z) :.</mrow>
+                <mrow>\text{[*10·11·21]} \amp \supset \vdash :. \hat{z} (\phi z) = \hat{z} (\psi z) \mathpunct{.} \supset : \alpha = \hat{z} (\phi z) \mathpunct{.} \equiv_{\alpha} \mathpunct{.} \alpha = \hat{z} (\psi z) \tag{4}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \quad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·3 -->
+    <paragraphs xml:id="star-20-prop-20-3">
+        <title>*20·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in \hat{z} (\psi z) \mathpunct{.} \equiv \mathpunct{.} \psi x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·1} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :: x \in \hat{z} (\psi z) \mathpunct{.} \equiv :. (\exists \phi) :. \psi y \mathpunct{.} \equiv_y \mathpunct{.} \phi ! y : x \in (\phi ! \hat{z}) :.</mrow>
+                <mrow>\text{[(*20·02)]} \amp \qquad \equiv :. (\exists \phi) :. \psi y \mathpunct{.} \equiv_y \mathpunct{.} \phi ! y : \phi ! x :.</mrow>
+                <mrow>\text{[*10·43]} \amp \qquad \equiv :. (\exists \phi) :. \psi y \mathpunct{.} \equiv_y \mathpunct{.} \phi ! y : \psi x :.</mrow>
+                <mrow>\text{[*10·35]} \amp \qquad \equiv :. (\exists \phi) : \psi y \mathpunct{.} \equiv_y \mathpunct{.} \phi ! y :. \psi x :.</mrow>
+                <mrow>\text{[*12·1]} \amp \qquad \equiv :. \psi x :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition shows that <m>x</m> is a member of the class determined by <m>\psi</m>
+            when, and only when, <m>x</m> satisfies <m>\psi</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *20·31 -->
+    <paragraphs xml:id="star-20-prop-20-31">
+        <title>*20·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \hat{z} (\psi z) = \hat{z} (\chi z) \mathpunct{.} \equiv : x \in \hat{z} (\psi z) \mathpunct{.} \equiv_x \mathpunct{.} x \in \hat{z} (\chi z) \qquad \text{[*20·15·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·32 -->
+    <paragraphs xml:id="star-20-prop-20-32">
+        <title>*20·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{x} \{x \in \hat{z} (\phi z)\} = \hat{z} (\phi z) \qquad \text{[*20·3·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·33 -->
+    <paragraphs xml:id="star-20-prop-20-33">
+        <title>*20·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha = \hat{z} (\phi z) \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} \equiv_x \mathpunct{.} \phi x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·31} \mathpunct{.} \quad \supset \vdash :. \alpha = \hat{z} (\phi z) \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} \equiv_x \mathpunct{.} x \in \hat{z} (\phi z) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*20·3} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            Here <m>\alpha</m> is written in place of some expression of the form <m>\hat{z} (\psi z)</m>. The
+            use of the single Greek letter is more convenient whenever the determining
+            function is irrelevant.
+        </p>
+    </paragraphs>
+
+    <!-- page 194 (PDF 246) -->
+    <!-- Original: *20·34 -->
+    <paragraphs xml:id="star-20-prop-20-34">
+        <title>*20·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x = y \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} \supset_{\alpha} \mathpunct{.} y \in \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*4·2} \mathpunct{.} \text{(*20·07)} \mathpunct{.} \supset \vdash :. x \in \alpha \mathpunct{.} \supset_{\alpha} \mathpunct{.} y \in \alpha : \equiv : x \in \hat{z} (\phi ! z) \mathpunct{.} \supset_{\phi} \mathpunct{.} y \in \hat{z} (\phi ! z) :</mrow>
+                <mrow>\text{[*20·3]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv : \phi ! x \mathpunct{.} \supset_{\phi} \mathpunct{.} \phi ! y :</mrow>
+                <mrow>\text{[*13·1]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv : x = y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition and <xref ref="star-20-prop-20-25" text="custom">*20·25</xref> illustrate the use of Greek letters as
+            apparent variables.
+        </p>
+    </paragraphs>
+    <!-- Original: *20·35 -->
+    <paragraphs xml:id="star-20-prop-20-35">
+        <title>*20·35</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x = y \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} \equiv_{\alpha} \mathpunct{.} y \in \alpha \qquad \text{[*20·3 . *13·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·4 -->
+    <paragraphs xml:id="star-20-prop-20-4">
+        <title>*20·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in \text{Cls} \mathpunct{.} \equiv \mathpunct{.} (\exists \phi) \mathpunct{.} \alpha = \hat{z} (\phi ! z) \qquad \text{[*20·3 . (*20·03)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·41 -->
+    <paragraphs xml:id="star-20-prop-20-41">
+        <title>*20·41</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{z} (\psi z) \in \text{Cls} \qquad \text{[*20·4·151]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·42 -->
+    <paragraphs xml:id="star-20-prop-20-42">
+        <title>*20·42</title>
+        <p>
+            <!-- PDF 246: a small dot stands over the membership epsilon here (600 dpi); the book has no -->
+            <!-- dotted epsilon, so it is read as a speck and the sign as plain membership. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{z} (z \in \alpha) = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            A Greek letter, such as <m>\alpha</m>, is merely an abbreviation for an expression of
+            the form <m>\hat{z} (\phi z)</m>; thus this proposition is <xref ref="star-20-prop-20-32" text="custom">*20·32</xref> repeated.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·3} \mathpunct{.} \text{*10·11} \mathpunct{.} \supset \vdash : x \in \hat{z} (\psi z) \mathpunct{.} \equiv_x \mathpunct{.} \psi x :</mrow>
+                <mrow>\text{[*20·15]} \amp \qquad\qquad\qquad\qquad \supset \vdash \mathpunct{.} \hat{x} \{x \in \hat{z} (\psi z)\} = \hat{x} (\psi x) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·43 -->
+    <paragraphs xml:id="star-20-prop-20-43">
+        <title>*20·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha = \beta \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} \equiv_x \mathpunct{.} x \in \beta \qquad \text{[*20·31]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The following propositions deal with cases in which both classes and
+        descriptions occur. In such cases, we shall, in the absence of any indication
+        to the contrary, adopt the convention that the descriptions are to have a
+        larger scope than the classes, in applying the definitions <xref ref="star-14-prop-14-01" text="custom">*14·01</xref> and <xref ref="star-20-prop-20-01" text="custom">*20·01</xref>.
+    </p>
+    <!-- Original: *20·5 -->
+    <paragraphs xml:id="star-20-prop-20-5">
+        <title>*20·5</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\text{℩}x) (\phi x) \in \hat{z} (\psi z) \mathpunct{.} \equiv \mathpunct{.} \psi \{(\text{℩}x) (\phi x)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \supset \vdash :: (\text{℩}x) (\phi x) \in \hat{z} (\psi z) \mathpunct{.} \equiv :. (\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : c \in \hat{z} (\psi z) :.</mrow>
+                <mrow>\text{[*20·3]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv :. (\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : \psi c :.</mrow>
+                <mrow>\text{[*14·1]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv :. \psi \{(\text{℩}x) (\phi x)\} :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·51 -->
+    <paragraphs xml:id="star-20-prop-20-51">
+        <title>*20·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (\text{℩}x) (\phi x) = b \mathpunct{.} \equiv : (\text{℩}x) (\phi x) \in \alpha \mathpunct{.} \equiv_{\alpha} \mathpunct{.} b \in \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·5·3} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. (\text{℩}x) (\phi x) \in \hat{z} (\psi ! z) \mathpunct{.} \equiv \mathpunct{.} b \in \hat{z} (\psi ! z) : \equiv : \psi ! (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} \psi ! b :. \supset</mrow>
+                <mrow>\text{[*10·11]} \amp \vdash :. (\text{℩}x) (\phi x) \in \alpha \mathpunct{.} \equiv_{\alpha} \mathpunct{.} b \in \alpha : \equiv : \psi ! (\text{℩}x) (\phi x) \mathpunct{.} \equiv_{\psi} \mathpunct{.} \psi ! b :</mrow>
+                <mrow>\text{[*14·17]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv : (\text{℩}x) (\phi x) = b :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·52 -->
+    <paragraphs xml:id="star-20-prop-20-52">
+        <title>*20·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv : (\exists b) : (\text{℩}x) (\phi x) \in \alpha \mathpunct{.} \equiv_{\alpha} \mathpunct{.} b \in \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·51} \mathpunct{.} \text{*10·11·281} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. (\exists b) \mathpunct{.} (\text{℩}x) (\phi x) = b \mathpunct{.} \equiv : (\exists b) : (\text{℩}x) (\phi x) \in \alpha \mathpunct{.} \equiv_{\alpha} \mathpunct{.} b \in \alpha \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*14·204} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·53 -->
+    <paragraphs xml:id="star-20-prop-20-53">
+        <title>*20·53</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \beta = \alpha \mathpunct{.} \supset_{\beta} \mathpunct{.} \phi \beta : \equiv \mathpunct{.} \phi \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            This is the analogue of <xref ref="star-13-prop-13-191" text="custom">*13·191</xref>.
+        </p>
+        <!-- page 195 (PDF 247) -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \quad \supset \vdash :. \beta = \alpha \mathpunct{.} \supset_{\beta} \mathpunct{.} \phi \beta : \supset : \alpha = \alpha \mathpunct{.} \supset \mathpunct{.} \phi \alpha :</mrow>
+                <mrow>\text{[*20·2]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset : \phi \alpha \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·18·21} \mathpunct{.} \supset \vdash :. \beta = \alpha \mathpunct{.} \supset : \phi \alpha \mathpunct{.} \supset \mathpunct{.} \phi \beta :.</mrow>
+                <mrow>\text{[Comm]} \amp \supset \vdash :. \phi \alpha \mathpunct{.} \supset : \beta = \alpha \mathpunct{.} \supset \mathpunct{.} \phi \beta :.</mrow>
+                <mrow>\text{[*10·11·21]} \amp \supset \vdash :. \phi \alpha \mathpunct{.} \supset : \beta = \alpha \mathpunct{.} \supset_{\beta} \mathpunct{.} \phi \beta \tag{2}</mrow>
+                <!-- PDF 247: the sign before the second ⊢ has a short stray bar inside its bowl (a damaged ⊃, 600 dpi); read as ⊃. -->
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \quad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·54 -->
+    <paragraphs xml:id="star-20-prop-20-54">
+        <title>*20·54</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists \beta) \mathpunct{.} \beta = \alpha \mathpunct{.} \phi \beta \mathpunct{.} \equiv \mathpunct{.} \phi \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is the analogue of <xref ref="star-13-prop-13-195" text="custom">*13·195</xref>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·18} \mathpunct{.} \text{*10·11} \mathpunct{.} \supset \vdash : \beta = \alpha \mathpunct{.} \phi \beta \mathpunct{.} \supset_{\beta} \mathpunct{.} \phi \alpha :</mrow>
+                <mrow>\text{[*10·23]} \amp \supset \vdash : (\exists \beta) \mathpunct{.} \beta = \alpha \mathpunct{.} \phi \beta \mathpunct{.} \supset \mathpunct{.} \phi \alpha \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·2} \mathpunct{.} \text{*3·2} \mathpunct{.} \quad \supset \vdash : \phi \alpha \mathpunct{.} \supset \mathpunct{.} \alpha = \alpha \mathpunct{.} \phi \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \amp \qquad\qquad \supset \mathpunct{.} (\exists \beta) \mathpunct{.} \beta = \alpha \mathpunct{.} \phi \beta \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \quad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·55 -->
+    <paragraphs xml:id="star-20-prop-20-55">
+        <title>*20·55</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{z} (\phi z) = (\text{℩}\alpha) (x \in \alpha \mathpunct{.} \equiv_x \mathpunct{.} \phi x)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·33} \mathpunct{.} \supset \vdash :. x \in \alpha \mathpunct{.} \equiv_x \mathpunct{.} \phi x : \equiv_{\alpha} \mathpunct{.} \alpha = \hat{z} (\phi z) :.</mrow>
+                <mrow>\text{[*20·54]} \amp \supset \vdash :. (\exists \beta) :. x \in \alpha \mathpunct{.} \equiv_x \mathpunct{.} \phi x : \equiv_{\alpha} \mathpunct{.} \alpha = \beta :. \hat{z} (\phi z) = \beta :.</mrow>
+                <mrow>\text{[*14·1]} \amp \supset \vdash \mathpunct{.} \hat{z} (\phi z) = (\text{℩}\alpha) (x \in \alpha \mathpunct{.} \equiv_x \mathpunct{.} \phi x) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·56 -->
+    <paragraphs xml:id="star-20-prop-20-56">
+        <title>*20·56</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! (\text{℩}\alpha) (x \in \alpha \mathpunct{.} \equiv_x \mathpunct{.} \phi x) \qquad \text{[*20·55 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·57 -->
+    <paragraphs xml:id="star-20-prop-20-57">
+        <title>*20·57</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \hat{z} (\phi z) = (\text{℩}\alpha) (f \alpha) \mathpunct{.} \supset : g \{\hat{z} (\phi z)\} \mathpunct{.} \equiv \mathpunct{.} g \{(\text{℩}\alpha) (f \alpha)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \quad \supset \vdash :: \text{Hp} \mathpunct{.} \equiv :. (\exists \beta) : f \alpha \mathpunct{.} \equiv_{\alpha} \mathpunct{.} \alpha = \beta : \hat{z} (\phi z) = \beta :.</mrow>
+                <mrow>\text{[*20·54]} \amp \qquad\qquad\qquad\qquad \equiv :. f \alpha \mathpunct{.} \equiv_{\alpha} \mathpunct{.} \alpha = \hat{z} (\phi z) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \quad \supset \vdash :. g \{(\text{℩}\alpha) (f \alpha)\} \mathpunct{.} \equiv : (\exists \beta) : f \alpha \mathpunct{.} \equiv_{\alpha} \mathpunct{.} \alpha = \beta : g \beta \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. g \{(\text{℩}\alpha) (f \alpha)\} \mathpunct{.} \equiv : (\exists \beta) : \alpha = \hat{z} (\phi z) \mathpunct{.} \equiv_{\alpha} \mathpunct{.} \alpha = \beta : g \beta :</mrow>
+                <mrow>\text{[*13·183]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv : (\exists \beta) \mathpunct{.} \hat{z} (\phi z) = \beta \mathpunct{.} g \beta :</mrow>
+                <mrow>\text{[*20·54]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv : g \{\hat{z} (\phi z)\} :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·58 -->
+    <paragraphs xml:id="star-20-prop-20-58">
+        <title>*20·58</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{z} (\phi z) = (\text{℩}\alpha) \{\alpha = \hat{z} (\phi z)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*4·2} \mathpunct{.} \text{*10·11} \mathpunct{.} \supset \vdash : \alpha = \hat{z} (\phi z) \mathpunct{.} \equiv_{\alpha} \mathpunct{.} \alpha = \hat{z} (\phi z) :</mrow>
+                <mrow>\text{[*20·54]} \amp \supset \vdash :. (\exists \beta) :. \alpha = \hat{z} (\phi z) \mathpunct{.} \equiv_{\alpha} \mathpunct{.} \alpha = \beta : \hat{z} (\phi z) = \beta :.</mrow>
+                <mrow>\text{[*14·1]} \amp \supset \vdash \mathpunct{.} \hat{z} (\phi z) = (\text{℩}\alpha) \{\alpha = \hat{z} (\phi z)\} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·59 -->
+    <paragraphs xml:id="star-20-prop-20-59">
+        <title>*20·59</title>
+        <p>
+            <md>
+                <mrow>\vdash : \hat{z} (\phi z) = (\text{℩}\alpha) (f \alpha) \mathpunct{.} \equiv \mathpunct{.} (\text{℩}\alpha) (f \alpha) = \hat{z} (\phi z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*20·1} \mathpunct{.} \supset \vdash :. \hat{z} (\phi z) = (\text{℩}\alpha) (f \alpha) \mathpunct{.} \equiv : (\exists \psi) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : \psi ! \hat{z} = (\text{℩}\alpha) (f \alpha) :</mrow>
+                <mrow>\text{[*14·13]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv : (\exists \psi) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : (\text{℩}\alpha) (f \alpha) = \psi ! \hat{z} :</mrow>
+                <mrow>\text{[*20·1]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv : (\text{℩}\alpha) (f \alpha) = \hat{z} (\phi z) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 196 (PDF 248) -->
+    <p>
+        In the following propositions, we shall prove that classes have all the
+        formal properties of individuals, and have the same relations to classes of
+        classes as individuals have to classes of individuals. It is only necessary to
+        prove the analogues of our primitive propositions, and of our definitions in
+        cases where their analogues are not themselves definitions. We shall take
+        the propositions <xref ref="star-10-prop-10-1" text="custom">*10·1</xref><xref ref="star-10-prop-10-11" text="custom">·11</xref><xref ref="star-10-prop-10-12" text="custom">·12</xref><xref ref="star-10-prop-10-121" text="custom">·121</xref><xref ref="star-10-prop-10-122" text="custom">·122</xref>, rather than those of *9<!-- XREF: star-9, chapter *9 -->, and we shall
+        prove the analogue of <xref ref="star-10-prop-10-01" text="custom">*10·01</xref>. As was pointed out in <xref ref="star-10" text="custom">*10</xref>, we shall thus have
+        proved everything upon which subsequent proofs depend. The analogues of
+        <xref ref="star-20-prop-20-01" text="custom">*20·01</xref><xref ref="star-20-prop-20-02" text="custom">·02</xref> and of <xref ref="star-14-prop-14-01" text="custom">*14·01</xref> remain definitions, but those of <xref ref="star-10-prop-10-01" text="custom">*10·01</xref> and <xref ref="star-13-prop-13-01" text="custom">*13·01</xref>
+        become propositions to be proved. *9·131<!-- XREF: *9·131, in star-9 --> must be extended by the definition:
+        Two classes are <q>of the same type</q> when they have predicative defining
+        functions of the same type. In addition to these, we have to prove the
+        analogues of <xref ref="star-10-prop-10-1" text="custom">*10·1</xref><xref ref="star-10-prop-10-11" text="custom">·11</xref><xref ref="star-10-prop-10-12" text="custom">·12</xref><xref ref="star-10-prop-10-121" text="custom">·121</xref><xref ref="star-10-prop-10-122" text="custom">·122</xref>, <xref ref="star-11-prop-11-07" text="custom">*11·07</xref> and <xref ref="star-12-prop-12-1" text="custom">*12·1</xref><xref ref="star-12-prop-12-11" text="custom">·11</xref>. When these have been
+        proved, the analogues of other propositions follow by merely repeating previous
+        proofs. These analogues will, therefore, be quoted by the numbers of the
+        original propositions whose analogues they are.
+    </p>
+    <!-- Original: *20·6 -->
+    <paragraphs xml:id="star-20-prop-20-6">
+        <title>*20·6</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists \alpha) \mathpunct{.} f \alpha \mathpunct{.} \equiv \mathpunct{.} \sim \{(\alpha) \mathpunct{.} \sim f \alpha\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*4·2} \mathpunct{.} \text{(*20·071)} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash : (\exists \alpha) \mathpunct{.} f \alpha \mathpunct{.} \equiv \mathpunct{.} (\exists \phi) \mathpunct{.} f \{\hat{z} (\phi ! z)\} \mathpunct{.}</mrow>
+                <mrow>\text{[(*10·01)]} \amp \qquad \equiv \mathpunct{.} \sim [(\phi) \mathpunct{.} \sim f \{\hat{z} (\phi ! z)\}] \mathpunct{.}</mrow>
+                <mrow>\text{[(*20·07)]} \amp \qquad \equiv \mathpunct{.} \sim \{(\alpha) \mathpunct{.} \sim f \alpha\} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This is the analogue of <xref ref="star-10-prop-10-01" text="custom">*10·01</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *20·61 -->
+    <paragraphs xml:id="star-20-prop-20-61">
+        <title>*20·61</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\alpha) \mathpunct{.} f \alpha \mathpunct{.} \supset \mathpunct{.} f \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \text{(*20·07)} \mathpunct{.} \supset \vdash : (\alpha) \mathpunct{.} f \alpha \mathpunct{.} \supset \mathpunct{.} f \{\hat{z} (\phi ! z)\} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This is the analogue of <xref ref="star-10-prop-10-1" text="custom">*10·1</xref>.
+        </p>
+        <p>
+            In practice we also need
+            <md>
+                <mrow>\vdash : (\alpha) \mathpunct{.} f \alpha \mathpunct{.} \supset \mathpunct{.} f \{\hat{z} (\psi z)\}.</mrow>
+            </md>
+            This is <xref ref="star-20-prop-20-17" text="custom">*20·17</xref>.
+        </p>
+        <!-- Original: the page sets this formula to the right on the line of "We need further". -->
+        <p>
+            We need further
+            <md>
+                <mrow>\vdash \mathpunct{.} (\exists \alpha) \mathpunct{.} \hat{z} (\psi z) = \alpha.</mrow>
+            </md>
+            This is <xref ref="star-20-prop-20-41" text="custom">*20·41</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *20·62, a proposition stated in words -->
+    <paragraphs xml:id="star-20-prop-20-62">
+        <title>*20·62</title>
+        <p>
+            When <m>f \beta</m> is true, whatever possible argument of the form <m>\hat{z} (\phi ! z)</m>
+            <m>\beta</m> may be, then <m>(\alpha) \mathpunct{.} f \alpha</m> is true.
+        </p>
+        <p>
+            This is the analogue of <xref ref="star-10-prop-10-11" text="custom">*10·11</xref>.
+        </p>
+        <p>
+            <em>Dem.</em>
+        </p>
+        <p>
+            <m>\vdash \mathpunct{.} \text{*10·11} \mathpunct{.} \supset \mathpunct{.}</m> when <m>f \{\hat{z} (\phi ! z)\}</m> is true, whatever possible argument <m>\phi</m> may
+            be, then <m>(\phi) \mathpunct{.} f \{\hat{z} (\phi ! z)\}</m> is true, <em>i.e.</em> (by <xref ref="star-20-prop-20-07" text="custom">*20·07</xref>), <m>(\alpha) \mathpunct{.} f \alpha</m> is true.
+        </p>
+    </paragraphs>
+    <!-- Original: *20·63 -->
+    <paragraphs xml:id="star-20-prop-20-63">
+        <title>*20·63</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (\alpha) \mathpunct{.} p \vee f \alpha \mathpunct{.} \supset : p \mathpunct{.} \vee \mathpunct{.} (\alpha) \mathpunct{.} f \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            This is the analogue of <xref ref="star-10-prop-10-12" text="custom">*10·12</xref>.
+        </p>
+
+        <!-- page 197 (PDF 249) -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*4·2} \mathpunct{.} \text{(*20·07)} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. (\alpha) \mathpunct{.} p \vee f \alpha \mathpunct{.} \equiv : (\phi) \mathpunct{.} p \vee f \{\hat{z} (\phi ! z)\} :</mrow>
+                <mrow>\text{[*10·12]} \amp \qquad \equiv : p \mathpunct{.} \vee \mathpunct{.} (\phi) \mathpunct{.} f \{\hat{z} (\phi ! z)\} :</mrow>
+                <mrow>\text{[(*20·07)]} \amp \qquad \equiv : p \mathpunct{.} \vee \mathpunct{.} (\alpha) \mathpunct{.} f \alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·631, a proposition stated in words -->
+    <paragraphs xml:id="star-20-prop-20-631">
+        <title>*20·631</title>
+        <p>
+            If <q><m>f \alpha</m></q> is significant, then if <m>\beta</m> is of the same type as <m>\alpha</m>, <q><m>f \beta</m></q> is
+            significant, and vice versa.
+        </p>
+        <p>
+            This is the analogue of <xref ref="star-10-prop-10-121" text="custom">*10·121</xref>.
+        </p>
+        <p>
+            <em>Dem.</em>
+        </p>
+        <p>
+            By <xref ref="star-20-prop-20-151" text="custom">*20·151</xref>, <m>\alpha</m> is of the form <m>\hat{z} (\phi ! z)</m>, and therefore, by <xref ref="star-20-prop-20-01" text="custom">*20·01</xref>, <m>f \alpha</m> is a
+            function of <m>\phi ! \hat{z}</m>. Similarly <m>\beta</m> is of the form <m>\hat{z} (\psi ! z)</m>, and <m>f \beta</m> is a function of
+            <m>\psi ! \hat{z}</m>. Hence by applying <xref ref="star-10-prop-10-121" text="custom">*10·121</xref> to <m>\phi ! \hat{z}</m> and <m>\psi ! \hat{z}</m> the result follows.
+        </p>
+    </paragraphs>
+    <!-- Original: *20·632, a proposition stated in words -->
+    <paragraphs xml:id="star-20-prop-20-632">
+        <title>*20·632</title>
+        <p>
+            If, for some <m>\alpha</m>, there is a proposition <m>f \alpha</m>, then there is a function <m>f \hat{\alpha}</m>,
+            and vice versa.
+        </p>
+        <p>
+            <em>Dem.</em>
+        </p>
+        <p>
+            <!-- PDF 249: the point of *10·122 is faint but present (600 dpi). -->
+            By the definition in <xref ref="star-20-prop-20-01" text="custom">*20·01</xref>, <m>f \{\hat{z} (\psi ! z)\}</m> is a function of <m>\psi ! \hat{z}</m>. Hence the
+            proposition follows from <xref ref="star-10-prop-10-122" text="custom">*10·122</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *20·633, a proposition stated in words -->
+    <paragraphs xml:id="star-20-prop-20-633">
+        <title>*20·633</title>
+        <p>
+            <q>Whatever possible class <m>\alpha</m> may be, <m>f (\alpha, \beta)</m> is true whatever possible
+            class <m>\beta</m> may be</q> implies the corresponding statement with <m>\alpha</m> and <m>\beta</m> interchanged
+            except in <q><m>f (\alpha, \beta)</m>.</q>
+        </p>
+        <p>
+            This is the analogue of <xref ref="star-11-prop-11-07" text="custom">*11·07</xref>, and follows at once from <xref ref="star-11-prop-11-07" text="custom">*11·07</xref> because
+            <m>f (\alpha, \beta)</m> is a function of the defining functions of <m>\alpha</m> and <m>\beta</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *20·64 -->
+    <paragraphs xml:id="star-20-prop-20-64">
+        <title>*20·64</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (\alpha) \mathpunct{.} f \alpha : (\alpha) \mathpunct{.} g \alpha : \supset \mathpunct{.} f \beta \mathpunct{.} g \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*4·2} \mathpunct{.} \text{(*20·07)} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. (\alpha) \mathpunct{.} f \alpha : (\alpha) \mathpunct{.} g \alpha : \equiv : (\phi) \mathpunct{.} f \{\hat{z} (\phi ! z)\} : (\phi) \mathpunct{.} g \{\hat{z} (\phi ! z)\} :</mrow>
+                <mrow>\text{[*10·14]} \amp \qquad\qquad\qquad\qquad\qquad \supset : f \{\hat{z} (\psi ! z)\} \mathpunct{.} g \{\hat{z} (\psi ! z)\} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            Observe that <q><m>\beta</m></q> is merely an abbreviation for any symbol of the form
+            <m>\hat{z} (\psi ! z)</m>. This is why nothing further is required in the above proof.
+        </p>
+        <p>
+            The above proposition is the analogue of <xref ref="star-10-prop-10-14" text="custom">*10·14</xref>. Like that proposition,
+            it requires, for the significance of the conclusion, that <m>f</m> and <m>g</m> should be
+            functions which take arguments of the same type. This is not required for
+            the significance of the hypothesis. Hence, though the above proposition is
+            true whenever it is significant, it is not true whenever its hypothesis is
+            significant.
+        </p>
+    </paragraphs>
+    <!-- Original: *20·7 -->
+    <paragraphs xml:id="star-20-prop-20-7">
+        <title>*20·7</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists g) : f \alpha \mathpunct{.} \equiv_{\alpha} \mathpunct{.} g ! \alpha \qquad \text{[*20·112]}</mrow>
+            </md>
+        </p>
+        <p>
+            This is the analogue of <xref ref="star-12-prop-12-1" text="custom">*12·1</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *20·701 -->
+    <paragraphs xml:id="star-20-prop-20-701">
+        <title>*20·701</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists g) : f \{\hat{z} (\phi ! z), x\} \mathpunct{.} \equiv_{\phi, x} \mathpunct{.} g ! \{\hat{z} (\phi ! z), x\}</mrow>
+            </md>
+        </p>
+        <p>
+            [The proof proceeds as in <xref ref="star-20-prop-20-112" text="custom">*20·112</xref>, using <xref ref="star-12-prop-12-11" text="custom">*12·11</xref> instead of <xref ref="star-12-prop-12-1" text="custom">*12·1</xref>.]
+        </p>
+    </paragraphs>
+
+    <!-- page 198 (PDF 250) -->
+    <!-- Original: *20·702 -->
+    <paragraphs xml:id="star-20-prop-20-702">
+        <title>*20·702</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists g) : f \{x, \hat{z} (\phi ! z)\} \mathpunct{.} \equiv_{\phi, x} \mathpunct{.} g ! \{x, \hat{z} (\phi ! z)\}</mrow>
+            </md>
+        </p>
+        <p>
+            [Proof as in <xref ref="star-20-prop-20-701" text="custom">*20·701</xref>.]
+        </p>
+    </paragraphs>
+    <!-- Original: *20·703 -->
+    <paragraphs xml:id="star-20-prop-20-703">
+        <title>*20·703</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists g) : f \{\hat{z} (\phi ! z), \hat{z} (\psi ! z)\} \mathpunct{.} \equiv_{\phi, \psi} \mathpunct{.} g ! \{\hat{z} (\phi ! z), \hat{z} (\psi ! z)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*10·311} \mathpunct{.} \supset \vdash :. f \{\chi ! \hat{z}, \theta ! \hat{z}\} \mathpunct{.} \equiv_{\chi, \theta} \mathpunct{.} g ! \{\chi ! \hat{z}, \theta ! \hat{z}\} : \supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \phi ! x \equiv_x \chi ! x \mathpunct{.} \psi ! x \equiv_x \theta ! x \mathpunct{.} f \{\chi ! \hat{z}, \theta ! \hat{z}\} \mathpunct{.} \equiv_{\chi, \theta} \mathpunct{.}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \phi ! x \equiv_x \chi ! x \mathpunct{.} \psi ! x \equiv_x \theta ! x \mathpunct{.} g ! \{\chi ! \hat{z}, \theta ! \hat{z}\} \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·3·341} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. \text{Hp} (1) \mathpunct{.} \quad \supset : (\exists \chi, \theta) \mathpunct{.} \phi ! x \equiv_x \chi ! x \mathpunct{.} \psi ! x \equiv_x \theta ! x \mathpunct{.} f \{\chi ! \hat{z}, \theta ! \hat{z}\} \mathpunct{.} \equiv_{\phi, \psi} \mathpunct{.}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\quad (\exists \chi, \theta) \mathpunct{.} \phi ! x \equiv_x \chi ! x \mathpunct{.} \psi ! x \equiv_x \theta ! x \mathpunct{.} g ! \{\chi ! \hat{z}, \theta ! \hat{z}\} :</mrow>
+                <!-- PDF 250: the page prints "g ! {φ ! ẑ, ψ ! ẑ}" at the end of this line, not "g ! {ẑ (φ ! z), ẑ (ψ ! z)}"; kept as printed. -->
+                <mrow>\text{[*20·1.*10·35]} \amp \supset : f \{\hat{z} (\phi ! z), \hat{z} (\psi ! z)\} \mathpunct{.} \equiv_{\phi, \psi} \mathpunct{.} g ! \{\phi ! \hat{z}, \psi ! \hat{z}\} \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·281} \mathpunct{.} \supset</mrow>
+                <!-- PDF 250: no comma is visible between χ and θ under the first ≡ of this line (600 dpi); written χ, θ as in line (1). -->
+                <mrow>\amp \vdash :. (\exists g) : f \{\chi ! \hat{z}, \theta ! \hat{z}\} \mathpunct{.} \equiv_{\chi, \theta} \mathpunct{.} g ! \{\chi ! \hat{z}, \theta ! \hat{z}\} : \supset :</mrow>
+                <mrow>\amp \qquad (\exists g) : f \{\hat{z} (\phi ! z), \hat{z} (\psi ! z)\} \mathpunct{.} \equiv_{\phi, \psi} \mathpunct{.} g ! \{\hat{z} (\phi ! z), \hat{z} (\psi ! z)\} \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \text{*12·11} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            <xref ref="star-20-prop-20-701" text="custom">*20·701</xref><xref ref="star-20-prop-20-702" text="custom">·702</xref><xref ref="star-20-prop-20-703" text="custom">·703</xref> give the analogues, for classes, of <xref ref="star-12-prop-12-11" text="custom">*12·11</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *20·71 -->
+    <paragraphs xml:id="star-20-prop-20-71">
+        <title>*20·71</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha = \beta \mathpunct{.} \equiv : g ! \alpha \mathpunct{.} \supset_g \mathpunct{.} g ! \beta \qquad \text{[*20·19]}</mrow>
+            </md>
+        </p>
+        <p>
+            This is the analogue of <xref ref="star-13-prop-13-01" text="custom">*13·01</xref>.
+        </p>
+    </paragraphs>
+    <p>
+        This completes the proof that all propositions hitherto given apply to
+        classes as well as to individuals. Precisely similar reasoning extends this result
+        to classes of classes, classes of classes of classes, etc.
+    </p>
+    <p>
+        From the above propositions it appears that, although expressions such as
+        <m>\hat{z} (\phi z)</m> have no meaning in isolation, yet those of their formal properties with
+        which we have been hitherto concerned are the same as the corresponding
+        properties of symbols which have a meaning in isolation. Hence nothing in
+        the apparatus hitherto introduced requires us to determine whether a given
+        symbol stands for a class or not, unless the symbol occurs in a way in which
+        only a class can occur significantly. This is an important result, which enables
+        us to give much greater generality to our propositions than would otherwise
+        be possible.
+    </p>
+    <p>
+        The two following propositions (<xref ref="star-20-prop-20-8" text="custom">*20·8</xref><xref ref="star-20-prop-20-81" text="custom">·81</xref>) are consequences of <xref ref="star-13-prop-13-3" text="custom">*13·3</xref>. The
+        <q>type</q> of any object <m>x</m> will be defined in *63<!-- XREF: chapter *63, not in this volume --> as the class of terms either
+        identical with <m>x</m> or not identical with <m>x</m>. We may define the <q>type of the
+        arguments to <m>\phi \hat{z}</m></q> as the class of arguments <m>x</m> for which <q><m>\phi x</m></q> is significant,
+        <em>i.e.</em> the class <m>\hat{x} (\phi x \vee \sim \phi x)</m>. Then the first of the following propositions shows
+        that if <q><m>\phi a</m></q> is significant, the type of the arguments to <m>\phi \hat{z}</m> is the type of <m>a</m>;
+        the second proposition shows that, if <q><m>\phi a</m></q> and <q><m>\psi a</m></q> are both significant,
+        the type of the arguments to <m>\phi \hat{z}</m> is the same as the type of the arguments to
+        <m>\psi \hat{z}</m>, because each is the type of <m>a</m>. <xref ref="star-20-prop-20-8" text="custom">*20·8</xref> will be used in *63·11<!-- XREF: *63·11, in chapter *63, not in this volume -->, which is a
+        fundamental proposition in the theory of relative types.
+    </p>
+    <!-- page 199 (PDF 251) -->
+    <!-- The old not-equal sign (= with a vertical stroke) is written \neq, as in *13 and *14. -->
+    <!-- Original: *20·8 -->
+    <paragraphs xml:id="star-20-prop-20-8">
+        <title>*20·8</title>
+        <p>
+            <md>
+                <mrow>\vdash : \phi a \vee \sim \phi a \mathpunct{.} \supset \mathpunct{.} \hat{x} (\phi x \vee \sim \phi x) = \hat{x} (x = a \mathpunct{.} \vee \mathpunct{.} x \neq a)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*13·3} \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :: \text{Hp} \mathpunct{.} \supset :. \phi x \vee \sim \phi x \mathpunct{.} \equiv_x : x = a \mathpunct{.} \vee \mathpunct{.} x \neq a :.</mrow>
+                <mrow>\amp \text{[*20·15]} \supset :. \hat{x} (\phi x \vee \sim \phi x) = \hat{x} (x = a \mathpunct{.} \vee \mathpunct{.} x \neq a) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *20·81 -->
+    <paragraphs xml:id="star-20-prop-20-81">
+        <title>*20·81</title>
+        <p>
+            <md>
+                <mrow>\vdash : \phi a \vee \sim \phi a \mathpunct{.} \psi a \vee \sim \psi a \mathpunct{.} \supset \mathpunct{.} \hat{x} (\phi x \vee \sim \phi x) = \hat{x} (\psi x \vee \sim \psi x)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*20·8} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \hat{x} (\phi x \vee \sim \phi x) = \hat{x} (x = a \mathpunct{.} \vee \mathpunct{.} x \neq a) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*20·8} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \hat{x} (\psi x \vee \sim \psi x) = \hat{x} (x = a \mathpunct{.} \vee \mathpunct{.} x \neq a) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*10·121·13} \mathpunct{.} \text{Comp} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \hat{x} (\phi x \vee \sim \phi x) = \hat{x} (x = a \mathpunct{.} \vee \mathpunct{.} x \neq a) \mathpunct{.} \hat{x} (\psi x \vee \sim \psi x) = \hat{x} (x = a \mathpunct{.} \vee \mathpunct{.} x \neq a) \mathpunct{.}</mrow>
+                <mrow>\text{[*20·24]} \supset \mathpunct{.} \hat{x} (\phi x \vee \sim \phi x) = \hat{x} (\psi x \vee \sim \psi x) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        In the third line of the above proof, the use of <xref ref="star-10-prop-10-121" text="custom">*10·121</xref> depends upon the
+        fact that the <q><m>a</m></q> in both (1) and (2) must be such as to render the hypothesis
+        significant, <em>i.e.</em> such as to render
+        <!-- The page sets this formula centred, in double quotation marks; the marks are written inside the display. -->
+        <md>
+            <mrow>\text{“}\phi a \vee \sim \phi a \mathpunct{.} \psi a \vee \sim \psi a\text{”}</mrow>
+        </md>
+        significant. Hence the <q><m>a</m></q> in (1) and the <q><m>a</m></q> in (2) must be of the same
+        type, by <xref ref="star-10-prop-10-121" text="custom">*10·121</xref>, and hence by <xref ref="star-10-prop-10-13" text="custom">*10·13</xref> we can assert the product of (1) and
+        (2), identifying the two <q><m>a</m>'s.</q>
+    </p>
+    <p>
+        Since a type is the range of significance of a function, if <m>\phi x</m> is a function
+        which is always true, <m>\hat{z} (\phi z)</m> must be a type. For if a function is always true,
+        the arguments for which it is true are the same as the arguments for which
+        it is significant; hence <m>\hat{z} (\phi z)</m> is the range of significance of <m>\phi x</m>, if <m>(x) \mathpunct{.} \phi x</m> holds.
+        Thus any class <m>\alpha</m> is a type if <m>(x) \mathpunct{.} x \in \alpha</m>. It follows that, whatever function <m>\phi</m>
+        may be, <m>\hat{x} (\phi x \vee \sim \phi x)</m> is a type; and in particular, <m>\hat{x} (x = a \mathpunct{.} \vee \mathpunct{.} x \neq a)</m> is a type.
+        Since <m>a</m> is a member of this class, this class is the type to which <m>a</m> belongs.
+        In virtue of <xref ref="star-20-prop-20-8" text="custom">*20·8</xref>, if <m>\phi a</m> is significant, the type to which <m>a</m> belongs is the class
+        of arguments for which <m>\phi x</m> is significant, <em>i.e.</em> <m>\hat{x} (\phi x \vee \sim \phi x)</m>. And if there is any
+        argument <m>a</m> for which <m>\phi a</m> and <m>\psi a</m> are both significant, then <m>\phi \hat{x}</m> and <m>\psi \hat{x}</m> have
+        the same range of significance, in virtue of <xref ref="star-20-prop-20-81" text="custom">*20·81</xref>.
     </p>
 </chapter>
