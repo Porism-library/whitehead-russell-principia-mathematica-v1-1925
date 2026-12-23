@@ -1,7 +1,1047 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="list-of-definitions" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>List of Definitions</title>
+    <!-- The original sets the list in two columns on each page, the definition's number in bold    -->
+    <!-- type and the sign defined beside it; it is read down the left column, then the right.      -->
+    <!-- Here it is one description list in that reading order: each item's title is the printed     -->
+    <!-- number (without its final full stop, which PreTeXt supplies), its body the sign defined.    -->
+    <!-- A few items print "Dft [*95]" and the like after the sign; it follows the sign here.        -->
+    <!-- The numbers up to *97 (and *8, *89 of the Appendices) refer to definitions in other entries  -->
+    <!-- of this volume, each marked with an XREF comment; the numbers from *100 on are definitions   -->
+    <!-- of Volumes II and III, which are not in this book.                                          -->
+    <!-- Signs follow transcription/conventions.md; the shriek of predicative functions is written   -->
+    <!-- \phi\,!\,x and negated membership \mathrel{{\sim}{\in}}, as in the other entries.            -->
+
+    <!-- page 667 (PDF 719) -->
     <p>
-        Not yet transcribed (printed pages 667-674).
+        <dl width="narrow">
+            <li xml:id="list-of-definitions-1-01"><title>1·01</title><!-- XREF: *1·01 in star-1 -->
+                <p><m>p \supset q</m></p></li>
+            <li xml:id="list-of-definitions-2-33"><title>2·33</title><!-- XREF: *2·33 in star-2 -->
+                <p><m>p \vee q \vee r</m></p></li>
+            <li xml:id="list-of-definitions-3-01"><title>3·01</title><!-- XREF: *3·01 in star-3 -->
+                <p><m>p \mathpunct{.} q</m></p></li>
+            <li xml:id="list-of-definitions-3-02"><title>3·02</title><!-- XREF: *3·02 in star-3 -->
+                <p><m>p \supset q \supset r</m></p></li>
+            <li xml:id="list-of-definitions-4-01"><title>4·01</title><!-- XREF: *4·01 in star-4 -->
+                <p><m>p \equiv q</m></p></li>
+            <li xml:id="list-of-definitions-4-02"><title>4·02</title><!-- XREF: *4·02 in star-4 -->
+                <p><m>p \equiv q \equiv r</m></p></li>
+            <li xml:id="list-of-definitions-4-34"><title>4·34</title><!-- XREF: *4·34 in star-4 -->
+                <p><m>p \mathpunct{.} q \mathpunct{.} r</m></p></li>
+            <li xml:id="list-of-definitions-9-01"><title>9·01</title><!-- XREF: *9·01 in star-9 -->
+                <p><m>{\sim}\{(x) \mathpunct{.} \phi x\}</m></p></li>
+            <li xml:id="list-of-definitions-9-011"><title>9·011</title><!-- XREF: *9·011 in star-9 -->
+                <p><m>{\sim}(x) \mathpunct{.} \phi x</m></p></li>
+            <li xml:id="list-of-definitions-9-02"><title>9·02</title><!-- XREF: *9·02 in star-9 -->
+                <p><m>{\sim}\{(\exists x) \mathpunct{.} \phi x\}</m></p></li>
+            <li xml:id="list-of-definitions-9-021"><title>9·021</title><!-- XREF: *9·021 in star-9 -->
+                <p><m>{\sim}(\exists x) \mathpunct{.} \phi x</m></p></li>
+            <li xml:id="list-of-definitions-9-03"><title>9·03</title><!-- XREF: *9·03 in star-9 -->
+                <p><m>(x) \mathpunct{.} \phi x \mathpunct{.} \vee \mathpunct{.} p</m></p></li>
+            <li xml:id="list-of-definitions-9-04"><title>9·04</title><!-- XREF: *9·04 in star-9 -->
+                <p><m>p \mathpunct{.} \vee \mathpunct{.} (x) \mathpunct{.} \phi x</m></p></li>
+            <li xml:id="list-of-definitions-9-05"><title>9·05</title><!-- XREF: *9·05 in star-9 -->
+                <p><m>(\exists x) \mathpunct{.} \phi x \mathpunct{.} \vee \mathpunct{.} p</m></p></li>
+            <li xml:id="list-of-definitions-9-06"><title>9·06</title><!-- XREF: *9·06 in star-9 -->
+                <p><m>p \mathpunct{.} \vee \mathpunct{.} (\exists x) \mathpunct{.} \phi x</m></p></li>
+            <li xml:id="list-of-definitions-9-07"><title>9·07</title><!-- XREF: *9·07 in star-9 -->
+                <p><m>(x) \mathpunct{.} \phi x \mathpunct{.} \vee \mathpunct{.} (\exists y) \mathpunct{.} \psi y</m></p></li>
+            <li xml:id="list-of-definitions-9-08"><title>9·08</title><!-- XREF: *9·08 in star-9 -->
+                <p><m>(\exists y) \mathpunct{.} \psi y \mathpunct{.} \vee \mathpunct{.} (x) \mathpunct{.} \phi x</m></p></li>
+            <li xml:id="list-of-definitions-10-01"><title>10·01</title><!-- XREF: *10·01 in star-10 -->
+                <p><m>(\exists x) \mathpunct{.} \phi x</m></p></li>
+            <li xml:id="list-of-definitions-10-02"><title>10·02</title><!-- XREF: *10·02 in star-10 -->
+                <p><m>\phi x \supset_x \psi x</m></p></li>
+            <li xml:id="list-of-definitions-10-03"><title>10·03</title><!-- XREF: *10·03 in star-10 -->
+                <p><m>\phi x \equiv_x \psi x</m></p></li>
+            <li xml:id="list-of-definitions-11-01"><title>11·01</title><!-- XREF: *11·01 in star-11 -->
+                <p><m>(x, y) \mathpunct{.} \phi (x, y)</m></p></li>
+            <li xml:id="list-of-definitions-11-02"><title>11·02</title><!-- XREF: *11·02 in star-11 -->
+                <p><m>(x, y, z) \mathpunct{.} \phi (x, y, z)</m></p></li>
+            <li xml:id="list-of-definitions-11-03"><title>11·03</title><!-- XREF: *11·03 in star-11 -->
+                <p><m>(\exists x, y) \mathpunct{.} \phi (x, y)</m></p></li>
+            <li xml:id="list-of-definitions-11-04"><title>11·04</title><!-- XREF: *11·04 in star-11 -->
+                <p><m>(\exists x, y, z) \mathpunct{.} \phi (x, y, z)</m></p></li>
+            <li xml:id="list-of-definitions-11-05"><title>11·05</title><!-- XREF: *11·05 in star-11 -->
+                <p><m>\phi (x, y) \mathpunct{.} \supset_{x, y} \mathpunct{.} \psi (x, y)</m></p></li>
+            <li xml:id="list-of-definitions-11-06"><title>11·06</title><!-- XREF: *11·06 in star-11 -->
+                <p><m>\phi (x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \psi (x, y)</m></p></li>
+            <li xml:id="list-of-definitions-13-01"><title>13·01</title><!-- XREF: *13·01 in star-13 -->
+                <p><m>x = y</m></p></li>
+            <!-- 13·02: the page prints = with a vertical stroke through it (old form of not-equal). -->
+            <li xml:id="list-of-definitions-13-02"><title>13·02</title><!-- XREF: *13·02 in star-13 -->
+                <p><m>x \neq y</m></p></li>
+            <li xml:id="list-of-definitions-13-03"><title>13·03</title><!-- XREF: *13·03 in star-13 -->
+                <p><m>x = y = z</m></p></li>
+            <li xml:id="list-of-definitions-14-01"><title>14·01</title><!-- XREF: *14·01 in star-14 -->
+                <p><m>[(\text{℩}x) (\phi x)] \mathpunct{.} \psi (\text{℩}x) (\phi x)</m></p></li>
+            <li xml:id="list-of-definitions-14-02"><title>14·02</title><!-- XREF: *14·02 in star-14 -->
+                <p><m>\mathrm{E}\,!\,(\text{℩}x) (\phi x)</m></p></li>
+            <!-- 14·03 runs onto a second line in the original (after the comma before the last term). -->
+            <li xml:id="list-of-definitions-14-03"><title>14·03</title><!-- XREF: *14·03 in star-14 -->
+                <p><m>[(\text{℩}x)(\phi x), (\text{℩}x)(\psi x)] \mathpunct{.} f\{(\text{℩}x)(\phi x), (\text{℩}x) (\psi x)\}</m></p></li>
+            <li xml:id="list-of-definitions-14-04"><title>14·04</title><!-- XREF: *14·04 in star-14 -->
+                <p><m>[(\text{℩}x)(\psi x)] \mathpunct{.} f\{(\text{℩}x)(\phi x), (\text{℩}x)(\psi x)\}</m></p></li>
+            <li xml:id="list-of-definitions-20-01"><title>20·01</title><!-- XREF: *20·01 in star-20 -->
+                <p><m>f\{\hat{z} (\psi z)\}</m></p></li>
+            <li xml:id="list-of-definitions-20-02"><title>20·02</title><!-- XREF: *20·02 in star-20 -->
+                <p><m>x \in (\phi\,!\,\hat{z})</m></p></li>
+            <li xml:id="list-of-definitions-20-03"><title>20·03</title><!-- XREF: *20·03 in star-20 -->
+                <p><m>\mathrm{Cls}</m></p></li>
+            <li xml:id="list-of-definitions-20-04"><title>20·04</title><!-- XREF: *20·04 in star-20 -->
+                <p><m>x, y \in \alpha</m></p></li>
+            <li xml:id="list-of-definitions-20-05"><title>20·05</title><!-- XREF: *20·05 in star-20 -->
+                <p><m>x, y, z \in \alpha</m></p></li>
+            <li xml:id="list-of-definitions-20-06"><title>20·06</title><!-- XREF: *20·06 in star-20 -->
+                <p><m>x \mathrel{{\sim}{\in}} \alpha</m></p></li>
+            <li xml:id="list-of-definitions-20-07"><title>20·07</title><!-- XREF: *20·07 in star-20 -->
+                <p><m>(\alpha) \mathpunct{.} f\alpha</m></p></li>
+            <li xml:id="list-of-definitions-20-071"><title>20·071</title><!-- XREF: *20·071 in star-20 -->
+                <p><m>(\exists \alpha) \mathpunct{.} f\alpha</m></p></li>
+            <li xml:id="list-of-definitions-20-072"><title>20·072</title><!-- XREF: *20·072 in star-20 -->
+                <p><m>[(\text{℩}\alpha) (\phi\alpha)] \mathpunct{.} f(\text{℩}\alpha) (\phi\alpha)</m></p></li>
+            <li xml:id="list-of-definitions-20-08"><title>20·08</title><!-- XREF: *20·08 in star-20 -->
+                <p><m>f\{\hat{\alpha} (\psi\alpha)\}</m></p></li>
+            <li xml:id="list-of-definitions-20-081"><title>20·081</title><!-- XREF: *20·081 in star-20 -->
+                <p><m>\alpha \in \psi\,!\,\hat{\alpha}</m></p></li>
+            <li xml:id="list-of-definitions-21-01"><title>21·01</title><!-- XREF: *21·01 in star-21 -->
+                <p><m>f\{\hat{x}\hat{y} \psi (x, y)\}</m></p></li>
+            <li xml:id="list-of-definitions-21-02"><title>21·02</title><!-- XREF: *21·02 in star-21 -->
+                <p><m>a \{\phi\,!\,(\hat{x}, \hat{y})\} b</m></p></li>
+            <li xml:id="list-of-definitions-21-03"><title>21·03</title><!-- XREF: *21·03 in star-21 -->
+                <p><m>\mathrm{Rel}</m></p></li>
+            <li xml:id="list-of-definitions-21-07"><title>21·07</title><!-- XREF: *21·07 in star-21 -->
+                <p><m>(R) \mathpunct{.} fR</m></p></li>
+            <li xml:id="list-of-definitions-21-071"><title>21·071</title><!-- XREF: *21·071 in star-21 -->
+                <p><m>(\exists R) \mathpunct{.} fR</m></p></li>
+            <li xml:id="list-of-definitions-21-072"><title>21·072</title><!-- XREF: *21·072 in star-21 -->
+                <p><m>[(\text{℩}R) (\phi R)] \mathpunct{.} f(\text{℩}R) (\phi R)</m></p></li>
+            <li xml:id="list-of-definitions-21-08"><title>21·08</title><!-- XREF: *21·08 in star-21 -->
+                <p><m>f\{\hat{R}\hat{S} \psi (R, S)\}</m></p></li>
+            <li xml:id="list-of-definitions-21-081"><title>21·081</title><!-- XREF: *21·081 in star-21 -->
+                <p><m>P \{\phi\,!\,(\hat{R}, \hat{S})\} Q</m></p></li>
+            <li xml:id="list-of-definitions-21-082"><title>21·082</title><!-- XREF: *21·082 in star-21 -->
+                <p><m>f\{\hat{R} (\psi R)\}</m></p></li>
+            <li xml:id="list-of-definitions-21-083"><title>21·083</title><!-- XREF: *21·083 in star-21 -->
+                <p><m>R \in \phi\,!\,\hat{R}</m></p></li>
+            <li xml:id="list-of-definitions-22-01"><title>22·01</title><!-- XREF: *22·01 in star-22 -->
+                <p><m>\alpha \subset \beta</m></p></li>
+            <li xml:id="list-of-definitions-22-02"><title>22·02</title><!-- XREF: *22·02 in star-22 -->
+                <p><m>\alpha \cap \beta</m></p></li>
+            <!-- page 668 (PDF 720) -->
+            <li xml:id="list-of-definitions-22-03"><title>22·03</title><!-- XREF: *22·03 in star-22 -->
+                <p><m>\alpha \cup \beta</m></p></li>
+            <li xml:id="list-of-definitions-22-04"><title>22·04</title><!-- XREF: *22·04 in star-22 -->
+                <p><m>- \alpha</m></p></li>
+            <li xml:id="list-of-definitions-22-05"><title>22·05</title><!-- XREF: *22·05 in star-22 -->
+                <p><m>\alpha - \beta</m></p></li>
+            <li xml:id="list-of-definitions-22-53"><title>22·53</title><!-- XREF: *22·53 in star-22 -->
+                <p><m>\alpha \cap \beta \cap \gamma</m></p></li>
+            <li xml:id="list-of-definitions-22-71"><title>22·71</title><!-- XREF: *22·71 in star-22 -->
+                <p><m>\alpha \cup \beta \cup \gamma</m></p></li>
+            <li xml:id="list-of-definitions-23-01"><title>23·01</title><!-- XREF: *23·01 in star-23 -->
+                <p><m>R \mathrel{\dot\subset} S</m></p></li>
+            <li xml:id="list-of-definitions-23-02"><title>23·02</title><!-- XREF: *23·02 in star-23 -->
+                <p><m>R \mathbin{\dot\cap} S</m></p></li>
+            <li xml:id="list-of-definitions-23-03"><title>23·03</title><!-- XREF: *23·03 in star-23 -->
+                <p><m>R \mathbin{\dot\cup} S</m></p></li>
+            <li xml:id="list-of-definitions-23-04"><title>23·04</title><!-- XREF: *23·04 in star-23 -->
+                <p><m>\dot{-} R</m></p></li>
+            <li xml:id="list-of-definitions-23-05"><title>23·05</title><!-- XREF: *23·05 in star-23 -->
+                <p><m>R \mathbin{\dot{-}} S</m></p></li>
+            <li xml:id="list-of-definitions-23-53"><title>23·53</title><!-- XREF: *23·53 in star-23 -->
+                <p><m>R \mathbin{\dot\cap} S \mathbin{\dot\cap} T</m></p></li>
+            <li xml:id="list-of-definitions-23-71"><title>23·71</title><!-- XREF: *23·71 in star-23 -->
+                <p><m>R \mathbin{\dot\cup} S \mathbin{\dot\cup} T</m></p></li>
+            <li xml:id="list-of-definitions-24-01"><title>24·01</title><!-- XREF: *24·01 in star-24 -->
+                <p><m>\mathrm{V}</m></p></li>
+            <li xml:id="list-of-definitions-24-02"><title>24·02</title><!-- XREF: *24·02 in star-24 -->
+                <p><m>\Lambda</m></p></li>
+            <li xml:id="list-of-definitions-24-03"><title>24·03</title><!-- XREF: *24·03 in star-24 -->
+                <p><m>\exists\,!\,\alpha</m></p></li>
+            <li xml:id="list-of-definitions-25-01"><title>25·01</title><!-- XREF: *25·01 in star-25 -->
+                <p><m>\dot{\mathrm{V}}</m></p></li>
+            <li xml:id="list-of-definitions-25-02"><title>25·02</title><!-- XREF: *25·02 in star-25 -->
+                <p><m>\dot{\Lambda}</m></p></li>
+            <li xml:id="list-of-definitions-25-03"><title>25·03</title><!-- XREF: *25·03 in star-25 -->
+                <p><m>\dot{\exists}\,!\,R</m></p></li>
+            <li xml:id="list-of-definitions-30-01"><title>30·01</title><!-- XREF: *30·01 in star-30 -->
+                <p><m>R\text{‘}y</m></p></li>
+            <li xml:id="list-of-definitions-30-02"><title>30·02</title><!-- XREF: *30·02 in star-30 -->
+                <p><m>R\text{‘}S\text{‘}y</m></p></li>
+            <li xml:id="list-of-definitions-31-01"><title>31·01</title><!-- XREF: *31·01 in star-31 -->
+                <p><m>\mathrm{Cnv}</m></p></li>
+            <li xml:id="list-of-definitions-31-02"><title>31·02</title><!-- XREF: *31·02 in star-31 -->
+                <p><m>\breve{P}</m></p></li>
+            <li xml:id="list-of-definitions-32-01"><title>32·01</title><!-- XREF: *32·01 in star-32 -->
+                <p><m>\overrightarrow{R}</m></p></li>
+            <li xml:id="list-of-definitions-32-02"><title>32·02</title><!-- XREF: *32·02 in star-32 -->
+                <p><m>\overleftarrow{R}</m></p></li>
+            <li xml:id="list-of-definitions-32-03"><title>32·03</title><!-- XREF: *32·03 in star-32 -->
+                <p><m>\mathrm{sg}</m></p></li>
+            <li xml:id="list-of-definitions-32-04"><title>32·04</title><!-- XREF: *32·04 in star-32 -->
+                <p><m>\mathrm{gs}</m></p></li>
+            <li xml:id="list-of-definitions-33-01"><title>33·01</title><!-- XREF: *33·01 in star-33 -->
+                <p><m>\mathrm{D}</m></p></li>
+            <li xml:id="list-of-definitions-33-02"><title>33·02</title><!-- XREF: *33·02 in star-33 -->
+                <p><m>\convdom</m></p></li>
+            <li xml:id="list-of-definitions-33-03"><title>33·03</title><!-- XREF: *33·03 in star-33 -->
+                <p><m>C</m></p></li>
+            <li xml:id="list-of-definitions-33-04"><title>33·04</title><!-- XREF: *33·04 in star-33 -->
+                <p><m>F</m></p></li>
+            <li xml:id="list-of-definitions-34-01"><title>34·01</title><!-- XREF: *34·01 in star-34 -->
+                <p><m>R | S</m></p></li>
+            <li xml:id="list-of-definitions-34-02"><title>34·02</title><!-- XREF: *34·02 in star-34 -->
+                <p><m>R^2</m></p></li>
+            <li xml:id="list-of-definitions-34-03"><title>34·03</title><!-- XREF: *34·03 in star-34 -->
+                <p><m>R^3</m></p></li>
+            <li xml:id="list-of-definitions-35-01"><title>35·01</title><!-- XREF: *35·01 in star-35 -->
+                <p><m>\alpha \upharpoonleft R</m></p></li>
+            <li xml:id="list-of-definitions-35-02"><title>35·02</title><!-- XREF: *35·02 in star-35 -->
+                <p><m>R \upharpoonright \beta</m></p></li>
+            <li xml:id="list-of-definitions-35-03"><title>35·03</title><!-- XREF: *35·03 in star-35 -->
+                <p><m>\alpha \upharpoonleft R \upharpoonright \beta</m></p></li>
+            <li xml:id="list-of-definitions-35-04"><title>35·04</title><!-- XREF: *35·04 in star-35 -->
+                <p><m>\alpha \uparrow \beta</m></p></li>
+            <li xml:id="list-of-definitions-35-05"><title>35·05</title><!-- XREF: *35·05 in star-35 -->
+                <p><m>R\text{‘}x \uparrow \beta</m></p></li>
+            <!-- 35·24: the page prints the number without its full stop. -->
+            <li xml:id="list-of-definitions-35-24"><title>35·24</title><!-- XREF: *35·24 in star-35 -->
+                <p><m>\alpha \upharpoonleft R | S</m></p></li>
+            <li xml:id="list-of-definitions-35-25"><title>35·25</title><!-- XREF: *35·25 in star-35 -->
+                <p><m>S | R \upharpoonright \beta</m></p></li>
+            <li xml:id="list-of-definitions-36-01"><title>36·01</title><!-- XREF: *36·01 in star-36 -->
+                <p><m>P \fieldlim \alpha</m></p></li>
+            <li xml:id="list-of-definitions-37-01"><title>37·01</title><!-- XREF: *37·01 in star-37 -->
+                <p><m>R\text{“}\beta</m></p></li>
+            <li xml:id="list-of-definitions-37-02"><title>37·02</title><!-- XREF: *37·02 in star-37 -->
+                <p><m>R_{\in}</m></p></li>
+            <li xml:id="list-of-definitions-37-03"><title>37·03</title><!-- XREF: *37·03 in star-37 -->
+                <p><m>\breve{R}_{\in}</m></p></li>
+            <li xml:id="list-of-definitions-37-04"><title>37·04</title><!-- XREF: *37·04 in star-37 -->
+                <p><m>R\text{‘‘‘}\kappa</m></p></li>
+            <li xml:id="list-of-definitions-37-05"><title>37·05</title><!-- XREF: *37·05 in star-37 -->
+                <p><m>\mathrm{E}\,!!\,R\text{“}\beta</m></p></li>
+            <li xml:id="list-of-definitions-38-01"><title>38·01</title><!-- XREF: *38·01 in star-38 -->
+                <p><m>x \fsign</m></p></li>
+            <li xml:id="list-of-definitions-38-02"><title>38·02</title><!-- XREF: *38·02 in star-38 -->
+                <p><m>\fsign y</m></p></li>
+            <!-- 38·03: two commas (shaped like a low double quotation mark) are printed under the sign. -->
+            <li xml:id="list-of-definitions-38-03"><title>38·03</title><!-- XREF: *38·03 in star-38 -->
+                <p><m>\alpha \underset{\text{„}}{\fsign} y</m></p></li>
+            <li xml:id="list-of-definitions-40-01"><title>40·01</title><!-- XREF: *40·01 in star-40 -->
+                <p><m>p\text{‘}\kappa</m></p></li>
+            <li xml:id="list-of-definitions-40-02"><title>40·02</title><!-- XREF: *40·02 in star-40 -->
+                <p><m>s\text{‘}\kappa</m></p></li>
+            <li xml:id="list-of-definitions-41-01"><title>41·01</title><!-- XREF: *41·01 in star-41 -->
+                <p><m>\dot{p}\text{‘}\lambda</m></p></li>
+            <li xml:id="list-of-definitions-41-02"><title>41·02</title><!-- XREF: *41·02 in star-41 -->
+                <p><m>\dot{s}\text{‘}\lambda</m></p></li>
+            <li xml:id="list-of-definitions-43-01"><title>43·01</title><!-- XREF: *43·01 in star-43 -->
+                <p><m>R \Vert S</m></p></li>
+            <li xml:id="list-of-definitions-50-01"><title>50·01</title><!-- XREF: *50·01 in star-50 -->
+                <p><m>I</m></p></li>
+            <li xml:id="list-of-definitions-50-02"><title>50·02</title><!-- XREF: *50·02 in star-50 -->
+                <p><m>J</m></p></li>
+            <li xml:id="list-of-definitions-51-01"><title>51·01</title><!-- XREF: *51·01 in star-51 -->
+                <p><m>\iota</m></p></li>
+            <li xml:id="list-of-definitions-52-01"><title>52·01</title><!-- XREF: *52·01 in star-52 -->
+                <p><m>1</m></p></li>
+            <li xml:id="list-of-definitions-54-01"><title>54·01</title><!-- XREF: *54·01 in star-54 -->
+                <p><m>0</m></p></li>
+            <li xml:id="list-of-definitions-54-02"><title>54·02</title><!-- XREF: *54·02 in star-54 -->
+                <p><m>2</m></p></li>
+            <li xml:id="list-of-definitions-55-01"><title>55·01</title><!-- XREF: *55·01 in star-55 -->
+                <p><m>x \downarrow y</m></p></li>
+            <li xml:id="list-of-definitions-55-02"><title>55·02</title><!-- XREF: *55·02 in star-55 -->
+                <p><m>R\text{‘}x \downarrow y</m></p></li>
+            <li xml:id="list-of-definitions-56-01"><title>56·01</title><!-- XREF: *56·01 in star-56 -->
+                <p><m>\dot{2}</m></p></li>
+            <li xml:id="list-of-definitions-56-02"><title>56·02</title><!-- XREF: *56·02 in star-56 -->
+                <p><m>2_r</m></p></li>
+            <!-- page 669 (PDF 721) -->
+            <li xml:id="list-of-definitions-56-03"><title>56·03</title><!-- XREF: *56·03 in star-56 -->
+                <p><m>0_r</m></p></li>
+            <li xml:id="list-of-definitions-60-01"><title>60·01</title><!-- XREF: *60·01 in star-60 -->
+                <p><m>\mathrm{Cl}</m></p></li>
+            <li xml:id="list-of-definitions-60-02"><title>60·02</title><!-- XREF: *60·02 in star-60 -->
+                <p><m>\mathrm{Cl\ ex}</m></p></li>
+            <li xml:id="list-of-definitions-60-03"><title>60·03</title><!-- XREF: *60·03 in star-60 -->
+                <p><m>\mathrm{Cls}^2</m></p></li>
+            <li xml:id="list-of-definitions-60-04"><title>60·04</title><!-- XREF: *60·04 in star-60 -->
+                <p><m>\mathrm{Cls}^3</m></p></li>
+            <li xml:id="list-of-definitions-61-01"><title>61·01</title><!-- XREF: *61·01 in star-61 -->
+                <p><m>\mathrm{Rl}</m></p></li>
+            <li xml:id="list-of-definitions-61-02"><title>61·02</title><!-- XREF: *61·02 in star-61 -->
+                <p><m>\mathrm{Rl\ ex}</m></p></li>
+            <li xml:id="list-of-definitions-61-03"><title>61·03</title><!-- XREF: *61·03 in star-61 -->
+                <p><m>\mathrm{Rel}^2</m></p></li>
+            <li xml:id="list-of-definitions-61-04"><title>61·04</title><!-- XREF: *61·04 in star-61 -->
+                <p><m>\mathrm{Rel}^3</m></p></li>
+            <li xml:id="list-of-definitions-62-01"><title>62·01</title><!-- XREF: *62·01 in star-62 -->
+                <p><m>\in</m></p></li>
+            <li xml:id="list-of-definitions-63-01"><title>63·01</title><!-- XREF: *63·01 in star-63 -->
+                <p><m>t\text{‘}x</m></p></li>
+            <li xml:id="list-of-definitions-63-011"><title>63·011</title><!-- XREF: *63·011 in star-63 -->
+                <p><m>t^1\text{‘}x</m></p></li>
+            <li xml:id="list-of-definitions-63-02"><title>63·02</title><!-- XREF: *63·02 in star-63 -->
+                <p><m>t_0\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-63-03"><title>63·03</title><!-- XREF: *63·03 in star-63 -->
+                <p><m>t_1\text{‘}\kappa</m></p></li>
+            <li xml:id="list-of-definitions-63-04"><title>63·04</title><!-- XREF: *63·04 in star-63 -->
+                <p><m>t^2\text{‘}x</m></p></li>
+            <li xml:id="list-of-definitions-63-041"><title>63·041</title><!-- XREF: *63·041 in star-63 -->
+                <p><m>t^3\text{‘}x</m></p></li>
+            <li xml:id="list-of-definitions-63-05"><title>63·05</title><!-- XREF: *63·05 in star-63 -->
+                <p><m>t_2\text{‘}\kappa</m></p></li>
+            <li xml:id="list-of-definitions-63-051"><title>63·051</title><!-- XREF: *63·051 in star-63 -->
+                <p><m>t_3\text{‘}\kappa</m></p></li>
+            <li xml:id="list-of-definitions-64-01"><title>64·01</title><!-- XREF: *64·01 in star-64 -->
+                <p><m>t_{00}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-64-011"><title>64·011</title><!-- XREF: *64·011 in star-64 -->
+                <p><m>t^{11}\text{‘}x</m></p></li>
+            <li xml:id="list-of-definitions-64-012"><title>64·012</title><!-- XREF: *64·012 in star-64 -->
+                <p><m>t^{12}\text{‘}x</m></p></li>
+            <li xml:id="list-of-definitions-64-013"><title>64·013</title><!-- XREF: *64·013 in star-64 -->
+                <p><m>t^{21}\text{‘}x</m></p></li>
+            <li xml:id="list-of-definitions-64-014"><title>64·014</title><!-- XREF: *64·014 in star-64 -->
+                <p><m>t^{22}\text{‘}x</m></p></li>
+            <li xml:id="list-of-definitions-64-02"><title>64·02</title><!-- XREF: *64·02 in star-64 -->
+                <p><m>t_{01}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-64-021"><title>64·021</title><!-- XREF: *64·021 in star-64 -->
+                <p><m>t_{10}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-64-022"><title>64·022</title><!-- XREF: *64·022 in star-64 -->
+                <p><m>t_{11}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-64-03"><title>64·03</title><!-- XREF: *64·03 in star-64 -->
+                <p><m>t_0{}^1\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-64-031"><title>64·031</title><!-- XREF: *64·031 in star-64 -->
+                <p><m>t_1{}^1\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-64-04"><title>64·04</title><!-- XREF: *64·04 in star-64 -->
+                <p><m>{}^1t_0\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-64-041"><title>64·041</title><!-- XREF: *64·041 in star-64 -->
+                <p><m>{}^1t_1\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-65-01"><title>65·01</title><!-- XREF: *65·01 in star-65 -->
+                <p><m>\alpha_x</m></p></li>
+            <li xml:id="list-of-definitions-65-02"><title>65·02</title><!-- XREF: *65·02 in star-65 -->
+                <p><m>\alpha (x)</m></p></li>
+            <li xml:id="list-of-definitions-65-03"><title>65·03</title><!-- XREF: *65·03 in star-65 -->
+                <p><m>R_x</m></p></li>
+            <li xml:id="list-of-definitions-65-04"><title>65·04</title><!-- XREF: *65·04 in star-65 -->
+                <p><m>R (x)</m></p></li>
+            <li xml:id="list-of-definitions-65-1"><title>65·1</title><!-- XREF: *65·1 in star-65 -->
+                <p><m>R_{(x, y)}</m></p></li>
+            <li xml:id="list-of-definitions-65-11"><title>65·11</title><!-- XREF: *65·11 in star-65 -->
+                <p><m>R (x_y)</m></p></li>
+            <li xml:id="list-of-definitions-65-12"><title>65·12</title><!-- XREF: *65·12 in star-65 -->
+                <p><m>R (x, y)</m></p></li>
+            <li xml:id="list-of-definitions-70-01"><title>70·01</title><!-- XREF: *70·01 in star-70 -->
+                <p><m>\alpha \rightarrow \beta</m></p></li>
+            <li xml:id="list-of-definitions-73-01"><title>73·01</title><!-- XREF: *73·01 in star-73 -->
+                <p><m>\alpha \mathrel{\overline{\mathrm{sm}}} \beta</m></p></li>
+            <li xml:id="list-of-definitions-73-02"><title>73·02</title><!-- XREF: *73·02 in star-73 -->
+                <p><m>\mathrm{sm}</m></p></li>
+            <li xml:id="list-of-definitions-80-01"><title>80·01</title><!-- XREF: *80·01 in star-80 -->
+                <p><m>P_{\Delta}</m></p></li>
+            <li xml:id="list-of-definitions-84-01"><title>84·01</title><!-- XREF: *84·01 in star-84 -->
+                <p><m>\mathrm{Cls}^2\,\mathrm{excl}</m></p></li>
+            <li xml:id="list-of-definitions-84-02"><title>84·02</title><!-- XREF: *84·02 in star-84 -->
+                <p><m>\mathrm{Cl\ excl}\text{‘}\gamma</m></p></li>
+            <li xml:id="list-of-definitions-84-03"><title>84·03</title><!-- XREF: *84·03 in star-84 -->
+                <p><m>\mathrm{Cls\ ex}^2\,\mathrm{excl}</m></p></li>
+            <!-- 85·5: a downward arrow with a bar across its top (↧), unlike the plain ↓ of 55·01. -->
+            <li xml:id="list-of-definitions-85-5"><title>85·5</title><!-- XREF: *85·5 in star-85 -->
+                <p><m>P \downfrombar y</m></p></li>
+            <li xml:id="list-of-definitions-88-01"><title>88·01</title><!-- XREF: *88·01 in star-88 -->
+                <p><m>\mathrm{Rel\ Mult}</m></p></li>
+            <li xml:id="list-of-definitions-88-02"><title>88·02</title><!-- XREF: *88·02 in star-88 -->
+                <p><m>\mathrm{Cls}^2\,\mathrm{Mult}</m></p></li>
+            <li xml:id="list-of-definitions-88-03"><title>88·03</title><!-- XREF: *88·03 in star-88 -->
+                <p><m>\mathrm{Mult\ ax}</m></p></li>
+            <li xml:id="list-of-definitions-90-01"><title>90·01</title><!-- XREF: *90·01 in star-90 -->
+                <p><m>R_*</m></p></li>
+            <li xml:id="list-of-definitions-90-02"><title>90·02</title><!-- XREF: *90·02 in star-90 -->
+                <p><m>\breve{R}_*</m></p></li>
+            <li xml:id="list-of-definitions-91-01"><title>91·01</title><!-- XREF: *91·01 in star-91 -->
+                <p><m>R_{\mathrm{st}}</m></p></li>
+            <li xml:id="list-of-definitions-91-02"><title>91·02</title><!-- XREF: *91·02 in star-91 -->
+                <p><m>R_{\mathrm{ts}}</m></p></li>
+            <li xml:id="list-of-definitions-91-03"><title>91·03</title><!-- XREF: *91·03 in star-91 -->
+                <p><m>\mathrm{Pot}\text{‘}R</m></p></li>
+            <li xml:id="list-of-definitions-91-04"><title>91·04</title><!-- XREF: *91·04 in star-91 -->
+                <p><m>\mathrm{Potid}\text{‘}R</m></p></li>
+            <li xml:id="list-of-definitions-91-05"><title>91·05</title><!-- XREF: *91·05 in star-91 -->
+                <p><m>R_{\mathrm{po}}</m></p></li>
+            <li xml:id="list-of-definitions-93-01"><title>93·01</title><!-- XREF: *93·01 in star-93 -->
+                <p><m>B</m></p></li>
+            <li xml:id="list-of-definitions-93-02"><title>93·02</title><!-- XREF: *93·02 in star-93 -->
+                <p><m>\mathrm{min}_P</m></p></li>
+            <li xml:id="list-of-definitions-93-021"><title>93·021</title><!-- XREF: *93·021 in star-93 -->
+                <p><m>\mathrm{max}_P</m></p></li>
+            <li xml:id="list-of-definitions-93-03"><title>93·03</title><!-- XREF: *93·03 in star-93 -->
+                <p><m>\mathrm{gen}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-95-01"><title>95·01</title><!-- XREF: *95·01 in star-95 -->
+                <p><m>(P \ast Q)</m> Dft [<xref ref="star-95" text="custom">*95</xref>]</p></li>
+            <li xml:id="list-of-definitions-96-01"><title>96·01</title><!-- XREF: *96·01 in star-96 -->
+                <p><m>I_R\text{‘}x</m> Dft [<xref ref="star-96" text="custom">*96</xref>]</p></li>
+            <li xml:id="list-of-definitions-96-02"><title>96·02</title><!-- XREF: *96·02 in star-96 -->
+                <p><m>J_R\text{‘}x</m> Dft [<xref ref="star-96" text="custom">*96</xref>]</p></li>
+            <li xml:id="list-of-definitions-97-01"><title>97·01</title><!-- XREF: *97·01 in star-97 -->
+                <p><m>\overleftrightarrow{R}\text{‘}x</m></p></li>
+            <!-- From here on the numbers are definitions of Volumes II and III, not in this book. -->
+            <li xml:id="list-of-definitions-100-01"><title>100·01</title>
+                <p><m>\mathrm{Nc}</m></p></li>
+            <!-- page 670 (PDF 722) -->
+            <li xml:id="list-of-definitions-100-02"><title>100·02</title>
+                <p><m>\mathrm{NC}</m></p></li>
+            <li xml:id="list-of-definitions-102-01"><title>102·01</title>
+                <p><m>\mathrm{NC}^{\beta} (\alpha)</m></p></li>
+            <li xml:id="list-of-definitions-103-01"><title>103·01</title>
+                <p><m>\mathrm{N}_0\mathrm{c}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-103-02"><title>103·02</title>
+                <p><m>\mathrm{N}_0\mathrm{C}</m></p></li>
+            <li xml:id="list-of-definitions-104-01"><title>104·01</title>
+                <p><m>\mathrm{N}^1\mathrm{c}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-104-011"><title>104·011</title>
+                <p><m>\mathrm{N}^2\mathrm{c}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-104-02"><title>104·02</title>
+                <p><m>\mathrm{N}^1\mathrm{C}</m></p></li>
+            <li xml:id="list-of-definitions-104-021"><title>104·021</title>
+                <p><m>\mathrm{N}^2\mathrm{C}</m></p></li>
+            <li xml:id="list-of-definitions-104-03"><title>104·03</title>
+                <p><m>\mu^{(1)}</m></p></li>
+            <li xml:id="list-of-definitions-104-031"><title>104·031</title>
+                <p><m>\mu^{(2)}</m></p></li>
+            <li xml:id="list-of-definitions-105-01"><title>105·01</title>
+                <p><m>\mathrm{N}_1\mathrm{c}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-105-011"><title>105·011</title>
+                <p><m>\mathrm{N}_2\mathrm{c}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-105-02"><title>105·02</title>
+                <p><m>\mathrm{N}_1\mathrm{C}</m></p></li>
+            <li xml:id="list-of-definitions-105-021"><title>105·021</title>
+                <p><m>\mathrm{N}_2\mathrm{C}</m></p></li>
+            <li xml:id="list-of-definitions-105-03"><title>105·03</title>
+                <p><m>\mu_{(1)}</m></p></li>
+            <li xml:id="list-of-definitions-105-031"><title>105·031</title>
+                <p><m>\mu_{(2)}</m></p></li>
+            <li xml:id="list-of-definitions-106-01"><title>106·01</title>
+                <p><m>\mathrm{N}_{00}\mathrm{c}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-106-011"><title>106·011</title>
+                <p><m>\mathrm{N}^{11}\mathrm{c}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-106-012"><title>106·012</title>
+                <p><m>\mathrm{N}_{01}\mathrm{c}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-106-02"><title>106·02</title>
+                <p><m>\mathrm{N}_0{}^1\mathrm{c}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-106-021"><title>106·021</title>
+                <p><m>{}^1\mathrm{N}_0\mathrm{c}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-106-03"><title>106·03</title>
+                <p><m>\mathrm{N}_{00}\mathrm{C}</m></p></li>
+            <li xml:id="list-of-definitions-106-04"><title>106·04</title>
+                <p><m>\mu_{(00)}</m></p></li>
+            <li xml:id="list-of-definitions-106-041"><title>106·041</title>
+                <p><m>\mu^{(11)}</m></p></li>
+            <li xml:id="list-of-definitions-110-01"><title>110·01</title>
+                <p><m>\alpha + \beta</m></p></li>
+            <li xml:id="list-of-definitions-110-02"><title>110·02</title>
+                <p><m>\mu +_{\mathrm{c}} \nu</m></p></li>
+            <li xml:id="list-of-definitions-110-03"><title>110·03</title>
+                <p><m>\mathrm{Nc}\text{‘}\alpha +_{\mathrm{c}} \mu</m></p></li>
+            <li xml:id="list-of-definitions-110-04"><title>110·04</title>
+                <p><m>\mu +_{\mathrm{c}} \mathrm{Nc}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-110-561"><title>110·561</title>
+                <p><m>\mu +_{\mathrm{c}} \nu +_{\mathrm{c}} \varpi</m></p></li>
+            <li xml:id="list-of-definitions-111-01"><title>111·01</title>
+                <p><m>\kappa \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} \lambda</m></p></li>
+            <li xml:id="list-of-definitions-111-02"><title>111·02</title>
+                <p><m>\mathrm{Crp} (S)\text{‘}\beta</m></p></li>
+            <li xml:id="list-of-definitions-111-03"><title>111·03</title>
+                <p><m>\mathrm{sm\ sm}</m></p></li>
+            <li xml:id="list-of-definitions-112-01"><title>112·01</title>
+                <p><m>\Sigma\text{‘}\kappa</m></p></li>
+            <li xml:id="list-of-definitions-112-02"><title>112·02</title>
+                <p><m>\Sigma\mathrm{Nc}\text{‘}\kappa</m></p></li>
+            <li xml:id="list-of-definitions-113-02"><title>113·02</title>
+                <p><m>\beta \times \alpha</m></p></li>
+            <li xml:id="list-of-definitions-113-03"><title>113·03</title>
+                <p><m>\mu \times_{\mathrm{c}} \nu</m></p></li>
+            <li xml:id="list-of-definitions-113-04"><title>113·04</title>
+                <p><m>\mathrm{Nc}\text{‘}\beta \times_{\mathrm{c}} \mu</m></p></li>
+            <li xml:id="list-of-definitions-113-05"><title>113·05</title>
+                <p><m>\mu \times_{\mathrm{c}} \mathrm{Nc}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-113-511"><title>113·511</title>
+                <p><m>\alpha \times \beta \times \gamma</m></p></li>
+            <li xml:id="list-of-definitions-113-541"><title>113·541</title>
+                <p><m>\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \varpi</m></p></li>
+            <li xml:id="list-of-definitions-114-01"><title>114·01</title>
+                <p><m>\Pi\mathrm{Nc}\text{‘}\kappa</m></p></li>
+            <li xml:id="list-of-definitions-115-01"><title>115·01</title>
+                <p><m>\mathrm{Prod}\text{‘}\kappa</m></p></li>
+            <li xml:id="list-of-definitions-115-02"><title>115·02</title>
+                <p><m>\mathrm{Cls}^3\,\mathrm{arithm}</m></p></li>
+            <li xml:id="list-of-definitions-116-01"><title>116·01</title>
+                <p><m>\alpha \mathbin{\mathrm{exp}} \beta</m></p></li>
+            <li xml:id="list-of-definitions-116-02"><title>116·02</title>
+                <p><m>\mu^{\nu}</m></p></li>
+            <li xml:id="list-of-definitions-116-03"><title>116·03</title>
+                <p><m>(\mathrm{Nc}\text{‘}\alpha)^{\nu}</m></p></li>
+            <li xml:id="list-of-definitions-116-04"><title>116·04</title>
+                <p><m>\mu^{\mathrm{Nc}\text{‘}\beta}</m></p></li>
+            <li xml:id="list-of-definitions-117-01"><title>117·01</title>
+                <p><m>\mu \gt \nu</m></p></li>
+            <li xml:id="list-of-definitions-117-02"><title>117·02</title>
+                <p><m>\mu \gt \mathrm{Nc}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-117-03"><title>117·03</title>
+                <p><m>\mathrm{Nc}\text{‘}\alpha \gt \nu</m></p></li>
+            <li xml:id="list-of-definitions-117-04"><title>117·04</title>
+                <p><m>\mu \lt \nu</m></p></li>
+            <!-- 117·05 and 117·06: the page prints the slanted forms ⩾ and ⩽. -->
+            <li xml:id="list-of-definitions-117-05"><title>117·05</title>
+                <p><m>\mu \geq \nu</m></p></li>
+            <li xml:id="list-of-definitions-117-06"><title>117·06</title>
+                <p><m>\mu \leq \nu</m></p></li>
+            <li xml:id="list-of-definitions-119-01"><title>119·01</title>
+                <p><m>\gamma -_{\mathrm{c}} \nu</m></p></li>
+            <li xml:id="list-of-definitions-119-02"><title>119·02</title>
+                <p><m>\mathrm{Nc}\text{‘}\alpha -_{\mathrm{c}} \nu</m></p></li>
+            <li xml:id="list-of-definitions-119-03"><title>119·03</title>
+                <p><m>\gamma -_{\mathrm{c}} \mathrm{Nc}\text{‘}\beta</m></p></li>
+            <li xml:id="list-of-definitions-120-01"><title>120·01</title>
+                <p><m>\mathrm{NC\ induct}</m></p></li>
+            <li xml:id="list-of-definitions-120-011"><title>120·011</title>
+                <p><m>\mathrm{N}_{\xi}\mathrm{C\ induct}</m></p></li>
+            <li xml:id="list-of-definitions-120-02"><title>120·02</title>
+                <p><m>\mathrm{Cls\ induct}</m></p></li>
+            <li xml:id="list-of-definitions-120-021"><title>120·021</title>
+                <p><m>\mathrm{Cls}_{\xi}\,\mathrm{induct}</m></p></li>
+            <li xml:id="list-of-definitions-120-03"><title>120·03</title>
+                <p><m>\mathrm{Infin\ ax}</m></p></li>
+            <li xml:id="list-of-definitions-120-04"><title>120·04</title>
+                <p><m>\mathrm{Infin\ ax} (x)</m></p></li>
+            <li xml:id="list-of-definitions-120-43"><title>120·43</title>
+                <p><m>\mathrm{spec}\text{‘}\beta</m></p></li>
+            <li xml:id="list-of-definitions-121-01"><title>121·01</title>
+                <p><m>P (x - y)</m></p></li>
+            <!-- page 671 (PDF 723) -->
+            <li xml:id="list-of-definitions-121-011"><title>121·011</title>
+                <p><m>P (x \dashv y)</m></p></li>
+            <li xml:id="list-of-definitions-121-012"><title>121·012</title>
+                <p><m>P (x \vdash y)</m></p></li>
+            <li xml:id="list-of-definitions-121-013"><title>121·013</title>
+                <p><m>P (x \intvl y)</m></p></li>
+            <li xml:id="list-of-definitions-121-02"><title>121·02</title>
+                <p><m>P_{\nu}</m></p></li>
+            <li xml:id="list-of-definitions-121-03"><title>121·03</title>
+                <p><m>\mathrm{finid}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-121-031"><title>121·031</title>
+                <p><m>\mathrm{fin}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-121-04"><title>121·04</title>
+                <p><m>\nu_P</m></p></li>
+            <li xml:id="list-of-definitions-122-01"><title>122·01</title>
+                <p><m>\mathrm{Prog}</m></p></li>
+            <li xml:id="list-of-definitions-123-01"><title>123·01</title>
+                <p><m>\aleph_0</m></p></li>
+            <li xml:id="list-of-definitions-123-02"><title>123·02</title>
+                <p><m>\mathrm{N}</m> Dft [*123<mdash/>4]</p></li>
+            <li xml:id="list-of-definitions-124-01"><title>124·01</title>
+                <p><m>\mathrm{Cls\ refl}</m></p></li>
+            <li xml:id="list-of-definitions-124-02"><title>124·02</title>
+                <p><m>\mathrm{NC\ refl}</m></p></li>
+            <li xml:id="list-of-definitions-124-021"><title>124·021</title>
+                <p><m>\mathrm{Nc}\text{‘}\rho \in \mathrm{NC\ refl}</m></p></li>
+            <li xml:id="list-of-definitions-124-03"><title>124·03</title>
+                <p><m>\mathrm{NC\ mult}</m></p></li>
+            <li xml:id="list-of-definitions-126-01"><title>126·01</title>
+                <p><m>\mathrm{NC\ ind}</m></p></li>
+            <li xml:id="list-of-definitions-150-01"><title>150·01</title>
+                <p><m>S{;}Q</m></p></li>
+            <li xml:id="list-of-definitions-150-02"><title>150·02</title>
+                <p><m>S \dagger Q</m></p></li>
+            <!-- 150·03: a dot and a comma side by side (like a semicolon laid on its side) under the sign. -->
+            <li xml:id="list-of-definitions-150-03"><title>150·03</title>
+                <p><m>Q \underset{\text{.,}}{\fsign} y</m></p></li>
+            <li xml:id="list-of-definitions-150-04"><title>150·04</title>
+                <p><m>R\text{‘}S{;}Q</m></p></li>
+            <li xml:id="list-of-definitions-150-05"><title>150·05</title>
+                <p><m>R{;}S{;}Q</m></p></li>
+            <li xml:id="list-of-definitions-151-01"><title>151·01</title>
+                <p><m>P \mathrel{\overline{\mathrm{smor}}} Q</m></p></li>
+            <li xml:id="list-of-definitions-151-02"><title>151·02</title>
+                <p><m>\mathrm{smor}</m></p></li>
+            <li xml:id="list-of-definitions-152-01"><title>152·01</title>
+                <p><m>\mathrm{Nr}</m></p></li>
+            <li xml:id="list-of-definitions-152-02"><title>152·02</title>
+                <p><m>\mathrm{NR}</m></p></li>
+            <li xml:id="list-of-definitions-153-01"><title>153·01</title>
+                <p><m>1_{\mathrm{s}}</m></p></li>
+            <li xml:id="list-of-definitions-154-01"><title>154·01</title>
+                <p><m>\mathrm{NR}^{\gamma} (X)</m></p></li>
+            <li xml:id="list-of-definitions-155-01"><title>155·01</title>
+                <p><m>\mathrm{N}_0\mathrm{r}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-155-02"><title>155·02</title>
+                <p><m>\mathrm{N}_0\mathrm{R}</m></p></li>
+            <!-- 160·01: an upward arrow with a horizontal stroke across its stem (⤉). -->
+            <li xml:id="list-of-definitions-160-01"><title>160·01</title>
+                <p><m>P \uparrowstroke Q</m></p></li>
+            <!-- 161·01 to 161·213, 181·01, 181·011: arrows with a vertical stroke across the shaft (⇸, ⇷). -->
+            <li xml:id="list-of-definitions-161-01"><title>161·01</title>
+                <p><m>P \rarrowstroke x</m></p></li>
+            <li xml:id="list-of-definitions-161-02"><title>161·02</title>
+                <p><m>x \larrowstroke P</m></p></li>
+            <li xml:id="list-of-definitions-161-212"><title>161·212</title>
+                <p><m>P \rarrowstroke x \rarrowstroke y</m></p></li>
+            <li xml:id="list-of-definitions-161-213"><title>161·213</title>
+                <p><m>x \larrowstroke y \larrowstroke P</m></p></li>
+            <li xml:id="list-of-definitions-162-01"><title>162·01</title>
+                <p><m>\Sigma\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-163-01"><title>163·01</title>
+                <p><m>\mathrm{Rel}^2\,\mathrm{excl}</m></p></li>
+            <li xml:id="list-of-definitions-164-01"><title>164·01</title>
+                <p><m>P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q</m></p></li>
+            <li xml:id="list-of-definitions-164-02"><title>164·02</title>
+                <p><m>\mathrm{smor\ smor}</m></p></li>
+            <li xml:id="list-of-definitions-166-01"><title>166·01</title>
+                <p><m>Q \times P</m></p></li>
+            <li xml:id="list-of-definitions-166-421"><title>166·421</title>
+                <p><m>P \times Q \times R</m></p></li>
+            <li xml:id="list-of-definitions-170-01"><title>170·01</title>
+                <p><m>P_{\mathrm{cl}}</m></p></li>
+            <li xml:id="list-of-definitions-170-02"><title>170·02</title>
+                <p><m>P_{\mathrm{lc}}</m></p></li>
+            <li xml:id="list-of-definitions-171-01"><title>171·01</title>
+                <p><m>P_{\mathrm{df}}</m></p></li>
+            <li xml:id="list-of-definitions-171-02"><title>171·02</title>
+                <p><m>P_{\mathrm{fd}}</m></p></li>
+            <li xml:id="list-of-definitions-172-01"><title>172·01</title>
+                <p><m>\Pi\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-173-01"><title>173·01</title>
+                <p><m>\mathrm{Prod}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-174-01"><title>174·01</title>
+                <p><m>\mathrm{Rel}^3\,\mathrm{arithm}</m></p></li>
+            <li xml:id="list-of-definitions-176-01"><title>176·01</title>
+                <p><m>P \mathbin{\mathrm{exp}} Q</m></p></li>
+            <li xml:id="list-of-definitions-176-02"><title>176·02</title>
+                <p><m>P^Q</m></p></li>
+            <li xml:id="list-of-definitions-180-01"><title>180·01</title>
+                <p><m>P + Q</m></p></li>
+            <li xml:id="list-of-definitions-180-02"><title>180·02</title>
+                <p><m>\mu \dotplus \nu</m></p></li>
+            <li xml:id="list-of-definitions-180-03"><title>180·03</title>
+                <p><m>\mathrm{Nr}\text{‘}P \dotplus \nu</m></p></li>
+            <li xml:id="list-of-definitions-180-04"><title>180·04</title>
+                <p><m>\mu \dotplus \mathrm{Nr}\text{‘}Q</m></p></li>
+            <li xml:id="list-of-definitions-180-561"><title>180·561</title>
+                <p><m>\mu \dotplus \nu \dotplus \varpi</m></p></li>
+            <li xml:id="list-of-definitions-181-01"><title>181·01</title>
+                <p><m>P \rarrowstroke x</m></p></li>
+            <li xml:id="list-of-definitions-181-011"><title>181·011</title>
+                <p><m>x \larrowstroke P</m></p></li>
+            <!-- 181·02 to 181·571: the dotted numeral 1 (upright, flag at the top, dot above). -->
+            <li xml:id="list-of-definitions-181-02"><title>181·02</title>
+                <p><m>\mu \dotplus \dot{1}</m></p></li>
+            <li xml:id="list-of-definitions-181-021"><title>181·021</title>
+                <p><m>\dot{1} \dotplus \mu</m></p></li>
+            <li xml:id="list-of-definitions-181-03"><title>181·03</title>
+                <p><m>\mathrm{Nr}\text{‘}P \dotplus \dot{1}</m></p></li>
+            <li xml:id="list-of-definitions-181-031"><title>181·031</title>
+                <p><m>\dot{1} \dotplus \mathrm{Nr}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-181-04"><title>181·04</title>
+                <p><m>\dot{1} \dotplus \dot{1}</m></p></li>
+            <li xml:id="list-of-definitions-181-561"><title>181·561</title>
+                <p><m>\mu \dotplus \dot{1} \dotplus \dot{1}</m></p></li>
+            <li xml:id="list-of-definitions-181-571"><title>181·571</title>
+                <p><m>\dot{1} \dotplus \dot{1} \dotplus \mu</m></p></li>
+            <!-- 182·01: an arc (⌢) over the sign. -->
+            <li xml:id="list-of-definitions-182-01"><title>182·01</title>
+                <p><m>\overset{\frown}{\fsign}</m></p></li>
+            <li xml:id="list-of-definitions-183-01"><title>183·01</title>
+                <p><m>\Sigma\mathrm{Nr}\text{‘}P</m></p></li>
+            <!-- page 672 (PDF 724) -->
+            <li xml:id="list-of-definitions-184-01"><title>184·01</title>
+                <p><m>\mu \mathbin{\dot{\times}} \nu</m></p></li>
+            <li xml:id="list-of-definitions-184-02"><title>184·02</title>
+                <p><m>\mathrm{Nr}\text{‘}P \mathbin{\dot{\times}} \nu</m></p></li>
+            <li xml:id="list-of-definitions-184-03"><title>184·03</title>
+                <p><m>\mu \mathbin{\dot{\times}} \mathrm{Nr}\text{‘}Q</m></p></li>
+            <li xml:id="list-of-definitions-184-32"><title>184·32</title>
+                <p><m>\mu \mathbin{\dot{\times}} \nu \mathbin{\dot{\times}} \varpi</m></p></li>
+            <li xml:id="list-of-definitions-185-01"><title>185·01</title>
+                <p><m>\Pi\mathrm{Nr}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-186-01"><title>186·01</title>
+                <p><m>\mu \mathbin{\mathrm{exp}_r} \nu</m></p></li>
+            <li xml:id="list-of-definitions-186-02"><title>186·02</title>
+                <p><m>(\mathrm{Nr}\text{‘}P) \mathbin{\mathrm{exp}_r} \nu</m></p></li>
+            <li xml:id="list-of-definitions-186-03"><title>186·03</title>
+                <p><m>\mu \mathbin{\mathrm{exp}_r} (\mathrm{Nr}\text{‘}Q)</m></p></li>
+            <li xml:id="list-of-definitions-201-01"><title>201·01</title>
+                <p><m>\mathrm{trans}</m></p></li>
+            <li xml:id="list-of-definitions-202-01"><title>202·01</title>
+                <p><m>\mathrm{connex}</m></p></li>
+            <li xml:id="list-of-definitions-204-01"><title>204·01</title>
+                <p><m>\mathrm{Ser}</m></p></li>
+            <li xml:id="list-of-definitions-206-01"><title>206·01</title>
+                <p><m>\mathrm{seq}_P</m></p></li>
+            <li xml:id="list-of-definitions-206-02"><title>206·02</title>
+                <p><m>\mathrm{prec}_P</m></p></li>
+            <li xml:id="list-of-definitions-207-01"><title>207·01</title>
+                <p><m>\mathrm{lt}_P</m></p></li>
+            <li xml:id="list-of-definitions-207-02"><title>207·02</title>
+                <p><m>\mathrm{tl}_P</m></p></li>
+            <li xml:id="list-of-definitions-207-03"><title>207·03</title>
+                <p><m>\mathrm{limax}_P</m></p></li>
+            <li xml:id="list-of-definitions-207-04"><title>207·04</title>
+                <p><m>\mathrm{limin}_P</m></p></li>
+            <li xml:id="list-of-definitions-208-01"><title>208·01</title>
+                <p><m>\mathrm{cror}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-211-01"><title>211·01</title>
+                <p><m>\mathrm{sect}\text{‘}P</m></p></li>
+            <!-- 212·01 and 213·01: the letter is read as final sigma ς (heavier than the s of "sym", with a -->
+            <!-- curled foot); in 213·01 it is a small subscript and less distinct. -->
+            <li xml:id="list-of-definitions-212-01"><title>212·01</title>
+                <p><m>\varsigma\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-212-02"><title>212·02</title>
+                <p><m>\mathrm{sym}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-213-01"><title>213·01</title>
+                <p><m>P_{\varsigma}</m></p></li>
+            <li xml:id="list-of-definitions-214-01"><title>214·01</title>
+                <p><m>\mathrm{Ded}</m></p></li>
+            <li xml:id="list-of-definitions-214-02"><title>214·02</title>
+                <p><m>\mathrm{semi\ Ded}</m></p></li>
+            <li xml:id="list-of-definitions-215-01"><title>215·01</title>
+                <p><m>\mathrm{str}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-216-01"><title>216·01</title>
+                <p><m>\delta_P</m></p></li>
+            <li xml:id="list-of-definitions-216-02"><title>216·02</title>
+                <p><m>\mathrm{dense}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-216-03"><title>216·03</title>
+                <p><m>\mathrm{closed}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-216-04"><title>216·04</title>
+                <p><m>\mathrm{perf}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-216-05"><title>216·05</title>
+                <p><m>\nabla\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-230-01"><title>230·01</title>
+                <p><m>R\overline{Q}_{\mathrm{cn}}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-230-02"><title>230·02</title>
+                <p><m>Q_{\mathrm{cn}}</m></p></li>
+            <li xml:id="list-of-definitions-231-01"><title>231·01</title>
+                <p><m>P\overline{R}_{\mathrm{sc}}Q</m></p></li>
+            <li xml:id="list-of-definitions-231-02"><title>231·02</title>
+                <p><m>P\overline{R}_{\mathrm{os}}Q</m></p></li>
+            <li xml:id="list-of-definitions-232-01"><title>232·01</title>
+                <p><m>(P\overline{R}Q)_{\mathrm{sc}}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-232-02"><title>232·02</title>
+                <p><m>(P\overline{R}Q)_{\mathrm{os}}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-233-01"><title>233·01</title>
+                <p><m>(P\overline{R}Q)_{\mathrm{lmx}}</m></p></li>
+            <li xml:id="list-of-definitions-233-02"><title>233·02</title>
+                <p><m>R (PQ)</m></p></li>
+            <li xml:id="list-of-definitions-234-01"><title>234·01</title>
+                <p><m>\mathrm{sc} (P, Q)\text{‘}R</m></p></li>
+            <li xml:id="list-of-definitions-234-02"><title>234·02</title>
+                <p><m>\mathrm{os} (P, Q)\text{‘}R</m></p></li>
+            <li xml:id="list-of-definitions-234-03"><title>234·03</title>
+                <p><m>\mathrm{ct} (PQ)\text{‘}R</m></p></li>
+            <li xml:id="list-of-definitions-234-04"><title>234·04</title>
+                <p><m>\mathrm{contin} (PQ)\text{‘}R</m></p></li>
+            <li xml:id="list-of-definitions-234-05"><title>234·05</title>
+                <p><m>P \mathrel{\overline{\mathrm{contin}}} Q</m></p></li>
+            <li xml:id="list-of-definitions-250-01"><title>250·01</title>
+                <p><m>\mathrm{Bord}</m></p></li>
+            <li xml:id="list-of-definitions-250-02"><title>250·02</title>
+                <p><m>\Omega</m></p></li>
+            <li xml:id="list-of-definitions-251-01"><title>251·01</title>
+                <p><m>\mathrm{NO}</m></p></li>
+            <li xml:id="list-of-definitions-254-01"><title>254·01</title>
+                <p><m>\mathrm{less}</m></p></li>
+            <li xml:id="list-of-definitions-254-02"><title>254·02</title>
+                <p><m>P_{\mathrm{sm}}</m></p></li>
+            <!-- 255·01 to 255·07: the signs carry a dot inside (⋖, ⋗, and slanted ≤, ≥ with a dot inside). -->
+            <li xml:id="list-of-definitions-255-01"><title>255·01</title>
+                <p><m>\lessdot</m></p></li>
+            <li xml:id="list-of-definitions-255-02"><title>255·02</title>
+                <p><m>\gtrdot</m></p></li>
+            <li xml:id="list-of-definitions-255-03"><title>255·03</title>
+                <p><m>\mathrm{N}_0\mathrm{O}</m></p></li>
+            <li xml:id="list-of-definitions-255-04"><title>255·04</title>
+                <p><m>\mathrel{\dot{\leq}}</m></p></li>
+            <li xml:id="list-of-definitions-255-05"><title>255·05</title>
+                <p><m>\mathrel{\dot{\geq}}</m></p></li>
+            <li xml:id="list-of-definitions-255-06"><title>255·06</title>
+                <p><m>\mu \lessdot \mathrm{Nr}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-255-07"><title>255·07</title>
+                <p><m>\mathrm{Nr}\text{‘}P \lessdot</m></p></li>
+            <li xml:id="list-of-definitions-256-01"><title>256·01</title>
+                <p><m>M</m> Dft [*256]</p></li>
+            <li xml:id="list-of-definitions-256-02"><title>256·02</title>
+                <p><m>N</m> Dft [*256]</p></li>
+            <li xml:id="list-of-definitions-257-01"><title>257·01</title>
+                <p><m>(R \ast Q)\text{‘}x</m></p></li>
+            <li xml:id="list-of-definitions-257-02"><title>257·02</title>
+                <p><m>Q_{Rx}</m></p></li>
+            <!-- 259·01 and 259·02: the page prints [*256], not [*259]; kept as printed. -->
+            <li xml:id="list-of-definitions-259-01"><title>259·01</title>
+                <p><m>A</m> Dft [*256]</p></li>
+            <li xml:id="list-of-definitions-259-02"><title>259·02</title>
+                <p><m>A_W</m> Dft [*256]</p></li>
+            <li xml:id="list-of-definitions-259-03"><title>259·03</title>
+                <p><m>W_A</m></p></li>
+            <li xml:id="list-of-definitions-260-01"><title>260·01</title>
+                <p><m>P_{\mathrm{fn}}</m></p></li>
+            <li xml:id="list-of-definitions-261-01"><title>261·01</title>
+                <p><m>\mathrm{Ser\ infin}</m></p></li>
+            <!-- page 673 (PDF 725) -->
+            <li xml:id="list-of-definitions-261-02"><title>261·02</title>
+                <p><m>\Omega\ \mathrm{infin}</m></p></li>
+            <li xml:id="list-of-definitions-261-03"><title>261·03</title>
+                <p><m>\mathrm{Ser\ fin}</m></p></li>
+            <li xml:id="list-of-definitions-261-04"><title>261·04</title>
+                <p><m>\Omega\ \mathrm{fin}</m></p></li>
+            <li xml:id="list-of-definitions-261-05"><title>261·05</title>
+                <p><m>\Omega\ \mathrm{induct}</m></p></li>
+            <li xml:id="list-of-definitions-262-01"><title>262·01</title>
+                <p><m>\mathrm{NO\ fin}</m></p></li>
+            <li xml:id="list-of-definitions-262-02"><title>262·02</title>
+                <p><m>\mathrm{NO\ infin}</m></p></li>
+            <li xml:id="list-of-definitions-262-03"><title>262·03</title>
+                <p><m>\mu_r</m></p></li>
+            <li xml:id="list-of-definitions-263-01"><title>263·01</title>
+                <p><m>\omega</m></p></li>
+            <li xml:id="list-of-definitions-263-02"><title>263·02</title>
+                <p><m>N</m> Dft [*263]</p></li>
+            <!-- 264·01: the page prints [*263], not [*264]; kept as printed. -->
+            <li xml:id="list-of-definitions-264-01"><title>264·01</title>
+                <p><m>P_{\mathrm{pr}}</m> Dft [*263]</p></li>
+            <li xml:id="list-of-definitions-264-429"><title>264·429</title>
+                <p><m>\dot{1} \mathbin{\dot{\times}} \alpha</m></p></li>
+            <li xml:id="list-of-definitions-265-01"><title>265·01</title>
+                <p><m>\omega_1</m></p></li>
+            <li xml:id="list-of-definitions-265-02"><title>265·02</title>
+                <p><m>\aleph_1</m></p></li>
+            <li xml:id="list-of-definitions-265-03"><title>265·03</title>
+                <p><m>\omega_2</m></p></li>
+            <li xml:id="list-of-definitions-265-04"><title>265·04</title>
+                <p><m>\aleph_2</m></p></li>
+            <li xml:id="list-of-definitions-265-05"><title>265·05</title>
+                <p><m>M</m> Dft [*265]</p></li>
+            <li xml:id="list-of-definitions-265-06"><title>265·06</title>
+                <p><m>N</m> Dft [*265]</p></li>
+            <li xml:id="list-of-definitions-270-01"><title>270·01</title>
+                <p><m>\mathrm{Comp}</m></p></li>
+            <li xml:id="list-of-definitions-271-01"><title>271·01</title>
+                <p><m>\mathrm{med}</m></p></li>
+            <li xml:id="list-of-definitions-272-01"><title>272·01</title>
+                <p><m>T_{PQ}</m></p></li>
+            <li xml:id="list-of-definitions-273-01"><title>273·01</title>
+                <p><m>\eta</m></p></li>
+            <li xml:id="list-of-definitions-273-02"><title>273·02</title>
+                <p><m>R_{SPQ}\text{‘}T</m> Dft [*273]</p></li>
+            <li xml:id="list-of-definitions-273-03"><title>273·03</title>
+                <p><m>(RS)_{PQ}</m> Dft [*273]</p></li>
+            <li xml:id="list-of-definitions-273-04"><title>273·04</title>
+                <p><m>T_{RSPQ}</m> Dft [*273]</p></li>
+            <li xml:id="list-of-definitions-274-01"><title>274·01</title>
+                <p><m>P_{\eta}</m></p></li>
+            <li xml:id="list-of-definitions-274-02"><title>274·02</title>
+                <p><m>P_m\text{‘}\kappa</m> Dft [*274]</p></li>
+            <li xml:id="list-of-definitions-274-03"><title>274·03</title>
+                <p><m>\breve{T}_P\text{‘}\kappa</m> Dft [*274]</p></li>
+            <li xml:id="list-of-definitions-274-04"><title>274·04</title>
+                <p><m>M_P\text{‘}\kappa</m> Dft [*274]</p></li>
+            <li xml:id="list-of-definitions-275-01"><title>275·01</title>
+                <p><m>\theta</m></p></li>
+            <li xml:id="list-of-definitions-276-01"><title>276·01</title>
+                <p><m>P_{\theta}</m></p></li>
+            <li xml:id="list-of-definitions-276-02"><title>276·02</title>
+                <p><m>A</m> Dft [*276]</p></li>
+            <li xml:id="list-of-definitions-276-03"><title>276·03</title>
+                <p><m>P_m\text{‘}\lambda</m> Dft [*276]</p></li>
+            <li xml:id="list-of-definitions-276-04"><title>276·04</title>
+                <p><m>T_P</m> Dft [*276]</p></li>
+            <li xml:id="list-of-definitions-276-05"><title>276·05</title>
+                <p><m>P_{\mathrm{tl}}\text{‘}\kappa</m> Dft [*276]</p></li>
+            <li xml:id="list-of-definitions-300-01"><title>300·01</title>
+                <p><m>U</m></p></li>
+            <li xml:id="list-of-definitions-300-02"><title>300·02</title>
+                <p><m>\mathrm{Rel\ num}</m></p></li>
+            <li xml:id="list-of-definitions-300-03"><title>300·03</title>
+                <p><m>\mathrm{Rel\ num\ id}</m></p></li>
+            <li xml:id="list-of-definitions-301-01"><title>301·01</title>
+                <p><m>R_p</m> Dft [*301]</p></li>
+            <li xml:id="list-of-definitions-301-02"><title>301·02</title>
+                <p><m>\mathrm{num} (R)</m> Dft [*301]</p></li>
+            <li xml:id="list-of-definitions-301-03"><title>301·03</title>
+                <p><m>R^{\sigma}</m></p></li>
+            <li xml:id="list-of-definitions-302-01"><title>302·01</title>
+                <p><m>\mathrm{Prm}</m></p></li>
+            <li xml:id="list-of-definitions-302-02"><title>302·02</title>
+                <p><m>(\rho, \sigma) \mathrm{Prm}_{\tau} (\mu, \nu)</m></p></li>
+            <li xml:id="list-of-definitions-302-03"><title>302·03</title>
+                <p><m>(\rho, \sigma) \mathrm{Prm} (\mu, \nu)</m></p></li>
+            <li xml:id="list-of-definitions-302-04"><title>302·04</title>
+                <p><m>\mathrm{hcf} (\mu, \nu)</m></p></li>
+            <li xml:id="list-of-definitions-302-05"><title>302·05</title>
+                <p><m>\mathrm{lcm} (\mu, \nu)</m></p></li>
+            <li xml:id="list-of-definitions-303-01"><title>303·01</title>
+                <p><m>\mu/\nu</m></p></li>
+            <!-- 303·02: the 0 is worn at its top and foot (it looks like "()"); read as 0. -->
+            <li xml:id="list-of-definitions-303-02"><title>303·02</title>
+                <p><m>0_q</m></p></li>
+            <li xml:id="list-of-definitions-303-03"><title>303·03</title>
+                <p><m>\infty_q</m></p></li>
+            <li xml:id="list-of-definitions-303-04"><title>303·04</title>
+                <p><m>\mathrm{Rat}</m></p></li>
+            <li xml:id="list-of-definitions-303-05"><title>303·05</title>
+                <p><m>\mathrm{Rat\ def}</m></p></li>
+            <li xml:id="list-of-definitions-304-01"><title>304·01</title>
+                <p><m>X \lt_r Y</m></p></li>
+            <li xml:id="list-of-definitions-304-02"><title>304·02</title>
+                <p><m>H</m></p></li>
+            <li xml:id="list-of-definitions-304-03"><title>304·03</title>
+                <p><m>H'</m></p></li>
+            <li xml:id="list-of-definitions-305-01"><title>305·01</title>
+                <p><m>X \times_s Y</m></p></li>
+            <li xml:id="list-of-definitions-306-01"><title>306·01</title>
+                <p><m>X +_s Y</m></p></li>
+            <li xml:id="list-of-definitions-307-01"><title>307·01</title>
+                <p><m>\mathrm{Rat}_n</m></p></li>
+            <li xml:id="list-of-definitions-307-011"><title>307·011</title>
+                <p><m>\mathrm{Rat}_g</m></p></li>
+            <li xml:id="list-of-definitions-307-02"><title>307·02</title>
+                <p><m>\lt_n</m></p></li>
+            <li xml:id="list-of-definitions-307-021"><title>307·021</title>
+                <p><m>\gt_n</m></p></li>
+            <li xml:id="list-of-definitions-307-03"><title>307·03</title>
+                <p><m>\lt_g</m></p></li>
+            <li xml:id="list-of-definitions-307-031"><title>307·031</title>
+                <p><m>\gt_g</m></p></li>
+            <li xml:id="list-of-definitions-307-04"><title>307·04</title>
+                <p><m>H_n</m></p></li>
+            <li xml:id="list-of-definitions-307-05"><title>307·05</title>
+                <p><m>H_g</m></p></li>
+            <li xml:id="list-of-definitions-308-01"><title>308·01</title>
+                <p><m>X -_s Y</m></p></li>
+            <!-- page 674 (PDF 726) -->
+            <li xml:id="list-of-definitions-308-02"><title>308·02</title>
+                <p><m>X +_g Y</m></p></li>
+            <li xml:id="list-of-definitions-309-01"><title>309·01</title>
+                <p><m>X \times_g Y</m></p></li>
+            <li xml:id="list-of-definitions-310-01"><title>310·01</title>
+                <p><m>\Theta</m></p></li>
+            <li xml:id="list-of-definitions-310-011"><title>310·011</title>
+                <p><m>\Theta'</m></p></li>
+            <li xml:id="list-of-definitions-310-02"><title>310·02</title>
+                <p><m>\Theta_n</m></p></li>
+            <li xml:id="list-of-definitions-310-021"><title>310·021</title>
+                <p><m>\Theta_n{}'</m></p></li>
+            <li xml:id="list-of-definitions-310-03"><title>310·03</title>
+                <p><m>\Theta_g</m></p></li>
+            <li xml:id="list-of-definitions-311-01"><title>311·01</title>
+                <p><m>\mathrm{concord} (\mu, \nu, \ldots)</m></p></li>
+            <li xml:id="list-of-definitions-311-02"><title>311·02</title>
+                <p><m>\mu +_p \nu</m></p></li>
+            <!-- 312·01: a speck after the number's full stop (not a mark of the text). -->
+            <li xml:id="list-of-definitions-312-01"><title>312·01</title>
+                <p><m>\mu -_p \nu</m></p></li>
+            <li xml:id="list-of-definitions-312-02"><title>312·02</title>
+                <p><m>\mu +_a \nu</m></p></li>
+            <li xml:id="list-of-definitions-313-01"><title>313·01</title>
+                <p><m>\mu \times_a \nu</m></p></li>
+            <li xml:id="list-of-definitions-314-01"><title>314·01</title>
+                <p><m>X +_r Y</m></p></li>
+            <li xml:id="list-of-definitions-314-02"><title>314·02</title>
+                <p><m>X \times_r Y</m></p></li>
+            <li xml:id="list-of-definitions-314-03"><title>314·03</title>
+                <p><m>\msign</m></p></li>
+            <li xml:id="list-of-definitions-314-04"><title>314·04</title>
+                <p><m>M +_{\sigma} N</m></p></li>
+            <li xml:id="list-of-definitions-314-05"><title>314·05</title>
+                <p><m>M \times_{\sigma} N</m></p></li>
+            <li xml:id="list-of-definitions-330-01"><title>330·01</title>
+                <p><m>\mathrm{cr}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-330-02"><title>330·02</title>
+                <p><m>\mathrm{Abel}</m></p></li>
+            <li xml:id="list-of-definitions-330-03"><title>330·03</title>
+                <p><m>\mathrm{fm}\text{‘}\alpha</m></p></li>
+            <li xml:id="list-of-definitions-330-04"><title>330·04</title>
+                <p><m>FM</m></p></li>
+            <li xml:id="list-of-definitions-330-05"><title>330·05</title>
+                <p><m>\kappa_{\iota}</m></p></li>
+            <li xml:id="list-of-definitions-331-01"><title>331·01</title>
+                <p><m>\mathrm{conx}\text{‘}\kappa</m></p></li>
+            <li xml:id="list-of-definitions-331-02"><title>331·02</title>
+                <p><m>FM\,\mathrm{conx}</m></p></li>
+            <li xml:id="list-of-definitions-332-01"><title>332·01</title>
+                <p><m>\mathrm{rep}_{\kappa}\text{‘}P</m></p></li>
+            <li xml:id="list-of-definitions-333-01"><title>333·01</title>
+                <p><m>\kappa_{\partial}</m></p></li>
+            <li xml:id="list-of-definitions-333-011"><title>333·011</title>
+                <p><m>\kappa_{\iota\dot{\partial}}</m></p></li>
+            <li xml:id="list-of-definitions-333-02"><title>333·02</title>
+                <p><m>FM\,\mathrm{ap}</m></p></li>
+            <li xml:id="list-of-definitions-333-03"><title>333·03</title>
+                <p><m>FM\,\mathrm{ap\ conx}</m></p></li>
+            <li xml:id="list-of-definitions-334-01"><title>334·01</title>
+                <p><m>\mathrm{trs}\text{‘}\kappa</m></p></li>
+            <li xml:id="list-of-definitions-334-02"><title>334·02</title>
+                <p><m>FM\,\mathrm{trs}</m></p></li>
+            <li xml:id="list-of-definitions-334-03"><title>334·03</title>
+                <p><m>FM\,\mathrm{connex}</m></p></li>
+            <li xml:id="list-of-definitions-334-04"><title>334·04</title>
+                <p><m>FM\,\mathrm{sr}</m></p></li>
+            <li xml:id="list-of-definitions-334-05"><title>334·05</title>
+                <p><m>FM\,\mathrm{asym}</m></p></li>
+            <li xml:id="list-of-definitions-335-01"><title>335·01</title>
+                <p><m>\mathrm{init}\text{‘}\kappa</m></p></li>
+            <li xml:id="list-of-definitions-335-02"><title>335·02</title>
+                <p><m>FM\,\mathrm{init}</m></p></li>
+            <li xml:id="list-of-definitions-336-01"><title>336·01</title>
+                <p><m>V_{\kappa}</m></p></li>
+            <li xml:id="list-of-definitions-336-011"><title>336·011</title>
+                <p><m>U_{\kappa}</m></p></li>
+            <li xml:id="list-of-definitions-336-02"><title>336·02</title>
+                <p><m>A_a</m></p></li>
+            <li xml:id="list-of-definitions-351-01"><title>351·01</title>
+                <p><m>FM\,\mathrm{subm}</m></p></li>
+            <li xml:id="list-of-definitions-352-01"><title>352·01</title>
+                <p><m>T_{\kappa}</m></p></li>
+            <li xml:id="list-of-definitions-352-02"><title>352·02</title>
+                <p><m>T_{\kappa\iota}</m></p></li>
+            <li xml:id="list-of-definitions-353-01"><title>353·01</title>
+                <p><m>FM\,\mathrm{rt}</m></p></li>
+            <li xml:id="list-of-definitions-353-02"><title>353·02</title>
+                <p><m>FM\,\mathrm{cx}</m></p></li>
+            <li xml:id="list-of-definitions-353-03"><title>353·03</title>
+                <p><m>FM\,\mathrm{rt\ cx}</m></p></li>
+            <li xml:id="list-of-definitions-354-01"><title>354·01</title>
+                <p><m>\kappa_g</m></p></li>
+            <li xml:id="list-of-definitions-354-02"><title>354·02</title>
+                <p><m>\mathrm{cx}_a\text{‘}\lambda</m></p></li>
+            <li xml:id="list-of-definitions-354-03"><title>354·03</title>
+                <p><m>FM\,\mathrm{grp}</m></p></li>
+            <li xml:id="list-of-definitions-356-01"><title>356·01</title>
+                <p><m>X_{\kappa}</m></p></li>
+            <li xml:id="list-of-definitions-370-01"><title>370·01</title>
+                <p><m>FM\,\mathrm{cycl}</m></p></li>
+            <li xml:id="list-of-definitions-370-02"><title>370·02</title>
+                <p><m>K_{\kappa}</m></p></li>
+            <li xml:id="list-of-definitions-370-03"><title>370·03</title>
+                <p><m>I_{\kappa}</m></p></li>
+            <li xml:id="list-of-definitions-371-01"><title>371·01</title>
+                <p><m>W_{\kappa}</m></p></li>
+            <li xml:id="list-of-definitions-372-01"><title>372·01</title>
+                <p><m>\nu_{\kappa}</m></p></li>
+            <li xml:id="list-of-definitions-373-01"><title>373·01</title>
+                <p><m>M_{\nu\kappa}</m> Dft [*373<mdash/>5]</p></li>
+            <li xml:id="list-of-definitions-373-02"><title>373·02</title>
+                <p><m>\mathrm{Prime}</m></p></li>
+            <li xml:id="list-of-definitions-373-03"><title>373·03</title>
+                <p><m>(S, \nu)</m> Dft [*373<mdash/>5]</p></li>
+            <li xml:id="list-of-definitions-375-01"><title>375·01</title>
+                <p><m>(\mu/\nu)_{\kappa}</m></p></li>
+        </dl>
+    </p>
+
+    <!-- The printer's imprint at the foot of the page, set in small capitals. -->
+    <p>
+        Cambridge: Reprinted by Photographic Process for the University Press
     </p>
 </appendix>
