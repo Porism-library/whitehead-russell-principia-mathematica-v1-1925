@@ -1,8 +1,429 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *1. Primitive Ideas and Propositions -->
 <chapter xml:id="star-1" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*1. PRIMITIVE IDEAS AND PROPOSITIONS"; the star number is the chapter's label. -->
     <title>Primitive Ideas and Propositions</title>
-    <p>
-        Not yet transcribed (printed pages 91-97).
-    </p>
+
+    <introduction>
+        <!-- page 91 (PDF 143) -->
+        <p>
+            Since all definitions of terms are effected by means of other terms, every
+            system of definitions which is not circular must start from a certain apparatus
+            of undefined terms. It is to some extent optional what ideas we take as
+            undefined in mathematics; the motives guiding our choice will be (1) to
+            make the number of undefined ideas as small as possible, (2) as between two
+            systems in which the number is equal, to choose the one which seems the
+            simpler and easier. We know no way of proving that such and such a system
+            of undefined ideas contains as few as will give such and such results<!-- Original: footnote * --><fn>The recognized methods of proving independence are not applicable, without reserve, to
+            fundamentals. Cf. <pubtitle>Principles of Mathematics</pubtitle>, § 17. What is there said concerning primitive
+            propositions applies with even greater force to primitive ideas.</fn>. Hence
+            we can only say that such and such ideas are undefined in such and such
+            a system, not that they are indefinable. Following Peano, we shall call the
+            undefined ideas and the undemonstrated propositions <em>primitive</em> ideas and
+            <em>primitive</em> propositions respectively. The primitive ideas are <em>explained</em> by means
+            of descriptions intended to point out to the reader what is meant; but the
+            explanations do not constitute definitions, because they really involve the ideas
+            they explain.
+        </p>
+        <p>
+            In the present number, we shall first enumerate the primitive ideas
+            required in this section; then we shall define <em>implication</em>; and then we
+            shall enunciate the primitive propositions required in this section. Every
+            definition or proposition in the work has a number, for purposes of reference.
+            Following Peano, we use numbers having a decimal as well as an integral
+            part, in order to be able to insert new propositions between any two. A change
+            in the integral part of the number will be used to correspond to a new
+            chapter. Definitions will generally have numbers whose decimal part is less
+            than 1, and will be usually put at the beginning of chapters. In references,
+            the integral parts of the numbers of propositions will be distinguished by
+            being preceded by a star; thus <q>*1·01</q> will mean the definition or proposition
+            so numbered, and <q>*1</q> will mean the chapter in which propositions have
+            numbers whose integral part is 1, <em>i.e.</em> the present chapter. Chapters will
+            generally be called <q>numbers.</q>
+        </p>
+    </introduction>
+
+    <!-- Original: unnumbered heading "Primitive Ideas." (small capitals), page 91 -->
+    <section xml:id="star-1-section-primitive-ideas">
+        <title>Primitive Ideas</title>
+        <p>
+            (1) <em>Elementary propositions.</em> By an <q>elementary</q> proposition we mean
+            one which does not involve any variables, or, in other language, one which
+            does not involve such words as <q>all,</q> <q>some,</q> <q>the</q> or equivalents for such
+            words. A proposition such as <q>this is red,</q> where <q>this</q> is something given
+            in sensation, will be elementary. Any combination of given elementary
+            propositions by means of negation, disjunction or conjunction (see below) will
+            <!-- page 92 (PDF 144) -->
+            be elementary. In the primitive propositions of the present number, and
+            therefore in the deductions from these primitive propositions in <xref ref="star-2" text="custom">*2</xref><mdash/><xref ref="star-5" text="custom">*5</xref>, the
+            letters <m>p</m>, <m>q</m>, <m>r</m>, <m>s</m> will be used to denote elementary propositions.
+        </p>
+        <p>
+            (2) <em>Elementary propositional functions.</em> By an <q>elementary propositional
+            function</q> we shall mean an expression containing an undetermined constituent,
+            <em>i.e.</em> a variable, or several such constituents, and such that, when the
+            undetermined constituent or constituents are determined, <em>i.e.</em> when values are
+            assigned to the variable or variables, the resulting value of the expression
+            in question is an elementary proposition. Thus if <m>p</m> is an undetermined
+            elementary proposition, <q>not-<m>p</m></q> is an elementary propositional function.
+        </p>
+        <p>
+            We shall show in <xref ref="star-9" text="custom">*9</xref> how to extend the results of this and the following
+            numbers (<xref ref="star-1" text="custom">*1</xref><mdash/><xref ref="star-5" text="custom">*5</xref>) to propositions which are not elementary.
+        </p>
+        <p>
+            (3) <em>Assertion.</em> Any proposition may be either asserted or merely considered.
+            If I say <q>Caesar died,</q> I assert the proposition <q>Caesar died,</q>
+            if I say <q><sq>Caesar died</sq> is a proposition,</q> I make a different assertion, and
+            <q>Caesar died</q> is no longer asserted, but merely considered. Similarly in a
+            hypothetical proposition, <em>e.g.</em> <q>if <m>a = b</m>, then <m>b = a</m>,</q> we have two unasserted
+            propositions, namely <q><m>a = b</m></q> and <q><m>b = a</m>,</q> while what <em>is</em> asserted is that the
+            first of these implies the second. In language, we indicate when a proposition
+            is merely considered by <q><em>if</em> so-and-so</q> or <q><em>that</em> so-and-so</q> or merely by
+            inverted commas. In symbols, if <m>p</m> is a proposition, <m>p</m> by itself will stand
+            for the unasserted proposition, while the asserted proposition will be designated
+            by
+            <!-- The display is printed inside quotation marks, which MathJax and LaTeX set here as text. -->
+            <md>
+                <mrow>\text{“}\vdash \mathpunct{.} p\text{.”}</mrow>
+            </md>
+            The sign <q><m>\vdash</m></q> is called the assertion-sign<!-- Original: footnote * --><fn>We have adopted both the idea and the symbol of assertion from Frege.</fn>; it may be read <q>it is true that</q>
+            (although philosophically this is not exactly what it means). The dots after
+            the assertion-sign indicate its range; that is to say, everything following is
+            asserted until we reach either an equal number of dots preceding a sign
+            of implication or the end of the sentence. Thus <q><m>\vdash : p \mathpunct{.} \supset \mathpunct{.} q</m></q> means <q>it is
+            true that <m>p</m> implies <m>q</m>,</q> whereas <q><m>\vdash \mathpunct{.} p \mathpunct{.} \supset \vdash \mathpunct{.} q</m></q> means <q><m>p</m> is true; therefore
+            <m>q</m> is true.</q><!-- Original: footnote †, printed inside the quotation, before its full stop ("true†."); PreTeXt allows no fn inside q --><fn>Cf. <pubtitle>Principles of Mathematics</pubtitle>, § 38.</fn> The first of these does not necessarily involve the truth either
+            of <m>p</m> or of <m>q</m>, while the second involves the truth of both.
+        </p>
+        <p>
+            (4) <em>Assertion of a propositional function.</em> Besides the assertion of
+            definite propositions, we need what we shall call <q>assertion of a propositional
+            function.</q> The general notion of asserting <em>any</em> propositional function is
+            not used until <xref ref="star-9" text="custom">*9</xref>, but we use at once the notion of asserting various special
+            <em>elementary</em> propositional functions. Let <m>\phi x</m> be a propositional function whose
+            argument is <m>x</m>; then we may assert <m>\phi x</m> without assigning a value to <m>x</m>.
+            This is done, for example, when the law of identity is asserted in the form
+            <q><m>A</m> is <m>A</m>.</q> Here <m>A</m> is left undetermined, because, however <m>A</m> may be
+            determined,
+            <!-- page 93 (PDF 145) -->
+            the result will be true. Thus when we assert <m>\phi x</m>, leaving <m>x</m> undetermined,
+            we are asserting an ambiguous value of our function. This is only legitimate
+            if, however the ambiguity may be determined, the result will be true. Thus
+            take, as an illustration, the primitive proposition <xref ref="star-1-prop-1-2" text="custom">*1·2</xref> below, namely
+            <!-- The display is printed inside quotation marks, which MathJax and LaTeX set here as text. -->
+            <md>
+                <mrow>\text{“}\vdash : p \vee p \mathpunct{.} \supset \mathpunct{.} p\text{,”}</mrow>
+            </md>
+            <em>i.e.</em> <q><sq><m>p</m> or <m>p</m></sq> implies <m>p</m>.</q> Here <m>p</m> may be <em>any</em> elementary proposition: by
+            leaving <m>p</m> undetermined, we obtain an assertion which can be applied to any
+            particular elementary proposition. Such assertions are like the particular
+            enunciations in Euclid: when it is said <q>let <m>ABC</m> be an isosceles triangle;
+            then the angles at the base will be equal,</q> what is said applies to <em>any</em> isosceles
+            triangle; it is stated concerning <em>one</em> triangle, but not concerning a definite
+            one. All the assertions in the present work, with a very few exceptions, assert
+            propositional functions, not definite propositions.
+        </p>
+        <p>
+            As a matter of fact, no constant elementary proposition will occur in the
+            present work, or can occur in any work which employs only logical ideas.
+            The ideas and propositions of logic are all <em>general</em>: an assertion (for example)
+            which is true of Socrates but not of Plato, will not belong to logic<!-- Original: footnote * --><fn>When we say that a proposition <q>belongs to logic,</q> we mean that it can be expressed in
+            terms of the primitive ideas of logic. We do not mean that logic <em>applies</em> to it, for that would of
+            course be true of any proposition.</fn>, and if an
+            assertion which is true of both is to occur in logic, it must not be made
+            concerning either, but concerning a variable <m>x</m>. In order to obtain, in logic,
+            a definite proposition instead of a propositional function, it is necessary to
+            take some propositional function and assert that it is true always or sometimes,
+            <em>i.e.</em> with all possible values of the variable or with some possible value.
+            Thus, giving the name <q>individual</q> to whatever there is that is neither
+            a proposition nor a function, the proposition <q>every individual is identical
+            with itself</q> or the proposition <q>there are individuals</q> will be a proposition
+            belonging to logic. But these propositions are not elementary.
+        </p>
+        <p>
+            (5) <em>Negation.</em> If <m>p</m> is any proposition, the proposition <q>not-<m>p</m>,</q> or <q><m>p</m> is
+            false,</q> will be represented by <q><m>\sim p</m>.</q> For the present, <m>p</m> must be an <em>elementary</em>
+            proposition.
+        </p>
+        <p>
+            (6) <em>Disjunction.</em> If <m>p</m> and <m>q</m> are any propositions, the proposition <q><m>p</m> or <m>q</m>,</q>
+            <em>i.e.</em> <q>either <m>p</m> is true or <m>q</m> is true,</q> where the alternatives are to be not
+            mutually exclusive, will be represented by
+            <!-- The display is printed inside quotation marks, which MathJax and LaTeX set here as text. -->
+            <md>
+                <mrow>\text{“}p \vee q\text{.”}</mrow>
+            </md>
+            This is called the <em>disjunction</em> or the <em>logical sum</em> of <m>p</m> and <m>q</m>. Thus <q><m>\sim p \vee q</m></q>
+            will mean <q><m>p</m> is false or <m>q</m> is true</q>; <q><m>\sim (p \vee q)</m></q> will mean <q>it is false that
+            either <m>p</m> or <m>q</m> is true,</q> which is equivalent to <q><m>p</m> and <m>q</m> are both false</q>;
+            <q><m>\sim (\sim p \vee \sim q)</m></q> will mean <q>it is false that either <m>p</m> is false or <m>q</m> is false,</q> which
+            is equivalent to <q><m>p</m> and <m>q</m> are both true</q>; and so on. For the present, <m>p</m> and
+            <m>q</m> must be elementary propositions.
+        </p>
+        <!-- page 94 (PDF 146) -->
+        <p>
+            The above are all the primitive ideas required in the theory of deduction.
+            Other primitive ideas will be introduced in <xref ref="star-9" text="custom">Section B</xref>.<!-- XREF: Section B of Part I (Theory of Apparent Variables), whose heading opens star-9 -->
+        </p>
+        <p>
+            <em>Definition of Implication.</em> When a proposition <m>q</m> follows from a proposition
+            <m>p</m>, so that if <m>p</m> is true, <m>q</m> must also be true, we say that <m>p</m> <em>implies</em> <m>q</m>. The idea
+            of implication, in the form in which we require it, can be defined. The meaning
+            to be given to implication in what follows may at first sight appear somewhat
+            artificial; but although there are other legitimate meanings, the one here
+            adopted is very much more convenient for our purposes than any of its rivals.
+            The essential property that we require of implication is this: <q>What is
+            implied by a true proposition is true.</q> It is in virtue of this property that
+            implication yields proofs. But this property by no means determines whether
+            anything, and if so what, is implied by a false proposition. What it does
+            determine is that, if <m>p</m> implies <m>q</m>, then it cannot be the case that <m>p</m> is true and
+            <m>q</m> is false, <em>i.e.</em> it must be the case that either <m>p</m> is false or <m>q</m> is true. The most
+            convenient interpretation of implication is to say, conversely, that if either <m>p</m>
+            is false or <m>q</m> is true, then <q><m>p</m> implies <m>q</m></q> is to be true. Hence <q><m>p</m> implies <m>q</m></q>
+            is to be defined to mean: <q>Either <m>p</m> is false or <m>q</m> is true.</q> Hence we put:
+        </p>
+        <!-- Original: *1·01 (definition), set run-in after its number, as printed -->
+        <paragraphs xml:id="star-1-prop-1-01">
+            <title>*1·01</title>
+            <p>
+                <m>p \supset q \mathpunct{.} = \mathpunct{.} \sim p \vee q \qquad \text{Df.}</m>
+            </p>
+        </paragraphs>
+        <p>
+            Here the letters <q>Df</q> stand for <q>definition.</q> They and the sign of equality
+            together are to be regarded as forming one symbol, standing for <q>is defined
+            to mean.</q><!-- Original: footnote *, printed inside the quotation, before its full stop ("mean*."); PreTeXt allows no fn inside q --><fn>The sign of equality not followed by the letters <q>Df</q> will have a different meaning, to be
+            defined later.</fn> Whatever comes to the left of the sign of equality is defined to
+            mean the same as what comes to the right of it. Definition is not among the
+            primitive ideas, because definitions are concerned solely with the symbolism,
+            not with what is symbolised; they are introduced for practical convenience,
+            and are theoretically unnecessary.
+        </p>
+        <p>
+            In virtue of the above definition, when <q><m>p \supset q</m></q> holds, then either <m>p</m> is false
+            or <m>q</m> is true; hence if <m>p</m> is true, <m>q</m> must be true. Thus the above definition
+            preserves the essential characteristic of implication; it gives, in fact, the most
+            general meaning compatible with the preservation of this characteristic.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered heading "Primitive Propositions." (small capitals), page 94 -->
+    <section xml:id="star-1-section-primitive-propositions">
+        <title>Primitive Propositions</title>
+        <!-- Original: *1·1 (primitive proposition) -->
+        <paragraphs xml:id="star-1-prop-1-1">
+            <title>*1·1</title>
+            <p>
+                Anything implied by a true elementary proposition is true. Pp<!-- Original: footnote † --><fn>The letters <q>Pp</q> stand for <q>primitive proposition,</q> as with Peano.</fn>.
+            </p>
+        </paragraphs>
+        <p>
+            The above principle will be extended in <xref ref="star-9" text="custom">*9</xref> to propositions which are not
+            elementary. It is not the same as <q><em>if</em> <m>p</m> is true, then <em>if</em> <m>p</m> implies <m>q</m>, <m>q</m> is true.</q>
+            This is a true proposition, but it holds equally when <m>p</m> is not true and when <m>p</m>
+            does not imply <m>q</m>. It does not, like the principle we are concerned with, enable
+            us to assert <m>q</m> simply, without any hypothesis. We cannot express the principle
+            symbolically, partly because any symbolism in which <m>p</m> is variable only gives
+            the <em>hypothesis</em> that <m>p</m> is true, not the <em>fact</em> that it is true<!-- Original: footnote ‡ --><fn>For further remarks on this principle, cf. <pubtitle>Principles of Mathematics</pubtitle>, § 38.</fn>.
+        </p>
+        <!-- page 95 (PDF 147) -->
+        <p>
+            The above principle is used whenever we have to deduce a <em>proposition</em>
+            from a <em>proposition</em>. But the immense majority of the assertions in the
+            present work are assertions of propositional functions, <em>i.e.</em> they contain an
+            undetermined variable. Since the assertion of a propositional function is a
+            different primitive idea from the assertion of a proposition, we require a
+            primitive proposition different from <xref ref="star-1-prop-1-1" text="custom">*1·1</xref>, though allied to it, to enable us to
+            deduce the assertion of a propositional function <q><m>\psi x</m></q> from the assertions of
+            the two propositional functions <q><m>\phi x</m></q> and <q><m>\phi x \supset \psi x</m>.</q> This primitive proposition
+            is as follows:
+        </p>
+        <!-- Original: *1·11 (primitive proposition) -->
+        <paragraphs xml:id="star-1-prop-1-11">
+            <title>*1·11</title>
+            <p>
+                When <m>\phi x</m> can be asserted, where <m>x</m> is a real variable, and <m>\phi x \supset \psi x</m> can
+                be asserted, where <m>x</m> is a real variable, then <m>\psi x</m> can be asserted, where <m>x</m> is a
+                real variable. Pp.
+            </p>
+        </paragraphs>
+        <p>
+            This principle is also to be assumed for functions of several variables.
+        </p>
+        <p>
+            Part of the importance of the above primitive proposition is due to the
+            fact that it expresses in the symbolism a result following from the theory of
+            types, which requires symbolic recognition. Suppose we have the two assertions
+            of <em>propositional functions</em> <q><m>\vdash \mathpunct{.} \phi x</m></q> and <q><m>\vdash \mathpunct{.} \phi x \supset \psi x</m></q>; then the <q><m>x</m></q> in <m>\phi x</m> is
+            not absolutely anything, but anything for which as argument the function <q><m>\phi x</m></q>
+            is significant; similarly in <q><m>\phi x \supset \psi x</m></q> the <m>x</m> is anything for which <q><m>\phi x \supset \psi x</m></q>
+            is significant. Apart from some axiom, we do not know that the <m>x</m>'s for which
+            <q><m>\phi x \supset \psi x</m></q> is significant are the same as those for which <q><m>\phi x</m></q> is significant.
+            The primitive proposition <xref ref="star-1-prop-1-11" text="custom">*1·11</xref>, by securing that, as the result of the assertions
+            of the <em>propositional functions</em> <q><m>\phi x</m></q> and <q><m>\phi x \supset \psi x</m>,</q> the propositional function
+            <q><m>\psi x</m></q> can also be asserted, secures partial symbolic recognition, in the form most
+            useful in actual deductions, of an important principle which follows from the
+            theory of types, namely that, if there is any one argument <m>a</m> for which both
+            <q><m>\phi a</m></q> and <q><m>\psi a</m></q> are significant, then the range of arguments for which <q><m>\phi x</m></q>
+            is significant is the same as the range of arguments for which <q><m>\psi x</m></q> is significant.
+            It is obvious that, if the propositional function <q><m>\phi x \supset \psi x</m></q> can be
+            asserted, there must be arguments <m>a</m> for which <q><m>\phi a \supset \psi a</m></q> is significant, and
+            for which, therefore, <q><m>\phi a</m></q> and <q><m>\psi a</m></q> must be significant. Hence, by our
+            principle, the values of <m>x</m> for which <q><m>\phi x</m></q> is significant are the same as those
+            for which <q><m>\psi x</m></q> is significant, <em>i.e.</em> the type of possible arguments for <m>\phi \hat{x}</m> (cf.
+            p. 15<!-- XREF: page 15 (PDF 67), intro-ch1, on the notation φx̂ -->) is the same as that of possible arguments for <m>\psi \hat{x}</m>. The primitive proposition
+            <xref ref="star-1-prop-1-11" text="custom">*1·11</xref>, since it states a practically important consequence of this fact,
+            is called the <q>axiom of identification of type.</q>
+        </p>
+        <p>
+            Another consequence of the principle that, if there is an argument <m>a</m> for
+            which both <m>\phi a</m> and <m>\psi a</m> are significant, then <m>\phi x</m> is significant whenever <m>\psi x</m> is
+            significant, and vice versa, will be given in the <q>axiom of identification of real
+            variables,</q> introduced in <xref ref="star-1-prop-1-72" text="custom">*1·72</xref>. These two propositions, <xref ref="star-1-prop-1-11" text="custom">*1·11</xref> and <xref ref="star-1-prop-1-72" text="custom">*1·72</xref>, give
+            what is symbolically essential to the conduct of demonstrations in accordance
+            with the theory of types.
+        </p>
+        <!-- page 96 (PDF 148) -->
+        <p>
+            The above proposition <xref ref="star-1-prop-1-11" text="custom">*1·11</xref> is used in every inference from one asserted
+            propositional function to another. We will illustrate the use of this proposition
+            by setting forth at length the way in which it is first used, in the proof of
+            *2·06.<!-- XREF: *2·06, in star-2 --> That proposition is
+            <!-- The display is printed inside quotation marks, which MathJax and LaTeX set here as text. -->
+            <md>
+                <mrow>\text{“}\vdash :. p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r\text{.”}</mrow>
+            </md>
+            We have already proved, in *2·05,<!-- XREF: *2·05, in star-2 --> the proposition
+            <md>
+                <mrow>\vdash :. q \supset r \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r.</mrow>
+            </md>
+            It is obvious that *2·06<!-- XREF: *2·06, in star-2 --> results from *2·05<!-- XREF: *2·05, in star-2 --> by means of *2·04,<!-- XREF: *2·04, in star-2 --> which is
+            <md>
+                <mrow>\vdash :. p \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset : q \mathpunct{.} \supset \mathpunct{.} p \supset r.</mrow>
+            </md>
+            For if, in this proposition, we replace <m>p</m> by <m>q \supset r</m>, <m>q</m> by <m>p \supset q</m>, and <m>r</m> by <m>p \supset r</m>,
+            we obtain, as an instance of *2·04,<!-- XREF: *2·04, in star-2 --> the proposition
+            <!-- Original: (1), printed with a comma after it -->
+            <md>
+                <mrow xml:id="star-1-equation-instance">\vdash :: q \supset r \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r :. \supset :. p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r \tag*{(1),}</mrow>
+            </md>
+            and here the hypothesis is asserted by *2·05.<!-- XREF: *2·05, in star-2 --> Thus our primitive proposition
+            <xref ref="star-1-prop-1-11" text="custom">*1·11</xref> enables us to assert the conclusion.
+        </p>
+        <!-- Original: *1·2 (primitive proposition, "Taut") -->
+        <paragraphs xml:id="star-1-prop-1-2">
+            <title>*1·2</title>
+            <p>
+                <m>\vdash : p \vee p \mathpunct{.} \supset \mathpunct{.} p \qquad \text{Pp.}</m>
+            </p>
+        </paragraphs>
+        <p>
+            This proposition states: <q>If either <m>p</m> is true or <m>p</m> is true, then <m>p</m> is true.</q>
+            It is called the <q>principle of tautology,</q> and will be quoted by the abbreviated
+            title of <q>Taut.</q> It is convenient, for purposes of reference, to give names to
+            a few of the more important propositions; in general, propositions will be
+            referred to by their numbers.
+        </p>
+        <!-- Original: *1·3 (primitive proposition, "Add") -->
+        <paragraphs xml:id="star-1-prop-1-3">
+            <title>*1·3</title>
+            <p>
+                <m>\vdash : q \mathpunct{.} \supset \mathpunct{.} p \vee q \qquad \text{Pp.}</m>
+            </p>
+        </paragraphs>
+        <p>
+            This principle states: <q>If <m>q</m> is true, then <sq><m>p</m> or <m>q</m></sq> is true.</q> Thus <em>e.g.</em> if <m>q</m> is
+            <q>to-day is Wednesday</q> and <m>p</m> is <q>to-day is Tuesday,</q> the principle states:
+            <q>If to-day is Wednesday, then to-day is either Tuesday or Wednesday.</q> It
+            is called the <q>principle of addition,</q> because it states that if a proposition is
+            true, any alternative may be added without making it false. The principle
+            will be referred to as <q>Add.</q>
+        </p>
+        <!-- Original: *1·4 (primitive proposition, "Perm") -->
+        <paragraphs xml:id="star-1-prop-1-4">
+            <title>*1·4</title>
+            <p>
+                <m>\vdash : p \vee q \mathpunct{.} \supset \mathpunct{.} q \vee p \qquad \text{Pp.}</m>
+            </p>
+        </paragraphs>
+        <p>
+            This principle states that <q><m>p</m> or <m>q</m></q> implies <q><m>q</m> or <m>p</m>.</q> It states the
+            permutative law for logical addition of propositions, and will be called the
+            <q>principle of permutation.</q> It will be referred to as <q>Perm.</q>
+        </p>
+        <!-- Original: *1·5 (primitive proposition, "Assoc") -->
+        <paragraphs xml:id="star-1-prop-1-5">
+            <title>*1·5</title>
+            <p>
+                <m>\vdash : p \vee (q \vee r) \mathpunct{.} \supset \mathpunct{.} q \vee (p \vee r) \qquad \text{Pp.}</m>
+            </p>
+        </paragraphs>
+        <p>
+            This principle states: <q>If either <m>p</m> is true, or <sq><m>q</m> or <m>r</m></sq> is true, then either
+            <m>q</m> is true, or <sq><m>p</m> or <m>r</m></sq> is true.</q> It is a form of the associative law for logical
+            addition, and will be called the <q>associative principle.</q> It will be referred to
+            as <q>Assoc.</q> The proposition
+            <md>
+                <mrow>p \vee (q \vee r) \mathpunct{.} \supset \mathpunct{.} (p \vee q) \vee r,</mrow>
+            </md>
+            which would be the natural form for the associative law, has less deductive
+            power, and is therefore not taken as a primitive proposition.
+        </p>
+        <!-- page 97 (PDF 149) -->
+        <!-- Original: *1·6 (primitive proposition, "Sum") -->
+        <paragraphs xml:id="star-1-prop-1-6">
+            <title>*1·6</title>
+            <p>
+                <m>\vdash :. q \supset r \mathpunct{.} \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} p \vee r \qquad \text{Pp.}</m>
+            </p>
+        </paragraphs>
+        <p>
+            This principle states: <q>If <m>q</m> implies <m>r</m>, then <sq><m>p</m> or <m>q</m></sq> implies <sq><m>p</m> or <m>r</m>.</sq></q> In
+            other words, in an implication, an alternative may be added to both premiss
+            and conclusion without impairing the truth of the implication. The principle
+            will be called the <q>principle of summation,</q> and will be referred to as <q>Sum.</q>
+        </p>
+        <!-- Original: *1·7 (primitive proposition) -->
+        <paragraphs xml:id="star-1-prop-1-7">
+            <title>*1·7</title>
+            <p>
+                If <m>p</m> is an elementary proposition, <m>\sim p</m> is an elementary proposition. Pp.
+            </p>
+        </paragraphs>
+        <!-- Original: *1·71 (primitive proposition) -->
+        <paragraphs xml:id="star-1-prop-1-71">
+            <title>*1·71</title>
+            <p>
+                If <m>p</m> and <m>q</m> are elementary propositions, <m>p \vee q</m> is an elementary proposition.
+                Pp.
+            </p>
+        </paragraphs>
+        <!-- Original: *1·72 (primitive proposition) -->
+        <paragraphs xml:id="star-1-prop-1-72">
+            <title>*1·72</title>
+            <p>
+                If <m>\phi p</m> and <m>\psi p</m> are elementary propositional functions which take
+                elementary propositions as arguments, <m>\phi p \vee \psi p</m> is an elementary propositional
+                function. Pp.
+            </p>
+        </paragraphs>
+        <p>
+            This axiom is to apply also to functions of two or more variables. It is
+            called the <q>axiom of identification of real variables.</q> It will be observed that
+            if <m>\phi</m> and <m>\psi</m> are functions which take arguments of different types, there is no
+            such function as <q><m>\phi x \vee \psi x</m>,</q> because <m>\phi</m> and <m>\psi</m> cannot significantly have the
+            same argument. A more general form of the above axiom will be given in <xref ref="star-9" text="custom">*9</xref>.
+        </p>
+        <p>
+            The use of the above axioms <xref ref="star-1-prop-1-7" text="custom">*1·7</xref><xref ref="star-1-prop-1-71" text="custom">·71</xref><xref ref="star-1-prop-1-72" text="custom">·72</xref> will generally be tacit. It is only
+            through them and the axioms of <xref ref="star-9" text="custom">*9</xref> that the theory of types explained in the
+            <xref ref="introduction" text="custom">Introduction</xref> becomes relevant, and any view of logic which justifies these
+            axioms justifies such subsequent reasoning as employs the theory of types.
+        </p>
+        <p>
+            This completes the list of primitive propositions required for the theory
+            of deduction as applied to elementary propositions.
+        </p>
+    </section>
 </chapter>
