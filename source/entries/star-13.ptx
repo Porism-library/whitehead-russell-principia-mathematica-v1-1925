@@ -326,7 +326,7 @@
         </p>
     </paragraphs>
     <p>
-        This proposition is useful in the theory of descriptions (<xref ref="star-14" text="custom">*14</xref>).
+        This proposition is useful in the theory of descriptions (*14<!-- XREF: *14, in star-14 -->).
     </p>
 
     <!-- page 171 (PDF 223) -->
@@ -427,7 +427,7 @@
     </paragraphs>
     <p>
         This proposition is the analogue, for two variables, of <xref ref="star-13-prop-13-195" text="custom">*13·195</xref>. It is frequently
-        used, especially in the theory of couples (<xref ref="star-54" text="custom">*54</xref>, <xref ref="star-55" text="custom">*55</xref>, <xref ref="star-56" text="custom">*56</xref>).
+        used, especially in the theory of couples (*54,<!-- XREF: *54, in star-54 --> *55,<!-- XREF: *55, in star-55 --> *56<!-- XREF: *56, in star-56 -->).
     </p>
     <p>
         The following proposition is useful in the theory of types. Its purpose is
