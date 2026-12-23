@@ -1,0 +1,18 @@
+entry: note-section-d
+decisions:
+  - pdf_page: 352
+    pdf_pages: [352, 353]
+    where: "paragraph (1), 'by the notation of *38'; and PDF 353, 'in virtue of the notation of *38'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-38 is still a placeholder; the live xref to it is replaced by the printed *38 with an XREF comment, at both places"
+  - pdf_page: 353
+    where: "first lines, 'by the method explained in *90 and *91'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-90 and star-91 are still placeholders; the live xrefs are replaced by the printed *90 and *91 with XREF comments"
+summary: "The only findings were three live xrefs (*38 twice, *90, *91) pointing at entries that are still placeholders. They are now the printed words with XREF comments. The scan text agrees with the rest of the transcription."
