@@ -1,0 +1,10 @@
+entry: intro-ch3
+decisions:
+  - pdf_page: 133
+    where: "(2) Classes, top of printed p. 81: paragraph beginning 'Thus “fα̂” stands for'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "p. 80 ends with the short line 'definiens.' and 'Thus' on p. 81 has the paragraph indent, like 'Also a predicative function' below it; a new paragraph now begins at 'Thus'"
+summary: "One finding, settled on the page images: the missing paragraph break at the top of printed p. 81 was real and is now in the file. Only one reviewer file (findings-claude.yml) was present, and there was no findings-checks.yml."

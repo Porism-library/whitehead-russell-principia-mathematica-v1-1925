@@ -2,7 +2,1254 @@
 <!-- Original: III. Incomplete Symbols -->
 <chapter xml:id="intro-ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Incomplete Symbols</title>
-    <p>
-        Not yet transcribed (printed pages 66-84).
-    </p>
+
+    <!-- The chapter has three parts, each begun by a run-in italic head with a printed     -->
+    <!-- number, "(1) Descriptions." and so on.  Each is a titled paragraphs element keeping -->
+    <!-- the printed label in its title, so no division is renumbered.                     -->
+    <!-- Notation, after transcription/conventions.md: the inverted iota of descriptions is -->
+    <!-- \text{℩}; negation {\sim}; dot groups \mathpunct{.}, :, :., ::; the class sign     -->
+    <!-- z with a circumflex is \hat{z}.                                                    -->
+
+    <!-- page 66 (PDF 118) -->
+    <!-- Original: (1) Descriptions, run-in head -->
+    <paragraphs xml:id="intro-ch3-descriptions">
+        <title>(1) Descriptions</title>
+
+        <p>
+            By an <q>incomplete</q> symbol we mean a symbol which
+            is not supposed to have any meaning in isolation, but is only defined in
+            certain contexts. In ordinary mathematics, for example, <m>\dfrac{d}{dx}</m> and <m>\displaystyle\int_a^b</m> are incomplete
+            symbols: something has to be supplied before we have anything
+            significant. Such symbols have what may be called a <q>definition in use.</q>
+            Thus if we put
+            <md>
+                <mrow>\nabla^2 = \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2} \quad \text{Df},</mrow>
+            </md>
+            we define the <em>use</em> of <m>\nabla^2</m>, but <m>\nabla^2</m> by itself remains without meaning. This distinguishes
+            such symbols from what (in a generalized sense) we may call <em>proper
+            names</em>: <q>Socrates,</q> for example, stands for a certain man, and therefore has
+            a meaning by itself, without the need of any context. If we supply a context,
+            as in <q>Socrates is mortal,</q> these words express a fact of which Socrates himself
+            is a constituent: there is a certain object, namely Socrates, which does
+            have the property of mortality, and this object is a constituent of the complex
+            fact which we assert when we say <q>Socrates is mortal.</q> But in other cases,
+            this simple analysis fails us. Suppose we say: <q>The round square does not
+            exist.</q> It seems plain that this is a true proposition, yet we cannot regard it
+            as denying the existence of a certain object called <q>the round square.</q> For
+            if there were such an object, it would exist: we cannot first assume that there
+            is a certain object, and then proceed to deny that there is such an object.
+            Whenever the grammatical subject of a proposition can be supposed not to
+            exist without rendering the proposition meaningless, it is plain that the
+            grammatical subject is not a proper name, <em>i.e.</em> not a name directly representing
+            some object. Thus in all such cases, the proposition must be capable of being
+            so analysed that what was the grammatical subject shall have disappeared.
+            Thus when we say <q>the round square does not exist,</q> we may, as a first
+            attempt at such analysis, substitute <q>it is false that there is an object <m>x</m> which
+            is both round and square.</q> Generally, when <q>the so-and-so</q> is said not to
+            exist, we have a proposition of the form<!-- Original: footnote * --><fn>Cf. pp. 30, 31.<!-- XREF: pages 30-31 (PDF 82-83), in intro-ch1 --></fn>
+            <md>
+                <mrow>\text{“}{\sim}\mathrm{E}\,!\,(\text{℩}x)(\phi x)\text{,”}</mrow>
+            </md>
+            <em>i.e.</em>
+            <md>
+                <mrow>{\sim}\{(\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c\},</mrow>
+            </md>
+            or some equivalent. Here the apparent grammatical subject <m>(\text{℩}x)(\phi x)</m> has
+            completely disappeared; thus in <q><m>{\sim}\mathrm{E}\,!\,(\text{℩}x)(\phi x)</m>,</q> <m>(\text{℩}x)(\phi x)</m> is an <em>incomplete</em>
+            symbol.
+        </p>
+
+        <!-- page 67 (PDF 119) -->
+        <p>
+            By an extension of the above argument, it can easily be shown that
+            <m>(\text{℩}x)(\phi x)</m> is <em>always</em> an incomplete symbol. Take, for example, the following
+            proposition: <q>Scott is the author of Waverley.</q> [Here <q>the author of
+            Waverley</q> is <m>(\text{℩}x)</m> (<m>x</m> wrote Waverley).] This proposition expresses an identity;
+            thus if <q>the author of Waverley</q> could be taken as a proper name, and supposed
+            to stand for some object <m>c</m>, the proposition would be <q>Scott is <m>c</m>.</q> But
+            if <m>c</m> is any one except Scott, this proposition is false; while if <m>c</m> <em>is</em> Scott, the
+            proposition is <q>Scott is Scott,</q> which is trivial, and plainly different from
+            <q>Scott is the author of Waverley.</q> Generalizing, we see that the proposition
+            <md>
+                <mrow>a = (\text{℩}x)(\phi x)</mrow>
+            </md>
+            is one which may be true or may be false, but is never merely trivial, like
+            <m>a = a</m>; whereas, if <m>(\text{℩}x)(\phi x)</m> were a proper name, <m>a = (\text{℩}x)(\phi x)</m> would necessarily
+            be either false or the same as the trivial proposition <m>a = a</m>. We may express
+            this by saying that <m>a = (\text{℩}x)(\phi x)</m> is not a value of the propositional function
+            <m>a = y</m>, from which it follows that <m>(\text{℩}x)(\phi x)</m> is not a value of <m>y</m>. But since <m>y</m>
+            may be anything, it follows that <m>(\text{℩}x)(\phi x)</m> is nothing. Hence, since in use it
+            has meaning, it must be an incomplete symbol.
+        </p>
+
+        <p>
+            It might be suggested that <q>Scott is the author of Waverley</q> asserts that
+            <q>Scott</q> and <q>the author of Waverley</q> are two names for the same object.
+            But a little reflection will show that this would be a mistake. For if that
+            were the meaning of <q>Scott is the author of Waverley,</q> what would be required
+            for its truth would be that Scott should have been <em>called</em> the author of
+            Waverley: if he had been so called, the proposition would be true, even if
+            some one else had written Waverley; while if no one called him so, the proposition
+            would be false, even if he had written Waverley. But in fact he was
+            the author of Waverley at a time when no one called him so, and he would
+            not have been the author if every one had called him so but some one else
+            had written Waverley. Thus the proposition <q>Scott is the author of Waverley</q>
+            is not a proposition about names, like <q>Napoleon is Bonaparte</q>; and this
+            illustrates the sense in which <q>the author of Waverley</q> differs from a true
+            proper name.
+        </p>
+
+        <p>
+            Thus all phrases (other than propositions) containing the word <em>the</em> (in the
+            singular) are incomplete symbols: they have a meaning in use, but not in
+            isolation. For <q>the author of Waverley</q> cannot mean the same as <q>Scott,</q>
+            or <q>Scott is the author of Waverley</q> would mean the same as <q>Scott is
+            Scott,</q> which it plainly does not; nor can <q>the author of Waverley</q> mean
+            anything other than <q>Scott,</q> or <q>Scott is the author of Waverley</q> would be
+            false. Hence <q>the author of Waverley</q> means nothing.
+        </p>
+
+        <p>
+            It follows from the above that we must not attempt to define <q><m>(\text{℩}x)(\phi x)</m>,</q>
+            but must define the <em>uses</em> of this symbol, <em>i.e.</em> the propositions in whose symbolic
+            expression it occurs. Now in seeking to define the uses of this symbol, it is
+            important to observe the import of propositions in which it occurs. Take as
+            <!-- page 68 (PDF 120) -->
+            an illustration: <q>The author of Waverley was a poet.</q> This implies (1) that
+            Waverley was written, (2) that it was written by one man, and not in collaboration,
+            (3) that the one man who wrote it was a poet. If any one of these fails,
+            the proposition is false. Thus <q>the author of <sq>Slawkenburgius on Noses</sq> was
+            a poet</q> is false, because no such book was ever written; <q>the author of <sq>The
+            Maid's Tragedy</sq> was a poet</q> is false, because this play was written by
+            Beaumont and Fletcher jointly. These two possibilities of falsehood do not
+            arise if we say <q>Scott was a poet.</q> Thus our interpretation of the uses of
+            <m>(\text{℩}x)(\phi x)</m> must be such as to allow for them. Now taking <m>\phi x</m> to replace
+            <q><m>x</m> wrote Waverley,</q> it is plain that any statement apparently about <m>(\text{℩}x)(\phi x)</m>
+            requires (1) <m>(\exists x) \mathpunct{.} (\phi x)</m> and (2) <m>\phi x \mathpunct{.} \phi y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y</m>; here (1) states that <em>at
+            least</em> one object satisfies <m>\phi x</m>, while (2) states that <em>at most</em> one object satisfies
+            <m>\phi x</m>. The two together are equivalent to
+            <md>
+                <mrow>(\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c,</mrow>
+            </md>
+            which we defined as
+            <md>
+                <mrow>\mathrm{E}\,!\,(\text{℩}x)(\phi x).</mrow>
+            </md>
+            Thus <q><m>\mathrm{E}\,!\,(\text{℩}x)(\phi x)</m></q> must be part of what is affirmed by any proposition
+            about <m>(\text{℩}x)(\phi x)</m>. If our proposition is <m>f\{(\text{℩}x)(\phi x)\}</m>, what is further affirmed is
+            <m>fc</m>, if <m>\phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c</m>. Thus we have
+            <md>
+                <mrow>f\{(\text{℩}x)(\phi x)\} \mathpunct{.} = : (\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : fc \quad \text{Df},</mrow>
+            </md>
+            <em>i.e.</em> <q>the <m>x</m> satisfying <m>\phi x</m> satisfies <m>fx</m></q> is to mean: <q>There is an object <m>c</m> such
+            that <m>\phi x</m> is true when, and only when, <m>x</m> is <m>c</m>, and <m>fc</m> is true,</q> or, more exactly:
+            <q>There is a <m>c</m> such that <sq><m>\phi x</m></sq> is always equivalent to <sq><m>x</m> is <m>c</m>,</sq> and <m>fc</m>.</q> In this,
+            <q><m>(\text{℩}x)(\phi x)</m></q> has completely disappeared; thus <q><m>(\text{℩}x)(\phi x)</m></q> is merely symbolic,
+            and does not directly represent an object, as single small Latin letters are
+            assumed to do<!-- Original: footnote * --><fn>We shall generally write <q><m>f(\text{℩}x)(\phi x)</m></q> rather than <q><m>f\{(\text{℩}x)(\phi x)\}</m></q> in future.</fn>.
+        </p>
+
+        <p>
+            The proposition <q><m>a = (\text{℩}x)(\phi x)</m></q> is easily shown to be equivalent to
+            <q><m>\phi x \mathpunct{.} \equiv_x \mathpunct{.} x = a</m>.</q> For, by the definition, it is
+            <md>
+                <mrow>(\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : a = c,</mrow>
+            </md>
+            <em>i.e.</em> <q>there is a <m>c</m> for which <m>\phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c</m>, and this <m>c</m> is <m>a</m>,</q> which is equivalent
+            to <q><m>\phi x \mathpunct{.} \equiv_x \mathpunct{.} x = a</m>.</q> Thus <q>Scott is the author of Waverley</q> is equivalent to:
+            <md>
+                <mrow>\text{“‘$x$ wrote Waverley’ is always equivalent to ‘$x$ is Scott,’”}</mrow>
+            </md>
+            <em>i.e.</em> <q><m>x</m> wrote Waverley</q> is true when <m>x</m> is Scott and false when <m>x</m> is not Scott.
+        </p>
+
+        <p>
+            Thus although <q><m>(\text{℩}x)(\phi x)</m></q> has no meaning by itself, it may be substituted
+            for <m>y</m> in any propositional function <m>fy</m>, and we get a significant proposition,
+            though not a value of <m>fy</m>.
+        </p>
+
+        <p>
+            When <m>f\{(\text{℩}x)(\phi x)\}</m>, as above defined, forms part of some other proposition,
+            we shall say that <m>(\text{℩}x)(\phi x)</m> has a <em>secondary</em> occurrence. When <m>(\text{℩}x)(\phi x)</m> has
+            a secondary occurrence, a proposition in which it occurs may be true even
+            when <m>(\text{℩}x)(\phi x)</m> does not exist. This applies, <em>e.g.</em> to the proposition: <q>There
+            <!-- page 69 (PDF 121) -->
+            is no such person as the King of France.</q> We may interpret this as
+            <md>
+                <mrow>{\sim}\{\mathrm{E}\,!\,(\text{℩}x)(\phi x)\},</mrow>
+            </md>
+            or as
+            <md>
+                <mrow>{\sim}\{(\exists c) \mathpunct{.} c = (\text{℩}x)(\phi x)\},</mrow>
+            </md>
+            if <q><m>\phi x</m></q> stands for <q><m>x</m> is King of France.</q> In either case, what is asserted is
+            that a proposition <m>p</m> in which <m>(\text{℩}x)(\phi x)</m> occurs is false, and this proposition <m>p</m>
+            is thus part of a larger proposition. The same applies to such a proposition
+            as the following: <q>If France were a monarchy, the King of France would be
+            of the House of Orleans.</q>
+        </p>
+
+        <p>
+            It should be observed that such a proposition as
+            <md>
+                <mrow>{\sim}f\{(\text{℩}x)(\phi x)\}</mrow>
+            </md>
+            is ambiguous; it may deny <m>f\{(\text{℩}x)(\phi x)\}</m>, in which case it will be true if
+            <m>(\text{℩}x)(\phi x)</m> does not exist, or it may mean
+            <md>
+                <mrow>(\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : {\sim}fc,</mrow>
+            </md>
+            in which case it can only be true if <m>(\text{℩}x)(\phi x)</m> exists. In ordinary language,
+            the latter interpretation would usually be adopted. For example, the proposition
+            <q>the King of France is not bald</q> would usually be rejected as false,
+            being held to mean <q>the King of France exists and is not bald,</q> rather than
+            <q>it is false that the King of France exists and is bald.</q> When <m>(\text{℩}x)(\phi x)</m>
+            exists, the two interpretations of the ambiguity give equivalent results; but
+            when <m>(\text{℩}x)(\phi x)</m> does not exist, one interpretation is true and one is false. It
+            is necessary to be able to distinguish these in our notation; and generally, if
+            we have such propositions as
+            <md>
+                <mrow>\psi(\text{℩}x)(\phi x) \mathpunct{.} \supset \mathpunct{.} p,</mrow>
+                <mrow>p \mathpunct{.} \supset \mathpunct{.} \psi(\text{℩}x)(\phi x),</mrow>
+                <mrow>\psi(\text{℩}x)(\phi x) \mathpunct{.} \supset \mathpunct{.} \chi(\text{℩}x)(\phi x),</mrow>
+            </md>
+            and so on, we must be able by our notation to distinguish whether the whole
+            or only part of the proposition concerned is to be treated as the <q><m>f(\text{℩}x)(\phi x)</m></q>
+            of our definition. For this purpose, we will put <q><m>[(\text{℩}x)(\phi x)]</m></q> followed by dots
+            at the beginning of the part (or whole) which is to be taken as <m>f(\text{℩}x)(\phi x)</m>, the
+            dots being sufficiently numerous to bracket off the <m>f(\text{℩}x)(\phi x)</m>; <em>i.e.</em> <m>f(\text{℩}x)(\phi x)</m>
+            is to be everything following the dots until we reach an equal number of dots
+            not signifying a logical product, or a greater number signifying a logical product,
+            or the end of the sentence, or the end of a bracket enclosing <q><m>[(\text{℩}x)(\phi x)]</m>.</q>
+            Thus
+            <md>
+                <mrow>[(\text{℩}x)(\phi x)] \mathpunct{.} \psi(\text{℩}x)(\phi x) \mathpunct{.} \supset \mathpunct{.} p</mrow>
+            </md>
+            will mean
+            <md>
+                <mrow>(\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : \psi c : \supset \mathpunct{.} p,</mrow>
+            </md>
+            but
+            <md>
+                <mrow>[(\text{℩}x)(\phi x)] : \psi(\text{℩}x)(\phi x) \mathpunct{.} \supset \mathpunct{.} p</mrow>
+            </md>
+            will mean
+            <md>
+                <mrow>(\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : \psi c \mathpunct{.} \supset \mathpunct{.} p.</mrow>
+            </md>
+            It is important to distinguish these two, for if <m>(\text{℩}x)(\phi x)</m> does not exist, the
+            first is true and the second false. Again
+            <md>
+                <mrow>[(\text{℩}x)(\phi x)] \mathpunct{.} {\sim}\psi(\text{℩}x)(\phi x)</mrow>
+            </md>
+            <!-- page 70 (PDF 122) -->
+            will mean
+            <md>
+                <mrow>(\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : {\sim}\psi c,</mrow>
+            </md>
+            while
+            <md>
+                <mrow>{\sim}\{[(\text{℩}x)(\phi x)] \mathpunct{.} \psi(\text{℩}x)(\phi x)\}</mrow>
+            </md>
+            will mean
+            <md>
+                <mrow>{\sim}\{(\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : \psi c\}.</mrow>
+            </md>
+            Here again, when <m>(\text{℩}x)(\phi x)</m> does not exist, the first is false and the second true.
+        </p>
+
+        <p>
+            In order to avoid this ambiguity in propositions containing <m>(\text{℩}x)(\phi x)</m>, we
+            amend our definition, or rather our notation, putting
+            <md>
+                <mrow>[(\text{℩}x)(\phi x)] \mathpunct{.} f(\text{℩}x)(\phi x) \mathpunct{.} = : (\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : fc \quad \text{Df}.</mrow>
+            </md>
+            By means of this definition, we avoid any doubt as to the portion of our
+            whole asserted proposition which is to be treated as the <q><m>f(\text{℩}x)(\phi x)</m></q> of the
+            definition. This portion will be called the <em>scope</em> of <m>(\text{℩}x)(\phi x)</m>. Thus in
+            <md>
+                <mrow>[(\text{℩}x)(\phi x)] \mathpunct{.} f(\text{℩}x)(\phi x) \mathpunct{.} \supset \mathpunct{.} p</mrow>
+            </md>
+            the scope of <m>(\text{℩}x)(\phi x)</m> is <m>f(\text{℩}x)(\phi x)</m>; but in
+            <md>
+                <mrow>[(\text{℩}x)(\phi x)] : f(\text{℩}x)(\phi x) \mathpunct{.} \supset \mathpunct{.} p</mrow>
+            </md>
+            the scope is
+            <md>
+                <mrow>f(\text{℩}x)(\phi x) \mathpunct{.} \supset \mathpunct{.} p;</mrow>
+            </md>
+            in
+            <md>
+                <mrow>{\sim}\{[(\text{℩}x)(\phi x)] \mathpunct{.} f(\text{℩}x)(\phi x)\}</mrow>
+            </md>
+            the scope is <m>f(\text{℩}x)(\phi x)</m>; but in
+            <md>
+                <mrow>[(\text{℩}x)(\phi x)] \mathpunct{.} {\sim}f(\text{℩}x)(\phi x)</mrow>
+            </md>
+            the scope is
+            <md>
+                <mrow>{\sim}f(\text{℩}x)(\phi x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            It will be seen that when <m>(\text{℩}x)(\phi x)</m> has the whole of the proposition
+            concerned for its scope, the proposition concerned cannot be true unless
+            <m>\mathrm{E}\,!\,(\text{℩}x)(\phi x)</m>; but when <m>(\text{℩}x)(\phi x)</m> has only part of the proposition concerned
+            for its scope, it may often be true even when <m>(\text{℩}x)(\phi x)</m> does not exist. It will
+            be seen further that when <m>\mathrm{E}\,!\,(\text{℩}x)(\phi x)</m>, we may enlarge or diminish the scope
+            of <m>(\text{℩}x)(\phi x)</m> as much as we please without altering the truth-value of any
+            proposition in which it occurs.
+        </p>
+
+        <p>
+            If a proposition contains two descriptions, say <m>(\text{℩}x)(\phi x)</m> and <m>(\text{℩}x)(\psi x)</m>,
+            we have to distinguish which of them has the larger scope, <em>i.e.</em> we have to
+            distinguish
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="intro-ch3-eq-1">[(\text{℩}x)(\phi x)] : [(\text{℩}x)(\psi x)] \mathpunct{.} f\{(\text{℩}x)(\phi x), (\text{℩}x)(\psi x)\}, \tag{1}</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="intro-ch3-eq-2">[(\text{℩}x)(\psi x)] : [(\text{℩}x)(\phi x)] \mathpunct{.} f\{(\text{℩}x)(\phi x), (\text{℩}x)(\psi x)\}. \tag{2}</mrow>
+            </md>
+            The first of these, eliminating <m>(\text{℩}x)(\phi x)</m>, becomes
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="intro-ch3-eq-3">(\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : [(\text{℩}x)(\psi x)] \mathpunct{.} f\{c, (\text{℩}x)(\psi x)\}, \tag{3}</mrow>
+            </md>
+            which, eliminating <m>(\text{℩}x)(\psi x)</m>, becomes
+            <md>
+                <!-- Original: (4) -->
+                <!-- As printed: "\psi x . \equiv_x . x = c" in the second clause, where the     -->
+                <!-- elimination gives x = d (compare (5)); confirmed at 600 dpi (PDF 122).       -->
+                <mrow xml:id="intro-ch3-eq-4">(\exists c) :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c :. (\exists d) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : f(c, d), \tag{4}</mrow>
+            </md>
+            and the same proposition results if, in <xref ref="intro-ch3-eq-1" text="custom">(1)</xref>, we eliminate first <m>(\text{℩}x)(\psi x)</m> and
+            then <m>(\text{℩}x)(\phi x)</m>. Similarly <xref ref="intro-ch3-eq-2" text="custom">(2)</xref> becomes, when <m>(\text{℩}x)(\phi x)</m> and <m>(\text{℩}x)(\psi x)</m> are
+            eliminated,
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="intro-ch3-eq-5">(\exists d) :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = d :. (\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : f(c, d). \tag{5}</mrow>
+            </md>
+        </p>
+
+        <p>
+            <xref ref="intro-ch3-eq-4" text="custom">(4)</xref> and <xref ref="intro-ch3-eq-5" text="custom">(5)</xref> are equivalent, so that the truth-value of a proposition containing
+            two descriptions is independent of the question which has the larger scope.
+        </p>
+
+        <!-- page 71 (PDF 123) -->
+        <p>
+            It will be found that, in most cases in which descriptions occur, their
+            scope is, in practice, the smallest proposition enclosed in dots or other brackets
+            in which they are contained. Thus for example
+            <md>
+                <mrow>[(\text{℩}x)(\phi x)] \mathpunct{.} \psi(\text{℩}x)(\phi x) \mathpunct{.} \supset \mathpunct{.} [(\text{℩}x)(\phi x)] \mathpunct{.} \chi(\text{℩}x)(\phi x)</mrow>
+            </md>
+            will occur much more frequently than
+            <md>
+                <mrow>[(\text{℩}x)(\phi x)] : \psi(\text{℩}x)(\phi x) \mathpunct{.} \supset \mathpunct{.} \chi(\text{℩}x)(\phi x).</mrow>
+            </md>
+            For this reason it is convenient to decide that, when the scope of an occurrence
+            of <m>(\text{℩}x)(\phi x)</m> is the smallest proposition, enclosed in dots or other brackets, in
+            which the occurrence in question is contained, the scope need not be indicated
+            by <q><m>[(\text{℩}x)(\phi x)]</m>.</q> Thus <em>e.g.</em>
+            <md>
+                <mrow>p \mathpunct{.} \supset \mathpunct{.} a = (\text{℩}x)(\phi x)</mrow>
+            </md>
+            will mean
+            <md>
+                <mrow>p \mathpunct{.} \supset \mathpunct{.} [(\text{℩}x)(\phi x)] \mathpunct{.} a = (\text{℩}x)(\phi x);</mrow>
+            </md>
+            and
+            <md>
+                <mrow>p \mathpunct{.} \supset \mathpunct{.} (\exists a) \mathpunct{.} a = (\text{℩}x)(\phi x)</mrow>
+            </md>
+            will mean
+            <md>
+                <mrow>p \mathpunct{.} \supset \mathpunct{.} (\exists a) \mathpunct{.} [(\text{℩}x)(\phi x)] \mathpunct{.} a = (\text{℩}x)(\phi x);</mrow>
+            </md>
+            and
+            <md>
+                <!-- The page prints = with a vertical stroke through it (not equal). -->
+                <mrow>p \mathpunct{.} \supset \mathpunct{.} a \neq (\text{℩}x)(\phi x)</mrow>
+            </md>
+            will mean
+            <md>
+                <mrow>p \mathpunct{.} \supset \mathpunct{.} [(\text{℩}x)(\phi x)] \mathpunct{.} {\sim}\{a = (\text{℩}x)(\phi x)\};</mrow>
+            </md>
+            but
+            <md>
+                <mrow>p \mathpunct{.} \supset \mathpunct{.} {\sim}\{a = (\text{℩}x)(\phi x)\}</mrow>
+            </md>
+            will mean
+            <md>
+                <mrow>p \mathpunct{.} \supset \mathpunct{.} {\sim}\{[(\text{℩}x)(\phi x)] \mathpunct{.} a = (\text{℩}x)(\phi x)\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This convention enables us, in the vast majority of cases that actually
+            occur, to dispense with the explicit indication of the scope of a descriptive
+            symbol; and it will be found that the convention agrees very closely with the
+            tacit conventions of ordinary language on this subject. Thus for example, if
+            <q><m>(\text{℩}x)(\phi x)</m></q> is <q>the so-and-so,</q> <q><m>a \neq (\text{℩}x)(\phi x)</m></q> is to be read <q><m>a</m> is not the
+            so-and-so,</q> which would ordinarily be regarded as implying that <q>the so-and-so</q>
+            exists; but <q><m>{\sim}\{a = (\text{℩}x)(\phi x)\}</m></q> is to be read <q>it is not true that <m>a</m> is the
+            so-and-so,</q> which would generally be allowed to hold if <q>the so-and-so</q> does
+            not exist. Ordinary language is, of course, rather loose and fluctuating in its
+            implications on this matter; but subject to the requirement of definiteness,
+            our convention seems to keep as near to ordinary language as possible.
+        </p>
+
+        <p>
+            In the case when the smallest proposition enclosed in dots or other
+            brackets contains two or more descriptions, we shall assume, in the absence
+            of any indication to the contrary, that one which typographically occurs
+            earlier has a larger scope than one which typographically occurs later. Thus
+            <md>
+                <mrow>(\text{℩}x)(\phi x) = (\text{℩}x)(\psi x)</mrow>
+            </md>
+            will mean
+            <md>
+                <mrow>(\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : [(\text{℩}x)(\psi x)] \mathpunct{.} c = (\text{℩}x)(\psi x),</mrow>
+            </md>
+            while
+            <md>
+                <mrow>(\text{℩}x)(\psi x) = (\text{℩}x)(\phi x)</mrow>
+            </md>
+            will mean
+            <md>
+                <mrow>(\exists d) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = d : [(\text{℩}x)(\phi x)] \mathpunct{.} (\text{℩}x)(\phi x) = d.</mrow>
+            </md>
+        </p>
+
+        <p>
+            These two propositions are easily shown to be equivalent.
+        </p>
+    </paragraphs>
+
+    <!-- Original: (2) Classes, run-in head -->
+    <paragraphs xml:id="intro-ch3-classes">
+        <title>(2) Classes</title>
+
+        <p>
+            The symbols for classes, like those for descriptions, are, in
+            our system, incomplete symbols: their <em>uses</em> are defined, but they themselves
+            are not assumed to mean anything at all. That is to say, the uses of such
+            <!-- page 72 (PDF 124) -->
+            symbols are so defined that, when the <em>definiens</em> is substituted for the <em>definiendum</em>,
+            there no longer remains any symbol which could be supposed to represent
+            a class. Thus classes, so far as we introduce them, are merely symbolic or
+            linguistic conveniences, not genuine objects as their members are if they are
+            individuals.
+        </p>
+
+        <p>
+            It is an old dispute whether formal logic should concern itself mainly with
+            intensions or with extensions. In general, logicians whose training was mainly
+            philosophical have decided for intensions, while those whose training was
+            mainly mathematical have decided for extensions. The facts seem to be that,
+            while mathematical logic requires extensions, philosophical logic refuses to
+            supply anything except intensions. Our theory of classes recognizes and
+            reconciles these two apparently opposite facts, by showing that an extension
+            (which is the same as a class) is an incomplete symbol, whose use always
+            acquires its meaning through a reference to intension.
+        </p>
+
+        <p>
+            In the case of descriptions, it was possible to <em>prove</em> that they are incomplete
+            symbols. In the case of classes, we do not know of any equally
+            definite proof, though arguments of more or less cogency can be elicited from
+            the ancient problem of the One and the Many<!-- Original: footnote * --><fn>Briefly, these arguments reduce to the following: If there is such an object as a class, it
+            must be in some sense <em>one</em> object. Yet it is only of classes that <em>many</em> can be predicated. Hence,
+            if we admit classes as objects, we must suppose that the same object can be both one and many,
+            which seems impossible.</fn>. It is not necessary for our
+            purposes, however, to assert dogmatically that there are no such things as
+            classes. It is only necessary for us to show that the incomplete symbols
+            which we introduce as representatives of classes yield all the propositions for
+            the sake of which classes might be thought essential. When this has been
+            shown, the mere principle of economy of primitive ideas leads to the non-introduction
+            of classes except as incomplete symbols
+            <!-- As printed: no full stop after "symbols" at the end of the paragraph (PDF 124, zoomed at 600 dpi). -->
+        </p>
+
+        <p>
+            To explain the theory of classes, it is necessary first to explain the distinction
+            between <em>extensional</em> and <em>intensional</em> functions. This is effected by
+            the following definitions:
+        </p>
+
+        <p>
+            The <em>truth-value</em> of a proposition is truth if it is true, and falsehood if it is
+            false. (This expression is due to Frege.)
+        </p>
+
+        <p>
+            Two propositions are said to be <em>equivalent</em> when they have the same truth-value,
+            <em>i.e.</em> when they are both true or both false.
+        </p>
+
+        <p>
+            Two propositional functions are said to be <em>formally equivalent</em> when they
+            are equivalent with every possible argument, <em>i.e.</em> when any argument which
+            satisfies the one satisfies the other, and vice versa. Thus <q><m>\hat{x}</m> is a man</q> is
+            formally equivalent to <q><m>\hat{x}</m> is a featherless biped</q>; <q><m>\hat{x}</m> is an even prime</q> is
+            formally equivalent to <q><m>\hat{x}</m> is identical with 2.</q>
+        </p>
+
+        <p>
+            A function of a function is called <em>extensional</em> when its truth-value with any
+            argument is the same as with any formally equivalent argument. That is to
+            <!-- page 73 (PDF 125) -->
+            say, <m>f(\phi\hat{z})</m> is an extensional function of <m>\phi\hat{z}</m> if, provided <m>\psi\hat{z}</m> is formally equivalent
+            to <m>\phi\hat{z}</m>, <m>f(\phi\hat{z})</m> is equivalent to <m>f(\psi\hat{z})</m>. Here the apparent variables <m>\phi</m> and
+            <m>\psi</m> are necessarily of the type from which arguments can significantly be
+            supplied to <m>f</m>. We find no need to use as apparent variables any functions
+            of non-predicative types; accordingly in the sequel all extensional functions
+            considered are in fact functions of predicative functions<!-- Original: footnote * --><fn>Cf. p. 53.<!-- XREF: page 53 (PDF 105), in intro-ch2 --></fn>.
+        </p>
+
+        <p>
+            A function of a function is called <em>intensional</em> when it is not extensional.
+        </p>
+
+        <p>
+            The nature and importance of the distinction between intensional and
+            extensional functions will be made clearer by some illustrations. The proposition
+            <q><sq><m>x</m> is a man</sq> always implies <sq><m>x</m> is a mortal</sq></q> is an extensional function
+            of the function <q><m>\hat{x}</m> is a man,</q> because we may substitute, for <q><m>x</m> is a man,</q>
+            <q><m>x</m> is a featherless biped,</q> or any other statement which applies to the same
+            objects to which <q><m>x</m> is a man</q> applies, and to no others. But the proposition
+            <q><m>A</m> believes that <sq><m>x</m> is a man</sq> always implies <sq><m>x</m> is a mortal</sq></q> is an intensional
+            function of <q><m>\hat{x}</m> is a man,</q> because <m>A</m> may never have considered the question
+            whether featherless bipeds are mortal, or may believe wrongly that there are
+            featherless bipeds which are not mortal. Thus even if <q><m>x</m> is a featherless
+            biped</q> is formally equivalent to <q><m>x</m> is a man,</q> it by no means follows that a
+            person who believes that all men are mortal must believe that all featherless
+            bipeds are mortal, since he may have never thought about featherless bipeds,
+            or have supposed that featherless bipeds were not always men. Again the
+            proposition <q>the number of arguments that satisfy the function <m>\phi\,!\,\hat{z}</m> is <m>n</m></q> is
+            an extensional function of <m>\phi\,!\,\hat{z}</m>, because its truth or falsehood is unchanged if
+            we substitute for <m>\phi\,!\,\hat{z}</m> any other function which is true whenever <m>\phi\,!\,\hat{z}</m> is true,
+            and false whenever <m>\phi\,!\,\hat{z}</m> is false. But the proposition <q><m>A</m> asserts that the
+            number of arguments satisfying <m>\phi\,!\,\hat{z}</m> is <m>n</m></q> is an intensional function of <m>\phi\,!\,\hat{z}</m>,
+            since, if <m>A</m> asserts this concerning <m>\phi\,!\,\hat{z}</m>, he certainly cannot assert it concerning
+            all predicative functions that are equivalent to <m>\phi\,!\,\hat{z}</m>, because life is too short.
+            Again, consider the proposition <q>two white men claim to have reached the
+            North Pole.</q> This proposition states <q>two arguments satisfy the function
+            <sq><m>\hat{x}</m> is a white man who claims to have reached the North Pole.</sq></q> The truth or
+            falsehood of this proposition is unaffected if we substitute for <q><m>\hat{x}</m> is a white
+            man who claims to have reached the North Pole</q> any other statement which
+            holds of the same arguments, and of no others. Hence it is an extensional
+            function. But the proposition <q>it is a strange coincidence that two white
+            men should claim to have reached the North Pole,</q> which states <q>it is a
+            strange coincidence that two arguments should satisfy the function <sq><m>\hat{x}</m> is a
+            white man who claims to have reached the North Pole,</sq></q> is not equivalent to
+            <q>it is a strange coincidence that two arguments should satisfy the function
+            <sq><m>\hat{x}</m> is Dr Cook or Commander Peary.</sq></q> Thus <q>it is a strange coincidence that
+            <m>\phi\,!\,\hat{x}</m> should be satisfied by two arguments</q> is an intensional function of <m>\phi\,!\,\hat{x}</m>.
+            <!-- The last two are printed with x circumflex, not z circumflex as earlier in the paragraph (PDF 125, zoomed). -->
+        </p>
+
+        <!-- page 74 (PDF 126) -->
+        <p>
+            The above instances illustrate the fact that the functions of functions with
+            which mathematics is specially concerned are extensional, and that intensional
+            functions of functions only occur where non-mathematical ideas are introduced,
+            such as what somebody believes or affirms, or the emotions aroused by some
+            fact. Hence it is natural, in a mathematical logic, to lay special stress on
+            <em>extensional</em> functions of functions.
+        </p>
+
+        <p>
+            When two functions are formally equivalent, we may say that they <em>have
+            the same extension</em>. In this definition, we are in close agreement with usage.
+            We do not assume that there is such a thing as an extension: we merely
+            define the whole phrase <q>having the same extension.</q> We may now say that
+            an extensional function of a function is one whose truth or falsehood depends
+            only upon the extension of its argument. In such a case, it is convenient to
+            regard the statement concerned as being about the extension. Since extensional
+            functions are many and important, it is natural to regard the extension
+            as an object, called a <em>class</em>, which is supposed to be the subject of all the
+            equivalent statements about various formally equivalent functions. Thus
+            <em>e.g.</em> if we say <q>there were twelve Apostles,</q> it is natural to regard this statement
+            as attributing the property of being twelve to a certain collection of
+            men, namely those who were Apostles, rather than as attributing the property
+            of being satisfied by twelve arguments to the function <q><m>\hat{x}</m> was an Apostle.</q>
+            This view is encouraged by the feeling that there is something which is
+            identical in the case of two functions which <q>have the same extension.</q> And
+            if we take such simple problems as <q>how many combinations can be made of
+            <m>n</m> things?</q> it seems at first sight necessary that each <q>combination</q> should
+            be a single object which can be counted as one. This, however, is certainly
+            not necessary technically, and we see no reason to suppose that it is true
+            philosophically. The technical procedure by which the apparent difficulty is
+            overcome is as follows.
+        </p>
+
+        <p>
+            We have seen that an extensional function of a function may be regarded
+            as a function of the class determined by the argument-function, but that an
+            intensional function cannot be so regarded. In order to obviate the necessity
+            of giving different treatment to intensional and extensional functions of
+            functions, we construct an extensional function derived from any function of
+            a predicative function <m>\psi\,!\,\hat{z}</m>, and having the property of being equivalent to
+            the function from which it is derived, provided this function is extensional,
+            as well as the property of being significant (by the help of the systematic
+            ambiguity of equivalence) with any argument <m>\phi\hat{z}</m> whose arguments are of the
+            same type as those of <m>\psi\,!\,\hat{z}</m>. The derived function, written <q><m>f\{\hat{z}(\phi z)\}</m>,</q> is defined
+            as follows: Given a function <m>f(\psi\,!\,\hat{z})</m>, our derived function is to be <q>there
+            is a predicative function which is formally equivalent to <m>\phi\hat{z}</m> and satisfies <m>f</m>.</q>
+            If <m>\phi\hat{z}</m> is a predicative function, our derived function will be true whenever
+            <m>f(\phi\hat{z})</m> is true. If <m>f(\phi\hat{z})</m> is an extensional function, and <m>\phi\hat{z}</m> is a predicative
+            <!-- page 75 (PDF 127) -->
+            function, our derived function will not be true unless <m>f(\phi\hat{z})</m> is true; thus in
+            this case, our derived function is equivalent to <m>f(\phi\hat{z})</m>. If <m>f(\phi\hat{z})</m> is not an extensional
+            function, and if <m>\phi\hat{z}</m> is a predicative function, our derived function
+            may sometimes be true when the original function is false. But in any case the
+            derived function is always extensional.
+        </p>
+
+        <p>
+            In order that the derived function should be significant for any function
+            <m>\phi\hat{z}</m>, of whatever order, provided it takes arguments of the right type, it is
+            necessary and sufficient that <m>f(\psi\,!\,\hat{z})</m> should be significant, where <m>\psi\,!\,\hat{z}</m> is any
+            <em>predicative</em> function. The reason of this is that we only require, concerning
+            an argument <m>\phi\hat{z}</m>, the hypothesis that it is formally equivalent to some predicative
+            function <m>\psi\,!\,\hat{z}</m>, and formal equivalence has the same kind of systematic
+            ambiguity as to type that belongs to truth and falsehood, and can therefore
+            hold between functions of any two different orders, provided the functions
+            take arguments of the same type. Thus by means of our derived function we
+            have not merely provided extensional functions everywhere in place of intensional
+            functions, but we have <em>practically</em> removed the necessity for considering
+            differences of type among functions whose arguments are of the same
+            type. This effects the same kind of simplification in our hierarchy as would
+            result from never considering any but predicative functions.
+        </p>
+
+        <p>
+            If <m>f(\psi\,!\,\hat{z})</m> can be built up by means of the primitive ideas of disjunction,
+            negation, <m>(x) \mathpunct{.} \phi x</m>, and <m>(\exists x) \mathpunct{.} \phi x</m>, as is the case with all the functions of
+            functions that explicitly occur in the present work, it will be found that, in
+            virtue of the systematic ambiguity of the above primitive ideas, any function
+            <m>\phi\hat{z}</m> whose arguments are of the same type as those of <m>\psi\,!\,\hat{z}</m> can significantly
+            be substituted for <m>\psi\,!\,\hat{z}</m> in <m>f</m> without any other symbolic change. Thus in
+            such a case what is symbolically, though not really, the same function <m>f</m> can
+            receive as arguments functions of various different types. If, with a given
+            argument <m>\phi\hat{z}</m>, the function <m>f(\phi\hat{z})</m>, so interpreted, is equivalent to <m>f(\psi\,!\,\hat{z})</m>
+            whenever <m>\psi\,!\,\hat{z}</m> is formally equivalent to <m>\phi\hat{z}</m>, then <m>f\{\hat{z}(\phi z)\}</m> is equivalent to
+            <m>f(\phi\hat{z})</m> provided there is any predicative function formally equivalent to <m>\phi\hat{z}</m>.
+            At this point, we make use of the axiom of reducibility, according to which
+            there always is a predicative function formally equivalent to <m>\phi\hat{z}</m>.
+        </p>
+
+        <p>
+            As was explained above, it is convenient to regard an extensional function
+            of a function as having for its argument not the function, but the class determined
+            by the function. Now we have seen that our derived function is
+            always extensional. Hence if our original function was <m>f(\psi\,!\,\hat{z})</m>, we write the
+            derived function <m>f\{\hat{z}(\phi z)\}</m>, where <q><m>\hat{z}(\phi z)</m></q> may be read <q>the class of arguments
+            which satisfy <m>\phi\hat{z}</m>,</q> or more simply <q>the class determined by <m>\phi\hat{z}</m>.</q> Thus
+            <q><m>f\{\hat{z}(\phi z)\}</m></q> will mean: <q>There is a predicative function <m>\psi\,!\,\hat{z}</m> which is formally
+            equivalent to <m>\phi\hat{z}</m> and is such that <m>f(\psi\,!\,\hat{z})</m> is true.</q> This is in reality a function
+            of <m>\phi\hat{z}</m>, but we treat it symbolically as if it had an argument <m>\hat{z}(\phi z)</m>. By the
+            help of the axiom of reducibility, we find that the usual properties of classes
+            <!-- page 76 (PDF 128) -->
+            result. For example, two formally equivalent functions determine the same
+            class, and conversely, two functions which determine the same class are formally
+            equivalent. Also to say that <m>x</m> is a member of <m>\hat{z}(\phi z)</m>, <em>i.e.</em> of the class determined
+            by <m>\phi\hat{z}</m>, is true when <m>\phi x</m> is true, and false when <m>\phi x</m> is false. Thus all the
+            mathematical purposes for which classes might seem to be required are fulfilled
+            by the purely symbolic objects <m>\hat{z}(\phi z)</m>, provided we assume the axiom of
+            reducibility.
+        </p>
+
+        <p>
+            In virtue of the axiom of reducibility, if <m>\phi\hat{z}</m> is any function, there is
+            a formally equivalent predicative function <m>\psi\,!\,\hat{z}</m>; then the class <m>\hat{z}(\phi z)</m> is
+            identical with the class <m>\hat{z}(\psi\,!\,z)</m>, so that every class can be defined by a
+            <em>predicative</em> function. Hence the totality of the <em>classes</em> to which a given term
+            can be significantly said to belong or not to belong is a legitimate totality,
+            although the totality of <em>functions</em> which a given term can be significantly
+            said to satisfy or not to satisfy is not a legitimate totality. The classes to
+            which a given term <m>a</m> belongs or does not belong are the classes defined by
+            <m>a</m>-functions; they are also the classes defined by <em>predicative</em> <m>a</m>-functions. Let
+            us call them <m>a</m>-classes. Then <q><m>a</m>-classes</q> form a legitimate totality, derived
+            from that of predicative <m>a</m>-functions. Hence many kinds of general statements
+            become possible which would otherwise involve vicious-circle paradoxes.
+            These general statements are none of them such as lead to contradictions, and
+            many of them such as it is very hard to suppose illegitimate. The fact that
+            they are rendered possible by the axiom of reducibility, and that they would
+            otherwise be excluded by the vicious-circle principle, is to be regarded as an
+            argument in favour of the axiom of reducibility.
+        </p>
+
+        <p>
+            The above definition of <q>the class defined by the function <m>\phi\hat{z}</m>,</q> or rather,
+            of any proposition in which this phrase occurs, is, in symbols, as follows:
+            <md>
+                <mrow>f\{\hat{z}(\phi z)\} \mathpunct{.} = : (\exists \psi) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi\,!\,x : f\{\psi\,!\,\hat{z}\} \quad \text{Df}.</mrow>
+            </md>
+            In order to recommend this definition, we shall enumerate five requisites
+            which a definition of classes must satisfy, and we shall then show that the
+            above definition satisfies these five requisites.
+        </p>
+
+        <!-- The five requisites (1)-(5) are run into this paragraph, as printed; the references -->
+        <!-- to them below point to the paragraph.                                              -->
+        <p xml:id="intro-ch3-requisites">
+            We require of classes, if they are to serve the purposes for which they are
+            commonly employed, that they shall have certain properties, which may be
+            enumerated as follows. (1) Every propositional function must determine a
+            class, which may be regarded as the collection of all the arguments satisfying
+            the function in question. This principle must hold when the function is
+            satisfied by an infinite number of arguments as well as when it is satisfied by
+            a finite number. It must hold also when no arguments satisfy the function;
+            <em>i.e.</em> the <q>null-class</q> must be just as good a class as any other. (2) Two propositional
+            functions which are formally equivalent, <em>i.e.</em> such that any argument
+            which satisfies either satisfies the other, must determine the same class; that
+            is to say, a class must be something wholly determined by its membership, so
+            that <em>e.g.</em> the class <q>featherless bipeds</q> is identical with the class <q>men,</q> and
+            <!-- page 77 (PDF 129) -->
+            the class <q>even primes</q> is identical with the class <q>numbers identical with 2.</q>
+            (3) Conversely, two propositional functions which determine the same class
+            must be formally equivalent; in other words, when the class is given, the
+            membership is determinate: two different sets of objects cannot yield the same
+            class. (4) In the same sense in which there are classes (whatever this sense
+            may be), or in some closely analogous sense, there must also be classes of
+            classes. Thus for example <q>the combinations of <m>n</m> things <m>m</m> at a time,</q> where
+            the <m>n</m> things form a given class, is a class of classes; each combination of
+            <m>m</m> things is a class, and each such class is a member of the specified set of
+            combinations, which set is therefore a class whose members are classes. Again,
+            the class of unit classes, or of couples, is absolutely indispensable; the former
+            is the number 1, the latter the number 2. Thus without classes of classes,
+            arithmetic becomes impossible. (5) It must under all circumstances be
+            meaningless to suppose a class identical with one of its own members. For if
+            such a supposition had any meaning <q><m>\alpha \in \alpha</m></q> would be a significant propositional
+            function<!-- Original: footnote * --><fn>As explained in <xref ref="intro-ch1" text="custom">Chapter I</xref> (p. 25),<!-- XREF: page 25 (PDF 77), in intro-ch1 --> <q><m>x \in \alpha</m></q> means <q><m>x</m> is a member of the class <m>\alpha</m>,</q> or,
+            more shortly, <q><m>x</m> is an <m>\alpha</m>.</q> The definition of this expression in terms of our theory of classes
+            will be given shortly.</fn>, and so would <q><m>\alpha \mathrel{{\sim}{\in}} \alpha</m>.</q> Hence, by <xref ref="intro-ch3-requisites" text="custom">(1)</xref> and <xref ref="intro-ch3-requisites" text="custom">(4)</xref>, there would be a
+            class of all classes satisfying the function <q><m>\alpha \mathrel{{\sim}{\in}} \alpha</m>.</q> If we call this class <m>\kappa</m>, we
+            shall have
+            <md>
+                <mrow>\alpha \in \kappa \mathpunct{.} \equiv_\alpha \mathpunct{.} \alpha \mathrel{{\sim}{\in}} \alpha.</mrow>
+            </md>
+            Since, by our hypothesis, <q><m>\kappa \in \kappa</m></q> is supposed significant, the above equivalence,
+            which holds with all possible values of <m>\alpha</m>, holds with the value <m>\kappa</m>, <em>i.e.</em>
+            <md>
+                <mrow>\kappa \in \kappa \mathpunct{.} \equiv \mathpunct{.} \kappa \mathrel{{\sim}{\in}} \kappa.</mrow>
+            </md>
+            But this is a contradiction<!-- Original: footnote † --><fn>This is the second of the contradictions discussed at the end of <xref ref="intro-ch2" text="custom">Chapter II</xref>.</fn>. Hence <q><m>\alpha \in \alpha</m></q> and <q><m>\alpha \mathrel{{\sim}{\in}} \alpha</m></q> must always be
+            meaningless. In general, there is nothing surprising about this conclusion,
+            but it has two consequences which deserve special notice. In the first place,
+            a class consisting of only one member must not be identical with that one
+            member, <em>i.e.</em> we must not have <m>\iota\text{‘}x = x</m>. For we have <m>x \in \iota\text{‘}x</m>, and therefore, if
+            <m>x = \iota\text{‘}x</m>, we have <m>\iota\text{‘}x \in \iota\text{‘}x</m>, which, we saw, must be meaningless. It follows that
+            <q><m>x = \iota\text{‘}x</m></q> must be absolutely meaningless, not simply false. In the second
+            place, it might appear as if the class of all classes were a class, <em>i.e.</em> as if
+            (writing <q>Cls</q> for <q>class</q>) <q><m>\mathrm{Cls} \in \mathrm{Cls}</m></q> were a true proposition. But this combination
+            of symbols must be meaningless; unless, indeed, an ambiguity exists
+            in the meaning of <q>Cls,</q> so that, in <q><m>\mathrm{Cls} \in \mathrm{Cls}</m>,</q> the first <q>Cls</q> can be supposed
+            to have a different meaning from the second.
+        </p>
+
+        <p>
+            As regards the above requisites, it is plain, to begin with, that, in accordance
+            with our definition, every propositional function <m>\phi\hat{z}</m> determines a class <m>\hat{z}(\phi z)</m>.
+            Assuming the axiom of reducibility, there must always be true propositions
+            about <m>\hat{z}(\phi z)</m>, <em>i.e.</em> true propositions of the form <m>f\{\hat{z}(\phi z)\}</m>. For suppose <m>\phi\hat{z}</m> is
+            formally equivalent to <m>\psi\,!\,\hat{z}</m>, and suppose <m>\psi\,!\,\hat{z}</m> satisfies some function <m>f</m>. Then
+            <!-- page 78 (PDF 130) -->
+            <m>\hat{z}(\phi z)</m> also satisfies <m>f</m>. Hence, given any function <m>\phi\hat{z}</m>, there are true propositions
+            of the form <m>f\{\hat{z}(\phi z)\}</m>, <em>i.e.</em> true propositions in which <q>the class determined by
+            <m>\phi\hat{z}</m></q> is grammatically the subject. This shows that our definition fulfils the
+            first of our five requisites.
+        </p>
+
+        <p>
+            The second and third requisites together demand that the classes <m>\hat{z}(\phi z)</m> and
+            <m>\hat{z}(\psi z)</m> should be identical when, and only when, their defining functions are
+            formally equivalent, <em>i.e.</em> that we should have
+            <md>
+                <mrow>\hat{z}(\phi z) = \hat{z}(\psi z) \mathpunct{.} \equiv : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi x.</mrow>
+            </md>
+            Here the meaning of <q><m>\hat{z}(\phi z) = \hat{z}(\psi z)</m></q> is to be derived, by means of a twofold
+            application of the definition of <m>f\{\hat{z}(\phi z)\}</m>, from the definition of
+            <md>
+                <mrow>\text{“}\chi\,!\,\hat{z} = \theta\,!\,\hat{z}\text{,”}</mrow>
+            </md>
+            which is
+            <md>
+                <mrow>\chi\,!\,\hat{z} = \theta\,!\,\hat{z} \mathpunct{.} = : (f) : f\,!\,\chi\,!\,\hat{z} \mathpunct{.} \supset \mathpunct{.} f\,!\,\theta\,!\,\hat{z} \quad \text{Df}</mrow>
+            </md>
+            by the general definition of identity.
+        </p>
+
+        <p>
+            In interpreting <q><m>\hat{z}(\phi z) = \hat{z}(\psi z)</m>,</q> we will adopt the convention which we
+            adopted in regard to <m>(\text{℩}x)(\phi x)</m> and <m>(\text{℩}x)(\psi x)</m>, namely that the incomplete symbol
+            which occurs first is to have the larger scope. Thus <m>\hat{z}(\phi z) = \hat{z}(\psi z)</m> becomes,
+            by our definition,
+            <md>
+                <mrow>(\exists \chi) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \chi\,!\,x : \chi\,!\,\hat{z} = \hat{z}(\psi z),</mrow>
+            </md>
+            which, by eliminating <m>\hat{z}(\psi z)</m>, becomes
+            <md>
+                <mrow>(\exists \chi) :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} \chi\,!\,x :. (\exists \theta) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} \theta\,!\,x : \chi\,!\,\hat{z} = \theta\,!\,\hat{z},</mrow>
+            </md>
+            which is equivalent to
+            <md>
+                <mrow>(\exists \chi, \theta) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \chi\,!\,x : \psi x \mathpunct{.} \equiv_x \mathpunct{.} \theta\,!\,x : \chi\,!\,\hat{z} = \theta\,!\,\hat{z},</mrow>
+            </md>
+            which, again, is equivalent to
+            <md>
+                <mrow>(\exists \chi) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \chi\,!\,x : \psi x \mathpunct{.} \equiv_x \mathpunct{.} \chi\,!\,x,</mrow>
+            </md>
+            which, in virtue of the axiom of reducibility, is equivalent to
+            <md>
+                <mrow>\phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi x.</mrow>
+            </md>
+            Thus our definition of the use of <m>\hat{z}(\phi z)</m> is such as to satisfy the conditions <xref ref="intro-ch3-requisites" text="custom">(2)</xref>
+            and <xref ref="intro-ch3-requisites" text="custom">(3)</xref> which we laid down for classes, <em>i.e.</em> we have
+            <md>
+                <mrow>\vdash :. \hat{z}(\phi z) = \hat{z}(\psi z) \mathpunct{.} \equiv : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi x.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Before considering classes of classes, it will be well to define membership
+            of a class, <em>i.e.</em> to define the symbol <q><m>x \in \hat{z}(\phi z)</m>,</q> which may be read <q><m>x</m> is a
+            member of the class determined by <m>\phi\hat{z}</m>.</q> Since this is a function of the form
+            <m>f\{\hat{z}(\phi z)\}</m>, it must be derived, by means of our general definition of such functions,
+            from the corresponding function <m>f\{\psi\,!\,\hat{z}\}</m>. We therefore put
+            <md>
+                <mrow>x \in \psi\,!\,\hat{z} \mathpunct{.} = \mathpunct{.} \psi\,!\,x \quad \text{Df}.</mrow>
+            </md>
+            This definition is only needed in order to give a meaning to <q><m>x \in \hat{z}(\phi z)</m></q>; the
+            meaning it gives is, in virtue of the definition of <m>f\{\hat{z}(\phi z)\}</m>,
+            <md>
+                <mrow>(\exists \psi) : \phi y \mathpunct{.} \equiv_y \mathpunct{.} \psi\,!\,y : \psi\,!\,x.</mrow>
+            </md>
+            It thus appears that <q><m>x \in \hat{z}(\phi z)</m></q> implies <m>\phi x</m>, since it implies <m>\psi\,!\,x</m>, and <m>\psi\,!\,x</m>
+            is equivalent to <m>\phi x</m>; also, in virtue of the axiom of reducibility, <m>\phi x</m> implies
+            <q><m>x \in \hat{z}(\phi z)</m>,</q> since there is a predicative function <m>\psi</m> formally equivalent to <m>\phi</m>,
+            <!-- page 79 (PDF 131) -->
+            and <m>x</m> must satisfy <m>\psi</m>, since <m>x</m> (<em>ex hypothesi</em>) satisfies <m>\phi</m>. Thus in virtue of the
+            axiom of reducibility we have
+            <md>
+                <mrow>\vdash : x \in \hat{z}(\phi z) \mathpunct{.} \equiv \mathpunct{.} \phi x,</mrow>
+            </md>
+            <em>i.e.</em> <m>x</m> is a member of the class <m>\hat{z}(\phi z)</m> when, and only when, <m>x</m> satisfies the
+            function <m>\phi</m> which defines the class.
+        </p>
+
+        <p>
+            We have next to consider how to interpret a class of classes. As we have
+            defined <m>f\{\hat{z}(\phi z)\}</m>, we shall naturally regard a class of classes as consisting of
+            those values of <m>\hat{z}(\phi z)</m> which satisfy <m>f\{\hat{z}(\phi z)\}</m>. Let us write <m>\alpha</m> for <m>\hat{z}(\phi z)</m>; then
+            we may write <m>\hat{\alpha}(f\alpha)</m> for the class of values of <m>\alpha</m> which satisfy <m>f\alpha</m><!-- Original: footnote * --><fn>The use of a single letter, such as <m>\alpha</m> or <m>\beta</m>, to represent a variable class, will be further
+            explained shortly.</fn>. We shall
+            apply the same definition, and put
+            <md>
+                <mrow>F\{\hat{\alpha}(f\alpha)\} \mathpunct{.} = : (\exists g) : f\beta \mathpunct{.} \equiv_\beta \mathpunct{.} g\,!\,\beta : F\{g\,!\,\hat{\alpha}\} \quad \text{Df},</mrow>
+            </md>
+            where <q><m>\beta</m></q> stands for any expression of the form <m>\hat{z}(\psi\,!\,z)</m>.
+        </p>
+
+        <p>
+            Let us take <q><m>\gamma \in \hat{\alpha}(f\alpha)</m></q> as an instance of <m>F\{\hat{\alpha}(f\alpha)\}</m>. Then
+            <md>
+                <mrow>\vdash :. \gamma \in \hat{\alpha}(f\alpha) \mathpunct{.} \equiv : (\exists g) : f\beta \mathpunct{.} \equiv_\beta \mathpunct{.} g\,!\,\beta : \gamma \in g\,!\,\hat{\alpha}.</mrow>
+            </md>
+            Just as we put
+            <md>
+                <mrow>x \in \psi\,!\,\hat{z} \mathpunct{.} = \mathpunct{.} \psi\,!\,x \quad \text{Df},</mrow>
+            </md>
+            so we put
+            <md>
+                <mrow>\gamma \in g\,!\,\hat{\alpha} \mathpunct{.} = \mathpunct{.} g\,!\,\gamma \quad \text{Df}.</mrow>
+            </md>
+            Thus we find
+            <md>
+                <mrow>\vdash :. \gamma \in \hat{\alpha}(f\alpha) \mathpunct{.} \equiv : (\exists g) : f\beta \mathpunct{.} \equiv_\beta \mathpunct{.} g\,!\,\beta : g\,!\,\gamma.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If we now extend the axiom of reducibility so as to apply to functions of
+            functions, <em>i.e.</em> if we assume
+            <md>
+                <mrow>(\exists g) : f(\psi\,!\,\hat{z}) \mathpunct{.} \equiv_\psi \mathpunct{.} g\,!\,(\psi\,!\,\hat{z}),</mrow>
+            </md>
+            we easily deduce
+            <md>
+                <mrow>\vdash : (\exists g) : f\{\hat{z}(\psi\,!\,z)\} \mathpunct{.} \equiv_\psi \mathpunct{.} g\,!\,\{\hat{z}(\psi\,!\,z)\},</mrow>
+            </md>
+            <em>i.e.</em>
+            <md>
+                <mrow>\vdash : (\exists g) : f\beta \mathpunct{.} \equiv_\beta \mathpunct{.} g\,!\,\beta.</mrow>
+            </md>
+            Thus
+            <md>
+                <mrow>\vdash : \gamma \in \hat{\alpha}(f\alpha) \mathpunct{.} \equiv \mathpunct{.} f\gamma.</mrow>
+            </md>
+            Thus every function which can take classes as arguments, <em>i.e.</em> every function
+            of functions, determines a class of classes, whose members are those classes
+            which satisfy the determining function. Thus the theory of classes of classes
+            offers no difficulty.
+        </p>
+
+        <p>
+            We have next to consider our fifth requisite, namely that <q><m>\hat{z}(\phi z) \in \hat{z}(\phi z)</m></q>
+            is to be meaningless. Applying our definition of <m>f\{\hat{z}(\phi z)\}</m>, we find that if this
+            collection of symbols had a meaning, it would mean
+            <md>
+                <mrow>(\exists \psi) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi\,!\,x : \psi\,!\,\hat{z} \in \psi\,!\,\hat{z},</mrow>
+            </md>
+            <em>i.e.</em> in virtue of the definition
+            <md>
+                <mrow>x \in \psi\,!\,\hat{z} \mathpunct{.} = \mathpunct{.} \psi\,!\,x \quad \text{Df},</mrow>
+            </md>
+            it would mean
+            <md>
+                <mrow>(\exists \psi) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi\,!\,x : \psi\,!\,(\psi\,!\,\hat{z}).</mrow>
+            </md>
+            But here the symbol <q><m>\psi\,!\,(\psi\,!\,\hat{z})</m></q> occurs, which assigns a function as argument
+            to itself. Such a symbol is always meaningless, for the reasons explained at
+            the beginning of <xref ref="intro-ch2" text="custom">Chapter II</xref> (pp. 38<ndash/>41).<!-- XREF: pages 38-41 (PDF 90-93), the beginning of intro-ch2 --> Hence <q><m>\hat{z}(\phi z) \in \hat{z}(\phi z)</m></q> is meaningless,
+            and our fifth and last requisite is fulfilled.
+        </p>
+
+        <!-- page 80 (PDF 132) -->
+        <p>
+            As in the case of <m>f(\text{℩}x)(\phi x)</m>, so in that of <m>f\{\hat{z}(\phi z)\}</m>, there is an ambiguity
+            as to the scope of <m>\hat{z}(\phi z)</m> if it occurs in a proposition which itself is part of a
+            larger proposition. But in the case of classes, since we always have the axiom
+            of reducibility, namely
+            <md>
+                <mrow>(\exists \psi) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi\,!\,x,</mrow>
+            </md>
+            which takes the place of <m>\mathrm{E}\,!\,(\text{℩}x)(\phi x)</m>, it follows that the truth-value of any
+            proposition in which <m>\hat{z}(\phi z)</m> occurs is the same whatever scope we may give to
+            <m>\hat{z}(\phi z)</m>, provided the proposition is an extensional function of whatever functions
+            it may contain. Hence we may adopt the convention that the scope is to be
+            always the smallest proposition enclosed in dots or brackets in which <m>\hat{z}(\phi z)</m>
+            occurs. If at any time a larger scope is required, we may indicate it by <q><m>[\hat{z}(\phi z)]</m></q>
+            followed by dots, in the same way as we did for <m>[(\text{℩}x)(\phi x)]</m>.
+        </p>
+
+        <p>
+            Similarly when two class symbols occur, <em>e.g.</em> in a proposition of the form
+            <m>f\{\hat{z}(\phi z), \hat{z}(\psi z)\}</m>, we need not remember rules for the scopes of the two symbols,
+            since all choices give equivalent results, as it is easy to prove. For the preliminary
+            propositions a rule is desirable, so we can decide that the class symbol
+            which occurs first in the order of writing is to have the larger scope.
+        </p>
+
+        <p>
+            The representation of a class by a single letter <m>\alpha</m> can now be understood.
+            For the denotation of <m>\alpha</m> is ambiguous, in so far as it is undecided as to which
+            of the symbols <m>\hat{z}(\phi z)</m>, <m>\hat{z}(\psi z)</m>, <m>\hat{z}(\chi z)</m>, etc. it is to stand for, where <m>\phi\hat{z}</m>, <m>\psi\hat{z}</m>, <m>\chi\hat{z}</m>,
+            etc. are the various determining functions of the class. According to the choice
+            made, different propositions result. But all the resulting propositions are equivalent
+            by virtue of the easily proved proposition:
+            <md>
+                <mrow>\text{“}\vdash : \phi x \equiv_x \psi x \mathpunct{.} \supset \mathpunct{.} f\{\hat{z}(\phi z)\} \equiv f\{\hat{z}(\psi z)\}\text{.”}</mrow>
+            </md>
+            Hence unless we wish to discuss the determining function itself, so that the
+            notion of a class is really not properly present, the ambiguity in the denotation
+            of <m>\alpha</m> is entirely immaterial, though, as we shall see immediately, we are led to
+            limit ourselves to predicative determining functions. Thus <q><m>f(\alpha)</m>,</q> where <m>\alpha</m> is a
+            variable class, is really <q><m>f\{\hat{z}(\phi z)\}</m>,</q> where <m>\phi</m> is a variable function, that is, it is
+            <md>
+                <mrow>\text{“}(\exists \psi) \mathpunct{.} \phi x \equiv_x \psi\,!\,x \mathpunct{.} f\{\psi\,!\,\hat{z}\}\text{,”}</mrow>
+            </md>
+            where <m>\phi</m> is a variable function. But here a difficulty arises which is removed
+            by a limitation to our practice and by the axiom of reducibility. For the determining
+            functions <m>\phi\hat{z}</m>, <m>\psi\hat{z}</m>, etc. will be of different types, though the axiom of
+            reducibility secures that some are predicative functions. Then, in interpreting
+            <m>\alpha</m> as a variable in terms of the variation of any determining function, we shall
+            be led into errors unless we confine ourselves to predicative determining functions.
+            These errors especially arise in the transition to total variation (cf.
+            pp. 15, 16).<!-- XREF: pages 15-16 (PDF 67-68), in intro-ch1 --> Accordingly
+            <md>
+                <!-- As printed: "f\alpha =." with one dot, after the sign only (PDF 132, zoomed). -->
+                <mrow>f\alpha = \mathpunct{.} (\exists \psi) \mathpunct{.} \phi\,!\,x \equiv_x \psi\,!\,x \mathpunct{.} f\{\psi\,!\,\hat{z}\} \quad \text{Df}.</mrow>
+            </md>
+            It is the peculiarity of a definition of the use of a single letter [viz. <m>\alpha</m>] for a
+            variable incomplete symbol that it, though in a sense a real variable, occurs
+            only in the <em>definiendum</em>, while <q><m>\phi</m>,</q> though a real variable, occurs only in the
+            <em>definiens</em>.
+        </p>
+
+        <!-- page 81 (PDF 133) -->
+        <p>
+            Thus <q><m>f\hat{\alpha}</m></q> stands for
+            <md>
+                <!-- As printed: a circumflex over the first phi (PDF 133, zoomed); the next display has none. -->
+                <mrow>\text{“}(\exists \psi) \mathpunct{.} \hat{\phi}\,!\,x \equiv_x \psi\,!\,x \mathpunct{.} f\{\psi\,!\,\hat{z}\}\text{,”}</mrow>
+            </md>
+            and <q><m>(\alpha) \mathpunct{.} f\alpha</m></q> stands for
+            <md>
+                <mrow>\text{“}(\phi) : (\exists \psi) \mathpunct{.} \phi\,!\,x \equiv_x \psi\,!\,x \mathpunct{.} f\{\psi\,!\,\hat{z}\}\text{.”}</mrow>
+            </md>
+            Accordingly, in mathematical reasoning, we can dismiss the whole apparatus
+            of functions and think only of classes as <q>quasi-things,</q> capable of immediate
+            representation by a single name. The advantages are two-fold: (1) classes are
+            determined by their membership, so that to one set of members there is one
+            class, (2) the <q>type</q> of a class is entirely defined by the type of its members.
+        </p>
+
+        <p>
+            Also a predicative function of a class can be defined thus
+            <md>
+                <mrow>f\,!\,\alpha = \mathpunct{.} (\exists \psi) \mathpunct{.} \phi\,!\,x \equiv_x \psi\,!\,x \mathpunct{.} f\,!\,\{\psi\,!\,\hat{z}\} \quad \text{Df}.</mrow>
+            </md>
+            Thus a predicative function of a class is always a predicative function of any
+            predicative determining function of the class, though the converse does not hold.
+        </p>
+    </paragraphs>
+
+    <!-- Original: (3) Relations, run-in head -->
+    <paragraphs xml:id="intro-ch3-relations">
+        <title>(3) Relations</title>
+
+        <p>
+            With regard to relations, we have a theory strictly analogous
+            to that which we have just explained as regards classes. Relations in extension,
+            like classes, are incomplete symbols. We require a division of functions of two
+            variables into predicative and non-predicative functions, again for reasons which
+            have been explained in <xref ref="intro-ch2" text="custom">Chapter II</xref>. We use the notation <q><m>\phi\,!\,(x, y)</m></q> for a
+            <em>predicative</em> function of <m>x</m> and <m>y</m>.
+        </p>
+
+        <p>
+            We use <q><m>\phi\,!\,(\hat{x}, \hat{y})</m></q> for the function as opposed to its values; and we use
+            <q><m>\hat{x}\hat{y}\,\phi(x, y)</m></q> for the relation (in extension) determined by <m>\phi(x, y)</m>. We put
+            <md>
+                <mrow>f\{\hat{x}\hat{y}\,\phi(x, y)\} \mathpunct{.} = : (\exists \psi) : \phi(x, y) \mathpunct{.} \equiv_{x,y} \mathpunct{.} \psi\,!\,(x, y) : f\{\psi\,!\,(\hat{x}, \hat{y})\} \quad \text{Df}.</mrow>
+            </md>
+            Thus even when <m>f\{\psi\,!\,(\hat{x}, \hat{y})\}</m> is not an extensional function of <m>\psi</m>, <m>f\{\hat{x}\hat{y}\,\phi(x, y)\}</m>
+            <em>is</em> an extensional function of <m>\phi</m>. Hence, just as in the case of classes, we deduce
+            <md>
+                <mrow>\vdash :. \hat{x}\hat{y}\,\phi(x, y) = \hat{x}\hat{y}\,\psi(x, y) \mathpunct{.} \equiv : \phi(x, y) \mathpunct{.} \equiv_{x,y} \mathpunct{.} \psi(x, y),</mrow>
+            </md>
+            <em>i.e.</em> a relation is determined by its extension, and vice versa.
+        </p>
+
+        <p>
+            On the analogy of the definition of <q><m>x \in \psi\,!\,\hat{z}</m>,</q> we put
+            <md>
+                <mrow>x\{\psi\,!\,(\hat{x}, \hat{y})\}y \mathpunct{.} = \mathpunct{.} \psi\,!\,(x, y) \quad \text{Df}.</mrow>
+            </md>
+            <!-- The page prints the footnote mark inside the display, "Df*.", which a footnote   -->
+            <!-- cannot be; the footnote follows the display instead.                             -->
+            <!-- Original: footnote * --><fn>This definition raises certain questions as to the two senses of a relation, which are dealt
+            with in <xref ref="star-21" text="custom">∗21</xref>.</fn>
+        </p>
+
+        <p>
+            This definition, like that of <q><m>x \in \psi\,!\,\hat{z}</m>,</q> is not introduced for its own sake,
+            but in order to give a meaning to
+            <md>
+                <mrow>x\{\hat{x}\hat{y}\,\phi(x, y)\}y.</mrow>
+            </md>
+            This meaning, in virtue of our definitions, is
+            <md>
+                <mrow>(\exists \psi) : \phi(x, y) \mathpunct{.} \equiv_{x,y} \mathpunct{.} \psi\,!\,(x, y) : x\{\psi\,!\,(\hat{x}, \hat{y})\}y,</mrow>
+            </md>
+            <em>i.e.</em>
+            <md>
+                <mrow>(\exists \psi) : \phi(x, y) \mathpunct{.} \equiv_{x,y} \mathpunct{.} \psi\,!\,(x, y) : \psi\,!\,(x, y),</mrow>
+            </md>
+            and this, in virtue of the axiom of reducibility
+            <md>
+                <mrow>\text{“}(\exists \psi) : \phi(x, y) \mathpunct{.} \equiv_{x,y} \mathpunct{.} \psi\,!\,(x, y)\text{,”}</mrow>
+            </md>
+            is equivalent to
+            <md>
+                <mrow>\phi(x, y).</mrow>
+            </md>
+            Thus we have always
+            <md>
+                <mrow>\vdash : x\{\hat{x}\hat{y}\,\phi(x, y)\}y \mathpunct{.} \equiv \mathpunct{.} \phi(x, y).</mrow>
+            </md>
+        </p>
+
+        <!-- page 82 (PDF 134) -->
+        <p>
+            Whenever the determining function of a relation is not relevant, we may
+            replace <m>\hat{x}\hat{y}\,\phi(x, y)</m> by a single capital letter. In virtue of the propositions given
+            above,
+            <md>
+                <mrow>\vdash :. R = S \mathpunct{.} \equiv : xRy \mathpunct{.} \equiv_{x,y} \mathpunct{.} xSy,</mrow>
+                <mrow>\vdash :. R = \hat{x}\hat{y}\,\phi(x, y) \mathpunct{.} \equiv : xRy \mathpunct{.} \equiv_{x,y} \mathpunct{.} \phi(x, y),</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\vdash \mathpunct{.} R = \hat{x}\hat{y}\,(xRy).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Classes of relations, and relations of relations, can be dealt with as classes
+            of classes were dealt with above.
+        </p>
+
+        <p>
+            Just as a class must not be capable of being or not being a member of itself,
+            so a relation must neither be nor not be referent or relatum with respect to
+            itself. This turns out to be equivalent to the assertion that <m>\phi\,!\,(\hat{x}, \hat{y})</m> cannot
+            significantly be either of the arguments <m>x</m> or <m>y</m> in <m>\phi\,!\,(x, y)</m>. This principle, again,
+            results from the limitation to the possible arguments to a function explained
+            at the beginning of <xref ref="intro-ch2" text="custom">Chapter II</xref>.
+        </p>
+
+        <p>
+            We may sum up this whole discussion on incomplete symbols as follows.
+        </p>
+
+        <p>
+            The use of the symbol <q><m>(\text{℩}x)(\phi x)</m></q> as if in <q><m>f(\text{℩}x)(\phi x)</m></q> it <em>directly</em> represented
+            an argument to the function <m>f\hat{z}</m> is rendered possible by the theorems
+            <md>
+                <mrow>\vdash :. \mathrm{E}\,!\,(\text{℩}x)(\phi x) \mathpunct{.} \supset : (x) \mathpunct{.} fx \mathpunct{.} \supset \mathpunct{.} f(\text{℩}x)(\phi x),</mrow>
+                <mrow>\vdash : (\text{℩}x)(\phi x) = (\text{℩}x)(\psi x) \mathpunct{.} \supset \mathpunct{.} f(\text{℩}x)(\phi x) \equiv f(\text{℩}x)(\psi x),</mrow>
+                <mrow>\vdash : \mathrm{E}\,!\,(\text{℩}x)(\phi x) \mathpunct{.} \supset \mathpunct{.} (\text{℩}x)(\phi x) = (\text{℩}x)(\phi x),</mrow>
+                <mrow>\vdash : (\text{℩}x)(\phi x) = (\text{℩}x)(\psi x) \mathpunct{.} \equiv \mathpunct{.} (\text{℩}x)(\psi x) = (\text{℩}x)(\phi x),</mrow>
+                <mrow>\vdash : (\text{℩}x)(\phi x) = (\text{℩}x)(\psi x) \mathpunct{.} (\text{℩}x)(\psi x) = (\text{℩}x)(\chi x) \mathpunct{.} \supset \mathpunct{.} (\text{℩}x)(\phi x) = (\text{℩}x)(\chi x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The use of the symbol <q><m>\hat{x}(\phi x)</m></q> (or of a single letter, such as <m>\alpha</m>, to represent
+            such a symbol) as if, in <q><m>f\{\hat{x}(\phi x)\}</m>,</q> it <em>directly</em> represented an argument <m>\alpha</m> to a
+            function <m>f\hat{\alpha}</m>, is rendered possible by the theorems
+            <md>
+                <mrow>\vdash : (\alpha) \mathpunct{.} f\alpha \mathpunct{.} \supset \mathpunct{.} f\{\hat{x}(\phi x)\},</mrow>
+                <mrow>\vdash : \hat{x}(\phi x) = \hat{x}(\psi x) \mathpunct{.} \supset \mathpunct{.} f\{\hat{x}(\phi x)\} \equiv f\{\hat{x}(\psi x)\},</mrow>
+                <mrow>\vdash \mathpunct{.} \hat{x}(\phi x) = \hat{x}(\phi x),</mrow>
+                <mrow>\vdash : \hat{x}(\phi x) = \hat{x}(\psi x) \mathpunct{.} \equiv \mathpunct{.} \hat{x}(\psi x) = \hat{x}(\phi x),</mrow>
+                <mrow>\vdash : \hat{x}(\phi x) = \hat{x}(\psi x) \mathpunct{.} \hat{x}(\psi x) = \hat{x}(\chi x) \mathpunct{.} \supset \mathpunct{.} \hat{x}(\phi x) = \hat{x}(\chi x).</mrow>
+            </md>
+            Throughout these propositions the types must be supposed to be properly
+            adjusted, where ambiguity is possible.
+        </p>
+
+        <p>
+            The use of the symbol <q><m>\hat{x}\hat{y}\,\{\phi(x, y)\}</m></q> (or of a single letter, such as <m>R</m>, to
+            represent such a symbol) as if, in <q><m>f\{\hat{x}\hat{y}\,\phi(x, y)\}</m>,</q> it <em>directly</em> represented an
+            argument <m>R</m> to a function <m>f\hat{R}</m>, is rendered possible by the theorems
+            <md>
+                <mrow>\vdash : (R) \mathpunct{.} fR \mathpunct{.} \supset \mathpunct{.} f\{\hat{x}\hat{y}\,\phi(x, y)\},</mrow>
+                <mrow>\vdash : \hat{x}\hat{y}\,\phi(x, y) = \hat{x}\hat{y}\,\psi(x, y) \mathpunct{.} \supset \mathpunct{.} f\{\hat{x}\hat{y}\,\phi(x, y)\} \equiv f\{\hat{x}\hat{y}\,\psi(x, y)\},</mrow>
+                <mrow>\vdash \mathpunct{.} \hat{x}\hat{y}\,\phi(x, y) = \hat{x}\hat{y}\,\phi(x, y),</mrow>
+                <mrow>\vdash : \hat{x}\hat{y}\,\phi(x, y) = \hat{x}\hat{y}\,\psi(x, y) \mathpunct{.} \equiv \mathpunct{.} \hat{x}\hat{y}\,\psi(x, y) = \hat{x}\hat{y}\,\phi(x, y),</mrow>
+                <mrow>\vdash : \hat{x}\hat{y}\,\phi(x, y) = \hat{x}\hat{y}\,\psi(x, y) \mathpunct{.} \hat{x}\hat{y}\,\psi(x, y) = \hat{x}\hat{y}\,\chi(x, y) \mathpunct{.}</mrow>
+                <mrow>\qquad \supset \mathpunct{.} \hat{x}\hat{y}\,\phi(x, y) = \hat{x}\hat{y}\,\chi(x, y).</mrow>
+            </md>
+            <!-- page 83 (PDF 135) -->
+            Throughout these propositions the types must be supposed to be properly
+            adjusted where ambiguity is possible.
+        </p>
+
+        <p>
+            It follows from these three groups of theorems that these incomplete
+            symbols are obedient to the same formal rules of identity as symbols which
+            directly represent objects, so long as we only consider the <em>equivalence</em> of the
+            resulting variable (or constant) values of propositional functions and not their
+            identity. This consideration of the <em>identity</em> of propositions never enters into
+            our formal reasoning.
+        </p>
+
+        <p>
+            Similarly the <em>limitations</em> to the use of these symbols can be summed up
+            as follows. In the case of <m>(\text{℩}x)(\phi x)</m>, the chief way in which its incompleteness
+            is relevant is that we do not always have
+            <md>
+                <mrow>(x) \mathpunct{.} fx \mathpunct{.} \supset \mathpunct{.} f(\text{℩}x)(\phi x),</mrow>
+            </md>
+            <em>i.e.</em> a function which is always true may nevertheless not be true of <m>(\text{℩}x)(\phi x)</m>.
+            This is possible because <m>f(\text{℩}x)(\phi x)</m> is not a value of <m>f\hat{x}</m>, so that even when all
+            values of <m>f\hat{x}</m> are true, <m>f(\text{℩}x)(\phi x)</m> may not be true. This happens when <m>(\text{℩}x)(\phi x)</m>
+            does not exist. Thus for example we have <m>(x) \mathpunct{.} x = x</m>, but we do not have
+            <md>
+                <mrow>\text{the round square} = \text{the round square.}</mrow>
+            </md>
+            The inference
+            <md>
+                <mrow>(x) \mathpunct{.} fx \mathpunct{.} \supset \mathpunct{.} f(\text{℩}x)(\phi x)</mrow>
+            </md>
+            is only valid when <m>\mathrm{E}\,!\,(\text{℩}x)(\phi x)</m>. As soon as we know <m>\mathrm{E}\,!\,(\text{℩}x)(\phi x)</m>, the fact that
+            <m>(\text{℩}x)(\phi x)</m> is an incomplete symbol becomes irrelevant so long as we confine
+            ourselves to truth-functions<!-- Original: footnote * --><fn>Cf. p. 8.<!-- XREF: page 8 (PDF 60), in intro-ch1 --></fn> of whatever proposition is its scope. But even
+            when <m>\mathrm{E}\,!\,(\text{℩}x)(\phi x)</m>, the incompleteness of <m>(\text{℩}x)(\phi x)</m> may be relevant when we
+            pass outside truth-functions. For example, George IV wished to know whether
+            Scott was the author of Waverley, <em>i.e.</em> he wished to know whether a proposition
+            of the form <q><m>c = (\text{℩}x)(\phi x)</m></q> was true. But there was no proposition of the form
+            <q><m>c = y</m></q> concerning which he wished to know if it was true.
+        </p>
+
+        <p>
+            In regard to classes, the relevance of their incompleteness is somewhat
+            different. It may be illustrated by the fact that we may have
+            <md>
+                <mrow>\hat{z}(\phi z) = \psi\,!\,\hat{z} \mathpunct{.} \hat{z}(\phi z) = \chi\,!\,\hat{z}</mrow>
+            </md>
+            without having
+            <md>
+                <mrow>\psi\,!\,\hat{z} = \chi\,!\,\hat{z}.</mrow>
+            </md>
+            For, by a direct application of the definitions, we find that
+            <md>
+                <mrow>\vdash : \hat{z}(\phi z) = \psi\,!\,\hat{z} \mathpunct{.} \equiv \mathpunct{.} \phi x \equiv_x \psi\,!\,x.</mrow>
+            </md>
+            Thus we shall have
+            <md>
+                <mrow>\vdash : \phi x \equiv_x \psi\,!\,x \mathpunct{.} \phi x \equiv_x \chi\,!\,x \mathpunct{.} \supset \mathpunct{.} \hat{z}(\phi z) = \psi\,!\,\hat{z} \mathpunct{.} \hat{z}(\phi z) = \chi\,!\,\hat{z},</mrow>
+            </md>
+            but we shall not necessarily have <m>\psi\,!\,\hat{z} = \chi\,!\,\hat{z}</m> under these circumstances, for
+            two functions may well be formally equivalent without being identical; for
+            example,
+            <md>
+                <mrow>x = \text{Scott} \mathpunct{.} \equiv_x \mathpunct{.} x = \text{the author of Waverley},</mrow>
+            </md>
+            but the function <q><m>\hat{z} = </m> the author of Waverley</q> has the property that George IV
+            wished to know whether its value with the argument <q>Scott</q> was true, whereas
+            <!-- page 84 (PDF 136) -->
+            the function <q><m>\hat{z} = \text{Scott}</m></q> has no such property, and therefore the two functions
+            are not identical. Hence there is a propositional function, namely
+            <md>
+                <mrow>x = y \mathpunct{.} x = z \mathpunct{.} \supset \mathpunct{.} y = z,</mrow>
+            </md>
+            which holds without any exception, and yet does not hold when for <m>x</m> we
+            substitute a class, and for <m>y</m> and <m>z</m> we substitute functions. This is only
+            possible because a class is an incomplete symbol, and therefore <q><m>\hat{z}(\phi z) = \psi\,!\,\hat{z}</m></q>
+            is not a value of <q><m>x = y</m>.</q>
+        </p>
+
+        <p>
+            It will be observed that <q><m>\theta\,!\,\hat{z} = \psi\,!\,\hat{z}</m></q> is not an extensional function of
+            <m>\psi\,!\,\hat{z}</m>. Thus the scope of <m>\hat{z}(\phi z)</m> is relevant in interpreting the product
+            <md>
+                <mrow>\hat{z}(\phi z) = \psi\,!\,\hat{z} \mathpunct{.} \hat{z}(\phi z) = \chi\,!\,\hat{z}.</mrow>
+            </md>
+            If we take the whole of the product as the scope of <m>\hat{z}(\phi z)</m>, the product is
+            equivalent to
+            <md>
+                <mrow>(\exists \theta) : \phi x \equiv_x \theta\,!\,x \mathpunct{.} \theta\,!\,\hat{z} = \psi\,!\,\hat{z} \mathpunct{.} \theta\,!\,\hat{z} = \chi\,!\,\hat{z},</mrow>
+            </md>
+            and this <em>does</em> imply
+            <md>
+                <mrow>\psi\,!\,\hat{z} = \chi\,!\,\hat{z}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We may say generally that the fact that <m>\hat{z}(\phi z)</m> is an incomplete symbol
+            is not relevant so long as we confine ourselves to extensional functions of
+            functions, but is apt to become relevant for other functions of functions.
+        </p>
+    </paragraphs>
 </chapter>
