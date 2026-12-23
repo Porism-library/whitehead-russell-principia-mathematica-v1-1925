@@ -1,0 +1,10 @@
+entry: list-of-definitions
+decisions:
+  - pdf_page: 721
+    where: "items 95·01, 96·01, 96·02 (right column), 'Dft [*95]' / 'Dft [*96]'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The page prints Dft [*95], Dft [*96], Dft [*96]. star-95 and star-96 are still placeholders, so the three live xrefs were changed back to the printed words, each with an XREF comment."
+summary: "The one finding was right: three live xrefs pointed into *95 and *96, which are still placeholders. They are now the printed words, each with an XREF comment. Nothing else was changed."

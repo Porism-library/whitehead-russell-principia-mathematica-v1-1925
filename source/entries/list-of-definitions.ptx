@@ -381,11 +381,11 @@
             <li xml:id="list-of-definitions-93-03"><title>93·03</title><!-- XREF: *93·03 in star-93 -->
                 <p><m>\mathrm{gen}\text{‘}P</m></p></li>
             <li xml:id="list-of-definitions-95-01"><title>95·01</title><!-- XREF: *95·01 in star-95 -->
-                <p><m>(P \ast Q)</m> Dft [<xref ref="star-95" text="custom">*95</xref>]</p></li>
+                <p><m>(P \ast Q)</m> Dft [*95]<!-- XREF: *95 in star-95 --></p></li>
             <li xml:id="list-of-definitions-96-01"><title>96·01</title><!-- XREF: *96·01 in star-96 -->
-                <p><m>I_R\text{‘}x</m> Dft [<xref ref="star-96" text="custom">*96</xref>]</p></li>
+                <p><m>I_R\text{‘}x</m> Dft [*96]<!-- XREF: *96 in star-96 --></p></li>
             <li xml:id="list-of-definitions-96-02"><title>96·02</title><!-- XREF: *96·02 in star-96 -->
-                <p><m>J_R\text{‘}x</m> Dft [<xref ref="star-96" text="custom">*96</xref>]</p></li>
+                <p><m>J_R\text{‘}x</m> Dft [*96]<!-- XREF: *96 in star-96 --></p></li>
             <li xml:id="list-of-definitions-97-01"><title>97·01</title><!-- XREF: *97·01 in star-97 -->
                 <p><m>\overleftrightarrow{R}\text{‘}x</m></p></li>
             <!-- From here on the numbers are definitions of Volumes II and III, not in this book. -->
