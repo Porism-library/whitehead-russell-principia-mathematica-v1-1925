@@ -405,11 +405,11 @@
     <paragraphs xml:id="star-14-prop-14-123">
         <title>*14·123</title>
         <p>
-            <!-- PDF 229: the third line prints "φ(z; w)", the comma apparently broken into a semicolon by a speck; read as a comma, as in the other lines. -->
+            <!-- PDF 229: the third line prints "φ(z; w)" with a clean semicolon, a misprint for "φ(z, w)"; kept as printed. -->
             <md>
                 <mrow>\vdash :. \phi (z, w) \mathpunct{.} \equiv_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
                 <mrow>\qquad\qquad \equiv : \phi (z, w) \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y : \phi (x, y) :</mrow>
-                <mrow>\qquad\qquad \equiv : \phi (z, w) \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y : (\exists z, w) \mathpunct{.} \phi (z, w)</mrow>
+                <mrow>\qquad\qquad \equiv : \phi (z; w) \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y : (\exists z, w) \mathpunct{.} \phi (z, w)</mrow>
             </md>
         </p>
         <p>
