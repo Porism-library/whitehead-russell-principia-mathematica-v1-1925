@@ -981,7 +981,10 @@
             variable incomplete symbol that it, though in a sense a real variable, occurs
             only in the <em>definiendum</em>, while <q><m>\phi</m>,</q> though a real variable, occurs only in the
             <em>definiens</em>.
-            <!-- page 81 (PDF 133) -->
+        </p>
+
+        <!-- page 81 (PDF 133) -->
+        <p>
             Thus <q><m>f\hat{\alpha}</m></q> stands for
             <md>
                 <!-- As printed: a circumflex over the first phi (PDF 133, zoomed); the next display has none. -->
