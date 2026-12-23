@@ -1,0 +1,17 @@
+entry: star-12
+decisions:
+  - pdf_page: 213
+    where: "footnote † to 'elementary propositions'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-1 is transcribed; 'pp. 91, 92' is now an xref to star-1-section-primitive-ideas, the section on pp. 91-92 that defines elementary propositions; the XREF comment is removed"
+  - pdf_page: 214
+    where: "paragraph 'By applying the process of generalization…', '(p. 43)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "intro-ch2 is transcribed; 'p. 43' is now an xref to intro-ch2-sec-3, the section holding page 43 (that page's paragraph has no id of its own); the XREF comment is removed"
+summary: "Both findings were right: the two page references point into entries that are already transcribed (star-1, intro-ch2), so they are now xrefs to the sections holding those pages. The other XREF comments point into star-9 and star-13, which are still placeholders, so they stay."

@@ -37,7 +37,7 @@
         plain that propositions containing apparent variables presuppose others not
         containing apparent variables, from which they can be derived by generalization.
         Propositions which contain no apparent variables we call <em>elementary
-        propositions</em><!-- Original: footnote † --><fn>Cf. pp. 91, 92.<!-- XREF: pages 91, 92 (PDF 143, 144), the opening of star-1 on elementary propositions --></fn>, and the terms of such propositions, other than functions, we call
+        propositions</em><!-- Original: footnote † --><fn>Cf. <xref ref="star-1-section-primitive-ideas" text="custom">pp. 91, 92</xref>.</fn>, and the terms of such propositions, other than functions, we call
         <em>individuals</em>. Then individuals form the first type.
     </p>
     <p>
@@ -58,7 +58,7 @@
         so, is to be secured by the meaning we give to the word <em>individual</em>. We may
         explain an individual as something which exists on its own account; it is then
         obviously not a proposition, since propositions, as explained in <xref ref="intro-ch2" text="custom">Chapter II of
-        the Introduction</xref> (p. 43<!-- XREF: page 43 (PDF 95), in intro-ch2, on propositions as incomplete symbols -->), are incomplete symbols, having no meaning except
+        the Introduction</xref> (<xref ref="intro-ch2-sec-3" text="custom">p. 43</xref>), are incomplete symbols, having no meaning except
         in use. Hence in applying the process of generalization to individuals we run
         no risk of incurring reflexive fallacies. We will give the name of <em>first-order
         propositions</em> to such as contain one or more apparent variables whose possible
