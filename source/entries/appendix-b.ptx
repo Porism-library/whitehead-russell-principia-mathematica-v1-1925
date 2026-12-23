@@ -2,7 +2,773 @@
 <!-- Original: B. *89. Mathematical Induction -->
 <appendix xml:id="appendix-b" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>*89. Mathematical Induction</title>
+    <!-- The page prints "APPENDIX B" above the title; PreTeXt supplies "Appendix B".          -->
+    <!-- Numbered propositions keep their printed numbers (book convention): each is a         -->
+    <!-- paragraph with an xml:id holding one display, the bold number at its left.  "Dem."    -->
+    <!-- proofs are displays aligned at the left, the hint brackets in the first column and    -->
+    <!-- the printed line labels (1), (2), ... as \tag.  References to propositions inside     -->
+    <!-- formulas cannot be xrefs and are kept as printed.                                     -->
+
+    <!-- page 650 (PDF 702) -->
     <p>
-        Not yet transcribed (printed pages 650-658).
+        The difficulties which arise in connection with mathematical induction when
+        the axiom of reducibility is rejected have been explained in the
+        <xref ref="introduction-second-edition" text="custom">Introduction to the present edition</xref>.
+        Retaining the definition of <m>R_*</m> (*90·01<!-- XREF: *90·01 in star-90 -->), we have
+        <!-- A faint speck above the dot after the first "μ ⊂ μ" makes it look like a colon; -->
+        <!-- the upper mark is much smaller than a colon's dots: a single dot, as in *90·01.  -->
+        <md>
+            <mrow>\vdash :. xR_*y \mathpunct{.} \equiv : x \in C\text{‘}R : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset_{\mu} \mathpunct{.} y \in \mu \mathpunct{.}</mrow>
+        </md>
+        The <q><m>\mu</m></q> which occurs here as apparent variable must be of some definite
+        order. If <m>\kappa</m> is a class of classes and the members of <m>\kappa</m> are of the order
+        contemplated in the definition of <m>R_*</m>, we cannot infer
+        <md>
+            <mrow>xR_*y \mathpunct{.} \supset : \breve{R}\text{“}p\text{‘}\kappa \subset p\text{‘}\kappa \mathpunct{.} x \in p\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} y \in p\text{‘}\kappa</mrow>
+        </md>
+        nor yet
+        <md>
+            <mrow>xR_*y \mathpunct{.} \supset : \breve{R}\text{“}s\text{‘}\kappa \subset s\text{‘}\kappa \mathpunct{.} x \in s\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} y \in s\text{‘}\kappa \mathpunct{.}</mrow>
+        </md>
+        It is necessary, <em>primâ facie</em>, to have
+        <md>
+            <mrow>\alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} \breve{R}\text{“}\alpha \subset \alpha</mrow>
+        </md>
+        in order to be able to argue from <m>x \in p\text{‘}\kappa</m> to <m>y \in p\text{‘}\kappa</m> or from
+        <m>x \in s\text{‘}\kappa</m> to <m>y \in s\text{‘}\kappa</m>.
+        In the following pages, we shall show how to avoid the resulting complications.
+    </p>
+    <p>
+        Let us denote by <q><m>\mu_m</m></q> a variable class of the <m>m</m>th order, and put
+    </p>
+    <!-- Original: *89·01 -->
+    <p xml:id="appendix-b-89-01">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}01.} \amp xR_{*m}y \mathpunct{.} = : x \in C\text{‘}R : \breve{R}\text{“}\mu_m \subset \mu_m \mathpunct{.} x \in \mu_m \mathpunct{.} \supset_{\mu_m} \mathpunct{.} y \in \mu_m \quad \mathrm{Df}</mrow>
+        </md>
+    </p>
+    <p>
+        Since every class of a lower order is equal to some class of any given higher
+        order, <m>R_{*m} \mathrel{\dot\subset} R_{*n}</m> if <m>m \gt n</m>. We shall show that
+        <md>
+            <mrow>m \gt 5 \mathpunct{.} \supset \mathpunct{.} R_{*m} = R_{*5} \mathpunct{.}</mrow>
+        </md>
+        Hence we take <m>R_{*5}</m> as <m>R_*</m>, and the complications disappear.
+    </p>
+    <p>
+        In <xref ref="star-90" text="custom">*90</xref>, substituting <m>R_{*m}</m> for <m>R_*</m> and
+        <m>\mu_m</m> for <m>\mu</m> and <m>\phi_m z</m> for <m>\phi z</m>, the first
+        proposition involving an invalid induction is *90·17<!-- XREF: *90·17 in star-90 -->, where we use the fact
+        that <m>\overleftarrow{R}_*\text{‘}x</m> is hereditary. It is obvious that
+        <m>\overleftarrow{R}_{*m}\text{‘}x</m> is a class of order <m>m + 1</m>,
+        and therefore, although
+        <md>
+            <mrow>\breve{R}\text{“}\overleftarrow{R}_{*m}\text{‘}x \subset \overleftarrow{R}_{*m}\text{‘}x,</mrow>
+        </md>
+        we cannot infer
+        <md>
+            <mrow>y \in \overleftarrow{R}_{*m}\text{‘}x \mathpunct{.} yR_{*m}z \mathpunct{.} \supset \mathpunct{.} z \in \overleftarrow{R}_{*m}\text{‘}x \mathpunct{.}</mrow>
+        </md>
+        In this case, however, as in many others, there is no difficulty in substituting
+        a valid induction. Put
+        <md>
+            <mrow>\kappa = \hat{\mu}_m \{\breve{R}\text{“}\mu_m \subset \mu_m \mathpunct{.} x \in \mu_m\} \mathpunct{.}</mrow>
+        </md>
+        Then <m>\overleftarrow{R}_{*m}\text{‘}x = p\text{‘}\kappa</m>. Now we have not merely
+        <m>\breve{R}\text{“}p\text{‘}\kappa \subset p\text{‘}\kappa</m> but also
+        <md>
+            <mrow>\mu_m \in \kappa \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}\mu_m \subset \mu_m \mathpunct{.}</mrow>
+        </md>
+        Hence the induction is valid.
+    </p>
+
+    <!-- page 651 (PDF 703) -->
+    <p>
+        The proofs of <m>R_*^2 \mathrel{\dot\subset} R_*</m> and analogous propositions are easily re-written
+        so as to be valid.
+    </p>
+    <p>
+        The next difficulty<mdash/>and this one is more serious<mdash/>arises in connection
+        with *90·31<!-- XREF: *90·31 in star-90 -->. The present proof uses the fact that
+        <md>
+            <mrow>x (I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_* | R) z</mrow>
+        </md>
+        is a hereditary property of <m>z</m>. But it is a property of a higher order than those
+        by which <m>R_*</m> is defined; <em>i.e.</em> if <m>R_*</m> is <m>R_{*m}</m>, then
+        <m>x (I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_{*m} | R) z</m> is of
+        order <m>m + 1</m>. Let us prove first
+        <md>
+            <mrow>R_0 \mathbin{\dot\cup} R_* | R \mathrel{\dot\subset} R_*,</mrow>
+        </md>
+        where
+    </p>
+    <!-- Original: *89·02 -->
+    <p xml:id="appendix-b-89-02">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}02.} \amp R_0 = I \upharpoonright C\text{‘}R \quad \mathrm{Df}</mrow>
+        </md>
+    </p>
+    <p>
+        The proof is as follows:
+    </p>
+    <!-- Original: *89·1 -->
+    <p xml:id="appendix-b-89-1">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}1.} \amp \vdash \mathpunct{.} R_0 \mathbin{\dot\cup} R_* | R \mathrel{\dot\subset} R_*</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash :: x \in \mu \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \supset :. x = z \mathpunct{.} \vee \mathpunct{.} u \in \mu \mathpunct{.} uRz : \supset \mathpunct{.} z \in \mu \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \mathrm{Comm} \mathpunct{.} \supset \vdash :. x = z \mathpunct{.} \vee \mathpunct{.} u \in \mu \mathpunct{.} uRz : \supset : x \in \mu \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \supset \mathpunct{.} z \in \mu :.</mrow>
+            <mrow>\amp \qquad \supset \vdash :: x = z :. \vee :. x \in \mu \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \supset \mathpunct{.} u \in \mu : uRz :. \supset :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad x \in \mu \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \supset \mathpunct{.} z \in \mu ::</mrow>
+            <mrow>\amp \qquad \supset \vdash :: x = z :. \vee :. x \in \mu \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \supset_{\mu} \mathpunct{.} u \in \mu : uRz :.</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad \supset : x \in \mu \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \supset_{\mu} \mathpunct{.} z \in \mu ::</mrow>
+            <mrow>\amp \qquad \supset \vdash :. xR_0z \mathpunct{.} \vee \mathpunct{.} xR_*u \mathpunct{.} uRz : \supset \mathpunct{.} xR_*z :. \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·101 -->
+    <p xml:id="appendix-b-89-101">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}101.} \amp \vdash \mathpunct{.} R_0 \mathbin{\dot\cup} R | R_* \mathrel{\dot\subset} R_* \quad [\text{Proof as in } {*}90{\cdot}311]</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·102 -->
+    <p xml:id="appendix-b-89-102">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}102.} \amp \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R_* = R_0 \mathbin{\dot\cup} R | R_*</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash :. \mathrm{Hp} \mathpunct{.} \breve{R}\text{‘}x \in \beta \mathpunct{.} \breve{R}\text{“}\beta \subset \beta \mathpunct{.} \supset : x \in \iota\text{‘}x \cup \beta \mathpunct{.} \breve{R}\text{“}(\iota\text{‘}x \cup \beta) \subset \beta :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \supset : xR_*y \mathpunct{.} \supset \mathpunct{.} y \in \iota\text{‘}x \cup \beta \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \mathrm{Comm} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} y \neq x \mathpunct{.} xR_*y \mathpunct{.} \supset : \breve{R}\text{‘}x \in \beta \mathpunct{.} \breve{R}\text{“}\beta \subset \beta \mathpunct{.} \supset \mathpunct{.} y \in \beta \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \qquad\qquad\quad \supset \vdash : \mathrm{Hp} \mathpunct{.} xR_*y \mathpunct{.} x \neq y \mathpunct{.} \supset \mathpunct{.} x (R | R_*) y \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} {*}89{\cdot}101 \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·103 -->
+    <p xml:id="appendix-b-89-103">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}103.} \amp \vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R_* = R_0 \mathbin{\dot\cup} R_* | R \quad \left[{*}89{\cdot}102 \,\dfrac{\breve{R}}{R}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·104 -->
+    <p xml:id="appendix-b-89-104">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}104.} \amp \vdash :. \kappa = \hat{\alpha} (x \in \alpha \mathpunct{.} \breve{R}\text{“}\alpha \subset \alpha) \mathpunct{.} \supset : x (R | R_*) z \mathpunct{.} \supset \mathpunct{.} z \in p\text{‘}\breve{R}\text{‘‘‘}\kappa</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash : \mathrm{Hp} \mathpunct{.} xRy \mathpunct{.} \supset \mathpunct{.} y \in p\text{‘}\breve{R}\text{‘‘‘}\kappa \tag{1}</mrow>
+            <mrow>\amp \vdash : \mathrm{Hp} \mathpunct{.} \alpha \in \kappa \mathpunct{.} y \in \breve{R}\text{“}\alpha \mathpunct{.} yR_*z \mathpunct{.} \supset \mathpunct{.} z \in \breve{R}\text{“}\alpha \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \mathrm{Comm} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} y \in p\text{‘}\breve{R}\text{‘‘‘}\kappa \mathpunct{.} yR_*z \mathpunct{.} \supset \mathpunct{.} z \in p\text{‘}\breve{R}\text{‘‘‘}\kappa \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \quad \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 652 (PDF 704) -->
+    <!-- Original: *89·105 -->
+    <p xml:id="appendix-b-89-105">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}105.} \amp \vdash :. \mathrm{Hp}\ {*}89{\cdot}104 \mathpunct{.} R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} \supset : x (R | R_*) z \mathpunct{.} \equiv \mathpunct{.} z \in p\text{‘}\breve{R}\text{‘‘‘}\kappa</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash :. \mathrm{Hp} \mathpunct{.} \breve{R}\text{‘}x \in \mu \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \beta = \iota\text{‘}\breve{R}\text{‘}x \cup \breve{R}\text{“}\mu \mathpunct{.}</mrow>
+            <mrow>\amp \qquad\qquad \supset : y \in R\text{“}\beta \cup -\mathrm{D}\text{‘}R \mathpunct{.} \mathrm{E}!\, \breve{R}\text{‘}y \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{‘}y \in R\text{“}\beta \cup -\mathrm{D}\text{‘}R :</mrow>
+            <mrow>\amp \qquad\qquad \supset : \breve{R}\text{“}(R\text{“}\beta \cup -\mathrm{D}\text{‘}R) \subset R\text{“}\beta \cup -\mathrm{D}\text{‘}R \tag{1}</mrow>
+            <mrow>\amp \vdash : \mathrm{Hp}(1) \mathpunct{.} \supset \mathpunct{.} x \in R\text{“}\beta \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :. \mathrm{Hp}\,(1) \mathpunct{.} z \in p\text{‘}\breve{R}\text{‘‘‘}\kappa \mathpunct{.} \supset \mathpunct{.} z \in \breve{R}\text{“}(R\text{“}\beta \cup -\mathrm{D}\text{‘}R)</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} z \in \beta \tag{3}</mrow>
+            <mrow>\amp \vdash : \mathrm{Hp}(1) \mathpunct{.} \supset \mathpunct{.} \beta \subset \mu \tag{4}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} z \in p\text{‘}\breve{R}\text{‘‘‘}\kappa \mathpunct{.} \supset : \breve{R}\text{‘}x \in \mu \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \supset \mathpunct{.} z \in \mu :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset : x (R | R_*) z \tag{5}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (5) \mathpunct{.} {*}89{\cdot}104 \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·106 -->
+    <p xml:id="appendix-b-89-106">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}106.} \amp \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R_* | R \mathrel{\dot\subset} R | R_*</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash : x (R_* | R) z \mathpunct{.} \equiv \mathpunct{.} z \in \breve{R}\text{“}p\text{‘}\kappa \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} {*}89{\cdot}105 \mathpunct{.} {*}40{\cdot}37 \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <p>
+        It is now necessary to take up the subject of intervals (cf. *121<!-- XREF: *121, in Volume II, not in this book -->). Our
+        further progress depends upon the fact that in suitable circumstances the
+        <m>R</m>-interval between <m>x</m> and <m>y</m>, <em>i.e.</em>
+        <m>\overleftarrow{R}_*\text{‘}x \cap \overrightarrow{R}_*\text{‘}y</m>, is an inductive class.
+    </p>
+    <!-- Original: *89·11 -->
+    <p xml:id="appendix-b-89-11">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}11.} \amp \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} xRz \mathpunct{.} zR_*y \mathpunct{.} \supset \mathpunct{.} R (x \intvl y) = \iota\text{‘}x \cup R (z \intvl y)</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} {*}89{\cdot}102 \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. xR_*u \mathpunct{.} \equiv : x = u \mathpunct{.} \vee \mathpunct{.} zR_*u \tag{1}</mrow>
+            <mrow>\amp \vdash : \mathrm{Hp} \mathpunct{.} x = u \mathpunct{.} \supset \mathpunct{.} u \in R (x \intvl y) \tag{2}</mrow>
+            <mrow>\amp \vdash :. \mathrm{Hp} \mathpunct{.} zR_*u \mathpunct{.} \supset : uR_*y \mathpunct{.} \supset \mathpunct{.} u \in R (x \intvl y) \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \cup R (z \intvl y) \subset R (x \intvl y) \tag{4}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \qquad\quad \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R (x \intvl y) \subset \iota\text{‘}x \cup R (z \intvl y) \tag{5}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·111 -->
+    <p xml:id="appendix-b-89-111">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}111.} \amp \vdash : {\sim}(zR_*y) \mathpunct{.} \supset \mathpunct{.} R (z \intvl y) = \Lambda</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·112 -->
+    <!-- The page prints a dot at mid-height followed by a colon after the assertion sign -->
+    <!-- (".:", not the usual ":."); kept as printed. -->
+    <p xml:id="appendix-b-89-112">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}112.} \amp \vdash \mathpunct{.}: R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} xRz \mathpunct{.} xR_*y \mathpunct{.} {\sim}(zR_*y) \mathpunct{.} \supset \mathpunct{.} x = y \mathpunct{.} R (x \intvl y) = R (x \intvl x)</mrow>
+            <mrow>\amp [{*}89{\cdot}102]</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·113 -->
+    <p xml:id="appendix-b-89-113">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}113.} \amp \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} x \in C\text{‘}R \mathpunct{.} {\sim}(xR | R_*x) \mathpunct{.} \supset \mathpunct{.} R (x \intvl x) = \iota\text{‘}x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash :. \mathrm{Hp} \mathpunct{.} \supset : yR_*x \mathpunct{.} \supset \mathpunct{.} {\sim}(xR | R_*y)</mrow>
+            <mrow>\amp \qquad\qquad\quad \supset : xR_*y \mathpunct{.} yR_*x \mathpunct{.} \supset \mathpunct{.} xR_*y \mathpunct{.} {\sim}(xR | R_*y) \mathpunct{.}</mrow>
+            <mrow>[{*}89{\cdot}102] \amp \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} x = y :. \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·114 -->
+    <p xml:id="appendix-b-89-114">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}114.} \amp \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} \breve{R}\text{“}\alpha \subset \alpha \mathpunct{.} x \in \alpha - \breve{R}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} {\sim}(xR | R_*x) \quad [{*}89{\cdot}105]</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·115 -->
+    <p xml:id="appendix-b-89-115">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}115.} \amp \vdash :. R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} \breve{R}\text{“}\alpha \subset \alpha \mathpunct{.} x \in \alpha - \breve{R}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} R (x \intvl x) = \iota\text{‘}x</mrow>
+            <mrow>\amp [{*}89{\cdot}113{\cdot}114]</mrow>
+        </md>
+    </p>
+
+    <!-- page 653 (PDF 705) -->
+    <p>
+        We now take as the definition of an inductive class the property proved in
+        *121·24<!-- XREF: *121·24, in Volume II, not in this book -->, <em>i.e.</em> we put
+        <md>
+            <mrow>\mathrm{Cls\ induct} = \hat{\rho} \{\eta \in \mu \mathpunct{.} \supset_{\eta, y} \mathpunct{.} \eta \cup \iota\text{‘}y \in \mu : \Lambda \in \mu : \supset_{\mu} \mathpunct{.} \rho \in \mu\} \quad \mathrm{Df.}</mrow>
+        </md>
+        That is to say, if
+        <!-- The circumflex is printed over the eta only, not over the zeta; kept as printed. -->
+        <md>
+            <mrow>M = \hat{\eta} \zeta \{(\exists y) \mathpunct{.} \zeta = \eta \cup \iota\text{‘}y\},</mrow>
+        </md>
+        we put
+        <md>
+            <mrow>\mathrm{Cls\ induct} = \overleftarrow{M}_*\text{‘}\Lambda \quad \mathrm{Df.}</mrow>
+        </md>
+        There will be different orders of inductive classes according to the order of <m>\mu</m>.
+        <m>\mu</m> must be at least of the second order, since <m>\iota\text{‘}y</m> is of the second order; at
+        least, not much could be proved if we took <m>\mu</m> to be of the first order. We put
+        <md>
+            <mrow>\mathrm{Cls\ induct}_m = \overleftarrow{M}_{*m}\text{‘}\Lambda \quad \mathrm{Df.}</mrow>
+        </md>
+        We have
+        <md>
+            <mrow>(\exists \mu_2) \mathpunct{.} \Lambda = \mu_2 : (\exists \mu_2) \mathpunct{.} \eta = \mu_2 \mathpunct{.} \supset \mathpunct{.} (\exists \mu_2) \mathpunct{.} \eta \cup \iota\text{‘}y = \mu_2 \mathpunct{.}</mrow>
+        </md>
+        Now <m>(\exists \mu_2) \mathpunct{.} \eta = \mu_2</m> is a third-order property. Hence
+    </p>
+    <!-- Original: *89·12 -->
+    <p xml:id="appendix-b-89-12">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}12.} \amp \vdash : \rho \in \mathrm{Cls\ induct}_3 \mathpunct{.} \supset \mathpunct{.} (\exists \mu_2) \mathpunct{.} \rho = \mu_2</mrow>
+        </md>
+    </p>
+    <p>
+        This proposition is fundamental.
+    </p>
+    <!-- Original: *89·13 -->
+    <p xml:id="appendix-b-89-13">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}13.} \amp \vdash :. R \in \mathrm{Cls}\rightarrow 1 : \eta \in \mu \mathpunct{.} \supset_{\eta, y} \mathpunct{.} \eta \cup \iota\text{‘}y \in \mu : \Lambda \in \mu : {\sim}(xR | R_*x) \mathpunct{.} xRz : \supset :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad R (z \intvl y) \in \mu \mathpunct{.} \supset \mathpunct{.} R (x \intvl y) \in \mu</mrow>
+            <mrow>\amp [{*}89{\cdot}11{\cdot}111{\cdot}112{\cdot}113]</mrow>
+        </md>
+    </p>
+    <p>
+        Put
+    </p>
+    <!-- Original: *89·131 -->
+    <p xml:id="appendix-b-89-131">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}131.} \amp R_m (x \intvl y) = \overleftarrow{R}_{*m}\text{‘}x \cap \overrightarrow{R}_{*m}\text{‘}y \quad \mathrm{Df}</mrow>
+        </md>
+    </p>
+    <p>
+        Then
+        <md>
+            <mrow>\kappa = \hat{\alpha}_m (\breve{R}\text{“}\alpha_m \subset \alpha_m \mathpunct{.} x \in \alpha_m) \mathpunct{.} \lambda = \hat{\beta}_m (R\text{“}\beta_m \subset \beta_m \mathpunct{.} y \in \beta_m) \mathpunct{.} \supset \mathpunct{.}</mrow>
+            <mrow>R_m (x \intvl y) = p\text{‘}\kappa \cap p\text{‘}\lambda \mathpunct{.}</mrow>
+        </md>
+        Thus <m>R_m (x \intvl y)</m> is a class of order <m>m + 1</m>. Moreover we have
+    </p>
+    <!-- Original: *89·132 -->
+    <p xml:id="appendix-b-89-132">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}132.} \amp \vdash :. R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} xRy \mathpunct{.} \supset : {\sim}(yR | R_*y) \mathpunct{.} \supset \mathpunct{.} {\sim}(xR | R_*x)</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash : {\sim}(yR | R_*y) \mathpunct{.} xRy \mathpunct{.} \supset \mathpunct{.} (\exists \alpha) \mathpunct{.} \breve{R}\text{“}\alpha \subset \alpha \mathpunct{.} y \in \alpha - \breve{R}\text{“}\alpha \mathpunct{.} xRy \tag{1}</mrow>
+            <mrow>\amp \vdash : \mathrm{Hp} \mathpunct{.} \breve{R}\text{“}\alpha \subset \alpha \mathpunct{.} y \in \alpha - \breve{R}\text{“}\alpha \mathpunct{.} xRy \mathpunct{.} \gamma = \iota\text{‘}x \cup \iota\text{‘}y \cup \breve{R}\text{“}\alpha \mathpunct{.}</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \breve{R}\text{“}\gamma = \iota\text{‘}y \cup \overleftarrow{R}\text{‘}y \cup \breve{R}\text{“}\breve{R}\text{“}\alpha \mathpunct{.} \tag{2}</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \breve{R}\text{“}\gamma \subset \gamma \tag{3}</mrow>
+            <mrow>\amp \vdash :. {\sim}(yR | R_*y) \mathpunct{.} \supset : {\sim}(yRy) :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\quad \supset : xRy \mathpunct{.} \supset \mathpunct{.} x \neq y \tag{4}</mrow>
+            <mrow>\amp \vdash : y \in \alpha - \breve{R}\text{“}\alpha \mathpunct{.} xRy \mathpunct{.} \supset \mathpunct{.} x \mathrel{{\sim}{\in}} \alpha \tag{5}</mrow>
+            <mrow>\amp \vdash :. {\sim}(yR | R_*y) \mathpunct{.} \supset : {\sim}(yR^2y) :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\quad \supset : xRy \mathpunct{.} \supset \mathpunct{.} x \mathrel{{\sim}{\in}} \overleftarrow{R}\text{‘}y \tag{6}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} (6) \mathpunct{.} \supset \vdash : \mathrm{Hp}\,(2) \mathpunct{.} {\sim}(yR | R_*y) \mathpunct{.} \supset \mathpunct{.} x \in \gamma - \breve{R}\text{“}\gamma \tag{7}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} (7) \mathpunct{.} \supset \vdash : \mathrm{Hp}\,(2) \mathpunct{.} \supset \mathpunct{.} {\sim}(xR | R_*x) \tag{8}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (8) \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 654 (PDF 706) -->
+    <!-- Original: *89·133 -->
+    <p xml:id="appendix-b-89-133">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}133.} \amp \vdash :. R \in \mathrm{Cls}\rightarrow 1 : \eta \in \mu \mathpunct{.} \supset_{\eta, y} \mathpunct{.} \eta \cup \iota\text{‘}y \in \mu : \Lambda \in \mu : xRz : \supset :</mrow>
+            <mrow>\amp \qquad\qquad {\sim}(zR | R_*z) \mathpunct{.} R (z \intvl y) \in \mu \mathpunct{.} \supset \mathpunct{.} {\sim}(xR | R_*x) \mathpunct{.} R (x \intvl y) \in \mu</mrow>
+            <mrow>\amp [{*}89{\cdot}13{\cdot}132]</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·14 -->
+    <p xml:id="appendix-b-89-14">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}14.} \amp \vdash :. R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} {\sim}(yR | R_{*m}y) \mathpunct{.} \supset : xR_{*(m+1)}\, y \mathpunct{.} \supset \mathpunct{.}</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad R_m (x \intvl y) \in \mathrm{Cls\ induct}_{m+1}</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        By <xref ref="appendix-b-89-133" text="custom">*89·133</xref>,
+        <m>{\sim}(zR | R_{*m}z) \mathpunct{.} R_m (z \intvl y) \in \mu_{m+1}</m> is a hereditary property of <m>z</m> if
+        <md>
+            <mrow>\eta \in \mu_{m+1} \mathpunct{.} \supset_{\eta, y} \mathpunct{.} \eta \cup \iota\text{‘}y \in \mu_{m+1} : \Lambda \in \mu_{m+1} \mathpunct{.}</mrow>
+        </md>
+        Moreover this property is of order <m>m + 1</m>. And by
+        <xref ref="appendix-b-89-113" text="custom">*89·113</xref>, <m>y</m> has this property
+        if <m>{\sim}(yR | R_{*m}y)</m>. Hence <m>x</m> has this property if <m>xR_{*(m+1)}\, y</m>. Hence with this
+        hypothesis we have
+        <md>
+            <mrow>\eta \in \mu_{m+1} \mathpunct{.} \supset_{\eta, y} \mathpunct{.} \eta \cup \iota\text{‘}y \in \mu_{m+1} : \Lambda \in \mu_{m+1} : \supset_{\mu_{m+1}} \mathpunct{.} R_m (x \intvl y) \in \mu_{m+1},</mrow>
+        </md>
+        <em>i.e.</em>
+        <md>
+            <mrow>R_m (x \intvl y) \in \mathrm{Cls\ induct}_{m+1},</mrow>
+        </md>
+        which was to be proved.
+    </p>
+    <!-- Original: *89·15 -->
+    <p xml:id="appendix-b-89-15">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}15.} \amp \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} \breve{R}\text{“}\alpha_m \subset \alpha_m \mathpunct{.} y \in \alpha_m - \breve{R}\text{“}\alpha_m \mathpunct{.} \supset :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad xR_{*(m+1)}\, y \mathpunct{.} \supset \mathpunct{.} R_m (x \intvl y) \in \mathrm{Cls\ induct}_{m+1} \quad [{*}89{\cdot}114{\cdot}14]</mrow>
+        </md>
+    </p>
+    <p>
+        We have
+        <md>
+            <mrow>R_{m+1} (x \intvl y) \subset R_m (x \intvl y),</mrow>
+            <mrow>\mathrm{Cls\ induct}_{m+1} \subset \mathrm{Cls\ induct}_m \mathpunct{.}</mrow>
+        </md>
+        The next point is to prove
+        <md>
+            <mrow>\rho \in \mathrm{Cls\ induct}_m \mathpunct{.} \gamma \subset \rho \mathpunct{.} \supset \mathpunct{.} \gamma \in \mathrm{Cls\ induct}_m \mathpunct{.}</mrow>
+        </md>
+        This can be proved for <m>\mathrm{Cls\ induct}_3</m>, and extended to any other order of inductive
+        classes. The proof is as follows.
+    </p>
+    <!-- Original: *89·16 -->
+    <p xml:id="appendix-b-89-16">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}16.} \amp \vdash : \alpha \mathrel{{\sim}{\in}} \mathrm{Cls\ induct}_3 \mathpunct{.} \gamma \in \mathrm{Cls\ induct}_3 \mathpunct{.} \supset \mathpunct{.} \exists ! \alpha - \gamma</mrow>
+        </md>
+    </p>
+    <!-- The proof lines of *89·16 begin without an assertion sign, as printed. -->
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \mathrm{Hp} \mathpunct{.} \supset : (\exists \mu_3) : \Lambda \in \mu_3 : \beta \in \mu_3 \mathpunct{.} \supset_{\beta, y} \mathpunct{.} \beta \cup \iota\text{‘}y \in \mu_3 : \gamma \in \mu_3 \mathpunct{.} \alpha \mathrel{{\sim}{\in}} \mu_3 \tag{1}</mrow>
+            <mrow>\amp \Lambda \in \mu_3 : \beta \in \mu_3 \mathpunct{.} \supset_{\beta, y} \mathpunct{.} \beta \cup \iota\text{‘}y \in \mu_3 : \gamma \in \mu_3 \mathpunct{.} \alpha \mathrel{{\sim}{\in}} \mu_3 : \supset : \alpha \neq \Lambda \mathpunct{.} \Lambda \in \mu_3 :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset : \exists ! \alpha - \Lambda \mathpunct{.} \Lambda \in \mu_3 \tag{2}</mrow>
+            <mrow>\amp \exists ! \alpha - \beta \mathpunct{.} \alpha \subset \beta \cup \iota\text{‘}y \mathpunct{.} \supset \mathpunct{.} \alpha = \beta \cup \iota\text{‘}y \tag{3}</mrow>
+            <mrow>\amp (3) \mathpunct{.} \supset :. \mathrm{Hp}\,(2) \mathpunct{.} \supset : \beta \in \mu_3 \mathpunct{.} \alpha \mathrel{{\sim}{\in}} \mu_3 \mathpunct{.} \exists ! \alpha - \beta \mathpunct{.} \supset \mathpunct{.}</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad \beta \cup \iota\text{‘}y \in \mu_3 \mathpunct{.} \alpha \neq \beta \cup \iota\text{‘}y \mathpunct{.} \exists ! \alpha - (\beta \cup \iota\text{‘}y) \tag{4}</mrow>
+            <mrow>\amp (4) \mathpunct{.} \supset :. \mathrm{Hp}\,(2) \mathpunct{.} \supset : \beta \in \mu_3 \mathpunct{.} \exists ! \alpha - \beta \mathpunct{.} \supset \mathpunct{.} \beta \cup \iota\text{‘}y \in \mu_3 \mathpunct{.} \exists ! \alpha - (\beta \cup \iota\text{‘}y) \tag{5}</mrow>
+            <mrow>\amp (2) \mathpunct{.} (5) \mathpunct{.} \supset \vdash :. \mathrm{Hp}\,(2) \mathpunct{.} \supset : \beta \in \mathrm{Cls\ induct}_3 \mathpunct{.} \supset \mathpunct{.} \beta \in \mu_3 \mathpunct{.} \exists ! \alpha - \beta \tag{6}</mrow>
+            <mrow>\amp (1) \mathpunct{.} (6) \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·17 -->
+    <p xml:id="appendix-b-89-17">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}17.} \amp \vdash : \gamma \in \mathrm{Cls\ induct}_3 \mathpunct{.} \alpha \subset \gamma \mathpunct{.} \supset \mathpunct{.} \alpha \in \mathrm{Cls\ induct}_3 \quad [{*}89{\cdot}16 \mathpunct{.} \mathrm{Transp}]</mrow>
+        </md>
+    </p>
+    <p>
+        It follows that, with the hypothesis of <xref ref="appendix-b-89-15" text="custom">*89·15</xref>,
+        <m>R_m (x \intvl y)</m>, <m>R_{m+1} (x \intvl y)</m>, etc.
+        are all of them inductive classes of the <m>(m + 1)</m>th or any lower order.
+    </p>
+
+    <!-- page 655 (PDF 707) -->
+    <!-- Original: *89·18 -->
+    <p xml:id="appendix-b-89-18">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}18.} \amp \vdash :. R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} y, z \in \overleftarrow{R}_{*3}\text{‘}x \mathpunct{.} {\sim}(yR | R_{*2}y) \mathpunct{.} \supset : yR_{*3}z \mathpunct{.} \vee \mathpunct{.} zR_{*3}y</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        Put <m>\xi = R_3 (x \intvl y) \cap R_3 (x \intvl z)</m>.
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} {*}89{\cdot}12{\cdot}14{\cdot}17 \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \xi \in \mathrm{Cls}_2, \ \textit{i.e.}\ \xi \text{ is a class of the second order} \tag{1}</mrow>
+            <mrow>\amp \vdash :. \mathrm{Hp} \mathpunct{.} {\sim}(yR_{*3}z) \mathpunct{.} {\sim}(zR_{*3}y) \mathpunct{.} \supset : u \in \xi \mathpunct{.} \supset \mathpunct{.} uR_{*3}y \mathpunct{.} uR_{*3}z \mathpunct{.} u \neq y \mathpunct{.} u \neq z \mathpunct{.}</mrow>
+            <mrow>[{*}89{\cdot}102] \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \breve{R}\text{‘}uR_{*3}y \mathpunct{.} \breve{R}\text{‘}uR_{*3}z \mathpunct{.}</mrow>
+            <mrow>[\mathrm{Hp}] \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \breve{R}\text{‘}u \in \xi \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash : \mathrm{Hp}\,(2) \mathpunct{.} \supset \mathpunct{.} y \in \xi \tag{3}</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\quad \vdash : \mathrm{Hp}\,(2) \mathpunct{.} \supset \mathpunct{.} y \mathrel{{\sim}{\in}} \xi \tag{4}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : yR_{*3}z \mathpunct{.} \vee \mathpunct{.} zR_{*3}y :. \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·19 -->
+    <p xml:id="appendix-b-89-19">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}19.} \amp \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} \breve{R}\text{“}\mu_2 \subset \mu_2 \mathpunct{.} \lambda = \overleftarrow{R}_{*3}\text{‘}x \cap \mu_2 - \breve{R}\text{“}\mu_2 \mathpunct{.} \supset \mathpunct{.} \lambda \in 0 \cup 1</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash : \mathrm{Hp} \mathpunct{.} y, z \in \lambda \mathpunct{.} y \neq z \mathpunct{.} \xi = R_2 (x \intvl y) \cap R_2 (x \intvl z) \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}\xi \subset \xi \mathpunct{.} x \in \xi \quad [\text{as above}]</mrow>
+            <mrow>[{*}89{\cdot}12{\cdot}15{\cdot}17] \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} y, z \in \xi \tag{1}</mrow>
+            <mrow>\amp \vdash : \mathrm{Hp}\,(1) \mathpunct{.} \supset \mathpunct{.} y, z \mathrel{{\sim}{\in}} \xi \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·2 -->
+    <p xml:id="appendix-b-89-2">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}2.} \amp \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} xR_{*3}y \mathpunct{.} R_2 (y \intvl y) \in \mathrm{Cls\ induct}_3 \mathpunct{.} \supset \mathpunct{.} R_2 (x \intvl y) \in \mathrm{Cls\ induct}_3</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+    </p>
+    <p>
+        As in <xref ref="appendix-b-89-11" text="custom">*89·11</xref><xref ref="appendix-b-89-111" text="custom">·111</xref><xref ref="appendix-b-89-112" text="custom">·112</xref>,
+        <md>
+            <mrow>\amp \vdash :. R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} xRz \mathpunct{.} \supset :</mrow>
+            <mrow>\amp \qquad R (x \intvl y) = \iota\text{‘}x \cup R (z \intvl y) \mathpunct{.} \vee \mathpunct{.} R (x \intvl y) = \iota\text{‘}x \mathpunct{.} \vee \mathpunct{.} R (x \intvl y) = \Lambda \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \supset \vdash :. \mathrm{Hp}\,(1) : \Lambda \in \mu : \alpha \in \mu \mathpunct{.} \supset_{\alpha, u} \mathpunct{.} \alpha \cup \iota\text{‘}u \in \mu : \supset :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad R (z \intvl y) \in \mu \mathpunct{.} \supset \mathpunct{.} R (x \intvl y) \in \mu \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \supset \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} xR_{*3}y \mathpunct{.} R_2 (y \intvl y) \in \mathrm{Cls\ induct}_3 \mathpunct{.} \supset \mathpunct{.}</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad R_2 (x \intvl y) \in \mathrm{Cls\ induct}_3 : \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <p>
+        To deal further with the case in which <m>y (R | R_{*2}) y</m>, proceed as follows:
+    </p>
+    <p>
+        Having proved
+        <md>
+            <mrow>R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} xR_{*3}y \mathpunct{.} R_2 (y \intvl y) \in \mathrm{Cls\ induct}_3 \mathpunct{.} \supset \mathpunct{.} R_2 (x \intvl y) \in \mathrm{Cls\ induct}_3,</mrow>
+        </md>
+        we have to prove <m>R_2 (y \intvl y) \in \mathrm{Cls\ induct}_3</m>; for this purpose, put
+        <md>
+            <mrow>S = (- \iota\text{‘}y) \upharpoonleft R \mathpunct{.}</mrow>
+        </md>
+        Then
+        <md>
+            <mrow>S \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} S \mathrel{\dot\subset} R \mathpunct{.}</mrow>
+        </md>
+        Observe that
+        <md>
+            <mrow>yRy \mathpunct{.} \supset \mathpunct{.} R (y \intvl y) = \iota\text{‘}y,</mrow>
+            <mrow>yR^2y \mathpunct{.} \supset \mathpunct{.} R (y \intvl y) = \iota\text{‘}y \cup \iota\text{‘}\breve{R}\text{‘}y \mathpunct{.}</mrow>
+        </md>
+        Assume, therefore,
+        <md>
+            <mrow>{\sim}(yRy) \mathpunct{.} {\sim}(yR^2y) \mathpunct{.}</mrow>
+        </md>
+        We have <m>\breve{S}\text{“}\mu = \breve{R}\text{“}(\mu - \iota\text{‘}y) \mathpunct{.} S\text{“}\mu = R\text{“}\mu - \iota\text{‘}y</m>. Hence
+        <md>
+            <mrow>\breve{S}\text{“}\mu \subset \mu \mathpunct{.} \breve{R}\text{‘}y \in \mu \mathpunct{.} \equiv \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \breve{R}\text{‘}y \in \mu,</mrow>
+            <mrow>S\text{“}\mu \subset \mu \mathpunct{.} y \in \mu \mathpunct{.} \equiv \mathpunct{.} R\text{“}\mu \subset \mu \mathpunct{.} y \in \mu \mathpunct{.}</mrow>
+        </md>
+        <!-- page 656 (PDF 708) -->
+        Hence
+        <md>
+            <mrow>\overleftarrow{S}_*\text{‘}\breve{R}\text{‘}y = \overleftarrow{R}_*\text{‘}\breve{R}\text{‘}y \mathpunct{.} \overrightarrow{S}_*\text{‘}y = \overrightarrow{R}_*\text{‘}y \mathpunct{.}</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>S_2 (\breve{R}\text{‘}y \intvl y) = R_2 (\breve{R}\text{‘}y \intvl y) = R_2 (y \intvl y)</mrow>
+        </md>
+        because <m>y (R | R_{*2}) y</m>.
+    </p>
+    <p>
+        Moreover we have <m>{\sim}(yS | S_*y)</m> because <m>y \mathrel{{\sim}{\in}} \mathrm{D}\text{‘}S</m>.
+    </p>
+    <p>
+        Hence by <xref ref="appendix-b-89-14" text="custom">*89·14</xref>,
+        <m>R_2 (y \intvl y) \in \mathrm{Cls\ induct}_3</m>. Hence generally:
+    </p>
+    <!-- Original: *89·201 -->
+    <p xml:id="appendix-b-89-201">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}201.} \amp \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} xR_{*3}y \mathpunct{.} \supset \mathpunct{.} R_2 (x \intvl y) \in \mathrm{Cls\ induct}_3</mrow>
+        </md>
+    </p>
+    <p>
+        We have
+        <md>
+            <mrow>R_3 (x \intvl y) \subset R_2 (x \intvl y) \mathpunct{.}</mrow>
+        </md>
+        Hence by <xref ref="appendix-b-89-17" text="custom">*89·17</xref>,
+        <m>R_2 (x \intvl y) \in \mathrm{Cls\ induct}_3 \mathpunct{.} \supset \mathpunct{.} R_3 (x \intvl y) \in \mathrm{Cls\ induct}_3</m>. Hence
+    </p>
+    <!-- Original: *89·21 -->
+    <p xml:id="appendix-b-89-21">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}21.} \amp \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R_3 (x \intvl y) \in \mathrm{Cls\ induct}_3</mrow>
+        </md>
+    </p>
+    <p>
+        because
+        <md>
+            <mrow>{\sim}(xR_{*3}y) \mathpunct{.} \supset \mathpunct{.} R_3 (x \intvl y) = \Lambda \mathpunct{.}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·22 -->
+    <p xml:id="appendix-b-89-22">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}22.} \amp \vdash :. R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} y, z \in \overleftarrow{R}_{*3}\text{‘}x \mathpunct{.} \supset : yR_{*3}z \mathpunct{.} \vee \mathpunct{.} zR_{*3}y</mrow>
+            <mrow>\amp \qquad [\text{Proof as in } {*}89{\cdot}18, \text{ using } {*}89{\cdot}21 \text{ instead of } {*}89{\cdot}14]</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·221 -->
+    <p xml:id="appendix-b-89-221">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}221.} \amp \mathrm{Potid}_m\text{‘}R = \overrightarrow{(R_{\mathrm{ts}})}_m\text{‘}R_0 \quad \mathrm{Df}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·23 -->
+    <p xml:id="appendix-b-89-23">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}23.} \amp \vdash :. S, T \in \mathrm{Potid}_3\text{‘}R \mathpunct{.} \supset : SR_{\mathrm{ts}3}T \mathpunct{.} \vee \mathpunct{.} TR_{\mathrm{ts}3}S \quad \left[{*}89{\cdot}22 \,\dfrac{\mathrm{Cnv}\text{‘}|R}{R}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·24 -->
+    <p xml:id="appendix-b-89-24">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}24.} \amp \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} \breve{R}\text{“}\lambda \subset \lambda \mathpunct{.} x \in \lambda \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}_{*3}\text{‘}x \subset \lambda</mrow>
+        </md>
+    </p>
+    <p>
+        Here <m>\lambda</m> is assumed to be of more than the third order.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash :. \mathrm{Hp} \mathpunct{.} y \in \overleftarrow{R}_{*3}\text{‘}x - \lambda \mathpunct{.} \supset : z \in \lambda \cap R_3 (x \intvl y) \mathpunct{.} \supset \mathpunct{.} z \neq y \mathpunct{.}</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \breve{R}\text{‘}z \in \lambda \cap R_3 (x \intvl y) \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} {*}89{\cdot}21{\cdot}17{\cdot}12 \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (\exists \mu_2) \mathpunct{.} \lambda \cap R_3 (x \intvl y) = \mu_2 \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash : \mathrm{Hp}\,(1) \mathpunct{.} \supset \mathpunct{.} (\exists \mu_2) \mathpunct{.} \lambda \cap R_3 (x \intvl y) = \mu_2 \mathpunct{.} \breve{R}\text{“}\mu_2 \subset \mu_2 \mathpunct{.} x \in \mu_2 \mathpunct{.}</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \overleftarrow{R}_{*3}\text{‘}x \subset \lambda \cap R_3 (x \intvl y) \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : y \in \overleftarrow{R}_{*3}\text{‘}x - \lambda \mathpunct{.} \supset \mathpunct{.} y \in \lambda :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset : \overleftarrow{R}_{*3}\text{‘}x \subset \lambda :. \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <p>
+        Hence if <m>\lambda</m> is an inductive class, it can be used in an induction no matter
+        what its order may be, if <m>R \in \mathrm{Cls}\rightarrow 1</m>.
+    </p>
+    <!-- Original: *89·25 -->
+    <p xml:id="appendix-b-89-25">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}25.} \amp \vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R_3 (x \intvl y) \in \mathrm{Cls\ induct}_3 \quad \left[{*}89{\cdot}21 \,\dfrac{\breve{R}}{R}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·26 -->
+    <p xml:id="appendix-b-89-26">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}26.} \amp \vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} y, z \in \overrightarrow{R}_{*3}\text{‘}x \mathpunct{.} \supset : yR_{*3}z \mathpunct{.} \vee \mathpunct{.} zR_{*3}y \quad \left[{*}89{\cdot}22 \,\dfrac{\breve{R}}{R}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·27 -->
+    <p xml:id="appendix-b-89-27">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}27.} \amp \vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R\text{“}\lambda \subset \lambda \mathpunct{.} x \in \lambda \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}_{*3}\text{‘}x \subset \lambda \quad \left[{*}89{\cdot}24 \,\dfrac{\breve{R}}{R}\right]</mrow>
+        </md>
+    </p>
+
+    <!-- page 657 (PDF 709) -->
+    <!-- Original: *89·28 -->
+    <p xml:id="appendix-b-89-28">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}28.} \amp \vdash : R \in (1 \rightarrow \mathrm{Cls}) \cup (\mathrm{Cls}\rightarrow 1) \mathpunct{.} \supset \mathpunct{.} R_{*3} = \dot{s}\text{‘}\mathrm{Potid}_3\text{‘}R</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- Line (2) prints a right arrow over S ("→S‘x"), where lines (1), (4) and (5) have -->
+        <!-- a left arrow; kept as printed (see the notes). -->
+        <md>
+            <mrow>\amp \vdash : T \in \mathrm{Potid}_3\text{‘}R \mathpunct{.} xTy \mathpunct{.} yRz \mathpunct{.} \supset \mathpunct{.} T | R \in \mathrm{Potid}_3\text{‘}R \mathpunct{.} x (T | R) z</mrow>
+            <mrow>\amp \text{Hence} \quad \vdash : \dot{s}\text{‘}\mathrm{Potid}_3\text{‘}R = S \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}\overleftarrow{S}\text{‘}x \subset \overleftarrow{S}\text{‘}x \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} {*}89{\cdot}24 \mathpunct{.} \supset \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} \mathrm{Hp}\,(1) \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}_{*3}\text{‘}x \subset \overrightarrow{S}\text{‘}x \tag{2}</mrow>
+            <mrow>\amp \vdash :. \mathrm{Hp}\,(1) \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \supset : \overleftarrow{T}\text{‘}x \subset \mu \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}\overleftarrow{T}\text{‘}x \subset \mu :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset : x \in \mu \mathpunct{.} \supset \mathpunct{.} \overleftarrow{S}\text{‘}x \subset \mu \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \supset \vdash : \mathrm{Hp}\,(1) \mathpunct{.} \supset \mathpunct{.} \overleftarrow{S}\text{‘}x \subset \overleftarrow{R}_{*3}\text{‘}x \tag{4}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (4) \mathpunct{.} \supset \vdash : \mathrm{Hp}\,(2) \mathpunct{.} \supset \mathpunct{.} \overleftarrow{S}\text{‘}x = \overleftarrow{R}_{*3}\text{‘}x \tag{5}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (5) \mathpunct{.} \supset \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R_{*3} = \dot{s}\text{‘}\mathrm{Potid}_3\text{‘}R \tag{6}</mrow>
+            <mrow>\amp \text{Similarly } \vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R_{*3} = \dot{s}\text{‘}\mathrm{Potid}_3\text{‘}R \tag{7}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (6) \mathpunct{.} (7) \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·29 -->
+    <p xml:id="appendix-b-89-29">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}29.} \amp \vdash : R \in (1 \rightarrow \mathrm{Cls}) \cup (\mathrm{Cls}\rightarrow 1) \mathpunct{.} \supset \mathpunct{.} R_{*(3+m)} = R_{*3} \quad [{*}89{\cdot}24{\cdot}27]</mrow>
+        </md>
+    </p>
+    <p>
+        We have now to obtain an analogous result when <m>R</m> is not one-many or
+        many-one. For this purpose, we use <m>R_{\in}</m>, which is one-many.
+    </p>
+    <p>
+        We prove
+        <md>
+            <mrow>\overrightarrow{R_{*(m+2)}}\text{‘}x = s\text{‘}\overrightarrow{(R_{\in})_{*m}}\text{‘}\iota\text{‘}x,</mrow>
+        </md>
+        whence, since
+        <md>
+            <mrow>(R_{\in})_{*(3+m)} = (R_{\in})_{*3},</mrow>
+        </md>
+        it follows that
+        <md>
+            <mrow>R_{*(5+m)} = R_{*5},</mrow>
+        </md>
+        so that for a relation which is not one-many or many-one we obtain the
+        advantages of unlimited induction by proceeding to <m>R_{*5}</m>. The proof is as follows.
+    </p>
+    <!-- Original: *89·3 -->
+    <p xml:id="appendix-b-89-3">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}3.} \amp \vdash : R_{\in} = S \mathpunct{.} \supset \mathpunct{.} s\text{‘}\overrightarrow{S}_{*m}\text{‘}\iota\text{‘}x \subset \overrightarrow{R}_{*m}\text{‘}x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash ::. \mathrm{Hp} \mathpunct{.} \supset :: \alpha\, S_*\, \iota\text{‘}x \mathpunct{.} \equiv :. \iota\text{‘}x \in \mu : \xi \in \mu \mathpunct{.} \supset_{\xi} \mathpunct{.} R\text{“}\xi \in \mu : \supset_{\mu} \mathpunct{.} \alpha \in \mu :.</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad \supset :. \iota\text{‘}x \in \mathrm{Cl}\text{‘}\gamma : \xi \in \mathrm{Cl}\text{‘}\gamma \mathpunct{.} \supset_{\xi} \mathpunct{.} R\text{“}\xi \in \mathrm{Cl}\text{‘}\gamma : \supset_{\gamma} \mathpunct{.} \alpha \in \mathrm{Cl}\text{‘}\gamma :.</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad \supset :. x \in \gamma \mathpunct{.} R\text{“}\gamma \subset \gamma \mathpunct{.} \supset_{\gamma} \mathpunct{.} \alpha \subset \gamma :.</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad \supset :. \alpha \subset \overrightarrow{R}_*\text{‘}x ::. \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·31 -->
+    <p xml:id="appendix-b-89-31">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}31.} \amp \vdash : R_{\in} = S \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R_{*(m+2)}}\text{‘}x \subset s\text{‘}\overrightarrow{S}_{*m}\text{‘}\iota\text{‘}x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} {*}89{\cdot}101 \mathpunct{.} \supset \vdash \mathpunct{.} S | S_* \mathrel{\dot\subset} S_* \mathpunct{.}</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad \supset \vdash \mathpunct{.} S\text{“}\overrightarrow{S}_*\text{‘}\iota\text{‘}x \subset \overrightarrow{S}_*\text{‘}\iota\text{‘}x \mathpunct{.}</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad \supset \vdash \mathpunct{.} s\text{‘}S\text{“}\overrightarrow{S}_*\text{‘}\iota\text{‘}x \subset s\text{‘}\overrightarrow{S}_*\text{‘}\iota\text{‘}x \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} {*}40{\cdot}38 \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R\text{“}s\text{‘}\overrightarrow{S}_*\text{‘}\iota\text{‘}x \subset s\text{‘}\overrightarrow{S}_*\text{‘}\iota\text{‘}x \tag{2}</mrow>
+            <mrow>\amp \vdash : \lambda = \hat{\mu} (\iota\text{‘}x \in \mu \mathpunct{.} S\text{“}\mu \subset \mu) \mathpunct{.} \supset \mathpunct{.} s\text{‘}\overrightarrow{S}_*\text{‘}\iota\text{‘}x = s\text{‘}p\text{‘}\lambda \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \supset \vdash : s\text{‘}\overrightarrow{S}_*\text{‘}\iota\text{‘}x \in \mathrm{Cls}_n \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}_{*n}\text{‘}x \subset s\text{‘}\overrightarrow{S}_*\text{‘}\iota\text{‘}x \tag{4}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} s\text{‘}\overrightarrow{S}_{*m}\text{‘}\iota\text{‘}x \in \mathrm{Cls}_{m+2} \tag{5}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 658 (PDF 710) -->
+    <!-- Original: *89·32 -->
+    <p xml:id="appendix-b-89-32">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}32.} \amp \vdash \mathpunct{.} \overrightarrow{R_{*5}}\text{‘}x = s\text{‘}\overrightarrow{(R_{\in})_{*3}}\text{‘}x</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- In line (1) a small raised mark stands at the upper right of the R in (R_ε); the -->
+        <!-- statement above prints the same expression without it: read as a speck. -->
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} {*}89{\cdot}3{\cdot}29 \mathpunct{.} \quad \supset \vdash \mathpunct{.} s\text{‘}\overrightarrow{(R_{\in})_{*3}}\text{‘}x \subset \overrightarrow{R_{*5}}\text{‘}x \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} {*}89{\cdot}31 \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·33 -->
+    <p xml:id="appendix-b-89-33">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}33.} \amp \vdash \mathpunct{.} R_{*(5+m)} = R_{*5}</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\text{As in } {*}89{\cdot}32, \quad \vdash \mathpunct{.} \overrightarrow{R_{*(5+m)}}\text{‘}x \amp = s\text{‘}\overrightarrow{(R_{\in})_{*(3+m)}}\text{‘}x</mrow>
+            <mrow>[{*}89{\cdot}29] \qquad\qquad\qquad\qquad \amp = s\text{‘}\overrightarrow{(R_{\in})_{*3}}\text{‘}x</mrow>
+            <mrow>[{*}89{\cdot}32] \qquad\qquad\qquad\qquad \amp = \overrightarrow{R_{*5}}\text{‘}x \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *89·34 -->
+    <p xml:id="appendix-b-89-34">
+        <md>
+            <mrow>\mathbf{{*}89{\cdot}34.} \amp \vdash : yR_{*5}x \mathpunct{.} x \in \lambda \mathpunct{.} R\text{“}\lambda \subset \lambda \mathpunct{.} \supset \mathpunct{.} y \in \lambda \quad [{*}89{\cdot}33]</mrow>
+        </md>
+    </p>
+    <p>
+        Here <m>\lambda</m> is supposed to be of any order, however high. Hence, so far as
+        mathematical induction is concerned, all proofs remain valid without the
+        axiom of reducibility provided <q><m>R_*</m></q> is understood to mean <q><m>R_{*5}</m>.</q>
     </p>
 </appendix>
