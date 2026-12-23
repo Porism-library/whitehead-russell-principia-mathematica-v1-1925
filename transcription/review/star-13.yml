@@ -1,0 +1,17 @@
+entry: star-13
+decisions:
+  - pdf_page: 222
+    where: "after *13·192, 'useful in the theory of descriptions (*14)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-14 is still a 'Not yet transcribed' placeholder; per the standing rule the xref is replaced by the printed words *14 with an XREF comment"
+  - pdf_page: 223
+    where: "after *13·22, 'theory of couples (*54, *55, *56)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-54, star-55 and star-56 are still placeholders; the xrefs are replaced by the printed words with XREF comments"
+summary: "The single finding was right: the whole-chapter xrefs to *14 and *54-*56 point at placeholder entries, so they are now the printed words with XREF comments (PDF 222, 223). The reviewer found nothing else; the scan was not opened because the finding is about markup, not about what the page prints."

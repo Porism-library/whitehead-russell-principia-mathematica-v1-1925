@@ -1,8 +1,480 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *13. Identity -->
 <chapter xml:id="star-13" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*13. IDENTITY"; the star number is the chapter's label. -->
     <title>Identity</title>
+
+    <!-- page 168 (PDF 220) -->
+    <!-- Original: unnumbered italic heading "Summary of *13.", running to the rule on page 168 -->
+    <paragraphs xml:id="star-13-summary">
+        <title>Summary of *13</title>
+        <p>
+            The propositional function <q><m>x</m> is identical with <m>y</m></q> will be written <q><m>x = y</m>.</q>
+            We shall find that this use of the sign of equality covers all the common uses
+            of equality that occur in mathematics. The definition is as follows:
+        </p>
+        <!-- Original: *13·01, restated in the summary; the definition itself follows the rule, on page 169 -->
+        <p>
+            *13·01. <m>x = y \mathpunct{.} = : (\phi) : \phi ! x \mathpunct{.} \supset \mathpunct{.} \phi ! y \qquad \text{Df}</m>
+        </p>
+        <p>
+            This definition states that <m>x</m> and <m>y</m> are to be called identical when every
+            predicative function satisfied by <m>x</m> is also satisfied by <m>y</m>. We cannot state that
+            <em>every</em> function satisfied by <m>x</m> is to be satisfied by <m>y</m>, because <m>x</m> satisfies functions
+            of various orders, and these cannot all be covered by one apparent variable.
+            But in virtue of the axiom of reducibility it follows that, if <m>x = y</m> and <m>x</m> satisfies
+            <m>\psi x</m>, where <m>\psi</m> is any function, predicative or non-predicative, then <m>y</m> also satisfies
+            <m>\psi y</m> (cf. <xref ref="star-13-prop-13-101" text="custom">*13·101</xref>, below). Hence in effect the definition is as powerful as it
+            would be if it could be extended to cover <em>all</em> functions of <m>x</m>.
+        </p>
+        <p>
+            Note that the second sign of equality in the above definition is combined
+            with <q>Df,</q> and thus is not really the same symbol as the sign of equality
+            which is defined. Thus the definition is not circular, although at first sight
+            it appears so.
+        </p>
+        <p>
+            The propositions of the present number are constantly referred to. Most
+            of them are self-evident, and the proofs offer no difficulty. The most important
+            of the propositions of this number are the following:
+        </p>
+        <!-- Original: *13·101 to *13·22, restated in the summary -->
+        <p>
+            *13·101. <m>\vdash : x = y \mathpunct{.} \supset \mathpunct{.} \psi x \supset \psi y</m>
+        </p>
+        <p>
+            <em>I.e.</em> if <m>x</m> and <m>y</m> are identical, any property of <m>x</m> is a property of <m>y</m>.
+        </p>
+        <p>
+            *13·12. <m>\vdash : x = y \mathpunct{.} \supset \mathpunct{.} \psi x \equiv \psi y</m>
+        </p>
+        <p>
+            This includes <xref ref="star-13-prop-13-101" text="custom">*13·101</xref> together with the fact that if <m>x</m> and <m>y</m> are identical
+            any property of <m>y</m> is a property of <m>x</m>.
+        </p>
+        <p>
+            <xref ref="star-13-prop-13-15" text="custom">*13·15</xref><xref ref="star-13-prop-13-16" text="custom">·16</xref><xref ref="star-13-prop-13-17" text="custom">·17</xref>, which state that identity is reflexive, symmetrical and transitive.
+        </p>
+        <p>
+            *13·191. <m>\vdash :. y = x \mathpunct{.} \supset_y \mathpunct{.} \phi y : \equiv \mathpunct{.} \phi x</m>
+        </p>
+        <p>
+            <em>I.e.</em> to state that everything that is identical with <m>x</m> has a certain property
+            is equivalent to stating that <m>x</m> has that property.
+        </p>
+        <p>
+            *13·195. <m>\vdash : (\exists y) \mathpunct{.} y = x \mathpunct{.} \phi y \mathpunct{.} \equiv \mathpunct{.} \phi x</m>
+        </p>
+        <p>
+            <em>I.e.</em> to state that something identical with <m>x</m> has a certain property is
+            equivalent to saying that <m>x</m> has that property.
+        </p>
+        <p>
+            *13·22. <m>\vdash : (\exists z, w) \mathpunct{.} z = x \mathpunct{.} w = y \mathpunct{.} \phi(z, w) \mathpunct{.} \equiv \mathpunct{.} \phi(x, y)</m>
+        </p>
+        <p>
+            This is the analogue of <xref ref="star-13-prop-13-195" text="custom">*13·195</xref> for two variables.
+        </p>
+    </paragraphs>
+
+    <!-- page 169 (PDF 221) -->
+    <!-- Original: *13·01 (definition) -->
+    <paragraphs xml:id="star-13-prop-13-01">
+        <title>*13·01</title>
+        <p>
+            <m>x = y \mathpunct{.} = : (\phi) : \phi ! x \mathpunct{.} \supset \mathpunct{.} \phi ! y \qquad \text{Df}</m>
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 168-172).
+        The following definitions embody abbreviations which are often convenient.
     </p>
+    <!-- Original: *13·02 (definition); the page prints = with a vertical stroke through it (old form of not-equal), written \neq as in the List of Definitions. -->
+    <paragraphs xml:id="star-13-prop-13-02">
+        <title>*13·02</title>
+        <p>
+            <m>x \neq y \mathpunct{.} = \mathpunct{.} \sim(x = y) \qquad \text{Df}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·03 (definition) -->
+    <paragraphs xml:id="star-13-prop-13-03">
+        <title>*13·03</title>
+        <p>
+            <m>x = y = z \mathpunct{.} = \mathpunct{.} x = y \mathpunct{.} y = z \qquad \text{Df}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·1 -->
+    <paragraphs xml:id="star-13-prop-13-1">
+        <title>*13·1</title>
+        <p>
+            <m>\vdash :. x = y \mathpunct{.} \equiv : \phi ! x \mathpunct{.} \supset_\phi \mathpunct{.} \phi ! y \qquad \text{[*4·2 . (*13·01) . (*10·02)]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·101 -->
+    <paragraphs xml:id="star-13-prop-13-101">
+        <title>*13·101</title>
+        <p>
+            <m>\vdash : x = y \mathpunct{.} \supset \mathpunct{.} \psi x \supset \psi y</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*12·1} \mathpunct{.} \amp \supset \vdash :. (\exists \phi) :. \psi x \mathpunct{.} \equiv \mathpunct{.} \phi ! x : \psi y \mathpunct{.} \equiv \mathpunct{.} \phi ! y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*13·1} \mathpunct{.} \amp \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. \phi ! x \mathpunct{.} \supset_\phi \mathpunct{.} \phi ! y :.</mrow>
+                <mrow>\text{[*4·84·85.*10·27]} \qquad \amp \supset :. \psi x \mathpunct{.} \equiv \mathpunct{.} \phi ! x : \psi y \mathpunct{.} \equiv \mathpunct{.} \phi ! y : \supset_\phi : \psi x \mathpunct{.} \supset \mathpunct{.} \psi y :.</mrow>
+                <mrow>\text{[*10·23]} \qquad \amp \supset :. (\exists \phi) : \psi x \mathpunct{.} \equiv \mathpunct{.} \phi ! x : \psi y \mathpunct{.} \equiv \mathpunct{.} \phi ! y : \supset : \psi x \mathpunct{.} \supset \mathpunct{.} \psi y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        In virtue of this proposition, if <m>x = y</m>, <m>y</m> satisfies any function, whether
+        predicative or non-predicative, which is satisfied by <m>x</m>. It will be observed
+        that the proof uses the axiom of reducibility (<xref ref="star-12-prop-12-1" text="custom">*12·1</xref>). But for this axiom, two
+        terms <m>x</m> and <m>y</m> might agree in respect of all <em>predicative</em> functions, but not in
+        respect of all non-predicative functions. We should thus be led to identities
+        of different degrees, according to the degree of the functions in respect of
+        which <m>x</m> and <m>y</m> agreed. Strict identity would, in this case, have to be taken as
+        a primitive idea, and <xref ref="star-13-prop-13-101" text="custom">*13·101</xref> would have to be a primitive proposition, as would
+        also <xref ref="star-13-prop-13-15" text="custom">*13·15</xref><xref ref="star-13-prop-13-16" text="custom">·16</xref><xref ref="star-13-prop-13-17" text="custom">·17</xref>.
+    </p>
+    <!-- Original: *13·11 -->
+    <paragraphs xml:id="star-13-prop-13-11">
+        <title>*13·11</title>
+        <p>
+            <m>\vdash :. x = y \mathpunct{.} \equiv : \phi ! x \mathpunct{.} \equiv_\phi \mathpunct{.} \phi ! y</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·22} \mathpunct{.} \amp \supset \vdash :. \phi ! x \mathpunct{.} \equiv_\phi \mathpunct{.} \phi ! y : \supset : \phi ! x \mathpunct{.} \supset_\phi \mathpunct{.} \phi ! y :</mrow>
+                <mrow>\text{[*13·1]} \amp \qquad \qquad \qquad \supset : x = y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*13·101} \mathpunct{.} \amp \supset \vdash :. x = y \mathpunct{.} \supset \mathpunct{.} \phi ! x \supset \phi ! y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*13·101} \mathpunct{.} \text{*1·7} \mathpunct{.} \amp \supset \vdash :. x = y \mathpunct{.} \supset \mathpunct{.} \sim \phi ! x \supset \sim \phi ! y \mathpunct{.}</mrow>
+                <mrow>\text{[Transp]} \amp \qquad \qquad \supset \mathpunct{.} \phi ! y \supset \phi ! x \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{Comp} \mathpunct{.} \amp \supset \vdash : x = y \mathpunct{.} \supset \mathpunct{.} \phi ! x \equiv \phi ! y :</mrow>
+                <mrow>\text{[*10·11·21]} \amp \supset \vdash :. x = y \mathpunct{.} \supset : \phi ! x \mathpunct{.} \equiv_\phi \mathpunct{.} \phi ! y \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·12 -->
+    <paragraphs xml:id="star-13-prop-13-12">
+        <title>*13·12</title>
+        <p>
+            <m>\vdash : x = y \mathpunct{.} \supset \mathpunct{.} \psi x \equiv \psi y</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*13·101} \mathpunct{.} \text{Comp} \mathpunct{.} \supset \vdash : x = y \mathpunct{.} \amp \supset \mathpunct{.} \psi x \supset \psi y \mathpunct{.} \sim \psi x \supset \sim \psi y \mathpunct{.}</mrow>
+                <mrow>\text{[Transp]} \qquad \amp \supset \mathpunct{.} \psi x \equiv \psi y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·13 -->
+    <paragraphs xml:id="star-13-prop-13-13">
+        <title>*13·13</title>
+        <p>
+            <m>\vdash : \psi x \mathpunct{.} x = y \mathpunct{.} \supset \mathpunct{.} \psi y \qquad \text{[*13·101 . Comm . Imp]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·14 -->
+    <paragraphs xml:id="star-13-prop-13-14">
+        <title>*13·14</title>
+        <p>
+            <m>\vdash : \psi x \mathpunct{.} \sim \psi y \mathpunct{.} \supset \mathpunct{.} x \neq y \qquad \text{[*13·13 . *4·14]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·15 -->
+    <paragraphs xml:id="star-13-prop-13-15">
+        <title>*13·15</title>
+        <p>
+            <m>\vdash \mathpunct{.} x = x \qquad \text{[Id . *10·11 . *13·1]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·16 -->
+    <paragraphs xml:id="star-13-prop-13-16">
+        <title>*13·16</title>
+        <p>
+            <m>\vdash : x = y \mathpunct{.} \equiv \mathpunct{.} y = x \qquad \text{[*13·11 . *10·32]}</m>
+        </p>
+    </paragraphs>
+
+    <!-- page 170 (PDF 222) -->
+    <!-- Original: *13·17 -->
+    <paragraphs xml:id="star-13-prop-13-17">
+        <title>*13·17</title>
+        <p>
+            <m>\vdash : x = y \mathpunct{.} y = z \mathpunct{.} \supset \mathpunct{.} x = z</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*13·1} \mathpunct{.} \supset \vdash :: \text{Hp} \mathpunct{.} \amp \supset :. \phi ! x \mathpunct{.} \supset_\phi \mathpunct{.} \phi ! y : \phi ! y \mathpunct{.} \supset_\phi \mathpunct{.} \phi ! z :.</mrow>
+                <mrow>\text{[*10·3]} \qquad \amp \supset :. \phi ! x \mathpunct{.} \supset_\phi \mathpunct{.} \phi ! z :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        In the above use of *10·3,<!-- XREF: *10·3, in star-10 --> <m>\phi ! x</m>, <m>\phi ! y</m>, <m>\phi ! z</m> are regarded as three different
+        functions of <m>\phi</m>, and <m>\phi</m> replaces the <m>x</m> of *10·3.<!-- XREF: *10·3, in star-10 -->
+    </p>
+    <p>
+        The above three propositions show that identity is reflexive (<xref ref="star-13-prop-13-15" text="custom">*13·15</xref>),
+        symmetrical (<xref ref="star-13-prop-13-16" text="custom">*13·16</xref>), and transitive (<xref ref="star-13-prop-13-17" text="custom">*13·17</xref>). These are the three marks of
+        relations having the formal properties which we associate commonly with the
+        sign of equality.
+    </p>
+    <!-- Original: *13·171 -->
+    <paragraphs xml:id="star-13-prop-13-171">
+        <title>*13·171</title>
+        <p>
+            <m>\vdash : x = y \mathpunct{.} x = z \mathpunct{.} \supset \mathpunct{.} y = z \qquad \text{[*13·16·17]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·172 -->
+    <paragraphs xml:id="star-13-prop-13-172">
+        <title>*13·172</title>
+        <p>
+            <m>\vdash : y = x \mathpunct{.} z = x \mathpunct{.} \supset \mathpunct{.} y = z \qquad \text{[*13·16·17]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·18 -->
+    <paragraphs xml:id="star-13-prop-13-18">
+        <title>*13·18</title>
+        <p>
+            <m>\vdash : x = y \mathpunct{.} x \neq z \mathpunct{.} \supset \mathpunct{.} y \neq z \qquad \text{[*13·17 . *4·14]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·181 -->
+    <paragraphs xml:id="star-13-prop-13-181">
+        <title>*13·181</title>
+        <p>
+            <m>\vdash : x = y \mathpunct{.} y \neq z \mathpunct{.} \supset \mathpunct{.} x \neq z \qquad \text{[*13·171 . *4·14]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·182 -->
+    <paragraphs xml:id="star-13-prop-13-182">
+        <title>*13·182</title>
+        <p>
+            <m>\vdash :. x = y \mathpunct{.} \supset : z = x \mathpunct{.} \equiv \mathpunct{.} z = y \qquad \text{[*13·17·172 . Exp . Comp]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·183 -->
+    <paragraphs xml:id="star-13-prop-13-183">
+        <title>*13·183</title>
+        <p>
+            <m>\vdash :. x = y \mathpunct{.} \equiv : z = x \mathpunct{.} \equiv_z \mathpunct{.} z = y</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*13·182} \mathpunct{.} \text{*10·11·21} \mathpunct{.} \amp \supset \vdash :. x = y \mathpunct{.} \supset : z = x \mathpunct{.} \equiv_z \mathpunct{.} z = y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \amp \supset \vdash :. z = x \mathpunct{.} \equiv_z \mathpunct{.} z = y : \supset : x = x \mathpunct{.} \supset \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*13·15]} \amp \qquad \qquad \qquad \qquad \supset : x = y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·19 -->
+    <paragraphs xml:id="star-13-prop-13-19">
+        <title>*13·19</title>
+        <p>
+            <m>\vdash \mathpunct{.} (\exists y) \mathpunct{.} y = x \qquad \text{[*13·15 . *10·24]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·191 -->
+    <paragraphs xml:id="star-13-prop-13-191">
+        <title>*13·191</title>
+        <p>
+            <m>\vdash :. y = x \mathpunct{.} \supset_y \mathpunct{.} \phi y : \equiv \mathpunct{.} \phi x</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- PDF 222: the assertion sign in the first line has a broken stroke beside it; read as a plain ⊢. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \amp \supset \vdash :. y = x \mathpunct{.} \supset_y \mathpunct{.} \phi y : \supset : x = x \mathpunct{.} \supset \mathpunct{.} \phi x :</mrow>
+                <mrow>\text{[*13·15]} \amp \qquad \qquad \qquad \qquad \supset : \phi x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*13·12} \mathpunct{.} \amp \supset \vdash :. y = x \mathpunct{.} \supset : \phi x \mathpunct{.} \supset \mathpunct{.} \phi y :.</mrow>
+                <mrow>\text{[Comm]} \amp \supset \vdash :. \phi x \mathpunct{.} \supset : y = x \mathpunct{.} \supset \mathpunct{.} \phi y :.</mrow>
+                <mrow>\text{[*10·11·21]} \amp \supset \vdash :. \phi x \mathpunct{.} \supset : y = x \mathpunct{.} \supset_y \mathpunct{.} \phi y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition is constantly used in subsequent proofs.
+    </p>
+    <!-- Original: *13·192 -->
+    <paragraphs xml:id="star-13-prop-13-192">
+        <title>*13·192</title>
+        <p>
+            <m>\vdash :. (\exists c) : x = b \mathpunct{.} \equiv_x \mathpunct{.} x = c : \psi c : \equiv \mathpunct{.} \psi b</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- PDF 222: in the first line a speck stands a little above the dot after "x = b"; read as the single dot. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·2} \mathpunct{.} \text{*3·2} \mathpunct{.} \amp \supset \vdash :: \psi b \mathpunct{.} \supset :. x = b \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi b :.</mrow>
+                <mrow>\text{[*10·24]} \amp \qquad \qquad \qquad \supset :. (\exists c) : x = b \mathpunct{.} \equiv_x \mathpunct{.} x = c : \psi c \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \amp \supset \vdash :. x = b \mathpunct{.} \equiv_x \mathpunct{.} x = c : \psi c : \supset : b = b \mathpunct{.} \equiv \mathpunct{.} b = c : \psi c :</mrow>
+                <mrow>\text{[*5·501.*13·15]} \amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \supset : b = c \mathpunct{.} \psi c :</mrow>
+                <mrow>\text{[*13·13]} \amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \supset : \psi b \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \amp \supset \vdash :. (\exists c) : x = b \mathpunct{.} \equiv_x \mathpunct{.} x = c : \psi c : \supset \mathpunct{.} \psi b \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition is useful in the theory of descriptions (*14<!-- XREF: *14, in star-14 -->).
+    </p>
+
+    <!-- page 171 (PDF 223) -->
+    <!-- Original: *13·193 -->
+    <paragraphs xml:id="star-13-prop-13-193">
+        <title>*13·193</title>
+        <p>
+            <!-- PDF 223: a smudge of ink lies over the ≡ (and the dot after it); read as a plain ≡. -->
+            <m>\vdash : \phi x \mathpunct{.} x = y \mathpunct{.} \equiv \mathpunct{.} \phi y \mathpunct{.} x = y</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{Simp} \mathpunct{.} \amp \supset \vdash : \phi x \mathpunct{.} x = y \mathpunct{.} \supset \mathpunct{.} x = y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*13·13} \mathpunct{.} \amp \supset \vdash : \phi x \mathpunct{.} x = y \mathpunct{.} \supset \mathpunct{.} \phi y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{Comp} \mathpunct{.} \amp \supset \vdash : \phi x \mathpunct{.} x = y \mathpunct{.} \supset \mathpunct{.} \phi y \mathpunct{.} x = y \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*13·16} \mathpunct{.} \text{Fact} \mathpunct{.} \amp \supset \vdash : \phi y \mathpunct{.} x = y \mathpunct{.} \supset \mathpunct{.} \phi y \mathpunct{.} y = x \mathpunct{.}</mrow>
+                <mrow>\left[(3) \, \frac{y, x}{x, y}\right] \amp \qquad \qquad \qquad \qquad \quad \supset \mathpunct{.} \phi x \mathpunct{.} y = x \mathpunct{.}</mrow>
+                <mrow>\text{[*13·16.Fact]} \amp \qquad \qquad \qquad \qquad \quad \supset \mathpunct{.} \phi x \mathpunct{.} x = y \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition is very often used.
+    </p>
+    <!-- Original: *13·194 -->
+    <paragraphs xml:id="star-13-prop-13-194">
+        <title>*13·194</title>
+        <p>
+            <m>\vdash : \phi x \mathpunct{.} x = y \mathpunct{.} \equiv \mathpunct{.} \phi x \mathpunct{.} \phi y \mathpunct{.} x = y \qquad \text{[*13·13 . *4·71]}</m>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition is used in *37·65<!-- XREF: *37·65, in star-37 --> and *101·14.<!-- XREF: *101·14, in Volume II (not in this book) -->
+    </p>
+    <!-- Original: *13·195 -->
+    <paragraphs xml:id="star-13-prop-13-195">
+        <title>*13·195</title>
+        <p>
+            <m>\vdash : (\exists y) \mathpunct{.} y = x \mathpunct{.} \phi y \mathpunct{.} \equiv \mathpunct{.} \phi x</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*3·2} \mathpunct{.} \text{*13·15} \mathpunct{.} \amp \supset \vdash : \phi x \mathpunct{.} \supset \mathpunct{.} x = x \mathpunct{.} \phi x \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \amp \qquad \qquad \supset \mathpunct{.} (\exists y) \mathpunct{.} y = x \mathpunct{.} \phi y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*13·13} \mathpunct{.} \text{*10·11} \mathpunct{.} \amp \supset \vdash :. (y) : y = x \mathpunct{.} \phi y \mathpunct{.} \supset \mathpunct{.} \phi x :</mrow>
+                <mrow>\text{[*10·23]} \amp \supset \vdash :. (\exists y) \mathpunct{.} y = x \mathpunct{.} \phi y \mathpunct{.} \supset \mathpunct{.} \phi x \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The use of this proposition in subsequent proofs is very frequent.
+    </p>
+    <!-- Original: *13·196 -->
+    <paragraphs xml:id="star-13-prop-13-196">
+        <title>*13·196</title>
+        <p>
+            <m>\vdash :. \sim \phi x \mathpunct{.} \equiv : \phi y \mathpunct{.} \supset_y \mathpunct{.} y \neq x \qquad \text{[*13·195 . Transp . *10·51]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *13·21 -->
+    <paragraphs xml:id="star-13-prop-13-21">
+        <title>*13·21</title>
+        <p>
+            <m>\vdash :. z = x \mathpunct{.} w = y \mathpunct{.} \supset_{z,w} \mathpunct{.} \phi(z, w) : \equiv \mathpunct{.} \phi(x, y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·62} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: z = x \mathpunct{.} w = y \mathpunct{.} \supset_{z,w} \mathpunct{.} \phi(z, w) : \amp \equiv :. z = x \mathpunct{.} \supset_z : w = y \mathpunct{.} \supset_w \mathpunct{.} \phi(z, w) :.</mrow>
+                <mrow>\text{[*13·191]} \amp \equiv :. w = y \mathpunct{.} \supset_w \mathpunct{.} \phi(x, w) :.</mrow>
+                <mrow>\text{[*13·191]} \amp \equiv :. \phi(x, y) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition is the analogue, for two variables, of <xref ref="star-13-prop-13-191" text="custom">*13·191</xref>.
+    </p>
+    <!-- Original: *13·22 -->
+    <paragraphs xml:id="star-13-prop-13-22">
+        <title>*13·22</title>
+        <p>
+            <m>\vdash : (\exists z, w) \mathpunct{.} z = x \mathpunct{.} w = y \mathpunct{.} \phi(z, w) \mathpunct{.} \equiv \mathpunct{.} \phi(x, y)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·55} \mathpunct{.} \supset \vdash :. (\exists z, w) \mathpunct{.} z = x \mathpunct{.} w = y \mathpunct{.} \phi(z, w) \mathpunct{.} \amp</mrow>
+                <mrow>\amp \equiv : (\exists z) : z = x : (\exists w) \mathpunct{.} w = y \mathpunct{.} \phi(z, w) :</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv : (\exists w) \mathpunct{.} w = y \mathpunct{.} \phi(x, w) :</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv : \phi(x, y) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition is the analogue, for two variables, of <xref ref="star-13-prop-13-195" text="custom">*13·195</xref>. It is frequently
+        used, especially in the theory of couples (*54,<!-- XREF: *54, in star-54 --> *55,<!-- XREF: *55, in star-55 --> *56<!-- XREF: *56, in star-56 -->).
+    </p>
+    <p>
+        The following proposition is useful in the theory of types. Its purpose is
+        to show that, if <m>a</m> is any argument for which <q><m>\phi a</m></q> is significant, <em>i.e.</em> for which
+        we have <m>\phi a \vee \sim \phi a</m>, then <q><m>\phi x</m></q> is significant when, and only when, <m>x</m> is either
+        <!-- page 172 (PDF 224) -->
+        identical with <m>a</m> or not identical with <m>a</m>. It follows (as will be proved in *20·81<!-- XREF: *20·81, in star-20 -->)
+        that, if <q><m>\phi a</m></q> and <q><m>\psi a</m></q> are both significant, the class of values of <m>x</m> for which
+        <q><m>\phi x</m></q> is significant is the same as the class of those for which <q><m>\psi x</m></q> is
+        significant, <em>i.e.</em> two types which have a common member are identical.
+    </p>
+    <p>
+        In the following proof, the chief point to observe is the use of *10·221.<!-- XREF: *10·221, in star-10 -->
+        There are two variables, <m>a</m> and <m>x</m>, to be identified. In the first use, we depend
+        upon the fact that <m>\phi a</m> and <m>x = a</m> both occur in both (4) and (5): the occurrence
+        of <m>\phi a</m> in both justifies the identification of the two <m>a</m>'s, and when these have
+        been identified, the occurrence of <m>x = a</m> in both justifies the identification of
+        the two <m>x</m>'s. (Unless the <m>a</m>'s had been already identified, this would not be
+        legitimate, because <q><m>x = a</m></q> is typically ambiguous if neither <m>x</m> nor <m>a</m> is of
+        given type.) The second use of *10·221<!-- XREF: *10·221, in star-10 --> is justified by the fact that both <m>\phi a</m>
+        and <m>\phi x</m> occur in both (2) and (6).
+    </p>
+    <!-- Original: *13·3 -->
+    <paragraphs xml:id="star-13-prop-13-3">
+        <title>*13·3</title>
+        <p>
+            <m>\vdash :: \phi a \vee \sim \phi a \mathpunct{.} \supset :. \phi x \vee \sim \phi x \mathpunct{.} \equiv : x = a \mathpunct{.} \vee \mathpunct{.} x \neq a</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- PDF 224: the assertion sign of "⊢ . (4) . (5)" has a speck beside it; read as a plain ⊢. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*2·11} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \phi x \vee \sim \phi x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{Simp} \mathpunct{.} \amp \supset \vdash : \phi a \vee \sim \phi a \mathpunct{.} \supset \mathpunct{.} \phi x \vee \sim \phi x \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*2·11} \mathpunct{.} \amp \supset \vdash : x = a \mathpunct{.} \vee \mathpunct{.} x \neq a \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{Simp} \mathpunct{.} \amp \supset \vdash :. \phi a \vee \sim \phi a \mathpunct{.} \supset : x = a \mathpunct{.} \vee \mathpunct{.} x \neq a \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*13·101} \mathpunct{.} \text{Comm} \mathpunct{.} \amp \supset \vdash :. \phi a \vee \sim \phi a \mathpunct{.} \supset : x = a \mathpunct{.} \supset \mathpunct{.} \phi x \vee \sim \phi x \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \text{*10·13·221} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \phi a \vee \sim \phi a \mathpunct{.} \supset : x = a \mathpunct{.} \vee \mathpunct{.} x \neq a :. \phi a \vee \sim \phi a \mathpunct{.} \supset : x = a \mathpunct{.} \supset \mathpunct{.} \phi x \vee \sim \phi x \amp \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (6) \mathpunct{.} \text{*10·13·221} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \phi a \vee \sim \phi a \mathpunct{.} \supset \mathpunct{.} \phi x \vee \sim \phi x :. \phi a \vee \sim \phi a \mathpunct{.} \supset : x = a \mathpunct{.} \vee \mathpunct{.} x \neq a :. \amp</mrow>
+                <mrow>\amp \qquad \phi a \vee \sim \phi a \mathpunct{.} \supset : x = a \mathpunct{.} \supset \mathpunct{.} \phi x \vee \sim \phi x \tag{7}</mrow>
+                <mrow>\vdash \mathpunct{.} (7) \mathpunct{.} \text{Simp} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \phi a \vee \sim \phi a \mathpunct{.} \supset \mathpunct{.} \phi x \vee \sim \phi x :. \phi a \vee \sim \phi a \mathpunct{.} \supset : x = a \mathpunct{.} \vee \mathpunct{.} x \neq a \amp \tag{8}</mrow>
+                <mrow>\vdash \mathpunct{.} (8) \mathpunct{.} \text{*5·35} \mathpunct{.} \amp \supset \vdash :: \phi a \vee \sim \phi a \mathpunct{.} \supset :. \phi x \vee \sim \phi x \mathpunct{.} \equiv : x = a \mathpunct{.} \vee \mathpunct{.} x \neq a ::</mrow>
+                <mrow>\amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
