@@ -1,0 +1,17 @@
+entry: star-24
+decisions:
+  - pdf_page: 268
+    where: "Summary of *24, paragraph before *24·03: 'must not be confused with that defined in *14·02'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "*14 is transcribed and star-14-prop-14-02 exists; the XREF placeholder comment is replaced by an xref with the printed text *14·02"
+  - pdf_page: 278
+    where: "paragraph after *24·52, top of page 226"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "*10·1 (three times), *22·351, *10·251, *10·24 now xrefs to star-10-prop-10-1, star-22-prop-22-351, star-10-prop-10-251, star-10-prop-10-24 (all exist). *9·1 and *9·2 keep their XREF comments: star-9 is still a placeholder"
+summary: "The reviewer found no textual or mathematical errors; the two reference findings are right and fixed by turning the placeholder comments for *14·02, *10·1, *10·24, *10·251 and *22·351 into xrefs. References into *9, *54 and later volumes stay as XREF comments."

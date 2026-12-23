@@ -54,7 +54,7 @@
         <p>
             When a class <m>\alpha</m> is not null, so that it has one or more members, it is said
             to <em>exist</em>. (This sense of <q>existence</q> must not be confused with that defined
-            in *14·02<!-- XREF: star-14, *14·02 -->.) We write <q><m>\exists ! \alpha</m></q> for <q><m>\alpha</m> exists.</q> The definition is
+            in <xref ref="star-14-prop-14-02" text="custom">*14·02</xref>.) We write <q><m>\exists ! \alpha</m></q> for <q><m>\alpha</m> exists.</q> The definition is
         </p>
         <!-- Original: *24·03, stated in the summary -->
         <p>
@@ -1212,14 +1212,14 @@
             is not null, but has at least one member. The assumption that there is
             <!-- page 226 (PDF 278) -->
             something, which is equivalent to this proposition, is implicit in the proposition
-            *10·1<!-- XREF: star-10, *10·1 -->, that what is true always is true in any instance. This would not hold
+            <xref ref="star-10-prop-10-1" text="custom">*10·1</xref>, that what is true always is true in any instance. This would not hold
             if there were no instances of anything; hence it implies the existence of
             something. It will be observed that the above proposition (<xref ref="star-24-prop-24-52" text="custom">*24·52</xref>) depends
-            on <xref ref="star-24-prop-24-1" text="custom">*24·1</xref>, which depends on *22·351<!-- XREF: star-22, *22·351 -->, which depends on *10·251<!-- XREF: star-10, *10·251 -->, which depends
-            on *10·24<!-- XREF: star-10, *10·24 -->, which depends on *10·1<!-- XREF: star-10, *10·1 --> or on *9·1<!-- XREF: star-9, *9·1 -->. The assumption that there is
+            on <xref ref="star-24-prop-24-1" text="custom">*24·1</xref>, which depends on <xref ref="star-22-prop-22-351" text="custom">*22·351</xref>, which depends on <xref ref="star-10-prop-10-251" text="custom">*10·251</xref>, which depends
+            on <xref ref="star-10-prop-10-24" text="custom">*10·24</xref>, which depends on <xref ref="star-10-prop-10-1" text="custom">*10·1</xref> or on *9·1<!-- XREF: star-9, *9·1 -->. The assumption that there is
             something is involved in the use of the real variable, which would otherwise
             be meaningless. This is made explicit in *9·1<!-- XREF: star-9, *9·1 -->, and in the proof of *9·2<!-- XREF: star-9, *9·2 -->, which
-            is the same proposition as *10·1<!-- XREF: star-10, *10·1 -->.
+            is the same proposition as <xref ref="star-10-prop-10-1" text="custom">*10·1</xref>.
         </p>
     </paragraphs>
     <!-- Original: *24·53 -->
