@@ -2,7 +2,1561 @@
 <!-- Original: II. The Theory of Logical Types -->
 <chapter xml:id="intro-ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The Theory of Logical Types</title>
-    <p>
-        Not yet transcribed (printed pages 37-65).
-    </p>
+
+    <introduction>
+        <!-- page 37 (PDF 89) -->
+        <p>
+            The theory of logical types, to be explained in the present Chapter, recommended
+            itself to us in the first instance by its ability to solve certain
+            contradictions, of which the one best known to mathematicians is Burali-Forti's
+            concerning the greatest ordinal. But the theory in question is not wholly
+            dependent upon this indirect recommendation: it has also a certain consonance
+            with common sense which makes it inherently credible. In what follows, we
+            shall therefore first set forth the theory on its own account, and then apply it
+            to the solution of the contradictions.
+        </p>
+    </introduction>
+
+    <!-- Original: I. The Vicious-Circle Principle. -->
+    <section xml:id="intro-ch2-sec-1">
+        <title>The Vicious-Circle Principle</title>
+
+        <p>
+            An analysis of the paradoxes to be avoided shows that they all result from
+            a certain kind of vicious circle<fn>See <xref ref="intro-ch2-sec-8" text="custom">the last section of the present Chapter</xref>. Cf. also H. Poincaré, <q>Les mathématiques et
+            la logique,</q> <pubtitle>Revue de Métaphysique et de Morale</pubtitle>, Mai 1906, p. 307.</fn>. The vicious circles in question arise from
+            supposing that a collection of objects may contain members which can only be
+            defined by means of the collection as a whole. Thus, for example, the collection
+            of <em>propositions</em> will be supposed to contain a proposition stating that <q>all
+            propositions are either true or false.</q> It would seem, however, that such a
+            statement could not be legitimate unless <q>all propositions</q> referred to some
+            already definite collection, which it cannot do if new propositions are created
+            by statements about <q>all propositions.</q> We shall, therefore, have to say that
+            statements about <q>all propositions</q> are meaningless. More generally, given
+            any set of objects such that, if we suppose the set to have a total, it will contain
+            members which presuppose this total, then such a set cannot have a total.
+            By saying that a set has <q>no total,</q> we mean, primarily, that no significant
+            statement can be made about <q>all its members.</q> Propositions, as the above
+            illustration shows, must be a set having no total. The same is true, as we shall
+            shortly see, of propositional functions, even when these are restricted to such
+            as can significantly have as argument a given object <m>a</m>. In such cases, it is
+            necessary to break up our set into smaller sets, each of which is capable of a
+            total. This is what the theory of types aims at effecting.
+        </p>
+
+        <p>
+            The principle which enables us to avoid illegitimate totalities may be
+            stated as follows: <q>Whatever involves <em>all</em> of a collection must not be one of
+            the collection</q>; or, conversely: <q>If, provided a certain collection had a total,
+            it would have members only definable in terms of that total, then the said
+            collection has no total.</q> We shall call this the <q>vicious-circle principle,</q> because
+            it enables us to avoid the vicious circles involved in the assumption of
+            illegitimate totalities. Arguments which are condemned by the vicious-circle
+            <!-- page 38 (PDF 90) -->
+            principle will be called <q>vicious-circle fallacies.</q> Such arguments, in certain
+            circumstances, may lead to contradictions, but it often happens that the conclusions
+            to which they lead are in fact true, though the arguments are
+            fallacious. Take, for example, the law of excluded middle, in the form <q>all
+            propositions are true or false.</q> If from this law we argue that, because the
+            law of excluded middle is a proposition, therefore the law of excluded middle
+            is true or false, we incur a vicious-circle fallacy. <q>All propositions</q> must be
+            in some way limited before it becomes a legitimate totality, and any limitation
+            which makes it legitimate must make any statement about the totality
+            fall outside the totality. Similarly, the imaginary sceptic, who asserts that
+            he knows nothing, and is refuted by being asked if he knows that he knows
+            nothing, has asserted nonsense, and has been fallaciously refuted by an
+            argument which involves a vicious-circle fallacy. In order that the sceptic's
+            assertion may become significant, it is necessary to place some limitation
+            upon the things of which he is asserting his ignorance, because the things
+            of which it is possible to be ignorant form an illegitimate totality. But as
+            soon as a suitable limitation has been placed by him upon the collection of
+            propositions of which he is asserting his ignorance, the proposition that he is
+            ignorant of every member of this collection must not itself be one of the
+            collection. Hence any significant scepticism is not open to the above form of
+            refutation.
+        </p>
+
+        <p>
+            The paradoxes of symbolic logic concern various sorts of objects: propositions,
+            classes, cardinal and ordinal numbers, etc. All these sorts of objects,
+            as we shall show, represent illegitimate totalities, and are therefore capable of
+            giving rise to vicious-circle fallacies. But by means of the theory (to be
+            explained in <xref ref="intro-ch3" text="custom">Chapter III</xref>) which reduces statements that are verbally concerned
+            with classes and relations to statements that are concerned with
+            propositional functions, the paradoxes are reduced to such as are concerned
+            with propositions and propositional functions. The paradoxes that concern
+            propositions are only indirectly relevant to mathematics, while those that
+            more nearly concern the mathematician are all concerned with <em>propositional
+            functions</em>. We shall therefore proceed at once to the consideration of propositional
+            functions.
+        </p>
+    </section>
+
+    <!-- Original: II. The Nature of Propositional Functions. -->
+    <section xml:id="intro-ch2-sec-2">
+        <title>The Nature of Propositional Functions</title>
+
+        <p>
+            By a <q>propositional function</q> we mean something which contains a
+            variable <m>x</m>, and expresses a <em>proposition</em> as soon as a value is assigned to <m>x</m>.
+            That is to say, it differs from a proposition solely by the fact that it is
+            ambiguous: it contains a variable of which the value is unassigned. It agrees
+            with the ordinary functions of mathematics in the fact of containing an
+            unassigned variable; where it differs is in the fact that the values of the
+            function are propositions. Thus <em>e.g.</em> <q><m>x</m> is a man</q> or <q><m>\sin x = 1</m></q> is a propositional
+            function. We shall find that it is possible to incur a vicious-circle
+            <!-- page 39 (PDF 91) -->
+            fallacy at the very outset, by admitting as possible arguments to a propositional
+            function terms which presuppose the function. This form of the fallacy is very
+            instructive, and its avoidance leads, as we shall see, to the hierarchy of types.
+        </p>
+
+        <p>
+            The question as to the nature of a function<fn>When the word <q>function</q> is used in the sequel, <q>propositional function</q> is always meant.
+            Other functions will not be in question in the present Chapter.</fn> is by no means an easy one.
+            It would seem, however, that the essential characteristic of a function is
+            <em>ambiguity</em>. Take, for example, the law of identity in the form <q><m>A</m> is <m>A</m>,</q> which
+            is the form in which it is usually enunciated. It is plain that, regarded
+            psychologically, we have here a single judgment. But what are we to say of
+            the object of the judgment? We are not judging that Socrates is Socrates,
+            nor that Plato is Plato, nor any other of the definite judgments that are
+            instances of the law of identity. Yet each of these judgments is, in a sense,
+            within the scope of our judgment. We are in fact judging an ambiguous
+            instance of the propositional function <q><m>A</m> is <m>A</m>.</q> We appear to have a single
+            thought which does not have a definite object, but has as its object an
+            undetermined one of the values of the function <q><m>A</m> is <m>A</m>.</q> It is this kind of
+            ambiguity that constitutes the essence of a function. When we speak of <q><m>\phi x</m>,</q>
+            where <m>x</m> is not specified, we mean one value of the function, but not a definite
+            one. We may express this by saying that <q><m>\phi x</m></q> <em>ambiguously denotes</em> <m>\phi a</m>, <m>\phi b</m>, <m>\phi c</m>,
+            etc., where <m>\phi a</m>, <m>\phi b</m>, <m>\phi c</m>, etc., are the various values of <q><m>\phi x</m>.</q>
+        </p>
+
+        <p>
+            When we say that <q><m>\phi x</m></q> ambiguously denotes <m>\phi a</m>, <m>\phi b</m>, <m>\phi c</m>, etc., we mean
+            that <q><m>\phi x</m></q> means one of the objects <m>\phi a</m>, <m>\phi b</m>, <m>\phi c</m>, etc., though not a definite
+            one, but an undetermined one. It follows that <q><m>\phi x</m></q> only has a well-defined
+            meaning (well-defined, that is to say, except in so far as it is of its essence to
+            be ambiguous) if the objects <m>\phi a</m>, <m>\phi b</m>, <m>\phi c</m>, etc., are well-defined. That is to say,
+            a function is not a well-defined function unless all its values are already well-defined.
+            It follows from this that no function can have among its values
+            anything which presupposes the function, for if it had, we could not regard
+            the objects ambiguously denoted by the function as definite until the function
+            was definite, while conversely, as we have just seen, the function cannot be
+            definite until its values are definite. This is a particular case, but perhaps the
+            most fundamental case, of the vicious-circle principle. A function is what
+            ambiguously denotes some one of a certain totality, namely the values of the
+            function; hence this totality cannot contain any members which involve the
+            function, since, if it did, it would contain members involving the totality,
+            which, by the vicious-circle principle, no totality can do.
+        </p>
+
+        <p>
+            It will be seen that, according to the above account, the values of a
+            function are presupposed by the function, not vice versa. It is sufficiently
+            obvious, in any particular case, that a value of a function does not presuppose
+            the function. Thus for example the proposition <q>Socrates is human</q> can be
+            perfectly apprehended without regarding it as a value of the function <q><m>x</m> is
+            human.</q> It is true that, conversely, a function can be apprehended without
+            <!-- page 40 (PDF 92) -->
+            its being necessary to apprehend its values severally and individually. If this
+            were not the case, no function could be apprehended at all, since the number
+            of values (true and false) of a function is necessarily infinite and there are
+            necessarily possible arguments with which we are unacquainted. What is
+            necessary is not that the values should be given individually and extensionally,
+            but that the totality of the values should be given intensionally, so that, concerning
+            any assigned object, it is at least theoretically determinate whether or
+            not the said object is a value of the function.
+        </p>
+
+        <p>
+            It is necessary practically to distinguish the function itself from an
+            undetermined value of the function. We may regard the function itself as
+            that which ambiguously denotes, while an undetermined value of the function
+            is that which is ambiguously denoted. If the undetermined value is written
+            <q><m>\phi x</m>,</q> we will write the function itself <q><m>\phi\hat{x}</m>.</q> (Any other letter may be used
+            in place of <m>x</m>.) Thus we should say <q><m>\phi x</m> is a proposition,</q> but <q><m>\phi\hat{x}</m> is a propositional
+            function.</q> When we say <q><m>\phi x</m> is a proposition,</q> we mean to state
+            something which is true for every possible value of <m>x</m>, though we do not decide
+            what value <m>x</m> is to have. We are making an ambiguous statement about any
+            value of the function. But when we say <q><m>\phi\hat{x}</m> is a function,</q> we are not making
+            an ambiguous statement. It would be more correct to say that we are making
+            a statement about an ambiguity, taking the view that a function is an ambiguity.
+            The function itself, <m>\phi\hat{x}</m>, is the single thing which ambiguously denotes
+            its many values; while <m>\phi x</m>, where <m>x</m> is not specified, is one of the denoted
+            objects, with the ambiguity belonging to the manner of denoting.
+        </p>
+
+        <p xml:id="intro-ch2-p-40">
+            We have seen that, in accordance with the vicious-circle principle, the
+            values of a function cannot contain terms only definable in terms of the
+            function. Now given a function <m>\phi\hat{x}</m>, the values for the function<fn xml:id="intro-ch2-fn-values">We shall speak in this Chapter of <q>values <em>for</em> <m>\phi\hat{x}</m></q> and of <q>values <em>of</em> <m>\phi x</m>,</q> meaning in each
+            case the same thing, namely <m>\phi a</m>, <m>\phi b</m>, <m>\phi c</m>, etc. The distinction of phraseology serves to avoid
+            ambiguity where several variables are concerned, especially when one of them is a function.</fn> are all propositions
+            of the form <m>\phi x</m>. It follows that there must be no propositions, of
+            the form <m>\phi x</m>, in which <m>x</m> has a value which involves <m>\phi\hat{x}</m>. (If this were the case,
+            the values of the function would not all be determinate until the function
+            was determinate, whereas we found that the function is not determinate unless
+            its values are previously determinate.) Hence there must be no such thing as
+            the value for <m>\phi\hat{x}</m> with the argument <m>\phi\hat{x}</m>, or with any argument which involves
+            <m>\phi\hat{x}</m>. That is to say, the symbol <q><m>\phi(\phi\hat{x})</m></q> must not express a proposition, as
+            <q><m>\phi a</m></q> does if <m>\phi a</m> is a value for <m>\phi\hat{x}</m>. In fact <q><m>\phi(\phi\hat{x})</m></q> must be a symbol which
+            does not express anything: we may therefore say that it is not significant. Thus
+            given any function <m>\phi\hat{x}</m>, there are arguments with which the function has no
+            value, as well as arguments with which it has a value. We will call the
+            arguments with which <m>\phi\hat{x}</m> has a value <q>possible values of <m>x</m>.</q> We will say
+            that <m>\phi\hat{x}</m> is <q>significant with the argument <m>x</m></q> when <m>\phi\hat{x}</m> has a value with the
+            argument <m>x</m>.
+        </p>
+
+        <!-- page 41 (PDF 93) -->
+        <!-- In this paragraph the page prints the function as φẑ in its first six lines and as φx̂ after (PDF 93). -->
+        <p xml:id="intro-ch2-p-41">
+            When it is said that <em>e.g.</em> <q><m>\phi(\phi\hat{z})</m></q> is meaningless, and therefore neither
+            true nor false, it is necessary to avoid a misunderstanding. If <q><m>\phi(\phi\hat{z})</m></q> were
+            interpreted as meaning <q>the value for <m>\phi\hat{z}</m> with the argument <m>\phi\hat{z}</m> is true,</q>
+            that would be not meaningless, but false. It is false for the same reason for
+            which <q>the King of France is bald</q> is false, namely because there is no such
+            thing as <q>the value for <m>\phi\hat{z}</m> with the argument <m>\phi\hat{z}</m>.</q> But when, with some
+            argument <m>a</m>, we assert <m>\phi a</m>, we are not meaning to assert <q>the value for <m>\phi\hat{x}</m> with
+            the argument <m>a</m> is true</q>; we are meaning to assert the actual proposition
+            which <em>is</em> the value for <m>\phi\hat{x}</m> with the argument <m>a</m>. Thus for example if <m>\phi\hat{x}</m> is
+            <q><m>\hat{x}</m> is a man,</q> <m>\phi(\text{Socrates})</m> will be <q>Socrates is a man,</q> <em>not</em>
+            <!-- The page shows a speck before the opening quotation mark after "not" (PDF 93). -->
+            <q>the value for
+            the function <sq><m>\hat{x}</m> is a man,</sq> with the argument Socrates, is true.</q> Thus
+            in accordance with our principle that <q><m>\phi(\phi\hat{z})</m></q> is meaningless, we cannot
+            legitimately deny <q>the function <sq><m>\hat{x}</m> is a man</sq> is a man,</q> because this is
+            nonsense, but we can legitimately deny <q>the value for the function <sq><m>\hat{x}</m> is a
+            man</sq> with the argument <sq><m>\hat{x}</m> is a man</sq> is true,</q> not on the ground that the
+            value in question is false, but on the ground that there is no such value for
+            the function.
+        </p>
+
+        <p>
+            We will denote by the symbol <q><m>(x) \mathpunct{.} \phi x</m></q> the proposition <q><m>\phi x</m> always,</q><!-- The page sets this footnote mark inside the quotation, after "always" and before the comma (PDF 93); PreTeXt allows no fn inside q. --><fn>We use <q>always</q> as meaning <q>in all cases,</q> not <q>at all times.</q> Similarly <q>sometimes</q>
+            will mean <q>in some cases.</q></fn>
+            <em>i.e.</em> the proposition which asserts <em>all</em> the values for <m>\phi\hat{x}</m>. This proposition
+            involves the function <m>\phi\hat{x}</m>, not merely an ambiguous value of the function. The
+            assertion of <m>\phi x</m>, where <m>x</m> is unspecified, is a different assertion from the one
+            which asserts all values for <m>\phi\hat{x}</m>, for the former is an ambiguous assertion,
+            whereas the latter is in no sense ambiguous. It will be observed that <q><m>(x) \mathpunct{.} \phi x</m></q>
+            does not assert <q><m>\phi x</m> with all values of <m>x</m>,</q> because, as we have seen, there must
+            be values of <m>x</m> with which <q><m>\phi x</m></q> is meaningless. What is asserted by <q><m>(x) \mathpunct{.} \phi x</m></q>
+            is all propositions which are values for <m>\phi\hat{x}</m>; hence it is only with such values
+            of <m>x</m> as make <q><m>\phi x</m></q> significant, <em>i.e.</em> with all <em>possible</em> arguments, that <m>\phi x</m> is asserted
+            when we assert <q><m>(x) \mathpunct{.} \phi x</m>.</q> Thus a convenient way to read <q><m>(x) \mathpunct{.} \phi x</m></q> is <q><m>\phi x</m> is
+            true with all possible values of <m>x</m>.</q> This is, however, a less accurate reading
+            than <q><m>\phi x</m> always,</q> because the notion of <em>truth</em> is not part of the content of
+            what is judged. When we judge <q>all men are mortal,</q> we judge truly, but
+            the notion of truth is not necessarily in our minds, any more than it need be
+            when we judge <q>Socrates is mortal.</q>
+        </p>
+    </section>
+
+    <!-- Original: III. Definition and Systematic Ambiguity of Truth and Falsehood. -->
+    <section xml:id="intro-ch2-sec-3">
+        <title>Definition and Systematic Ambiguity of Truth and Falsehood</title>
+
+        <p>
+            Since <q><m>(x) \mathpunct{.} \phi x</m></q> involves the function <m>\phi\hat{x}</m>, it must, according to our
+            principle, be impossible as an argument to <m>\phi</m>. That is to say, the symbol
+            <q><m>\phi\{(x) \mathpunct{.} \phi x\}</m></q> must be meaningless. This principle would seem, at first sight,
+            to have certain exceptions. Take, for example, the function <q><m>\hat{p}</m> is false,</q> and
+            consider the proposition <q><m>(p) \mathpunct{.} p</m> is false.</q> This should be a proposition
+            asserting all propositions of the form <q><m>p</m> is false.</q> Such a proposition, we
+            <!-- page 42 (PDF 94) -->
+            should be inclined to say, must be false, because <q><m>p</m> is false</q> is not always
+            true. Hence we should be led to the proposition
+            <md>
+                <mrow>\text{“}\{(p) \mathpunct{.} p \text{ is false}\} \text{ is false,”}</mrow>
+            </md>
+            <em>i.e.</em> we should be led to a proposition in which <q><m>(p) \mathpunct{.} p</m> is false</q> is the argument
+            to the function <q><m>\hat{p}</m> is false,</q> which we had declared to be impossible.
+            Now it will be seen that <q><m>(p) \mathpunct{.} p</m> is false,</q> in the above, purports to be a
+            proposition about all propositions, and that, by the general form of the vicious-circle
+            principle, there must be no propositions about <em>all</em> propositions. Nevertheless,
+            it seems plain that, given any function, there is a proposition (true or
+            false) asserting all its values. Hence we are led to the conclusion that <q><m>p</m> is
+            false</q> and <q><m>q</m> is false</q> must not always be the values, with the arguments <m>p</m>
+            and <m>q</m>, for a single function <q><m>\hat{p}</m> is false.</q> This, however, is only possible if the
+            word <q>false</q> really has many different meanings, appropriate to propositions
+            of different kinds.
+        </p>
+
+        <p>
+            That the words <q>true</q> and <q>false</q> have many different meanings, according
+            to the kind of proposition to which they are applied, is not difficult to
+            see. Let us take any function <m>\phi\hat{x}</m>, and let <m>\phi a</m> be one of its values. Let us call
+            the sort of truth which is applicable to <m>\phi a</m> <q><em>first</em> truth.</q> (This is not to assume
+            that this would be first truth in another context: it is merely to indicate that
+            it is the first sort of truth in our context.) Consider now the proposition
+            <m>(x) \mathpunct{.} \phi x</m>. If this has truth of the sort appropriate to it, that will mean that
+            every value <m>\phi x</m> has <q>first truth.</q> Thus if we call the sort of truth that is
+            appropriate to <m>(x) \mathpunct{.} \phi x</m> <q><em>second</em> truth,</q> we may define <q><m>\{(x) \mathpunct{.} \phi x\}</m> has second
+            truth</q> as meaning <q>every value for <m>\phi\hat{x}</m> has first truth,</q> <em>i.e.</em> <q><m>(x) \mathpunct{.} (\phi x \text{ has first truth})</m>.</q>
+            Similarly, if we denote by <q><m>(\exists x) \mathpunct{.} \phi x</m></q> the proposition <q><m>\phi x</m> sometimes,</q>
+            <em>i.e.</em> as we may less accurately express it, <q><m>\phi x</m> with some value of <m>x</m>,</q> we find
+            that <m>(\exists x) \mathpunct{.} \phi x</m> has second truth if there is an <m>x</m> with which <m>\phi x</m> has first truth;
+            thus we may define <q><m>\{(\exists x) \mathpunct{.} \phi x\}</m> has second truth</q> as meaning <q>some value
+            for <m>\phi\hat{x}</m> has first truth,</q> <em>i.e.</em> <q><m>(\exists x) \mathpunct{.} (\phi x \text{ has first truth})</m>.</q> Similar remarks apply
+            to falsehood. Thus <q><m>\{(x) \mathpunct{.} \phi x\}</m> has second falsehood</q> will mean <q>some value
+            for <m>\phi\hat{x}</m> has first falsehood,</q> <em>i.e.</em> <q><m>(\exists x) \mathpunct{.} (\phi x \text{ has first falsehood})</m>,</q> while
+            <q><m>\{(\exists x) \mathpunct{.} \phi x\}</m> has second falsehood</q> will mean <q>all values for <m>\phi\hat{x}</m> have first
+            falsehood,</q> <em>i.e.</em> <q><m>(x) \mathpunct{.} (\phi x \text{ has first falsehood})</m>.</q> Thus the sort of falsehood that
+            can belong to a general proposition is different from the sort that can belong
+            to a particular proposition.
+        </p>
+
+        <p>
+            Applying these considerations to the proposition <q><m>(p) \mathpunct{.} p</m> is false,</q> we see
+            that the kind of falsehood in question must be specified. If, for example,
+            first falsehood is meant, the function <q><m>\hat{p}</m> has first falsehood</q> is only significant
+            when <m>p</m> is the sort of proposition which has first falsehood or first
+            truth. Hence <q><m>(p) \mathpunct{.} p</m> is false</q> will be replaced by a statement which is
+            equivalent to <q>all propositions having either first truth or first falsehood
+            have first falsehood.</q> This proposition has <em>second</em> falsehood, and is not
+            <!-- page 43 (PDF 95) -->
+            a possible argument to the function <q><m>\hat{p}</m> has <em>first</em> falsehood.</q> Thus the
+            apparent exception to the principle that <q><m>\phi\{(x) \mathpunct{.} \phi x\}</m></q> must be meaningless
+            disappears.
+        </p>
+
+        <p>
+            Similar considerations will enable us to deal with <q>not-<m>p</m></q> and with <q><m>p</m> or <m>q</m>.</q>
+            It might seem as if these were functions in which <em>any</em> proposition might
+            appear as argument. But this is due to a systematic ambiguity in the meanings
+            of <q>not</q> and <q>or,</q> by which they adapt themselves to propositions of any
+            order. To explain fully how this occurs, it will be well to begin with a
+            definition of the simplest kind of <em>truth</em> and <em>falsehood</em>.
+        </p>
+
+        <p>
+            The universe consists of objects having various qualities and standing
+            in various relations. Some of the objects which occur in the universe are
+            complex. When an object is complex, it consists of interrelated parts. Let
+            us consider a complex object composed of two parts <m>a</m> and <m>b</m> standing to each
+            other in the relation <m>R</m>. The complex object <q><m>a</m>-in-the-relation-<m>R</m>-to-<m>b</m></q> may
+            be capable of being <em>perceived</em>; when perceived, it is perceived as one object.
+            Attention may show that it is complex; we then <em>judge</em> that <m>a</m> and <m>b</m> stand in
+            the relation <m>R</m>. Such a judgment, being derived from perception by mere
+            attention, may be called a <q>judgment of perception.</q> This judgment of
+            perception, considered as an actual occurrence, is a relation of four terms,
+            namely <m>a</m> and <m>b</m> and <m>R</m> and the percipient. The perception, on the contrary, is
+            a relation of two terms, namely <q><m>a</m>-in-the-relation-<m>R</m>-to-<m>b</m>,</q> and the percipient.
+            Since an object of perception cannot be nothing, we cannot perceive <q><m>a</m>-in-the-relation-<m>R</m>-to-<m>b</m></q>
+            unless <m>a</m> is in the relation <m>R</m> to <m>b</m>. Hence a judgment of
+            perception, according to the above definition, must be true. This does not
+            mean that, in a judgment which <em>appears</em> to us to be one of perception, we
+            are sure of not being in error, since we may err in thinking that our judgment
+            has really been derived merely by analysis of what was perceived. But if our
+            judgment has been so derived, it must be true. In fact, we may define <em>truth</em>,
+            where such judgments are concerned, as consisting in the fact that there is a
+            complex <em>corresponding</em> to the discursive thought which is the judgment. That is,
+            when we judge <q><m>a</m> has the relation <m>R</m> to <m>b</m>,</q> our judgment is said to be <em>true</em>
+            when there is a complex <q><m>a</m>-in-the-relation-<m>R</m>-to-<m>b</m>,</q> and is said to be <em>false</em>
+            when this is not the case. This is a definition of truth and falsehood in relation
+            to judgments of this kind.
+        </p>
+
+        <p>
+            It will be seen that, according to the above account, a judgment does not
+            have a single object, namely the proposition, but has several interrelated
+            objects. That is to say, the relation which constitutes judgment is not a
+            relation of two terms, namely the judging mind and the proposition, but is a
+            relation of several terms, namely the mind and what are called the constituents
+            of the proposition. That is, when we judge (say) <q>this is red,</q> what occurs
+            is a relation of three terms, the mind, and <q>this,</q> and red. On the other hand,
+            when we <em>perceive</em> <q>the redness of this,</q> there is a relation of two terms, namely
+            <!-- page 44 (PDF 96) -->
+            the mind and the complex object <q>the redness of this.</q> When a judgment
+            occurs, there is a certain complex entity, composed of the mind and the
+            various objects of the judgment. When the judgment is <em>true</em>, in the case of
+            the kind of judgments we have been considering, there is a corresponding
+            complex of the <em>objects</em> of the judgment alone. Falsehood, in regard to our
+            present class of judgments, consists in the absence of a corresponding complex
+            composed of the objects alone. It follows from the above theory that a
+            <q>proposition,</q> in the sense in which a proposition is supposed to be <em>the</em> object
+            of a judgment, is a false abstraction, because a judgment has several objects,
+            not one. It is the severalness of the objects in judgment (as opposed to
+            perception) which has led people to speak of thought as <q>discursive,</q> though
+            they do not appear to have realized clearly what was meant by this epithet.
+        </p>
+
+        <p>
+            Owing to the plurality of the objects of a single judgment, it follows that
+            what we call a <q>proposition</q> (in the sense in which this is distinguished from
+            the phrase expressing it) is not a single entity at all. That is to say, the phrase
+            which expresses a proposition is what we call an <q>incomplete</q> symbol<fn>See <xref ref="intro-ch3" text="custom">Chapter III</xref>.</fn>; it
+            does not have meaning in itself, but requires some supplementation in order
+            to acquire a complete meaning. This fact is somewhat concealed by the
+            circumstance that judgment in itself supplies a sufficient supplement, and that
+            judgment in itself makes no <em>verbal</em> addition to the proposition. Thus <q>the
+            proposition <sq>Socrates is human</sq></q> uses <q>Socrates is human</q> in a way which
+            requires a supplement of some kind before it acquires a complete meaning;
+            but when I judge <q>Socrates is human,</q> the meaning is completed by the act of
+            judging, and we no longer have an incomplete symbol. The fact that propositions
+            are <q>incomplete symbols</q> is important philosophically, and is relevant at certain
+            points in symbolic logic.
+        </p>
+
+        <p>
+            The judgments we have been dealing with hitherto are such as are of the
+            same form as judgments of perception, <em>i.e.</em> their subjects are always particular
+            and definite. But there are many judgments which are not of this form. Such
+            are <q>all men are mortal,</q> <q>I met a man,</q> <q>some men are Greeks.</q> Before
+            dealing with such judgments, we will introduce some technical terms.
+        </p>
+
+        <p>
+            We will give the name of <q>a <em>complex</em></q> to any such object as <q><m>a</m> in the relation
+            <m>R</m> to <m>b</m></q> or <q><m>a</m> having the quality <m>q</m>,</q> or <q><m>a</m> and <m>b</m> and <m>c</m> standing in the
+            relation <m>S</m>.</q> Broadly speaking, a <em>complex</em> is anything which occurs in the
+            universe and is not simple. We will call a judgment <em>elementary</em> when it
+            merely asserts such things as <q><m>a</m> has the relation <m>R</m> to <m>b</m>,</q> <q><m>a</m> has the quality <m>q</m></q>
+            or <q><m>a</m> and <m>b</m> and <m>c</m> stand in the relation <m>S</m>.</q> Then an <em>elementary</em> judgment is
+            true when there is a corresponding complex, and false when there is no corresponding
+            complex.
+        </p>
+
+        <p>
+            But take now such a proposition as <q>all men are mortal.</q> Here the
+            judgment does not correspond to <em>one</em> complex, but to many, namely <q>Socrates
+            <!-- page 45 (PDF 97) -->
+            is mortal,</q> <q>Plato is mortal,</q> <q>Aristotle is mortal,</q> etc. (For the moment, it
+            is unnecessary to inquire whether each of these does not require further
+            treatment before we reach the ultimate complexes involved. For purposes of
+            illustration, <q>Socrates is mortal</q> is here treated as an elementary judgment,
+            though it is in fact not one, as will be explained later. Truly elementary
+            judgments are not very easily found.) We do not mean to deny that there
+            may be some relation of the concept <em>man</em> to the concept <em>mortal</em> which may be
+            <em>equivalent</em> to <q>all men are mortal,</q> but in any case this relation is not the
+            same thing as what we affirm when we say that all men are mortal. Our
+            judgment that all men are mortal collects together a number of elementary
+            judgments. It is not, however, composed of these, since (<em>e.g.</em>) the fact that
+            Socrates is mortal is no part of what we assert, as may be seen by considering
+            the fact that our assertion can be understood by a person who has never heard
+            of Socrates. In order to understand the judgment <q>all men are mortal,</q> it is
+            not necessary to know what men there are. We must admit, therefore, as a
+            radically new kind of judgment, such general assertions as <q>all men are mortal.</q>
+            We assert that, given that <m>x</m> is human, <m>x</m> is always mortal. That is, we assert
+            <q><m>x</m> is mortal</q> of <em>every</em> <m>x</m> which is human. Thus we are able to judge (whether
+            truly or falsely) that <em>all</em> the objects which have some assigned property also
+            have some other assigned property. That is, given any propositional functions
+            <m>\phi\hat{x}</m> and <m>\psi\hat{x}</m>, there is a judgment asserting <m>\psi x</m> with every <m>x</m> for which we have
+            <m>\phi x</m>. Such judgments we will call <em>general judgments</em>.
+        </p>
+
+        <p>
+            It is evident (as explained above) that the definition of <em>truth</em> is different
+            in the case of general judgments from what it was in the case of elementary
+            judgments. Let us call the meaning of <em>truth</em> which we gave for elementary
+            judgments <q>elementary truth.</q> Then when we assert that it is true that all
+            men are mortal, we shall mean that all judgments of the form <q><m>x</m> is mortal,</q>
+            where <m>x</m> is a man, have elementary truth. We may define this as <q>truth of
+            the second order</q> or <q>second-order truth.</q> Then if we express the proposition
+            <q>all men are mortal</q> in the form
+            <md>
+                <mrow>\text{“}(x) \mathpunct{.} x \text{ is mortal, where } x \text{ is a man,”}</mrow>
+            </md>
+            and call this judgment <m>p</m>, then <q><m>p</m> is true</q> must be taken to mean <q><m>p</m> has
+            second-order truth,</q> which in turn means
+            <md>
+                <mrow>\text{“}(x) \mathpunct{.} \text{‘}x \text{ is mortal’ has elementary truth, where } x \text{ is a man.”}</mrow>
+            </md>
+        </p>
+
+        <p>
+            In order to avoid the necessity for stating explicitly the limitation to
+            which our variable is subject, it is convenient to replace the above interpretation
+            of <q>all men are mortal</q> by a slightly different interpretation. The
+            proposition <q>all men are mortal</q> is equivalent to <q><sq><m>x</m> is a man</sq> implies <sq><m>x</m> is
+            mortal,</sq> with all possible values of <m>x</m>.</q> Here <m>x</m> is not restricted to such values
+            as are men, but may have any value with which <q><sq><m>x</m> is a man</sq> implies <sq><m>x</m> is
+            mortal</sq></q> is <em>significant</em>, <em>i.e.</em> either true or false. Such a proposition is called a
+            <q>formal implication.</q> The advantage of this form is that the values which the
+            variable may take are given by the function to which it is the argument: the
+            <!-- page 46 (PDF 98) -->
+            values which the variable may take are all those with which the function is
+            significant.
+        </p>
+
+        <p>
+            We use the symbol <q><m>(x) \mathpunct{.} \phi x</m></q> to express the general judgment which
+            asserts all judgments of the form <q><m>\phi x</m>.</q> Then the judgment <q>all men are
+            mortal</q> is equivalent to
+            <md>
+                <mrow>\text{“}(x) \mathpunct{.} \text{‘}x \text{ is a man’ implies ‘}x \text{ is a mortal,’”}</mrow>
+            </md>
+            <em>i.e.</em> (in virtue of the definition of implication) to
+            <md>
+                <mrow>\text{“}(x) \mathpunct{.} x \text{ is not a man or } x \text{ is mortal.”}</mrow>
+            </md>
+            As we have just seen, the meaning of <em>truth</em> which is applicable to this proposition
+            is not the same as the meaning of <em>truth</em> which is applicable to <q><m>x</m> is a
+            man</q> or to <q><m>x</m> is mortal.</q> And generally, in any judgment <m>(x) \mathpunct{.} \phi x</m>, the sense
+            in which this judgment is or may be true is not the same as that in which <m>\phi x</m>
+            is or may be true. If <m>\phi x</m> is an elementary judgment, it is true when it <em>points
+            to</em> a corresponding complex. But <m>(x) \mathpunct{.} \phi x</m> does not point to a single corresponding
+            complex: the corresponding complexes are as numerous as the possible
+            values of <m>x</m>.
+        </p>
+
+        <p>
+            It follows from the above that such a proposition as <q>all the judgments
+            made by Epimenides are true</q> will only be prima facie capable of truth if all
+            his judgments are of the same order. If they are of varying orders, of which
+            the <m>n</m>th is the highest, we may make <m>n</m> assertions of the form <q>all the judgments
+            of order <m>m</m> made by Epimenides are true,</q> where <m>m</m> has all values up
+            to <m>n</m>. But no such judgment can include itself in its own scope, since such a
+            judgment is always of higher order than the judgments to which it refers.
+        </p>
+
+        <p>
+            Let us consider next what is meant by the negation of a proposition of
+            the form <q><m>(x) \mathpunct{.} \phi x</m>.</q> We observe, to begin with, that <q><m>\phi x</m> in some cases,</q> or
+            <q><m>\phi x</m> sometimes,</q> is a judgment which is on a par with <q><m>\phi x</m> in all cases,</q> or
+            <q><m>\phi x</m> always.</q> The judgment <q><m>\phi x</m> sometimes</q> is true if one or more values of
+            <m>x</m> exist for which <m>\phi x</m> is true. We will express the proposition <q><m>\phi x</m> sometimes</q>
+            by the notation <q><m>(\exists x) \mathpunct{.} \phi x</m>,</q> where <q><m>\exists</m></q> stands for <q>there exists,</q> and the
+            whole symbol may be read <q>there exists an <m>x</m> such that <m>\phi x</m>.</q> We take the
+            two kinds of judgment expressed by <q><m>(x) \mathpunct{.} \phi x</m></q> and <q><m>(\exists x) \mathpunct{.} \phi x</m></q> as primitive
+            ideas. We also take as a primitive idea the negation of an <em>elementary</em> proposition.
+            We can then define the negations of <m>(x) \mathpunct{.} \phi x</m> and <m>(\exists x) \mathpunct{.} \phi x</m>. The
+            negation of any proposition <m>p</m> will be denoted by the symbol <q><m>{\sim}p</m>.</q> Then the
+            negation of <m>(x) \mathpunct{.} \phi x</m> will be <em>defined</em> as meaning
+            <md>
+                <mrow>\text{“}(\exists x) \mathpunct{.} {\sim}\phi x,\text{”}</mrow>
+            </md>
+            and the negation of <m>(\exists x) \mathpunct{.} \phi x</m> will be <em>defined</em> as meaning <q><m>(x) \mathpunct{.} {\sim}\phi x</m>.</q> Thus,
+            in the traditional language of formal logic, the negation of a universal affirmative
+            is to be defined as the particular negative, and the negation of the
+            particular affirmative is to be defined as the universal negative. Hence the
+            meaning of negation for such propositions is different from the meaning of
+            negation for elementary propositions.
+        </p>
+
+        <!-- page 47 (PDF 99) -->
+        <p>
+            An analogous explanation will apply to disjunction. Consider the statement
+            <q>either <m>p</m>, or <m>\phi x</m> always.</q> We will denote the disjunction of two
+            propositions <m>p</m>, <m>q</m> by <q><m>p \vee q</m>.</q> Then our statement is <q><m>p \mathpunct{.} \vee \mathpunct{.} (x) \mathpunct{.} \phi x</m>.</q> We will
+            suppose that <m>p</m> is an elementary proposition, and that <m>\phi x</m> is always an elementary
+            proposition. We take the disjunction of two elementary propositions as
+            a primitive idea, and we wish to <em>define</em> the disjunction
+            <md>
+                <mrow>\text{“}p \mathpunct{.} \vee \mathpunct{.} (x) \mathpunct{.} \phi x.\text{”}</mrow>
+            </md>
+            This may be defined as <q><m>(x) \mathpunct{.} p \vee \phi x</m>,</q> <em>i.e.</em> <q>either <m>p</m> is true, or <m>\phi x</m> is always true</q>
+            is to mean <q><sq><m>p</m> or <m>\phi x</m></sq> is always true.</q> Similarly we will define
+            <md>
+                <mrow>\text{“}p \mathpunct{.} \vee \mathpunct{.} (\exists x) \mathpunct{.} \phi x\text{”}</mrow>
+            </md>
+            as meaning <q><m>(\exists x) \mathpunct{.} p \vee \phi x</m>,</q> <em>i.e.</em> we define <q>either <m>p</m> is true or there is an <m>x</m>
+            for which <m>\phi x</m> is true</q> as meaning <q>there is an <m>x</m> for which either <m>p</m> or <m>\phi x</m> is
+            true.</q> Similarly we can define a disjunction of two universal propositions:
+            <q><m>(x) \mathpunct{.} \phi x \mathpunct{.} \vee \mathpunct{.} (y) \mathpunct{.} \psi y</m></q> will be defined as meaning <q><m>(x, y) \mathpunct{.} \phi x \vee \psi y</m>,</q> <em>i.e.</em>
+            <q>either <m>\phi x</m> is always true or <m>\psi y</m> is always true</q> is to mean <q><sq><m>\phi x</m> or <m>\psi y</m></sq> is
+            always true.</q> By this method we obtain definitions of disjunctions containing
+            propositions of the form <m>(x) \mathpunct{.} \phi x</m> or <m>(\exists x) \mathpunct{.} \phi x</m> in terms of disjunctions
+            of elementary propositions; but the meaning of <q>disjunction</q> is not the same
+            for propositions of the forms <m>(x) \mathpunct{.} \phi x</m>, <m>(\exists x) \mathpunct{.} \phi x</m>, as it was for elementary propositions.
+        </p>
+
+        <p>
+            Similar explanations could be given for implication and conjunction, but
+            this is unnecessary, since these can be defined in terms of negation and
+            disjunction.
+        </p>
+    </section>
+
+    <!-- Original: IV. Why a Given Function requires Arguments of a Certain Type. -->
+    <section xml:id="intro-ch2-sec-4">
+        <title>Why a Given Function requires Arguments of a Certain Type</title>
+
+        <p>
+            The considerations so far adduced in favour of the view that a function
+            cannot significantly have as argument anything defined in terms of the
+            function itself have been more or less indirect. But a direct consideration
+            of the kinds of functions which have functions as arguments and the kinds
+            of functions which have arguments other than functions will show, if we are
+            not mistaken, that not only is it impossible for a function <m>\phi\hat{z}</m> to have itself
+            or anything derived from it as argument, but that, if <m>\psi\hat{z}</m> is another function
+            such that there are arguments <m>a</m> with which both <q><m>\phi a</m></q> and <q><m>\psi a</m></q> are significant,
+            then <m>\psi\hat{z}</m> and anything derived from it cannot significantly be
+            argument to <m>\phi\hat{z}</m>. This arises from the fact that a function is essentially
+            an ambiguity, and that, if it is to occur in a definite proposition, it must
+            occur in such a way that the ambiguity has disappeared, and a wholly
+            unambiguous statement has resulted. A few illustrations will make this clear.
+            Thus <q><m>(x) \mathpunct{.} \phi x</m>,</q> which we have already considered, is a function of <m>\phi\hat{x}</m>; as soon
+            as <m>\phi\hat{x}</m> is assigned, we have a definite proposition, wholly free from ambiguity.
+            But it is obvious that we cannot substitute for the function something which
+            is not a function: <q><m>(x) \mathpunct{.} \phi x</m></q> means <q><m>\phi x</m> in all cases,</q> and depends for its
+            significance upon the fact that there are <q>cases</q> of <m>\phi x</m>, <em>i.e.</em> upon the
+            <!-- page 48 (PDF 100) -->
+            ambiguity which is characteristic of a function. This instance illustrates
+            the fact that, when a function can occur significantly as argument, something
+            which is not a function cannot occur significantly as argument. But conversely,
+            when something which is not a function can occur significantly
+            as argument, a function cannot occur significantly. Take, <em>e.g.</em> <q><m>x</m> is a man,</q>
+            and consider <q><m>\phi\hat{x}</m> is a man.</q> Here there is nothing to eliminate the
+            ambiguity which constitutes <m>\phi\hat{x}</m>; there is thus nothing definite which is
+            said to be a man. A function, in fact, is not a definite object, which could
+            be or not be a man; it is a mere ambiguity awaiting determination, and
+            in order that it may occur significantly it must receive the necessary determination,
+            which it obviously does not receive if it is merely substituted
+            for something determinate in a proposition<fn>Note that statements concerning the significance of a phrase containing <q><m>\phi\hat{z}</m></q> concern the
+            <em>symbol</em> <q><m>\phi\hat{z}</m>,</q> and therefore do not fall under the rule that the elimination of the functional
+            ambiguity is necessary to significance. Significance is a property of signs. Cf. <xref ref="intro-ch2-p-40" text="custom">pp. 40</xref>, <xref ref="intro-ch2-p-41" text="custom">41</xref>.</fn>. This argument does not, however,
+            apply directly as against such a statement as <q><m>\{(x) \mathpunct{.} \phi x\}</m> is a man.</q>
+            Common sense would pronounce such a statement to be meaningless, but it
+            cannot be condemned on the ground of ambiguity in its subject. We need
+            here a new objection, namely the following: A proposition is not a single entity,
+            but a relation of several; hence a statement in which a proposition appears
+            as subject will only be significant if it can be reduced to a statement about
+            the terms which appear in the proposition. A proposition, like such phrases
+            as <q>the so-and-so,</q> where grammatically it appears as subject, must be broken
+            up into its constituents if we are to find the true subject or subjects<fn>Cf. <xref ref="intro-ch3" text="custom">Chapter III</xref>.</fn>. But
+            in such a statement as <q><m>p</m> is a man,</q> where <m>p</m> is a proposition, this is not
+            possible. Hence <q><m>\{(x) \mathpunct{.} \phi x\}</m> is a man</q> is meaningless.
+        </p>
+    </section>
+
+    <!-- Original: V. The Hierarchy of Functions and Propositions. -->
+    <section xml:id="intro-ch2-sec-5">
+        <title>The Hierarchy of Functions and Propositions</title>
+
+        <p>
+            We are thus led to the conclusion, both from the vicious-circle principle
+            and from direct inspection, that the functions to which a given object <m>a</m> can
+            be an argument are incapable of being arguments to each other, and that they
+            have no term in common with the functions to which they can be arguments.
+            We are thus led to construct a hierarchy. Beginning with <m>a</m> and the other
+            terms which can be arguments to the same functions to which <m>a</m> can be argument,
+            we come next to functions to which <m>a</m> is a possible argument, and then
+            to functions to which such functions are possible arguments, and so on. But
+            the hierarchy which has to be constructed is not so simple as might at first
+            appear. The functions which can take <m>a</m> as argument form an illegitimate
+            totality, and themselves require division into a hierarchy of functions. This
+            is easily seen as follows. Let <m>f(\phi\hat{z}, x)</m> be a function of the two variables <m>\phi\hat{z}</m>
+            and <m>x</m>. Then if, keeping <m>x</m> fixed for the moment, we assert this with all possible
+            values of <m>\phi</m>, we obtain a proposition:
+            <md>
+                <mrow>(\phi) \mathpunct{.} f(\phi\hat{z}, x).</mrow>
+            </md>
+            <!-- page 49 (PDF 101) -->
+            Here, if <m>x</m> is variable, we have a function of <m>x</m>; but as this function involves
+            a totality of values of <m>\phi\hat{z}</m><fn>When we speak of <q>values <em>of</em> <m>\phi\hat{z}</m></q> it is <m>\phi</m>, not <m>z</m>, that is to be assigned. This follows from
+            the explanation in <xref ref="intro-ch2-fn-values" text="custom">the note on p. 40</xref>. When the function itself is the variable, it is possible and
+            simpler to write <m>\phi</m> rather than <m>\phi\hat{z}</m>, except in positions where it is necessary to emphasize that an
+            argument must be supplied to secure significance.</fn>, it cannot itself be one of the values included in
+            the totality, by the vicious-circle principle. It follows that the totality of values
+            of <m>\phi\hat{z}</m> concerned in <m>(\phi) \mathpunct{.} f(\phi\hat{z}, x)</m> is not the totality of all functions in which
+            <m>x</m> can occur as argument, and that there is no such totality as that of all functions
+            in which <m>x</m> can occur as argument.
+        </p>
+
+        <p>
+            It follows from the above that a function in which <m>\phi\hat{z}</m> appears as argument
+            requires that <q><m>\phi\hat{z}</m></q> should not stand for <em>any</em> function which is capable of a
+            given argument, but must be restricted in such a way that none of the
+            functions which are possible values of <q><m>\phi\hat{z}</m></q> should involve any reference to
+            the totality of such functions. Let us take as an illustration the definition
+            of identity. We might attempt to define <q><m>x</m> is identical with <m>y</m></q> as meaning
+            <q>whatever is true of <m>x</m> is true of <m>y</m>,</q> <em>i.e.</em> <q><m>\phi x</m> always implies <m>\phi y</m>.</q> But here,
+            since we are concerned to assert all values of <q><m>\phi x</m> implies <m>\phi y</m></q> regarded as a
+            function of <m>\phi</m>, we shall be compelled to impose upon <m>\phi</m> some limitation which
+            will prevent us from including among values of <m>\phi</m> values in which <q>all possible
+            values of <m>\phi</m></q> are referred to. Thus for example <q><m>x</m> is identical with <m>a</m></q> is a
+            function of <m>x</m>; hence, if it is a legitimate value of <m>\phi</m> in <q><m>\phi x</m> always implies
+            <m>\phi y</m>,</q> we shall be able to infer, by means of the above definition, that if <m>x</m> is
+            identical with <m>a</m>, and <m>x</m> is identical with <m>y</m>, then <m>y</m> is identical with <m>a</m>.
+            Although the conclusion is sound, the reasoning embodies a vicious-circle
+            fallacy, since we have taken <q><m>(\phi) \mathpunct{.} \phi x</m> implies <m>\phi a</m></q> as a possible value of <m>\phi x</m>,
+            which it cannot be. If, however, we impose any limitation upon <m>\phi</m>, it may
+            happen, so far as appears at present, that with other values of <m>\phi</m> we might
+            have <m>\phi x</m> true and <m>\phi y</m> false, so that our proposed definition of identity would
+            plainly be wrong. This difficulty is avoided by the <q>axiom of reducibility,</q>
+            to be explained later. For the present, it is only mentioned in order to
+            illustrate the necessity and the relevance of the hierarchy of functions of a
+            given argument.
+        </p>
+
+        <p>
+            Let us give the name <q><m>a</m>-functions</q> to functions that are significant for a
+            given argument <m>a</m>. Then suppose we take any selection of <m>a</m>-functions, and
+            consider the proposition <q><m>a</m> satisfies all the functions belonging to the selection
+            in question.</q> If we here replace <m>a</m> by a variable, we obtain an <m>a</m>-function; but
+            by the vicious-circle principle this <m>a</m>-function cannot be a member of our
+            selection, since it refers to the whole of the selection. Let the selection consist
+            of all those functions which satisfy <m>f(\phi\hat{z})</m>. Then our new function is
+            <md>
+                <mrow>(\phi) \mathpunct{.} \{f(\phi\hat{z}) \text{ implies } \phi x\},</mrow>
+            </md>
+            where <m>x</m> is the argument. It thus appears that, whatever selection of
+            <m>a</m>-functions we may make, there will be other <m>a</m>-functions that lie outside our
+            <!-- page 50 (PDF 102) -->
+            selection. Such <m>a</m>-functions, as the above instance illustrates, will always
+            arise through taking a function of two arguments, <m>\phi\hat{z}</m> and <m>x</m>, and asserting all
+            or some of the values resulting from varying <m>\phi</m>. What is necessary, therefore,
+            in order to avoid vicious-circle fallacies, is to divide our <m>a</m>-functions into
+            <q>types,</q> each of which contains no functions which refer to the whole of that
+            type.
+        </p>
+
+        <p>
+            When something is asserted or denied about all possible values or about
+            some (undetermined) possible values of a variable, that variable is called
+            <em>apparent</em>, after Peano. The presence of the words <em>all</em> or <em>some</em> in a proposition
+            indicates the presence of an apparent variable; but often an apparent variable
+            is really present where language does not at once indicate its presence. Thus
+            for example <q><m>A</m> is mortal</q> means <q>there is a time at which <m>A</m> will die.</q> Thus
+            a variable time occurs as apparent variable.
+        </p>
+
+        <p>
+            The clearest instances of propositions not containing apparent variables
+            are such as express immediate judgments of perception, such as <q>this is red</q>
+            or <q>this is painful,</q> where <q>this</q> is something immediately given. In other
+            judgments, even where at first sight no variable appears to be present, it
+            often happens that there really is one. Take (say) <q>Socrates is human.</q> To
+            Socrates himself, the word <q>Socrates</q> no doubt stood for an object of which
+            he was immediately aware, and the judgment <q>Socrates is human</q> contained
+            no apparent variable. But to us, who only know Socrates by description, the
+            word <q>Socrates</q> cannot mean what it meant to him; it means rather <q>the
+            person having such-and-such properties,</q> (say) <q>the Athenian philosopher who
+            drank the hemlock.</q> Now in all propositions about <q>the so-and-so</q> there is
+            an apparent variable, as will be shown in <xref ref="intro-ch3" text="custom">Chapter III</xref>. Thus in what <em>we</em> have
+            in mind when we say <q>Socrates is human</q> there is an apparent variable,
+            though there was no apparent variable in the corresponding judgment as
+            made by Socrates, provided we assume that there is such a thing as immediate
+            awareness of oneself.
+        </p>
+
+        <p>
+            Whatever may be the instances of propositions not containing apparent
+            variables, it is obvious that propositional functions whose values do not contain
+            apparent variables are the source of propositions containing apparent variables,
+            in the sense in which the function <m>\phi\hat{x}</m> is the source of the proposition <m>(x) \mathpunct{.} \phi x</m>.
+            For the values for <m>\phi\hat{x}</m> do not contain the apparent variable <m>x</m>, which appears
+            in <m>(x) \mathpunct{.} \phi x</m>; if they contain an apparent variable <m>y</m>, this can be similarly
+            eliminated, and so on. This process must come to an end, since no proposition
+            which we can apprehend can contain more than a finite number of apparent
+            variables, on the ground that whatever we can apprehend must be of finite
+            complexity. Thus we must arrive at last at a function of as many variables
+            as there have been stages in reaching it from our original proposition, and
+            this function will be such that its values contain no apparent variables. We
+            may call this function the <em>matrix</em> of our original proposition and of any other
+            <!-- page 51 (PDF 103) -->
+            propositions and functions to be obtained by turning some of the arguments
+            to the function into apparent variables. Thus for example, if we have a matrix-function
+            whose values are <m>\phi(x, y)</m>, we shall derive from it
+            <md>
+                <mrow>(y) \amp \mathpunct{.} \phi(x, y), \text{ which is a function of } x,</mrow>
+                <mrow>(x) \amp \mathpunct{.} \phi(x, y), \text{ which is a function of } y,</mrow>
+                <mrow>(x, y) \amp \mathpunct{.} \phi(x, y), \text{ meaning “}\phi(x, y) \text{ is true with all possible values of } x \text{ and } y.\text{”}</mrow>
+            </md>
+            This last is a proposition containing no <em>real</em> variable, <em>i.e.</em> no variable except
+            apparent variables.
+        </p>
+
+        <p>
+            It is thus plain that all possible propositions and functions are obtainable
+            from matrices by the process of turning the arguments to the matrices into
+            apparent variables. In order to divide our propositions and functions into types,
+            we shall, therefore, start from matrices, and consider how they are to be divided
+            with a view to the avoidance of vicious-circle fallacies in the definitions of the
+            functions concerned. For this purpose, we will use such letters as <m>a, b, c, x, y, z, w</m>,
+            to denote objects which are neither propositions nor functions. Such objects
+            we shall call <em>individuals</em>. Such objects will be constituents of propositions or
+            functions, and will be <em>genuine</em> constituents, in the sense that they do not
+            disappear on analysis, as (for example) classes do, or phrases of the form <q>the
+            so-and-so.</q>
+        </p>
+
+        <p>
+            The first matrices that occur are those whose values are of the forms
+            <md>
+                <mrow>\phi x, \quad \psi(x, y), \quad \chi(x, y, z \ldots),</mrow>
+            </md>
+            <em>i.e.</em> where the arguments, however many there may be, are all individuals.
+            The functions <m>\phi, \psi, \chi \ldots</m>, since (by definition) they contain no apparent
+            variables, and have no arguments except individuals, do not presuppose any
+            totality of functions. From the functions <m>\psi, \chi \ldots</m> we may proceed to form
+            other functions of <m>x</m>, such as <m>(y) \mathpunct{.} \psi(x, y)</m>, <m>(\exists y) \mathpunct{.} \psi(x, y)</m>, <m>(y, z) \mathpunct{.} \chi(x, y, z)</m>,
+            <!-- The page shows a speck over the y of "(y) :" (PDF 103). -->
+            <m>(y) : (\exists z) \mathpunct{.} \chi(x, y, z)</m>, and so on. All these presuppose no totality except that
+            of individuals. We thus arrive at a certain collection of functions of <m>x</m>,
+            characterized by the fact that they involve no variables except individuals.
+            Such functions we will call <q><em>first-order</em> functions.</q>
+        </p>
+
+        <p>
+            We may now introduce a notation to express <q>any first-order function.</q>
+            We will denote any first-order function by <q><m>\phi\,!\,\hat{x}</m></q> and any value for such a
+            function by <q><m>\phi\,!\,x</m>.</q> Thus <q><m>\phi\,!\,x</m></q> stands for any value for any function which
+            involves no variables except individuals. It will be seen that <q><m>\phi\,!\,x</m></q> is itself
+            a function of <em>two</em> variables, namely <m>\phi\,!\,\hat{z}</m> and <m>x</m>. Thus <m>\phi\,!\,x</m> involves a variable
+            which is not an individual, namely <m>\phi\,!\,\hat{z}</m>. Similarly <q><m>(x) \mathpunct{.} \phi\,!\,x</m></q> is a function
+            of the variable <m>\phi\,!\,\hat{z}</m>, and thus involves a variable other than an individual.
+            Again, if <m>a</m> is a given individual,
+            <md>
+                <mrow>\text{“}\phi\,!\,x \text{ implies } \phi\,!\,a \text{ with all possible values of } \phi\text{”}</mrow>
+            </md>
+            is a function of <m>x</m>, but it is not a function of the form <m>\phi\,!\,x</m>, because it involves
+            an (apparent) variable <m>\phi</m> which is not an individual. Let us give the name
+            <q>predicate</q> to any first-order function <m>\phi\,!\,\hat{x}</m>. (This use of the word <q>predicate</q>
+            <!-- page 52 (PDF 104) -->
+            is only proposed for the purposes of the present discussion.) Then the statement
+            <q><m>\phi\,!\,x</m> implies <m>\phi\,!\,a</m> with all possible values of <m>\phi</m></q> may be read <q>all the
+            predicates of <m>x</m> are predicates of <m>a</m>.</q> This makes a statement about <m>x</m>, but does
+            not attribute to <m>x</m> a <em>predicate</em> in the special sense just defined.
+        </p>
+
+        <p>
+            Owing to the introduction of the variable first-order function <m>\phi\,!\,\hat{z}</m>, we
+            now have a new set of matrices. Thus <q><m>\phi\,!\,x</m></q> is a function which contains no
+            apparent variables, but contains the two real variables <m>\phi\,!\,\hat{z}</m> and <m>x</m>. (It should
+            be observed that when <m>\phi</m> is assigned, we may obtain a function whose values do
+            involve individuals as apparent variables, for example if <m>\phi\,!\,x</m> is <m>(y) \mathpunct{.} \psi(x, y)</m>.
+            But so long as <m>\phi</m> is variable, <m>\phi\,!\,x</m> contains no apparent variables.) Again,
+            if <m>a</m> is a definite individual, <m>\phi\,!\,a</m> is a function of the one variable <m>\phi\,!\,\hat{z}</m>.
+            If <m>a</m> and <m>b</m> are definite individuals, <q><m>\phi\,!\,a</m> implies <m>\psi\,!\,b</m></q> is a function of the
+            two variables <m>\phi\,!\,\hat{z}</m>, <m>\psi\,!\,\hat{z}</m>, and so on. We are thus led to a whole set of new
+            matrices,
+            <md>
+                <mrow>f(\phi\,!\,\hat{z}), \quad g(\phi\,!\,\hat{z}, \psi\,!\,\hat{z}), \quad F(\phi\,!\,\hat{z}, x), \text{ and so on.}</mrow>
+            </md>
+            These matrices contain individuals and first-order functions as arguments, but
+            (like all matrices) they contain no apparent variables. Any such matrix, if it
+            contains more than one variable, gives rise to new functions of one variable
+            by turning all its arguments except one into apparent variables. Thus we
+            obtain the functions
+            <md>
+                <mrow>\amp (\phi) \mathpunct{.} g(\phi\,!\,\hat{z}, \psi\,!\,\hat{z}), \text{ which is a function of } \psi\,!\,\hat{z}.</mrow>
+                <mrow>\amp (x) \mathpunct{.} F(\phi\,!\,\hat{z}, x), \text{ which is a function of } \phi\,!\,\hat{z}.</mrow>
+                <mrow>\amp (\phi) \mathpunct{.} F(\phi\,!\,\hat{z}, x), \text{ which is a function of } x.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We will give the name of <em>second-order matrices</em> to such matrices as have
+            first-order functions among their arguments, and have no arguments except
+            first-order functions and individuals. (It is not <em>necessary</em> that they should
+            have individuals among their arguments.) We will give the name of <em>second-order
+            functions</em> to such as either are second-order matrices or are derived from
+            such matrices by turning some of the arguments into apparent variables. It
+            will be seen that either an individual or a first-order function may appear as
+            argument to a second-order function. Second-order functions are such as contain
+            variables which are first-order functions, but contain no other variables
+            except (possibly) individuals.
+        </p>
+
+        <p>
+            We now have various new classes of functions at our command. In the first
+            place, we have second-order functions which have one argument which is a
+            first-order function. We will denote a variable function of this kind by the
+            notation <m>f\,!\,(\hat{\phi}\,!\,\hat{z})</m>, and any value of such a function by <m>f\,!\,(\phi\,!\,\hat{z})</m>. Like
+            <m>\phi\,!\,x</m>, <m>f\,!\,(\phi\,!\,\hat{z})</m> is a function of two variables, namely <m>f\,!\,(\hat{\phi}\,!\,\hat{z})</m> and <m>\phi\,!\,\hat{z}</m>. Among
+            possible values of <m>f\,!\,(\phi\,!\,\hat{z})</m> will be <m>\phi\,!\,a</m> (where <m>a</m> is constant), <m>(x) \mathpunct{.} \phi\,!\,x</m>,
+            <m>(\exists x) \mathpunct{.} \phi\,!\,x</m>, and so on. (These result from assigning a value to <m>f</m>, leaving
+            <m>\phi</m> to be assigned.) We will call such functions <q>predicative functions of
+            first-order functions.</q>
+        </p>
+
+        <!-- page 53 (PDF 105) -->
+        <p>
+            In the second place, we have second-order functions of two arguments, one
+            of which is a first-order function while the other is an individual. Let us denote
+            undetermined values of such functions by the notation
+            <md>
+                <mrow>f\,!\,(\phi\,!\,\hat{z}, x).</mrow>
+            </md>
+            As soon as <m>x</m> is assigned, we shall have a predicative function of <m>\phi\,!\,\hat{z}</m>. If our
+            function contains no first-order function as apparent variable, we shall obtain
+            a predicative function of <m>x</m> if we assign a value to <m>\phi\,!\,\hat{z}</m>. Thus, to take the
+            simplest possible case, if <m>f\,!\,(\phi\,!\,\hat{z}, x)</m> is <m>\phi\,!\,x</m>, the assignment of a value to <m>\phi</m> gives
+            us a predicative function of <m>x</m>, in virtue of the definition of <q><m>\phi\,!\,x</m>.</q> But if
+            <m>f\,!\,(\phi\,!\,\hat{z}, x)</m> contains a first-order function as apparent variable, the assignment
+            of a value to <m>\phi\,!\,\hat{z}</m> gives us a second-order function of <m>x</m>.
+        </p>
+
+        <p>
+            In the third place, we have second-order functions of individuals. These
+            will all be derived from functions of the form <m>f\,!\,(\phi\,!\,\hat{z}, x)</m> by turning <m>\phi</m> into an
+            apparent variable. We do not, therefore, need a new notation for them.
+        </p>
+
+        <p>
+            We have also second-order functions of two first-order functions, or of two
+            such functions and an individual, and so on.
+        </p>
+
+        <p>
+            We may now proceed in exactly the same way to third-order matrices,
+            which will be functions containing second-order functions as arguments, and
+            containing no apparent variables, and no arguments except individuals and
+            first-order functions and second-order functions. Thence we shall proceed, as
+            before, to third-order functions; and so we can proceed indefinitely. If the
+            highest order of variable occurring in a function, whether as argument or as
+            apparent variable, is a function of the <m>n</m>th order, then the function in which
+            it occurs is of the <m>n + 1</m>th order. We do not arrive at functions of an infinite
+            order, because the number of arguments and of apparent variables in a function
+            must be finite, and therefore every function must be of a finite order. Since
+            the orders of functions are only defined step by step, there can be no process
+            of <q>proceeding to the limit,</q> and functions of an infinite order cannot occur.
+        </p>
+
+        <p>
+            We will define a function of one variable as <em>predicative</em> when it is of the
+            next order above that of its argument, <em>i.e.</em> of the lowest order compatible with
+            its having that argument. If a function has several arguments, and the highest
+            order of function occurring among the arguments is the <m>n</m>th, we call the function
+            predicative if it is of the <m>n + 1</m>th order, <em>i.e.</em> again, if it is of the lowest order
+            compatible with its having the arguments it has. A function of several
+            arguments is predicative if there is one of its arguments such that, when the
+            other arguments have values assigned to them, we obtain a predicative function
+            of the one undetermined argument.
+        </p>
+
+        <p>
+            It is important to observe that all possible functions in the above hierarchy
+            can be obtained by means of predicative functions and apparent variables. Thus,
+            as we saw, second-order functions of an individual <m>x</m> are of the form
+            <md>
+                <mrow>(\phi) \mathpunct{.} f\,!\,(\phi\,!\,\hat{z}, x) \text{ or } (\exists\phi) \mathpunct{.} f\,!\,(\phi\,!\,\hat{z}, x) \text{ or } (\phi, \psi) \mathpunct{.} f\,!\,(\phi\,!\,\hat{z}, \psi\,!\,\hat{z}, x) \text{ or etc.,}</mrow>
+            </md>
+            where <m>f</m> is a second-order predicative function. And speaking generally, a
+            <!-- page 54 (PDF 106) -->
+            non-predicative function of the <m>n</m>th order is obtained from a predicative function
+            of the <m>n</m>th order by turning all the arguments of the <m>n - 1</m>th order into apparent
+            variables. (Other arguments also may be turned into apparent variables.) Thus
+            we need not introduce as variables any functions except predicative functions.
+            Moreover, to obtain any function of one variable <m>x</m>, we need not go beyond
+            predicative functions of <em>two</em> variables. For the function <m>(\psi) \mathpunct{.} f\,!\,(\phi\,!\,\hat{z}, \psi\,!\,\hat{z}, x)</m>,
+            where <m>f</m> is given, is a function of <m>\phi\,!\,\hat{z}</m> and <m>x</m>, and is predicative. Thus it is of
+            the form <m>F\,!\,(\phi\,!\,\hat{z}, x)</m>, and therefore <m>(\phi, \psi) \mathpunct{.} f\,!\,(\phi\,!\,\hat{z}, \psi\,!\,\hat{z}, x)</m> is of the form
+            <m>(\phi) \mathpunct{.} F\,!\,(\phi\,!\,\hat{z}, x)</m>. Thus speaking generally, by a succession of steps we find that,
+            if <m>\phi\,!\,\hat{u}</m> is a predicative function of a sufficiently high order, any assigned non-predicative
+            function of <m>x</m> will be of one of the two forms
+            <md>
+                <mrow>(\phi) \mathpunct{.} F\,!\,(\phi\,!\,\hat{u}, x), \quad (\exists\phi) \mathpunct{.} F\,!\,(\phi\,!\,\hat{u}, x),</mrow>
+            </md>
+            where <m>F</m> is a predicative function of <m>\phi\,!\,\hat{u}</m> and <m>x</m>.
+        </p>
+
+        <p>
+            The nature of the above hierarchy of functions may be restated as follows.
+            A function, as we saw at an earlier stage, presupposes as part of its meaning
+            the totality of its values, or, what comes to the same thing, the totality of
+            its possible arguments. The arguments to a function may be functions or
+            propositions or individuals. (It will be remembered that individuals were
+            defined as whatever is neither a proposition nor a function.) For the present
+            we neglect the case in which the argument to a function is a proposition.
+            Consider a function whose argument is an individual. This function presupposes
+            the totality of individuals; but unless it contains functions as
+            apparent variables, it does not presuppose any totality of functions. If,
+            however, it does contain a function as apparent variable, then it cannot
+            be defined until some totality of functions has been defined. It follows that
+            we must first define the totality of those functions that have individuals
+            as arguments and contain no functions as apparent variables. These are
+            the <em>predicative</em> functions of individuals. Generally, a predicative function
+            of a variable argument is one which involves no totality except that of
+            the possible values of the argument, and those that are presupposed by any
+            one of the possible arguments. Thus a predicative function of a variable
+            argument is any function which can be specified without introducing new
+            kinds of variables not necessarily presupposed by the variable which is the
+            argument.
+        </p>
+
+        <p>
+            A closely analogous treatment can be developed for propositions. Propositions
+            which contain no functions and no apparent variables may be called
+            <em>elementary propositions</em>. Propositions which are not elementary, which contain
+            no functions, and no apparent variables except individuals, may be called
+            <em>first-order propositions</em>. (It should be observed that no variables except
+            <em>apparent</em> variables can occur in a proposition, since whatever contains a <em>real</em>
+            variable is a function, not a proposition.) Thus elementary and first-order
+            propositions will be values of first-order functions. (It should be remembered
+            <!-- page 55 (PDF 107) -->
+            that a function is not a constituent in one of its values: thus for example
+            the function <q><m>\hat{x}</m> is human</q> is not a constituent of the proposition <q>Socrates
+            is human.</q>) Elementary and first-order propositions presuppose no totality
+            except (at most) the totality of individuals. They are of one or other of the
+            three forms
+            <md>
+                <mrow>\phi\,!\,x; \quad (x) \mathpunct{.} \phi\,!\,x; \quad (\exists x) \mathpunct{.} \phi\,!\,x,</mrow>
+            </md>
+            where <m>\phi\,!\,x</m> is a predicative function of an individual.
+            <!-- As printed: "If follows", for "It follows" (PDF 107). -->
+            If follows that, if <m>p</m>
+            represents a variable elementary proposition or a variable first-order proposition,
+            a function <m>fp</m> is either <m>f(\phi\,!\,x)</m> or <m>f\{(x) \mathpunct{.} \phi\,!\,x\}</m> or <m>f\{(\exists x) \mathpunct{.} \phi\,!\,x\}</m>. Thus
+            a function of an elementary or a first-order proposition may always be reduced
+            to a function of a first-order function. It follows that a proposition involving
+            the totality of first-order propositions may be reduced to one involving the
+            totality of first-order functions; and this obviously applies equally to higher
+            orders. The propositional hierarchy can, therefore, be derived from the
+            functional hierarchy, and we may define a proposition of the <m>n</m>th order as
+            one which involves an apparent variable of the <m>n - 1</m>th order in the functional
+            hierarchy. The propositional hierarchy is never required in practice, and is
+            only relevant for the solution of paradoxes; hence it is unnecessary to go into
+            further detail as to the types of propositions.
+        </p>
+    </section>
+
+    <!-- Original: VI. The Axiom of Reducibility. -->
+    <section xml:id="intro-ch2-sec-6">
+        <title>The Axiom of Reducibility</title>
+
+        <p>
+            It remains to consider the <q>axiom of reducibility.</q> It will be seen that,
+            according to the above hierarchy, no statement can be made significantly
+            about <q>all <m>a</m>-functions,</q> where <m>a</m> is some given object. Thus such a notion
+            as <q>all properties of <m>a</m>,</q> meaning <q>all functions which are true with the
+            argument <m>a</m>,</q> will be illegitimate. We shall have to distinguish the order
+            of function concerned. We can speak of <q>all predicative properties of <m>a</m>,</q> <q>all
+            second-order properties of <m>a</m>,</q> and so on. (If <m>a</m> is not an individual, but an
+            object of order <m>n</m>, <q>second-order properties of <m>a</m></q> will mean <q>functions of
+            order <m>n + 2</m> satisfied by <m>a</m>.</q>) But we cannot speak of <q>all properties of <m>a</m>.</q>
+            In some cases, we can see that some statement will hold of <q>all <m>n</m>th-order
+            properties of <m>a</m>,</q> whatever value <m>n</m> may have. In such cases, no practical
+            harm results from regarding the statement as being about <q>all properties of
+            <m>a</m>,</q> provided we remember that it is really a number of statements, and not
+            a single statement which could be regarded as assigning another property to
+            <m>a</m>, over and above all properties. Such cases will always involve some systematic
+            ambiguity, such as that involved in the meaning of the word <q>truth,</q>
+            as explained above. Owing to this systematic ambiguity, it will be possible,
+            sometimes, to combine into a single verbal statement what are really a number
+            of different statements, corresponding to different orders in the hierarchy.
+            This is illustrated in the case of the liar, where the statement <q>all <m>A</m>'s
+            statements are false</q> should be broken up into different statements referring
+            to his statements of various orders, and attributing to each the appropriate
+            kind of falsehood.
+        </p>
+
+        <!-- page 56 (PDF 108) -->
+        <p>
+            The axiom of reducibility is introduced in order to legitimate a great
+            mass of reasoning, in which, prima facie, we are concerned with such notions
+            as <q>all properties of <m>a</m></q> or <q>all <m>a</m>-functions,</q> and in which, nevertheless, it
+            seems scarcely possible to suspect any substantial error. In order to state
+            the axiom, we must first define what is meant by <q>formal equivalence.</q> Two
+            functions <m>\phi\hat{x}</m>, <m>\psi\hat{x}</m> are said to be <q>formally equivalent</q> when, with every possible
+            argument <m>x</m>, <m>\phi x</m> is equivalent to <m>\psi x</m>, <em>i.e.</em> <m>\phi x</m> and <m>\psi x</m> are either both true or
+            both false. Thus two functions are formally equivalent when they are satisfied
+            by the same set of arguments. The axiom of reducibility is the assumption
+            that, given any function <m>\phi\hat{x}</m>, there is a formally equivalent <em>predicative</em> function,
+            <em>i.e.</em> there is a predicative function which is true when <m>\phi x</m> is true and false
+            when <m>\phi x</m> is false. In symbols, the axiom is:
+            <md>
+                <mrow>\vdash : (\exists\psi) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi\,!\,x.</mrow>
+            </md>
+            For two variables, we require a similar axiom, namely: Given any function
+            <m>\phi(\hat{x}, \hat{y})</m>, there is a formally equivalent <em>predicative</em> function, <em>i.e.</em>
+            <md>
+                <mrow>\vdash : (\exists\psi) : \phi(x, y) \mathpunct{.} \equiv_{x, y} \mathpunct{.} \psi\,!\,(x, y).</mrow>
+            </md>
+        </p>
+
+        <p>
+            In order to explain the purposes of the axiom of reducibility, and the nature
+            of the grounds for supposing it true, we shall first illustrate it by applying it
+            to some particular cases.
+        </p>
+
+        <p>
+            If we call a <em>predicate</em> of an object a predicative function which is true of
+            that object, then the predicates of an object are only some among its properties.
+            Take for example such a proposition as <q>Napoleon had all the qualities that
+            make a great general.</q> We may interpret this as meaning <q>Napoleon had all
+            the predicates that make a great general.</q> Here there is a predicate which is
+            an apparent variable. If we put <q><m>f(\phi\,!\,\hat{z})</m></q> for <q><m>\phi\,!\,\hat{z}</m> is a predicate required
+            in a great general,</q> our proposition is
+            <md>
+                <mrow>(\phi) : f(\phi\,!\,\hat{z}) \text{ implies } \phi\,!\,(\text{Napoleon}).</mrow>
+            </md>
+            Since this refers to a totality of predicates, it is not itself a predicate of
+            Napoleon. It by no means follows, however, that there is not some one predicate
+            common and peculiar to great generals. In fact, it is certain that there is such
+            a predicate. For the number of great generals is finite, and each of them
+            certainly possessed some predicate not possessed by any other human being<mdash/>for
+            example, the exact instant of his birth. The disjunction of such predicates
+            will constitute a predicate common and peculiar to great generals<fn>When a (finite) set of predicates is given by actual enumeration, their disjunction is a
+            predicate, because no predicate occurs as apparent variable in the disjunction.</fn>. If we
+            call this predicate <m>\psi\,!\,\hat{z}</m>, the statement we made about Napoleon was equivalent
+            to <m>\psi\,!\,(\text{Napoleon})</m>. And this equivalence holds equally if we substitute
+            any other individual for Napoleon. Thus we have arrived at a predicate which
+            is always equivalent to the property we ascribed to Napoleon, <em>i.e.</em> it belongs
+            to those objects which have this property, and to no others. The axiom of
+            reducibility states that such a predicate always exists, <em>i.e.</em> that any property
+            <!-- page 57 (PDF 109) -->
+            of an object belongs to the same collection of objects as those that possess
+            some predicate.
+        </p>
+
+        <p>
+            We may next illustrate our principle by its application to <em>identity</em>. In
+            this connection, it has a certain affinity with Leibniz's identity of indiscernibles.
+            It is plain that, if <m>x</m> and <m>y</m> are identical, and <m>\phi x</m> is true, then <m>\phi y</m> is true. Here
+            it cannot matter what sort of function <m>\phi\hat{x}</m> may be: the statement must hold
+            for <em>any</em> function. But we cannot say, conversely: <q>If, with all values of <m>\phi</m>,
+            <m>\phi x</m> implies <m>\phi y</m>, then <m>x</m> and <m>y</m> are identical</q>; because <q>all values of <m>\phi</m></q> is
+            inadmissible. If we wish to speak of <q>all values of <m>\phi</m>,</q> we must confine
+            ourselves to functions of one order. We may confine <m>\phi</m> to predicates, or to
+            second-order functions, or to functions of any order we please. But we must
+            necessarily leave out functions of all but one order. Thus we shall obtain, so
+            to speak, a hierarchy of different degrees of identity. We may say <q>all the
+            predicates of <m>x</m> belong to <m>y</m>,</q> <q>all second-order properties of <m>x</m> belong to <m>y</m>,</q>
+            and so on. Each of these statements implies all its predecessors: for
+            example, if all second-order properties of <m>x</m> belong to <m>y</m>, then all predicates
+            of <m>x</m> belong to <m>y</m>, for to have all the predicates of <m>x</m> is a second-order property,
+            and this property belongs to <m>x</m>. But we cannot, without the help of an axiom,
+            argue conversely that if all the predicates of <m>x</m> belong to <m>y</m>, all the second-order
+            properties of <m>x</m> must also belong to <m>y</m>. Thus we cannot, without the help of
+            an axiom, be sure that <m>x</m> and <m>y</m> are identical if they have the same predicates.
+            Leibniz's identity of indiscernibles supplied this axiom. It should be observed
+            that by <q>indiscernibles</q> he cannot have meant two objects which agree as to
+            <em>all</em> their properties, for one of the properties of <m>x</m> is to be identical with <m>x</m>,
+            and therefore this property would necessarily belong to <m>y</m> if <m>x</m> and <m>y</m> agreed
+            in <em>all</em> their properties. Some limitation of the common properties necessary
+            to make things indiscernible is therefore implied by the necessity of an axiom.
+            For purposes of illustration (not of interpreting Leibniz) we may suppose the
+            common properties required for indiscernibility to be limited to predicates.
+            Then the identity of indiscernibles will state that if <m>x</m> and <m>y</m> agree as to
+            all their predicates, they are identical. This can be proved if we assume the
+            axiom of reducibility. For, in that case, every property belongs to the same
+            collection of objects as is defined by some predicate. Hence there is some
+            predicate common and peculiar to the objects which are identical with <m>x</m>.
+            This predicate belongs to <m>x</m>, since <m>x</m> is identical with itself; hence it belongs
+            to <m>y</m>, since <m>y</m> has all the predicates of <m>x</m>; hence <m>y</m> is identical with <m>x</m>. It
+            follows that we may <em>define</em> <m>x</m> and <m>y</m> as identical when all the predicates of <m>x</m>
+            belong to <m>y</m>, <em>i.e.</em> when <m>(\phi) : \phi\,!\,x \mathpunct{.} \supset \mathpunct{.} \phi\,!\,y</m>. We therefore adopt the following
+            definition of identity<fn>Note that in this definition the second sign of equality is to be regarded as combining with
+            <q>Df</q> to form one symbol; what is defined is the sign of equality <em>not</em> followed by the letters <q>Df.</q></fn>:
+            <md>
+                <mrow>x = y \mathpunct{.} = : (\phi) : \phi\,!\,x \mathpunct{.} \supset \mathpunct{.} \phi\,!\,y \quad \text{Df.}</mrow>
+            </md>
+        </p>
+
+        <!-- page 58 (PDF 110) -->
+        <p>
+            But apart from the axiom of reducibility, or some axiom equivalent in this
+            connection, we should be compelled to regard identity as indefinable, and to
+            admit (what seems impossible) that two objects may agree in all their predicates
+            without being identical.
+        </p>
+
+        <p>
+            The axiom of reducibility is even more essential in the theory of classes.
+            It should be observed, in the first place, that if we assume the existence of
+            classes, the axiom of reducibility can be proved. For in that case, given any
+            function <m>\phi\hat{z}</m> of whatever order, there is a class <m>\alpha</m> consisting of just those
+            objects which satisfy <m>\phi\hat{z}</m>. Hence <q><m>\phi x</m></q> is equivalent to <q><m>x</m> belongs to <m>\alpha</m>.</q>
+            But <q><m>x</m> belongs to <m>\alpha</m></q> is a statement containing no apparent variable, and is
+            therefore a predicative function of <m>x</m>. Hence if we assume the existence of
+            classes, the axiom of reducibility becomes unnecessary. The assumption of
+            the axiom of reducibility is therefore a smaller assumption than the assumption
+            that there are classes. This latter assumption has hitherto been made
+            unhesitatingly. However, both on the ground of the contradictions, which
+            require a more complicated treatment if classes are assumed, and on the ground
+            that it is always well to make the smallest assumption required for proving
+            our theorems, we prefer to assume the axiom of reducibility rather than the
+            existence of classes. But in order to explain the use of the axiom in dealing
+            with classes, it is necessary first to explain the theory of classes, which is a
+            topic belonging to <xref ref="intro-ch3" text="custom">Chapter III</xref>. We therefore postpone to that Chapter the
+            explanation of the use of our axiom in dealing with classes.
+        </p>
+
+        <p>
+            It is worth while to note that all the purposes served by the axiom of
+            reducibility are equally well served if we assume that there is always a function
+            of the <m>n</m>th order (where <m>n</m> is fixed) which is formally equivalent to <m>\phi\hat{x}</m>, whatever
+            may be the order of <m>\phi\hat{x}</m>. Here we shall mean by <q>a function of the <m>n</m>th
+            order</q> a function of the <m>n</m>th order relative to the arguments to <m>\phi\hat{x}</m>; thus if
+            these arguments are absolutely of the <m>m</m>th order, we assume the existence of
+            a function formally equivalent to <m>\phi\hat{x}</m> whose absolute order is the <m>m + n</m>th. The
+            axiom of reducibility in the form assumed above takes <m>n = 1</m>, but this is not
+            necessary to the use of the axiom. It is also unnecessary that <m>n</m> should be the
+            same for different values of <m>m</m>; what is necessary is that <m>n</m> should be constant
+            so long as <m>m</m> is constant. What is needed is that, where extensional functions
+            of functions are concerned, we should be able to deal with any <m>a</m>-function by
+            means of some formally equivalent function of a given type, so as to be able
+            to obtain results which would otherwise require the illegitimate notion of
+            <q>all <m>a</m>-functions</q>; but it does not matter what the given type is. It does
+            not appear, however, that the axiom of reducibility is rendered appreciably
+            more plausible by being put in the above more general but more complicated
+            form.
+        </p>
+
+        <p>
+            The axiom of reducibility is equivalent to the assumption that <q>any
+            <!-- page 59 (PDF 111) -->
+            combination or disjunction of predicates is equivalent to a single predicate,</q><!-- The page sets this footnote mark inside the quotation, after "predicates" (PDF 111); PreTeXt allows no fn inside q. --><fn>Here the combination or disjunction is supposed to be given intensionally. If given extensionally
+            (<em>i.e.</em> by enumeration), no assumption is required; but in this case the number of
+            predicates concerned must be finite.</fn>
+            <em>i.e.</em> to the assumption that, if we assert that <m>x</m> has all the predicates that
+            satisfy a function <m>f(\phi\,!\,\hat{z})</m>, there is some one predicate which <m>x</m> will have
+            whenever our assertion is true, and will not have whenever it is false, and
+            similarly if we assert that <m>x</m> has some one of the predicates that satisfy a function
+            <m>f(\phi\,!\,\hat{z})</m>. For by means of this assumption, the order of a non-predicative function
+            can be lowered by one; hence, after some finite number of steps, we shall be able
+            to get from any non-predicative function to a formally equivalent predicative
+            function. It does not seem probable that the above assumption could be
+            substituted for the axiom of reducibility in symbolic deductions, since its use
+            would require the explicit introduction of the further assumption that by a
+            finite number of downward steps we can pass from any function to a predicative
+            function, and this assumption could not well be made without developments
+            that are scarcely possible at an early stage. But on the above grounds it seems
+            plain that in fact, if the above alternative axiom is true, so is the axiom of
+            reducibility. The converse, which completes the proof of equivalence, is of
+            course evident.
+        </p>
+    </section>
+
+    <!-- Original: VII. Reasons for Accepting the Axiom of Reducibility. -->
+    <section xml:id="intro-ch2-sec-7">
+        <title>Reasons for Accepting the Axiom of Reducibility</title>
+
+        <p>
+            That the axiom of reducibility is self-evident is a proposition which can
+            hardly be maintained. But in fact self-evidence is never more than a part of
+            the reason for accepting an axiom, and is never indispensable. The reason
+            for accepting an axiom, as for accepting any other proposition, is always
+            largely inductive, namely that many propositions which are nearly indubitable
+            can be deduced from it, and that no equally plausible way is known by which
+            these propositions could be true if the axiom were false, and nothing which is
+            probably false can be deduced from it. If the axiom is apparently self-evident,
+            that only means, practically, that it is nearly indubitable; for things have
+            been thought to be self-evident and have yet turned out to be false. And if
+            the axiom itself is nearly indubitable, that merely adds to the inductive
+            evidence derived from the fact that its consequences are nearly indubitable:
+            it does not provide new evidence of a radically different kind. Infallibility is
+            never attainable, and therefore some element of doubt should always attach
+            to every axiom and to all its consequences. In formal logic, the element of
+            doubt is less than in most sciences, but it is not absent, as appears from the
+            fact that the paradoxes followed from premisses which were not previously
+            known to require limitations. In the case of the axiom of reducibility, the
+            inductive evidence in its favour is very strong, since the reasonings which it
+            permits and the results to which it leads are all such as appear valid. But
+            although it seems very improbable that the axiom should turn out to be false,
+            <!-- page 60 (PDF 112) -->
+            it is by no means improbable that it should be found to be deducible from
+            some other more fundamental and more evident axiom. It is possible that the
+            use of the vicious-circle principle, as embodied in the above hierarchy of types,
+            is more drastic than it need be, and that by a less drastic use the necessity
+            for the axiom might be avoided. Such changes, however, would not render
+            anything false which had been asserted on the basis of the principles explained
+            above: they would merely provide easier proofs of the same theorems. There
+            would seem, therefore, to be but the slenderest ground for fearing that the
+            use of the axiom of reducibility may lead us into error.
+        </p>
+    </section>
+
+    <!-- Original: VIII. The Contradictions. -->
+    <section xml:id="intro-ch2-sec-8">
+        <title>The Contradictions</title>
+
+        <p>
+            We are now in a position to show how the theory of types affects the
+            solution of the contradictions which have beset mathematical logic. For this
+            purpose, we shall begin by an enumeration of some of the more important and
+            illustrative of these contradictions, and shall then show how they all embody
+            vicious-circle fallacies, and are therefore all avoided by the theory of types. It
+            will be noticed that these paradoxes do not relate exclusively to the ideas of
+            number and quantity. Accordingly no solution can be adequate which seeks
+            to explain them merely as the result of some illegitimate use of these ideas.
+            The solution must be sought in some such scrutiny of fundamental logical
+            ideas as has been attempted in the foregoing pages.
+        </p>
+
+        <p xml:id="intro-ch2-contradiction-1">
+            (1) The oldest contradiction of the kind in question is the <em>Epimenides</em>.
+            Epimenides the Cretan said that all Cretans were liars, and all other statements
+            made by Cretans were certainly lies. Was this a lie? The simplest form
+            of this contradiction is afforded by the man who says <q>I am lying</q>; if he is
+            lying, he is speaking the truth, and vice versa.
+        </p>
+
+        <p xml:id="intro-ch2-contradiction-2">
+            (2) Let <m>w</m> be the class of all those classes which are not members of
+            themselves. Then, whatever class <m>x</m> may be, <q><m>x</m> is a <m>w</m></q> is equivalent to <q><m>x</m> is
+            not an <m>x</m>.</q> Hence, giving to <m>x</m> the value <m>w</m>, <q><m>w</m> is a <m>w</m></q> is equivalent to
+            <q><m>w</m> is not a <m>w</m>.</q>
+        </p>
+
+        <p xml:id="intro-ch2-contradiction-3">
+            (3) Let <m>T</m> be the relation which subsists between two relations <m>R</m> and <m>S</m>
+            whenever <m>R</m> does not have the relation <m>R</m> to <m>S</m>. Then, whatever relations
+            <m>R</m> and <m>S</m> may be, <q><m>R</m> has the relation <m>T</m> to <m>S</m></q> is equivalent to <q><m>R</m> does not
+            have the relation <m>R</m> to <m>S</m>.</q> Hence, giving the value <m>T</m> to both <m>R</m> and <m>S</m>,
+            <q><m>T</m> has the relation <m>T</m> to <m>T</m></q> is equivalent to <q><m>T</m> does not have the relation
+            <m>T</m> to <m>T</m>.</q>
+        </p>
+
+        <p xml:id="intro-ch2-contradiction-4">
+            (4) Burali-Forti's contradiction<fn><q>Una questione sui numeri transfiniti,</q> <pubtitle>Rendiconti del circolo matematico di Palermo</pubtitle>, Vol.
+            XI. (1897). See ∗256<!-- XREF: ∗256, in Volume III -->.</fn> may be stated as follows: It can be
+            shown that every well-ordered series has an ordinal number, that the series of
+            ordinals up to and including any given ordinal exceeds the given ordinal by
+            one, and (on certain very natural assumptions) that the series of all ordinals
+            (in order of magnitude) is well-ordered. It follows that the series of all
+            <!-- page 61 (PDF 113) -->
+            ordinals has an ordinal number, <m>\Omega</m> say. But in that case the series of all
+            ordinals including <m>\Omega</m> has the ordinal number <m>\Omega + 1</m>, which must be greater
+            than <m>\Omega</m>. Hence <m>\Omega</m> is not the ordinal number of all ordinals.
+        </p>
+
+        <p xml:id="intro-ch2-contradiction-5">
+            (5) The number of syllables in the English names of finite integers
+            tends to increase as the integers grow larger, and must gradually increase
+            indefinitely, since only a finite number of names can be made with a given
+            finite number of syllables. Hence the names of some integers must consist of
+            at least nineteen syllables, and among these there must be a least. Hence <q>the
+            least integer not nameable in fewer than nineteen syllables</q> must denote a
+            definite integer; in fact, it denotes 111,777. But <q>the least integer not
+            nameable in fewer than nineteen syllables</q> is itself a name consisting of
+            eighteen syllables; hence the least integer not nameable in fewer than nineteen
+            syllables can be named in eighteen syllables, which is a contradiction<fn>This contradiction was suggested to us by Mr G. G. Berry of the Bodleian Library.</fn>.
+        </p>
+
+        <p xml:id="intro-ch2-contradiction-6">
+            (6) Among transfinite ordinals some can be defined, while others can not;
+            for the total number of possible definitions is <m>\aleph_0</m><fn><m>\aleph_0</m> is the number of finite integers. See ∗123<!-- XREF: ∗123, in Volume II -->.</fn>, while the number of transfinite
+            ordinals exceeds <m>\aleph_0</m>. Hence there must be indefinable ordinals, and
+            among these there must be a least. But this is defined as <q>the least indefinable
+            ordinal,</q> which is a contradiction<fn>Cf. König, <q>Ueber die Grundlagen der Mengenlehre und das Kontinuumproblem,</q> <pubtitle>Math.
+            Annalen</pubtitle>, Vol. LXI. (1905); A. C. Dixon, <q>On <sq>well-ordered</sq> aggregates,</q> <pubtitle>Proc. London Math.
+            Soc.</pubtitle> Series 2, Vol. IV. Part I. (1906); and E. W. Hobson, <q>On the Arithmetic Continuum,</q> <em>ibid.</em>
+            The solution offered in the last of these papers depends upon the variation of the <q>apparatus of
+            definition,</q> and is thus in outline in agreement with the solution adopted here. But it does not
+            invalidate the statement in the text, if <q>definition</q> is given a constant meaning.</fn>.
+        </p>
+
+        <p xml:id="intro-ch2-contradiction-7">
+            (7) Richard's paradox<fn>Cf. Poincaré, <q>Les mathématiques et la logique,</q> <pubtitle>Revue de Métaphysique et de Morale</pubtitle>,
+            Mai 1906, especially sections VII. and IX.; also Peano, <pubtitle>Revista de Mathematica</pubtitle>, Vol. VIII. No. 5
+            (1906), p. 149 ff.</fn> is akin to that of the least indefinable ordinal. It
+            is as follows: Consider all decimals that can be defined by means of a finite
+            number of words; let <m>E</m> be the class of such decimals. Then <m>E</m> has <m>\aleph_0</m> terms;
+            hence its members can be ordered as the 1st, 2nd, 3rd, <ellipsis/>. Let <m>N</m> be a number
+            defined as follows: If the <m>n</m>th figure in the <m>n</m>th decimal is <m>p</m>, let the <m>n</m>th
+            figure in <m>N</m> be <m>p + 1</m> (or 0, if <m>p = 9</m>). Then <m>N</m> is different from all the members
+            of <m>E</m>, since, whatever finite value <m>n</m> may have, the <m>n</m>th figure in <m>N</m> is different
+            from the <m>n</m>th figure in the <m>n</m>th of the decimals composing <m>E</m>, and therefore <m>N</m>
+            is different from the <m>n</m>th decimal. Nevertheless we have defined <m>N</m> in a finite
+            number of words, and therefore <m>N</m> ought to be a member of <m>E</m>. Thus <m>N</m> both
+            is and is not a member of <m>E</m>.
+        </p>
+
+        <p>
+            In all the above contradictions (which are merely selections from an
+            indefinite number) there is a common characteristic, which we may describe
+            as self-reference or reflexiveness. The remark of Epimenides must include
+            itself in its own scope. If <em>all</em> classes, provided they are not members of themselves,
+            are members of <m>w</m>, this must also apply to <m>w</m>; and similarly for the
+            <!-- page 62 (PDF 114) -->
+            analogous relational contradiction. In the cases of names and definitions, the
+            paradoxes result from considering non-nameability and indefinability as elements
+            in names and definitions. In the case of Burali-Forti's paradox, the
+            series whose ordinal number causes the difficulty is the series of all ordinal
+            numbers. In each contradiction something is said about <em>all</em> cases of some kind,
+            and from what is said a new case seems to be generated, which both is and is not
+            of the same kind as the cases of which <em>all</em> were concerned in what was said.
+            But this is the characteristic of illegitimate totalities, as we defined them in
+            stating the vicious-circle principle. Hence all our contradictions are illustrations
+            of vicious-circle fallacies. It only remains to show, therefore, that the
+            illegitimate totalities involved are excluded by the hierarchy of types which
+            we have constructed.
+        </p>
+
+        <p xml:id="intro-ch2-solution-1">
+            (1) When a man says <q>I am lying,</q> we may interpret his statement as:
+            <q>There is a proposition which I am affirming and which is false.</q> That is to
+            say, he is asserting the truth of some value of the function <q>I assert <m>p</m>, and <m>p</m>
+            is false.</q> But we saw that the word <q>false</q> is ambiguous, and that, in order
+            to make it unambiguous, we must specify the order of falsehood, or, what comes
+            to the same thing, the order of the proposition to which falsehood is ascribed.
+            We saw also that, if <m>p</m> is a proposition of the <m>n</m>th order, a proposition in which
+            <m>p</m> occurs as an apparent variable is not of the <m>n</m>th order, but of a higher order.
+            Hence the kind of truth or falsehood which can belong to the statement <q>there
+            is a proposition <m>p</m> which I am affirming and which has falsehood of the <m>n</m>th
+            order</q> is truth or falsehood of a higher order than the <m>n</m>th. Hence the statement
+            of Epimenides does not fall within its own scope, and therefore no
+            contradiction emerges.
+        </p>
+
+        <p>
+            If we regard the statement <q>I am lying</q> as a compact way of simultaneously
+            making all the following statements: <q>I am asserting a false proposition of the
+            first order,</q> <q>I am asserting a false proposition of the second order,</q> and so on,
+            we find the following curious state of things: As no proposition of the first
+            order is being asserted, the statement <q>I am asserting a false proposition of
+            the first order</q> is false. This statement is of the second order, hence the
+            statement <q>I am making a false statement of the second order</q> is true. This
+            is a statement of the third order, and is the only statement of the third order
+            which is being made. Hence the statement <q>I am making a false statement
+            of the third order</q> is false. Thus we see that the statement <q>I am making a
+            false statement of order <m>2n + 1</m></q> is false, while the statement <q>I am making
+            a false statement of order <m>2n</m></q> is true. But in this state of things there is no
+            contradiction.
+        </p>
+
+        <p xml:id="intro-ch2-solution-2">
+            (2) In order to solve the contradiction about the class of classes which are
+            not members of themselves, we shall assume, what will be explained in the
+            next Chapter, that a proposition about a class is always to be reduced to a
+            statement about a function which defines the class, <em>i.e.</em> about a function which
+            <!-- page 63 (PDF 115) -->
+            is satisfied by the members of the class and by no other arguments. Thus a
+            class is an object derived from a function and presupposing the function, just
+            as, for example, <m>(x) \mathpunct{.} \phi x</m> presupposes the function <m>\phi\hat{x}</m>. Hence a class cannot,
+            by the vicious-circle principle, significantly be the argument to its defining
+            function, that is to say, if we denote by <q><m>\hat{z}(\phi z)</m></q> the class defined by <m>\phi\hat{z}</m>, the
+            symbol <q><m>\phi\{\hat{z}(\phi z)\}</m></q> must be meaningless. Hence a class neither satisfies nor
+            does not satisfy its defining function, and therefore (as will appear more fully
+            in <xref ref="intro-ch3" text="custom">Chapter III</xref>) is neither a member of itself nor not a member of itself. This
+            is an immediate consequence of the limitation to the possible arguments to a
+            function which was explained at the beginning of the present Chapter. Thus
+            if <m>\alpha</m> is a class, the statement <q><m>\alpha</m> is not a member of <m>\alpha</m></q> is always meaningless,
+            and there is therefore no sense in the phrase <q>the class of those classes which
+            are not members of themselves.</q> Hence the contradiction which results from
+            supposing that there is such a class disappears.
+        </p>
+
+        <p xml:id="intro-ch2-solution-3">
+            (3) Exactly similar remarks apply to <q>the relation which holds between
+            <m>R</m> and <m>S</m> whenever <m>R</m> does not have the relation <m>R</m> to <m>S</m>.</q> Suppose the
+            relation <m>R</m> is defined by a function <m>\phi(x, y)</m>, <em>i.e.</em> <m>R</m> holds between <m>x</m> and <m>y</m>
+            whenever <m>\phi(x, y)</m> is true, but not otherwise. Then in order to interpret
+            <q><m>R</m> has the relation <m>R</m> to <m>S</m>,</q> we shall have to suppose that <m>R</m> and <m>S</m> can
+            significantly be the arguments to <m>\phi</m>. But (assuming, as will appear in
+            <xref ref="intro-ch3" text="custom">Chapter III</xref>, that <m>R</m> presupposes its defining function) this would require
+            that <m>\phi</m> should be able to take as argument an object which is defined in
+            terms of <m>\phi</m>, and this no function can do, as we saw at the beginning of this
+            Chapter. Hence <q><m>R</m> has the relation <m>R</m> to <m>S</m></q> is meaningless, and the contradiction
+            ceases.
+        </p>
+
+        <p xml:id="intro-ch2-solution-4">
+            (4) The solution of Burali-Forti's contradiction requires some further
+            developments for its solution. At this stage, it must suffice to observe that
+            a series is a relation, and an ordinal number is a class of series. (These statements
+            are justified in the body of the work.) Hence a series of ordinal numbers
+            is a relation between classes of relations, and is of higher type than any of the
+            series which are members of the ordinal numbers in question. Burali-Forti's
+            <q>ordinal number of all ordinals</q> must be the ordinal number of all ordinals of
+            a given type, and must therefore be of higher type than any of these ordinals.
+            Hence it is not one of these ordinals, and there is no contradiction in its being
+            greater than any of them<fn>The solution of Burali-Forti's paradox by means of the theory of types is given in detail in
+            ∗256<!-- XREF: ∗256, in Volume III -->.</fn>.
+        </p>
+
+        <p xml:id="intro-ch2-solution-5">
+            (5) The paradox about <q>the least integer not nameable in fewer than
+            nineteen syllables</q> embodies, as is at once obvious, a vicious-circle fallacy.
+            For the word <q>nameable</q> refers to the totality of names, and yet is allowed
+            to occur in what professes to be one among names. Hence there can be no
+            such thing as a totality of names, in the sense in which the paradox speaks
+            <!-- page 64 (PDF 116) -->
+            of <q>names.</q> It is easy to see that, in virtue of the hierarchy of functions,
+            the theory of types renders a totality of <q>names</q> impossible. We may, in
+            fact, distinguish names of different orders as follows: (<em>a</em>) Elementary names
+            will be such as are true <q>proper names,</q> <em>i.e.</em> conventional appellations not
+            involving any description. (<em>b</em>) First-order names will be such as involve a
+            description by means of a first-order function; that is to say, if <m>\phi\,!\,\hat{x}</m> is a first-order
+            function, <q>the term which satisfies <m>\phi\,!\,\hat{x}</m></q> will be a first-order name,
+            though there will not always be an object named by this name. (<em>c</em>) Second-order
+            names will be such as involve a description by means of a second-order
+            function; among such names will be those involving a reference to the totality
+            of first-order names. And so we can proceed through a whole hierarchy. But
+            at no stage can we give a meaning to the word <q>nameable</q> unless we specify
+            the order of names to be employed; and any name in which the phrase <q>nameable
+            by names of order <m>n</m></q> occurs is necessarily of a higher order than the <m>n</m>th.
+            Thus the paradox disappears.
+        </p>
+
+        <p xml:id="intro-ch2-solution-6-7">
+            The solutions of the paradox about the least indefinable ordinal and
+            of Richard's paradox are closely analogous to the above. The notion of
+            <q>definable,</q> which occurs in both, is nearly the same as <q>nameable,</q> which
+            occurs in our fifth paradox: <q>definable</q> is what <q>nameable</q> becomes
+            when elementary names are excluded, <em>i.e.</em> <q>definable</q> means <q>nameable by
+            a name which is not elementary.</q> But here there is the same ambiguity
+            as to type as there was before, and the same need for the addition of words
+            which specify the type to which the definition is to belong. And however
+            the type may be specified, <q>the least ordinal not definable by definitions of
+            this type</q> is a definition of a higher type; and in Richard's paradox, when
+            we confine ourselves, as we must, to decimals that have a definition of a given
+            type, the number <m>N</m>, which causes the paradox, is found to have a definition
+            which belongs to a higher type, and thus not to come within the scope of our
+            previous definitions.
+        </p>
+
+        <p>
+            An indefinite number of other contradictions, of similar nature to the
+            above seven, can easily be manufactured. In all of them, the solution is
+            of the same kind. In all of them, the appearance of contradiction is produced
+            by the presence of some word which has systematic ambiguity of
+            type, such as <em>truth, falsehood, function, property, class, relation, cardinal,
+            ordinal, name, definition</em>. Any such word, if its typical ambiguity is overlooked,
+            will apparently generate a totality containing members defined in
+            terms of itself, and will thus give rise to vicious-circle fallacies. In most
+            cases, the conclusions of arguments which involve vicious-circle fallacies
+            will not be self-contradictory, but wherever we have an illegitimate totality,
+            a little ingenuity will enable us to construct a vicious-circle fallacy leading
+            to a contradiction, which disappears as soon as the typically ambiguous words
+            are rendered typically definite, <em>i.e.</em> are determined as belonging to this or that
+            type.
+        </p>
+
+        <!-- page 65 (PDF 117) -->
+        <p>
+            Thus the appearance of contradiction is always due to the presence of words
+            embodying a concealed typical ambiguity, and the solution of the apparent
+            contradiction lies in bringing the concealed ambiguity to light.
+        </p>
+
+        <p>
+            In spite of the contradictions which result from unnoticed typical
+            ambiguity, it is not desirable to avoid words and symbols which have
+            typical ambiguity. Such words and symbols embrace practically all the
+            ideas with which mathematics and mathematical logic are concerned: the
+            systematic ambiguity is the result of a systematic analogy. That is to say, in
+            almost all the reasonings which constitute mathematics and mathematical
+            logic, we are using ideas which may receive any one of an infinite number of
+            different typical determinations, any one of which leaves the reasoning valid.
+            Thus by employing typically ambiguous words and symbols, we are able to make
+            one chain of reasoning applicable to any one of an infinite number of different
+            cases, which would not be possible if we were to forego the use of typically
+            ambiguous words and symbols.
+        </p>
+
+        <p>
+            Among propositions wholly expressed in terms of typically ambiguous
+            notions practically the only ones which may differ, in respect of truth or falsehood,
+            according to the typical determination which they receive, are existence-theorems.
+            If we assume that the total number of individuals is <m>n</m>, then the
+            total number of classes of individuals is <m>2^n</m>, the total number of classes of classes
+            of individuals is <m>2^{2^n}</m>, and so on. Here <m>n</m> may be either finite or infinite, and in
+            either case <m>2^n \gt n</m>. Thus cardinals greater than <m>n</m> but not greater than <m>2^n</m> exist
+            as applied to classes of classes, but not as applied to classes of individuals, so
+            that whatever may be supposed to be the number of individuals, there will be
+            existence-theorems which hold for higher types but not for lower types. Even
+            here, however, so long as the number of individuals is not asserted, but is
+            merely assumed hypothetically, we may replace the type of individuals by any
+            other type, provided we make a corresponding change in all the other types
+            occurring in the same context. That is, we may give the name <q>relative individuals</q>
+            to the members of an arbitrarily chosen type <m>\tau</m>, and the name
+            <q>relative classes of individuals</q> to classes of <q>relative individuals,</q> and so on.
+            Thus so long as only hypotheticals are concerned, in which existence-theorems
+            for one type are shown to be implied by existence-theorems for another, only
+            <em>relative</em> types are relevant even in existence-theorems. This applies also to cases
+            where the hypothesis (and therefore the conclusion) is <em>asserted</em>, provided the
+            assertion holds for any type, however chosen. For example, any type has at
+            least one member; hence any type which consists of classes, of whatever order,
+            has at least two members. But the further pursuit of these topics must be left
+            to the body of the work.
+        </p>
+    </section>
 </chapter>
+
