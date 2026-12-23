@@ -1,0 +1,3 @@
+entry: intro-ch2
+decisions: []
+summary: "The only reviewer (claude) reported no findings, and there was no checks file. The scan confirms that 'If follows' on PDF 107 is printed that way. No changes were made to the transcription."
