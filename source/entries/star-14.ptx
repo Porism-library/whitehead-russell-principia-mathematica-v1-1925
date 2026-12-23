@@ -1,8 +1,1231 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *14. Descriptions -->
 <chapter xml:id="star-14" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*14. DESCRIPTIONS"; the star number is the chapter's label. -->
     <title>Descriptions</title>
+    <!-- Notation, after transcription/conventions.md: the inverted iota of descriptions is     -->
+    <!-- \text{℩}; E! is "exists"; dot groups \mathpunct{.}, :, :., ::; negation \sim;          -->
+    <!-- the existential sign \exists; the = with a vertical stroke (old not-equal) is \neq,    -->
+    <!-- as in *13.  Each numbered proposition is a titled paragraphs element with the printed  -->
+    <!-- star number as its title and an xml:id star-14-prop-14-NNN; PreTeXt numbers none.      -->
+    <!-- The propositions restated in the Summary are plain paragraphs, as in *13.              -->
+
+    <!-- page 173 (PDF 225) -->
+    <!-- Original: unnumbered italic heading "Summary of *14.", running to the rule on page 175 -->
+    <paragraphs xml:id="star-14-summary">
+        <title>Summary of *14</title>
+        <p>
+            A <em>description</em> is a phrase of the form <q>the term which etc.,</q> or, more
+            explicitly, <q>the term <m>x</m> which satisfies <m>\phi\hat{x}</m>,</q> where <m>\phi\hat{x}</m> is some function satisfied
+            by one and only one argument. For reasons explained in the Introduction
+            (<xref ref="intro-ch3" text="custom">Chapter III</xref>), we do not define <q>the <m>x</m> which satisfies <m>\phi\hat{x}</m>,</q> but we define any
+            proposition in which this phrase occurs. Thus when we say: <q>The term <m>x</m>
+            which satisfies <m>\phi\hat{x}</m> satisfies <m>\psi\hat{x}</m>,</q> we shall mean: <q>There is a term <m>b</m> such that
+            <m>\phi x</m> is true when, and only when, <m>x</m> is <m>b</m>, and <m>\psi b</m> is true.</q> That is, writing
+            <q><m>(\text{℩}x) (\phi x)</m></q> for <q>the term <m>x</m> which satisfies <m>\phi x</m>,</q> <m>\psi (\text{℩}x) (\phi x)</m> is to mean
+            <md>
+                <mrow>(\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi b.</mrow>
+            </md>
+            This, however, is not yet quite adequate as a definition, for when <m>(\text{℩}x) (\phi x)</m>
+            occurs in a proposition which is part of a larger proposition, there is doubt
+            whether the smaller or the larger proposition is to be taken as the <q><m>\psi (\text{℩}x) (\phi x)</m>.</q>
+            Take, for example, <m>\psi (\text{℩}x) (\phi x) \mathpunct{.} \supset \mathpunct{.} p</m>. This may be either
+            <md>
+                <mrow>\amp (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi b : \supset \mathpunct{.} p</mrow>
+                <mrow>\text{or} \qquad \amp (\exists b) :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi b \mathpunct{.} \supset \mathpunct{.} p.</mrow>
+            </md>
+            If <q><m>(\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b</m></q> is false, the first of these must be true, while the
+            second must be false. Thus it is very necessary to distinguish them.
+        </p>
+        <p>
+            The proposition which is to be treated as the <q><m>\psi (\text{℩}x) (\phi x)</m></q> will be called
+            the <em>scope</em> of <m>(\text{℩}x) (\phi x)</m>. Thus in the first of the above two propositions, the
+            scope of <m>(\text{℩}x) (\phi x)</m> is <m>\psi (\text{℩}x) (\phi x)</m>, while in the second it is <m>\psi (\text{℩}x) (\phi x) \mathpunct{.} \supset \mathpunct{.} p</m>.
+            In order to avoid ambiguities as to scope, we shall indicate the scope by
+            writing <q><m>[(\text{℩}x) (\phi x)]</m></q> at the beginning of the scope, followed by enough dots
+            to extend to the end of the scope. Thus of the above two propositions the
+            first is
+            <md>
+                <mrow>[(\text{℩}x) (\phi x)] \mathpunct{.} \psi (\text{℩}x) (\phi x) \mathpunct{.} \supset \mathpunct{.} p,</mrow>
+            </md>
+            while the second is
+            <md>
+                <mrow>[(\text{℩}x) (\phi x)] : \psi (\text{℩}x) (\phi x) \mathpunct{.} \supset \mathpunct{.} p.</mrow>
+            </md>
+            Thus we arrive at the following definition:
+        </p>
+        <!-- Original: *14·01, stated in the summary; it is repeated after the rule on page 175 -->
+        <p>
+            *14·01. <m>[(\text{℩}x) (\phi x)] \mathpunct{.} \psi (\text{℩}x) (\phi x) \mathpunct{.} = : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi b \qquad \text{Df}</m>
+        </p>
+        <p>
+            It will be found in practice that the scope usually required is the smallest
+            proposition enclosed in dots or brackets in which <q><m>(\text{℩}x) (\phi x)</m></q> occurs. Hence
+            when this scope is to be given to <m>(\text{℩}x) (\phi x)</m>, we shall usually omit explicit
+            mention of the scope. Thus <em>e.g.</em> we shall have
+            <md>
+                <mrow>a \neq (\text{℩}x) (\phi x) \amp \mathpunct{.} = : \quad (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : a \neq b,</mrow>
+                <mrow>\sim \{a = (\text{℩}x) (\phi x)\} \amp \mathpunct{.} = \mathpunct{.} \sim \{(\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : a = b\}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 174 (PDF 226) -->
+        <p>
+            Of these the first necessarily implies <m>(\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b</m>, while the second
+            does not. We put
+        </p>
+        <!-- Original: *14·02, stated in the summary; it is repeated after the rule on page 175 -->
+        <p>
+            *14·02. <m>E! (\text{℩}x) (\phi x) \mathpunct{.} = : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b \qquad \text{Df}</m>
+        </p>
+        <p>
+            This defines: <q>The <m>x</m> satisfying <m>\phi\hat{x}</m> exists,</q> which holds when, and only
+            when, <m>\phi\hat{x}</m> is satisfied by one value of <m>x</m> and by no other value.
+        </p>
+        <p>
+            When two or more descriptions occur in the same proposition, there is
+            need of avoiding ambiguity as to which has the larger scope. For this purpose,
+            we put
+        </p>
+        <!-- Original: *14·03, stated in the summary; it is repeated after the rule on page 175 -->
+        <p>
+            *14·03.
+            <md>
+                <mrow>[(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \mathpunct{.} = :</mrow>
+                <mrow>\qquad [(\text{℩}x) (\phi x)] : [(\text{℩}x) (\psi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p xml:id="star-14-scope-convention">
+            It will be shown (<xref ref="star-14-prop-14-113" text="custom">*14·113</xref>) that the truth-value of a proposition containing
+            two descriptions is unaffected by the question which has the larger scope.
+            Hence we shall in general adopt the convention that the description occurring
+            first typographically is to have the larger scope, unless the contrary is expressly
+            indicated. Thus <em>e.g.</em>
+            <md>
+                <mrow>\amp (\text{℩}x) (\phi x) = (\text{℩}x) (\psi x)</mrow>
+                <mrow>\text{will mean} \qquad \amp (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : b = (\text{℩}x) (\psi x),</mrow>
+                <mrow>\textit{i.e.} \qquad \amp (\exists b) :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b :. (\exists c) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : b = c.</mrow>
+            </md>
+            By this convention we are able almost always to avoid explicit indication of
+            the order of elimination of two or more descriptions. If, however, we require
+            a larger scope for the later description, we put
+        </p>
+        <!-- Original: *14·04, stated in the summary; it is repeated after the rule on page 175 -->
+        <p>
+            *14·04.
+            <md>
+                <mrow>[(\text{℩}x) (\psi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \mathpunct{.} = \mathpunct{.}</mrow>
+                <mrow>\qquad [(\text{℩}x) (\psi x), (\text{℩}x) (\phi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            Whenever we have <m>E! (\text{℩}x) (\phi x)</m>, <m>(\text{℩}x) (\phi x)</m> behaves, formally, like an ordinary
+            argument to any function in which it may occur. This fact is embodied in
+            the following proposition:
+        </p>
+        <!-- Original: *14·18, restated in the summary -->
+        <p>
+            *14·18. <m>\vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \supset : (x) \mathpunct{.} \psi x \mathpunct{.} \supset \mathpunct{.} \psi (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            That is to say, when <m>(\text{℩}x) (\phi x)</m> exists, it has any property which belongs to
+            everything. This does not hold when <m>(\text{℩}x) (\phi x)</m> does not exist; for example,
+            the present King of France does not have the property of being either bald
+            or not bald.
+        </p>
+        <p>
+            If <m>(\text{℩}x) (\phi x)</m> has any property whatever, it must exist. This fact is stated
+            in the proposition:
+        </p>
+        <!-- Original: *14·21, restated in the summary -->
+        <p>
+            *14·21. <m>\vdash : \psi (\text{℩}x) (\phi x) \mathpunct{.} \supset \mathpunct{.} E! (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            This proposition is obvious, since <q><m>E! (\text{℩}x) (\phi x)</m></q> is, by the definitions, part
+            of <q><m>\psi (\text{℩}x) (\phi x)</m>.</q> When, in ordinary language or in philosophy, something is
+            said to <q>exist,</q> it is always something <em>described</em>, <em>i.e.</em> it is not something
+            immediately presented, like a taste or a patch of colour, but something like
+            <q>matter</q> or <q>mind</q> or <q>Homer</q> (meaning <q>the author of the Homeric
+            <!-- page 175 (PDF 227) -->
+            poems</q>), which is known by description as <q>the so-and-so,</q> and is thus of
+            the form <m>(\text{℩}x) (\phi x)</m>. Thus in all such cases, the existence of the (grammatical)
+            subject <m>(\text{℩}x) (\phi x)</m> can be analytically inferred from any true proposition having
+            this grammatical subject. It would seem that the word <q>existence</q> cannot
+            be significantly applied to subjects immediately given; <em>i.e.</em> not only does our
+            definition give no meaning to <q><m>E! x</m>,</q> but there is no reason, in philosophy, to
+            suppose that a meaning of existence could be found which would be applicable
+            to immediately given subjects.
+        </p>
+        <p>
+            Besides the above, the following are among the more useful propositions
+            of the present number.
+        </p>
+        <!-- Original: *14·202, restated in the summary -->
+        <p>
+            *14·202. <m>\vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \equiv : (\text{℩}x) (\phi x) = b : \equiv : \phi x \mathpunct{.} \equiv_x \mathpunct{.} b = x : \equiv : b = (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            From the first equivalence in the above, it follows that
+        </p>
+        <!-- Original: *14·204, restated in the summary -->
+        <p>
+            *14·204. <m>\vdash : E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} (\exists b) \mathpunct{.} (\text{℩}x) (\phi x) = b</m>
+        </p>
+        <p>
+            <em>I.e.</em> <m>(\text{℩}x) (\phi x)</m> exists when there is something which <m>(\text{℩}x) (\phi x)</m> is.
+        </p>
+        <p>
+            We have
+        </p>
+        <!-- Original: *14·205, restated in the summary -->
+        <p>
+            *14·205. <m>\vdash : \psi (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} (\exists b) \mathpunct{.} b = (\text{℩}x) (\phi x) \mathpunct{.} \psi b</m>
+        </p>
+        <p>
+            <em>I.e.</em> <m>(\text{℩}x) (\phi x)</m> has the property <m>\psi</m> when there is something which is <m>(\text{℩}x) (\phi x)</m>
+            and which has the property <m>\psi</m>.
+        </p>
+        <p>
+            We have to prove that such symbols as <q><m>(\text{℩}x) (\phi x)</m></q> obey the same rules
+            with regard to identity as symbols which directly represent objects. To this,
+            however, there is one partial exception, for instead of having
+            <md>
+                <mrow>(\text{℩}x) (\phi x) = (\text{℩}x) (\phi x),</mrow>
+            </md>
+            we only have
+        </p>
+        <!-- Original: *14·28, restated in the summary -->
+        <p>
+            *14·28. <m>\vdash : E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} (\text{℩}x) (\phi x) = (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            <em>I.e.</em> <q><m>(\text{℩}x) (\phi x)</m></q> only satisfies the reflexive property of identity if <m>(\text{℩}x) (\phi x)</m>
+            exists.
+        </p>
+        <p>
+            The symmetrical property of identity holds for such symbols as <m>(\text{℩}x) (\phi x)</m>,
+            without the need of assuming existence, <em>i.e.</em> we have
+        </p>
+        <!-- Original: *14·13 and *14·131, restated in the summary -->
+        <p>
+            *14·13. <m>\vdash : a = (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} (\text{℩}x) (\phi x) = a</m>
+        </p>
+        <p>
+            *14·131. <m>\vdash : (\text{℩}x) (\phi x) = (\text{℩}x) (\psi x) \mathpunct{.} \equiv \mathpunct{.} (\text{℩}x) (\psi x) = (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            Similarly the transitive property of identity holds without the need of
+            assuming existence. This is proved in <xref ref="star-14-prop-14-14" text="custom">*14·14</xref><xref ref="star-14-prop-14-142" text="custom">·142</xref><xref ref="star-14-prop-14-144" text="custom">·144</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *14·01 (definition), after the rule on page 175 -->
+    <paragraphs xml:id="star-14-prop-14-01">
+        <title>*14·01</title>
+        <p>
+            <m>[(\text{℩}x) (\phi x)] \mathpunct{.} \psi (\text{℩}x) (\phi x) \mathpunct{.} = : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi b \qquad \text{Df}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·02 (definition) -->
+    <paragraphs xml:id="star-14-prop-14-02">
+        <title>*14·02</title>
+        <p>
+            <m>E! (\text{℩}x) (\phi x) \mathpunct{.} = : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b \qquad \text{Df}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·03 (definition) -->
+    <paragraphs xml:id="star-14-prop-14-03">
+        <title>*14·03</title>
+        <p>
+            <md>
+                <mrow>[(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \mathpunct{.} = :</mrow>
+                <mrow>\qquad [(\text{℩}x) (\phi x)] : [(\text{℩}x) (\psi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·04 (definition) -->
+    <paragraphs xml:id="star-14-prop-14-04">
+        <title>*14·04</title>
+        <p>
+            <md>
+                <mrow>[(\text{℩}x) (\psi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \mathpunct{.} = \mathpunct{.}</mrow>
+                <mrow>\qquad [(\text{℩}x) (\psi x), (\text{℩}x) (\phi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 176 (PDF 228) -->
+    <!-- Original: *14·1 -->
+    <paragraphs xml:id="star-14-prop-14-1">
+        <title>*14·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :. [(\text{℩}x) (\phi x)] \mathpunct{.} \psi (\text{℩}x) (\phi x) \mathpunct{.} \equiv : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi b</mrow>
+                <mrow>\qquad\qquad\qquad\qquad \text{[*4·2 . (*14·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 173-186).
+        In virtue of our conventions as to the scope intended when no scope is
+        explicitly indicated, the above proposition is the same as the following:
+    </p>
+    <!-- Original: *14·101 -->
+    <paragraphs xml:id="star-14-prop-14-101">
+        <title>*14·101</title>
+        <p>
+            <m>\vdash :. \psi (\text{℩}x) (\phi x) \mathpunct{.} \equiv : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi b \qquad \text{[*14·1]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·11 -->
+    <paragraphs xml:id="star-14-prop-14-11">
+        <title>*14·11</title>
+        <p>
+            <m>\vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b \qquad \text{[*4·2 . (*14·02)]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·111 -->
+    <paragraphs xml:id="star-14-prop-14-111">
+        <title>*14·111</title>
+        <p>
+            <md>
+                <mrow>\vdash :. [(\text{℩}x) (\psi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \mathpunct{.} \equiv :</mrow>
+                <mrow>\qquad (\exists b, c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : f (b, c)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*4·2} \mathpunct{.} \text{(*14·04·03)} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :: [(\text{℩}x) (\psi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \mathpunct{.} \equiv :.</mrow>
+                <mrow>\amp \qquad\qquad [(\text{℩}x) (\psi x)] : [(\text{℩}x) (\phi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} :.</mrow>
+                <mrow>\text{[*14·1]} \amp \equiv :. [(\text{℩}x) (\psi x)] :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : f \{b, (\text{℩}x) (\psi x)\} :.</mrow>
+                <mrow>\text{[*14·1]} \amp \equiv :. (\exists c) :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : f (b, c) :.</mrow>
+                <!-- PDF 228: the page prints "x = c" after φx and "x = b" after ψx in this line, the reverse of the lines above; kept as printed. -->
+                <mrow>\text{[*11·55]} \amp \equiv :. (\exists b, c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : f (b, c) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·112 -->
+    <paragraphs xml:id="star-14-prop-14-112">
+        <title>*14·112</title>
+        <p>
+            <md>
+                <mrow>\vdash :. f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \mathpunct{.} \equiv :</mrow>
+                <mrow>\qquad (\exists b, c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : f (b, c)</mrow>
+            </md>
+        </p>
+        <p>
+            [Proof as in <xref ref="star-14-prop-14-111" text="custom">*14·111</xref>]
+        </p>
+    </paragraphs>
+    <p>
+        In the above proposition, we assume the convention explained on <xref ref="star-14-scope-convention" text="custom">p. 174</xref>,
+        after the statement of <xref ref="star-14-prop-14-03" text="custom">*14·03</xref>.
+    </p>
+    <!-- Original: *14·113 -->
+    <paragraphs xml:id="star-14-prop-14-113">
+        <title>*14·113</title>
+        <p>
+            <md>
+                <mrow>\vdash : [(\text{℩}x) (\psi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \mathpunct{.} \equiv \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\}</mrow>
+                <mrow>\text{[*14·111·112]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition shows that when two descriptions occur in the same proposition,
+        the truth-value of the proposition is unaffected by the question which
+        has the larger scope.
+    </p>
+    <!-- Original: *14·12 -->
+    <paragraphs xml:id="star-14-prop-14-12">
+        <title>*14·12</title>
+        <p>
+            <m>\vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \supset : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·11} \amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*4·38} \mathpunct{.} \text{*10·1} \mathpunct{.} \text{*11·11·3} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset : \phi x \mathpunct{.} \phi y \mathpunct{.} \equiv_{x,y} \mathpunct{.} x = b \mathpunct{.} y = b \mathpunct{.} \amp</mrow>
+                <mrow>\text{[*13·172]} \amp \qquad\qquad \supset_{x,y} \mathpunct{.} x = y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \amp \supset \vdash :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·121 -->
+    <paragraphs xml:id="star-14-prop-14-121">
+        <title>*14·121</title>
+        <p>
+            <m>\vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : \supset \mathpunct{.} b = c</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \amp \supset : \phi b \mathpunct{.} \equiv \mathpunct{.} b = b : \phi b \mathpunct{.} \equiv \mathpunct{.} b = c :</mrow>
+                <mrow>\text{[*13·15]} \amp \supset : \phi b : \phi b \mathpunct{.} \equiv \mathpunct{.} b = c :</mrow>
+                <mrow>\text{[Ass]} \amp \supset : b = c :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·122 -->
+    <paragraphs xml:id="star-14-prop-14-122">
+        <title>*14·122</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \equiv : \phi x \mathpunct{.} \supset_x \mathpunct{.} x = b : \phi b :</mrow>
+                <mrow>\qquad\qquad \equiv : \phi x \mathpunct{.} \supset_x \mathpunct{.} x = b : (\exists x) \mathpunct{.} \phi x</mrow>
+            </md>
+        </p>
+
+        <!-- page 177 (PDF 229) -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·22} \mathpunct{.} \amp \supset \vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \equiv : \phi x \mathpunct{.} \supset_x \mathpunct{.} x = b : x = b \mathpunct{.} \supset_x \mathpunct{.} \phi x :</mrow>
+                <mrow>\text{[*13·191]} \amp \qquad\qquad \equiv : \phi x \mathpunct{.} \supset_x \mathpunct{.} x = b : \phi b \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*4·71} \mathpunct{.} \amp \supset \vdash :. \phi x \mathpunct{.} \supset \mathpunct{.} x = b : \supset : \phi x \mathpunct{.} \equiv \mathpunct{.} \phi x \mathpunct{.} x = b :.</mrow>
+                <mrow>\text{[*10·11·27]} \amp \supset \vdash :. \phi x \mathpunct{.} \supset_x \mathpunct{.} x = b : \supset : \phi x \mathpunct{.} \equiv_x \mathpunct{.} \phi x \mathpunct{.} x = b :</mrow>
+                <mrow>\text{[*10·281]} \amp \qquad\qquad \supset : (\exists x) \mathpunct{.} \phi x \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} \phi x \mathpunct{.} x = b \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \amp \qquad\qquad \equiv \mathpunct{.} \phi b \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*5·32} \mathpunct{.} \amp \supset \vdash :. \phi x \mathpunct{.} \supset_x \mathpunct{.} x = b : (\exists x) \mathpunct{.} \phi x : \equiv : \phi x \mathpunct{.} \supset_x \mathpunct{.} x = b : \phi b \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The two following propositions (<xref ref="star-14-prop-14-123" text="custom">*14·123</xref><xref ref="star-14-prop-14-124" text="custom">·124</xref>) are placed here because of
+        the analogy with <xref ref="star-14-prop-14-122" text="custom">*14·122</xref>, but they are not used until we come to the theory
+        of couples (*55<!-- XREF: *55, in star-55 --> and *56<!-- XREF: *56, in star-56 -->).
+    </p>
+    <!-- Original: *14·123 -->
+    <paragraphs xml:id="star-14-prop-14-123">
+        <title>*14·123</title>
+        <p>
+            <!-- PDF 229: the third line prints "φ(z; w)", the comma apparently broken into a semicolon by a speck; read as a comma, as in the other lines. -->
+            <md>
+                <mrow>\vdash :. \phi (z, w) \mathpunct{.} \equiv_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
+                <mrow>\qquad\qquad \equiv : \phi (z, w) \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y : \phi (x, y) :</mrow>
+                <mrow>\qquad\qquad \equiv : \phi (z, w) \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y : (\exists z, w) \mathpunct{.} \phi (z, w)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·31} \mathpunct{.} \amp \supset \vdash :. \phi (z, w) \mathpunct{.} \equiv_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
+                <mrow>\amp \qquad \equiv : \phi (z, w) \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y : z = x \mathpunct{.} w = y \mathpunct{.} \supset_{z,w} \mathpunct{.} \phi (z, w) :</mrow>
+                <mrow>\text{[*13·21]} \amp \qquad \equiv : \phi (z, w) \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y : \phi (x, y) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*4·71} \mathpunct{.} \amp \supset \vdash :. \phi (z, w) \mathpunct{.} \supset \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
+                <mrow>\amp \qquad \supset : \phi (z, w) \mathpunct{.} \equiv \mathpunct{.} \phi (z, w) \mathpunct{.} z = x \mathpunct{.} w = y :.</mrow>
+                <mrow>\text{[*11·11·32]} \amp \supset \vdash :. \phi (z, w) \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
+                <mrow>\amp \qquad \supset : \phi (z, w) \mathpunct{.} \equiv_{z,w} \mathpunct{.} \phi (z, w) \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
+                <mrow>\text{[*11·341]} \amp \qquad \supset : (\exists z, w) \mathpunct{.} \phi (z, w) \mathpunct{.} \equiv \mathpunct{.} (\exists z, w) \mathpunct{.} \phi (z, w) \mathpunct{.} z = x \mathpunct{.} w = y \mathpunct{.}</mrow>
+                <mrow>\text{[*13·22]} \amp \qquad\qquad\qquad \equiv \mathpunct{.} \phi (x, y) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*5·32} \mathpunct{.} \amp \supset \vdash :. \phi (z, w) \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y : (\exists z, w) \mathpunct{.} \phi (z, w) :</mrow>
+                <mrow>\amp \qquad \equiv : \phi (z, w) \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y : \phi (x, y) \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·124 -->
+    <paragraphs xml:id="star-14-prop-14-124">
+        <title>*14·124</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (\exists x, y) : \phi (z, w) \mathpunct{.} \equiv_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
+                <mrow>\qquad\qquad \equiv : (\exists x, y) \mathpunct{.} \phi (x, y) : \phi (z, w) \mathpunct{.} \phi (u, v) \mathpunct{.} \supset_{z,w,u,v} \mathpunct{.} z = u \mathpunct{.} w = v</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- PDF 229: a speck over the φ of "φ(x, y)" in line (1); not part of the formula. -->
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·123} \mathpunct{.} \text{*3·27} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \qquad \vdash :. (\exists x, y) : \phi (z, w) \mathpunct{.} \equiv_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y : \supset \mathpunct{.} (\exists x, y) \mathpunct{.} \phi (x, y) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*11·1} \mathpunct{.} \text{*3·47} \mathpunct{.} \supset \vdash :. \phi (z, w) \mathpunct{.} \equiv_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
+                <mrow>\amp \qquad\qquad \supset : \phi (z, w) \mathpunct{.} \phi (u, v) \mathpunct{.} \supset \mathpunct{.} z = x \mathpunct{.} w = y \mathpunct{.} u = x \mathpunct{.} v = y \mathpunct{.}</mrow>
+                <mrow>\text{[*13·172]} \amp \qquad\qquad\qquad\qquad \supset \mathpunct{.} z = u \mathpunct{.} w = v \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{*11·11·35} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. (\exists x, y) : \phi (z, w) \mathpunct{.} \equiv_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
+                <mrow>\amp \qquad\qquad \supset : \phi (z, w) \mathpunct{.} \phi (u, v) \mathpunct{.} \supset \mathpunct{.} z = u \mathpunct{.} w = v \tag{3}</mrow>
+
+                <!-- page 178 (PDF 230) -->
+                <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \text{*11·11·3} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. (\exists x, y) : \phi (z, w) \mathpunct{.} \equiv_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
+                <mrow>\amp \qquad\qquad \supset : \phi (z, w) \mathpunct{.} \phi (u, v) \mathpunct{.} \supset_{z,w,u,v} \mathpunct{.} z = u \mathpunct{.} w = v \tag{4}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*11·1} \mathpunct{.} \supset \vdash :. \phi (x, y) : \phi (z, w) \mathpunct{.} \phi (u, v) \mathpunct{.} \supset_{z,w,u,v} \mathpunct{.} z = u \mathpunct{.} w = v :</mrow>
+                <mrow>\amp \qquad\qquad \supset : \phi (x, y) : \phi (z, w) \mathpunct{.} \phi (x, y) \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
+                <mrow>\text{[*5·33]} \amp \qquad\qquad \supset : \phi (x, y) : \phi (z, w) \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
+                <mrow>\text{[*14·123]} \amp \qquad\qquad \supset : \phi (z, w) \mathpunct{.} \equiv_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y \tag{5}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (5) \mathpunct{.} \text{*11·11·34·45} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. (\exists x, y) \mathpunct{.} \phi (x, y) : \phi (z, w) \mathpunct{.} \phi (u, v) \mathpunct{.} \supset_{z,w,u,v} \mathpunct{.} z = u \mathpunct{.} w = v :</mrow>
+                <!-- PDF 230: a speck beside the dot before ≡ in line (6); read as one dot. -->
+                <mrow>\amp \qquad\qquad \supset : (\exists x, y) : \phi (z, w) \mathpunct{.} \equiv_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y \tag{6}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} (6) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·13 -->
+    <paragraphs xml:id="star-14-prop-14-13">
+        <title>*14·13</title>
+        <p>
+            <m>\vdash : a = (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} (\text{℩}x) (\phi x) = a</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \amp \supset \vdash :. a = (\text{℩}x) (\phi x) \mathpunct{.} \equiv : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : a = b \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*13·16} \mathpunct{.} \text{*4·36} \mathpunct{.} \amp \supset \vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : a = b : \equiv : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : b = a :</mrow>
+                <mrow>\text{[*10·11·281]} \amp \supset \vdash :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : a = b :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \equiv : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : b = a :</mrow>
+                <mrow>\text{[*14·1]} \amp \qquad\qquad\qquad \equiv : (\text{℩}x) (\phi x) = a \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition is not an <em>immediate</em> consequence of <xref ref="star-13-prop-13-16" text="custom">*13·16</xref>, because
+        <q><m>a = (\text{℩}x) (\phi x)</m></q> is not a value of the function <q><m>x = y</m>.</q> Similar remarks
+        apply to the following propositions.
+    </p>
+    <!-- Original: *14·131 -->
+    <paragraphs xml:id="star-14-prop-14-131">
+        <title>*14·131</title>
+        <p>
+            <m>\vdash : (\text{℩}x) (\phi x) = (\text{℩}x) (\psi x) \mathpunct{.} \equiv \mathpunct{.} (\text{℩}x) (\psi x) = (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \supset \vdash :: (\text{℩}x) (\phi x) = (\text{℩}x) (\psi x) \mathpunct{.} \equiv :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : b = (\text{℩}x) (\psi x) :.</mrow>
+                <mrow>\text{[*14·1]} \amp \equiv :. (\exists b) :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b :. (\exists c) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : b = c :.</mrow>
+                <mrow>\text{[*11·6]} \amp \equiv :. (\exists c) :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : b = c :.</mrow>
+                <mrow>\text{[*14·1]} \amp \equiv :. (\exists c) :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : (\text{℩}x) (\phi x) = c :.</mrow>
+                <!-- PDF 230: a speck after the closing ":." of this line; not part of the formula. -->
+                <mrow>\text{[*14·13]} \amp \equiv :. (\exists c) :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : c = (\text{℩}x) (\phi x) :.</mrow>
+                <mrow>\text{[*14·1]} \amp \equiv :. (\text{℩}x) (\psi x) = (\text{℩}x) (\phi x) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        In the above proposition, in accordance with our convention, the descriptive
+        expression <m>(\text{℩}x) (\phi x)</m> is eliminated before <m>(\text{℩}x) (\psi x)</m>, because it occurs first in
+        <q><m>(\text{℩}x) (\phi x) = (\text{℩}x) (\psi x)</m></q>; but in <q><m>(\text{℩}x) (\psi x) = (\text{℩}x) (\phi x)</m>,</q> <m>(\text{℩}x) (\psi x)</m> is to be first
+        eliminated. The order of elimination makes no difference to the truth-value,
+        as was proved in <xref ref="star-14-prop-14-113" text="custom">*14·113</xref>.
+    </p>
+    <p>
+        The above proposition may also be proved as follows:
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*14·111} \mathpunct{.} \supset \vdash :. (\text{℩}x) (\phi x) = (\text{℩}x) (\psi x) \mathpunct{.}</mrow>
+            <mrow>\amp \qquad\qquad \equiv : (\exists b, c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : b = c :</mrow>
+            <mrow>\text{[*4·3.*13·16.*11·11·341]} \amp \qquad\qquad \equiv : (\exists b, c) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : c = b :</mrow>
+            <mrow>\text{[*11·2.*14·111]} \amp \qquad\qquad \equiv : (\text{℩}x) (\psi x) = (\text{℩}x) (\phi x) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 179 (PDF 231) -->
+    <!-- Original: *14·14 -->
+    <paragraphs xml:id="star-14-prop-14-14">
+        <title>*14·14</title>
+        <p>
+            <m>\vdash : a = b \mathpunct{.} b = (\text{℩}x) (\phi x) \mathpunct{.} \supset \mathpunct{.} a = (\text{℩}x) (\phi x) \qquad \text{[*13·13]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·142 -->
+    <paragraphs xml:id="star-14-prop-14-142">
+        <title>*14·142</title>
+        <p>
+            <m>\vdash : a = (\text{℩}x) (\phi x) \mathpunct{.} (\text{℩}x) (\phi x) = (\text{℩}x) (\psi x) \mathpunct{.} \supset \mathpunct{.} a = (\text{℩}x) (\psi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- PDF 231: a speck beside the dot after "≡_x" in the second line; read as one dot. -->
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : a = b :.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad (\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : c = (\text{℩}x) (\psi x) :.</mrow>
+                <mrow>\text{[*13·195]} \amp \qquad \supset :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = a :. (\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : c = (\text{℩}x) (\psi x) :.</mrow>
+                <mrow>\text{[*10·35]} \amp \qquad \supset :. (\exists c) :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = a : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : c = (\text{℩}x) (\psi x) :.</mrow>
+                <mrow>\text{[*14·121]} \amp \qquad \supset :. (\exists c) :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = a : a = c : c = (\text{℩}x) (\psi x) :.</mrow>
+                <mrow>\text{[*3·27.*13·195]} \amp \qquad \supset :. a = (\text{℩}x) (\psi x) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·144 -->
+    <paragraphs xml:id="star-14-prop-14-144">
+        <title>*14·144</title>
+        <p>
+            <m>\vdash : (\text{℩}x) (\phi x) = (\text{℩}x) (\psi x) \mathpunct{.} (\text{℩}x) (\psi x) = (\text{℩}x) (\chi x) \mathpunct{.} \supset \mathpunct{.} (\text{℩}x) (\phi x) = (\text{℩}x) (\chi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·111} \mathpunct{.} \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. (\exists a, b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = a : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : a = b :.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad (\exists c, d) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : \chi x \mathpunct{.} \equiv_x \mathpunct{.} x = d : c = d :.</mrow>
+                <mrow>\text{[*13·195]} \amp \qquad \supset :. (\exists a) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = a : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = a :.</mrow>
+                <mrow>\amp \qquad\qquad (\exists c) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : \chi x \mathpunct{.} \equiv_x \mathpunct{.} x = c :.</mrow>
+                <mrow>\text{[*11·54]} \amp \qquad \supset :. (\exists a, c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = a : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = a :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : \chi x \mathpunct{.} \equiv_x \mathpunct{.} x = c :.</mrow>
+                <mrow>\text{[*14·121.*11·42]} \amp \qquad \supset :. (\exists a, c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = a : \chi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : a = c :.</mrow>
+                <mrow>\text{[*14·111]} \amp \qquad \supset :. (\text{℩}x) (\phi x) = (\text{℩}x) (\chi x) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·145 -->
+    <paragraphs xml:id="star-14-prop-14-145">
+        <title>*14·145</title>
+        <p>
+            <m>\vdash : a = (\text{℩}x) (\phi x) \mathpunct{.} a = (\text{℩}x) (\psi x) \mathpunct{.} \supset \mathpunct{.} (\text{℩}x) (\phi x) = (\text{℩}x) (\psi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \amp \supset \vdash :. a = (\text{℩}x) (\phi x) \mathpunct{.} \equiv : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : a = b :</mrow>
+                <mrow>\text{[*13·195]} \amp \qquad\qquad\qquad \equiv : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = a \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*14·1} \mathpunct{.} \amp \supset \vdash :: \text{Hp} \mathpunct{.} \equiv :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = a :. (\exists b) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : a = b :.</mrow>
+                <mrow>\text{[*10·35]} \amp \qquad\qquad \equiv :. (\exists b) :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = a : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : a = b :.</mrow>
+                <mrow>\text{[*14·111]} \amp \qquad\qquad \supset :. (\text{℩}x) (\phi x) = (\text{℩}x) (\psi x) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·15 -->
+    <paragraphs xml:id="star-14-prop-14-15">
+        <title>*14·15</title>
+        <p>
+            <!-- PDF 231: the dot after ≡ has a speck raised to its upper left, so that it can look like a slanting colon; read as one dot, matching the dot before ≡. -->
+            <m>\vdash :. (\text{℩}x) (\phi x) = b \mathpunct{.} \supset : \psi \{(\text{℩}x) (\phi x)\} \mathpunct{.} \equiv \mathpunct{.} \psi b</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :: \text{Hp} \mathpunct{.} \supset :. (\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : c = b :.</mrow>
+                <mrow>\amp \text{[*13·195]} \supset :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*14·1} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :: \text{Hp} \mathpunct{.} \supset :. \psi \{(\text{℩}x) (\phi x)\} \mathpunct{.} \equiv : (\exists c) : x = b \mathpunct{.} \equiv_x \mathpunct{.} x = c : \psi c :</mrow>
+                <mrow>\amp \text{[*13·192]} \qquad\qquad\qquad\qquad \equiv : \psi b :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·16 -->
+    <paragraphs xml:id="star-14-prop-14-16">
+        <title>*14·16</title>
+        <p>
+            <m>\vdash :. (\text{℩}x) (\phi x) = (\text{℩}x) (\psi x) \mathpunct{.} \supset : \chi \{(\text{℩}x) (\phi x)\} \mathpunct{.} \equiv \mathpunct{.} \chi \{(\text{℩}x) (\psi x)\}</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \supset : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : b = (\text{℩}x) (\psi x) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \supset \vdash :: \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset :.</mrow>
+                <mrow>\amp \qquad\qquad\qquad \chi \{(\text{℩}x) (\phi x)\} \mathpunct{.} \equiv : (\exists c) : x = b \mathpunct{.} \equiv_x \mathpunct{.} x = c : \chi c :</mrow>
+                <mrow>\text{[*13·192]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv : \chi b \tag{2}</mrow>
+
+                <!-- page 180 (PDF 232) -->
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·13·15} \mathpunct{.} \supset \vdash :. b = (\text{℩}x) (\psi x) \mathpunct{.} \supset : \chi b \mathpunct{.} \equiv \mathpunct{.} \chi \{(\text{℩}x) (\psi x)\} \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \quad \supset \vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : b = (\text{℩}x) (\psi x) :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \supset : \chi \{(\text{℩}x) (\phi x)\} \mathpunct{.} \equiv \mathpunct{.} \chi \{(\text{℩}x) (\psi x)\} \tag{4}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \text{*10·1·23} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·17 -->
+    <paragraphs xml:id="star-14-prop-14-17">
+        <title>*14·17</title>
+        <p>
+            <m>\vdash :. (\text{℩}x) (\phi x) = b \mathpunct{.} \equiv : \psi ! (\text{℩}x) (\phi x) \mathpunct{.} \equiv_\psi \mathpunct{.} \psi ! b</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·15} \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. (\text{℩}x) (\phi x) = b \mathpunct{.} \supset : \psi ! (\text{℩}x) (\phi x) \mathpunct{.} \equiv_\psi \mathpunct{.} \psi ! b \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \text{*4·22} \mathpunct{.} \supset \vdash :: \chi ! x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi ! (\text{℩}x) (\phi x) \mathpunct{.} \equiv_\psi \mathpunct{.} \psi ! b :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \supset : (\text{℩}x) (\phi x) = b \mathpunct{.} \equiv \mathpunct{.} b = b :</mrow>
+                <mrow>\text{[*13·15]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \supset : (\text{℩}x) (\phi x) = b \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{Exp} \mathpunct{.} \text{*10·11·23} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :: (\exists \chi) : \chi ! x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset :. \psi ! (\text{℩}x) (\phi x) \mathpunct{.} \equiv_\psi \mathpunct{.} \psi ! b : \supset \mathpunct{.} (\text{℩}x) (\phi x) = b \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*12·1} \mathpunct{.} \quad \supset \vdash : (\exists \chi) : \chi ! x \mathpunct{.} \equiv_x \mathpunct{.} x = b \tag{4}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash :. \psi ! (\text{℩}x) (\phi x) \mathpunct{.} \equiv_\psi \mathpunct{.} \psi ! b : \supset \mathpunct{.} (\text{℩}x) (\phi x) = b \tag{5}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (5) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        It should be observed that we do <em>not</em> have
+        <md>
+            <mrow>(\text{℩}x) (\phi x) = b \mathpunct{.} \equiv : \psi ! (\text{℩}x) (\phi x) \mathpunct{.} \supset_\psi \mathpunct{.} \psi ! b</mrow>
+        </md>
+        for, if <m>\sim E! (\text{℩}x) (\phi x)</m>, <m>\psi ! (\text{℩}x) (\phi x)</m> is always false, and therefore
+        <md>
+            <mrow>\psi ! (\text{℩}x) (\phi x) \mathpunct{.} \supset_\psi \mathpunct{.} \psi ! b</mrow>
+        </md>
+        holds for all values of <m>b</m>. But we do have
+    </p>
+    <!-- Original: *14·171 -->
+    <paragraphs xml:id="star-14-prop-14-171">
+        <title>*14·171</title>
+        <p>
+            <m>\vdash :. (\text{℩}x) (\phi x) = b \mathpunct{.} \equiv : \psi ! b \mathpunct{.} \supset_\psi \mathpunct{.} \psi ! (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·17} \mathpunct{.} \amp \supset \vdash :. (\text{℩}x) (\phi x) = b \mathpunct{.} \supset : \psi ! b \mathpunct{.} \supset_\psi \mathpunct{.} \psi ! (\text{℩}x) (\phi x) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \text{*12·1} \mathpunct{.} \amp \supset \vdash :. \psi ! b \mathpunct{.} \supset_\psi \mathpunct{.} \psi ! (\text{℩}x) (\phi x) : \supset : b = b \mathpunct{.} \supset \mathpunct{.} (\text{℩}x) (\phi x) = b :</mrow>
+                <mrow>\text{[*13·15]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \supset : (\text{℩}x) (\phi x) = b \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·18 -->
+    <paragraphs xml:id="star-14-prop-14-18">
+        <title>*14·18</title>
+        <p>
+            <m>\vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \supset : (x) \mathpunct{.} \psi x \mathpunct{.} \supset \mathpunct{.} \psi (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \amp \supset \vdash : (x) \mathpunct{.} \psi x \mathpunct{.} \supset \mathpunct{.} \psi b :</mrow>
+                <mrow>\text{[Fact]} \amp \supset \vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : (x) \mathpunct{.} \psi x : \supset : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi b :</mrow>
+                <mrow>\text{[*10·11·28]} \amp \supset \vdash :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : (x) \mathpunct{.} \psi x : \supset : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi b :.</mrow>
+                <mrow>\text{[*10·35]} \amp \supset \vdash :: (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b :. (x) \mathpunct{.} \psi x :. \supset : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi b :.</mrow>
+                <mrow>\text{[*14·1·11]} \amp \supset \vdash :. E! (\text{℩}x) (\phi x) : (x) \mathpunct{.} \psi x : \supset : \psi (\text{℩}x) (\phi x) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The above proposition shows that, provided <m>(\text{℩}x) (\phi x)</m> exists, it has (speaking
+        formally) all the logical properties of symbols which directly represent objects.
+        Hence when <m>(\text{℩}x) (\phi x)</m> exists, the fact that it is an incomplete symbol becomes
+        irrelevant to the truth-values of logical propositions in which it occurs.
+    </p>
+
+    <!-- page 181 (PDF 233) -->
+    <!-- Original: *14·2 -->
+    <paragraphs xml:id="star-14-prop-14-2">
+        <title>*14·2</title>
+        <p>
+            <m>\vdash \mathpunct{.} (\text{℩}x) (x = a) = a</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·101} \mathpunct{.} \supset \vdash :. (\text{℩}x) (x = a) = a \mathpunct{.} \equiv : (\exists b) : x = a \mathpunct{.} \equiv_x \mathpunct{.} x = b : b = a :</mrow>
+                <mrow>\amp \text{[*13·195]} \qquad\qquad\qquad\qquad\qquad\qquad \equiv : x = a \mathpunct{.} \equiv_x \mathpunct{.} x = a \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{Id} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·201 -->
+    <paragraphs xml:id="star-14-prop-14-201">
+        <title>*14·201</title>
+        <p>
+            <m>\vdash : E! (\text{℩}x) (\phi x) \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·11} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \amp \supset : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b :</mrow>
+                <mrow>\text{[*10·1]} \amp \supset : (\exists b) : \phi b \mathpunct{.} \equiv \mathpunct{.} b = b :</mrow>
+                <mrow>\text{[*13·15]} \amp \supset : (\exists b) \mathpunct{.} \phi b :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·202 -->
+    <paragraphs xml:id="star-14-prop-14-202">
+        <title>*14·202</title>
+        <p>
+            <m>\vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \equiv : (\text{℩}x) (\phi x) = b : \equiv : \phi x \mathpunct{.} \equiv_x \mathpunct{.} b = x : \equiv : b = (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \supset \vdash :. (\text{℩}x) (\phi x) = b \mathpunct{.} \equiv : (\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : c = b :</mrow>
+                <mrow>\amp \text{[*13·195]} \qquad\qquad\qquad\qquad\qquad\qquad \equiv : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            [The second half is proved in the same way as the first half.]
+        </p>
+    </paragraphs>
+    <!-- Original: *14·203 -->
+    <paragraphs xml:id="star-14-prop-14-203">
+        <title>*14·203</title>
+        <p>
+            <m>\vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv : (\exists x) \mathpunct{.} \phi x : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·12·201} \mathpunct{.} \amp \supset \vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \supset : (\exists x) \mathpunct{.} \phi x : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \amp \supset \vdash :. \phi b : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y : \supset : \phi b : \phi x \mathpunct{.} \phi b \mathpunct{.} \supset_x \mathpunct{.} x = b :</mrow>
+                <mrow>\text{[*5·33]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \supset : \phi b : \phi x \mathpunct{.} \supset_x \mathpunct{.} x = b :</mrow>
+                <mrow>\text{[*13·191]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \supset : x = b \mathpunct{.} \supset_x \mathpunct{.} \phi x :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \phi x \mathpunct{.} \supset_x \mathpunct{.} x = b :</mrow>
+                <mrow>\text{[*10·22]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \supset : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·1·28} \mathpunct{.} \amp \supset \vdash :. (\exists b) : \phi b : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y : \supset : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b :.</mrow>
+                <mrow>\text{[*10·35]} \amp \supset \vdash :. (\exists b) \mathpunct{.} \phi b : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y : \supset : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b :</mrow>
+                <mrow>\text{[*14·11]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset : E! (\text{℩}x) (\phi x) \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·204 (the summary on page 175 prints it with ": ... . ≡ . (∃b)", here ":. ... . ≡ : (∃b)") -->
+    <paragraphs xml:id="star-14-prop-14-204">
+        <title>*14·204</title>
+        <p>
+            <m>\vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv : (\exists b) \mathpunct{.} (\text{℩}x) (\phi x) = b</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·202} \mathpunct{.} \text{*10·11} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. (b) :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \equiv : (\text{℩}x) (\phi x) = b :. \supset</mrow>
+                <mrow>\amp \text{[*10·281]} \vdash :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \equiv : (\exists b) \mathpunct{.} (\text{℩}x) (\phi x) = b \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*14·11} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·205 -->
+    <paragraphs xml:id="star-14-prop-14-205">
+        <title>*14·205</title>
+        <p>
+            <m>\vdash : \psi (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} (\exists b) \mathpunct{.} b = (\text{℩}x) (\phi x) \mathpunct{.} \psi b \qquad \text{[*14·202·1]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·21 -->
+    <paragraphs xml:id="star-14-prop-14-21">
+        <title>*14·21</title>
+        <p>
+            <m>\vdash : \psi (\text{℩}x) (\phi x) \mathpunct{.} \supset \mathpunct{.} E! (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. \psi \{(\text{℩}x) (\phi x)\} \mathpunct{.} \supset : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi b :</mrow>
+                <mrow>\amp \text{[*10·5]} \qquad\qquad\qquad\quad \supset : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b :</mrow>
+                <mrow>\amp \text{[*14·11]} \qquad\qquad\qquad\quad \supset : E! (\text{℩}x) (\phi x) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 182 (PDF 234) -->
+    <p>
+        This proposition shows that if any true statement can be made about
+        <m>(\text{℩}x) (\phi x)</m>, then <m>(\text{℩}x) (\phi x)</m> must exist. Its use throughout the remainder of the
+        work will be very frequent.
+    </p>
+    <p>
+        When <m>(\text{℩}x) (\phi x)</m> does not exist, there are still true propositions in which
+        <q><m>(\text{℩}x) (\phi x)</m></q> occurs, but it has, in such propositions, a <em>secondary</em> occurrence,
+        in the sense explained in <xref ref="intro-ch3" text="custom">Chapter III</xref> of the Introduction, <em>i.e.</em> the asserted
+        proposition concerned is not of the form <m>\psi (\text{℩}x) (\phi x)</m>, but of the form
+        <m>f \{\psi (\text{℩}x) (\phi x)\}</m>, in other words, the proposition which is the scope of <m>(\text{℩}x) (\phi x)</m>
+        is only part of the whole asserted proposition.
+    </p>
+    <!-- Original: *14·22 -->
+    <paragraphs xml:id="star-14-prop-14-22">
+        <title>*14·22</title>
+        <p>
+            <m>\vdash : E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} \phi (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·122} \mathpunct{.} \amp \supset \vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset \mathpunct{.} \phi b \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*4·71} \mathpunct{.} \amp \supset \vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \equiv : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \phi b :.</mrow>
+                <mrow>\text{[*10·11·281]} \amp \supset \vdash :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \equiv : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \phi b :.</mrow>
+                <mrow>\text{[*14·11·101]} \amp \supset \vdash : E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} \phi (\text{℩}x) (\phi x) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        As an instance of the above proposition, we may take the following: <q>The
+        proposition <sq>the author of Waverley existed</sq> is equivalent to <sq>the man who
+        wrote Waverley wrote Waverley.</sq></q> Thus such a proposition as <q>the man
+        who wrote Waverley wrote Waverley</q> does not embody a logically necessary
+        truth, since it would be false if Waverley had not been written, or had been
+        written by two men in collaboration. For example, <q>the man who squared
+        the circle squared the circle</q> is a false proposition.
+    </p>
+    <!-- Original: *14·23 -->
+    <paragraphs xml:id="star-14-prop-14-23">
+        <title>*14·23</title>
+        <p>
+            <m>\vdash : E! (\text{℩}x) (\phi x \mathpunct{.} \psi x) \mathpunct{.} \equiv \mathpunct{.} \phi \{(\text{℩}x) (\phi x \mathpunct{.} \psi x)\}</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·22} \mathpunct{.} \supset \vdash :. E! (\text{℩}x) (\phi x \mathpunct{.} \psi x) \mathpunct{.}</mrow>
+                <mrow>\amp \qquad\qquad \equiv : [(\text{℩}x) (\phi x \mathpunct{.} \psi x)] : \phi \{(\text{℩}x) (\phi x \mathpunct{.} \psi x)\} \mathpunct{.} \psi \{(\text{℩}x) (\phi x \mathpunct{.} \psi x)\}</mrow>
+                <mrow>\text{[*10·5.*3·26]} \amp \qquad\qquad \supset : \phi \{(\text{℩}x) (\phi x \mathpunct{.} \psi x)\} \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \supset \vdash : \phi \{(\text{℩}x) (\phi x \mathpunct{.} \psi x)\} \mathpunct{.} \supset \mathpunct{.} E! (\text{℩}x) (\phi x \mathpunct{.} \psi x) \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        Note that in the second line of the above proof <xref ref="star-10-prop-10-5" text="custom">*10·5</xref>, not only *3·26,<!-- XREF: *3·26, in star-3 --> is
+        required. For the scope of the descriptive symbol <m>(\text{℩}x) (\phi x \mathpunct{.} \psi x)</m> is the whole
+        product <m>\phi \{(\text{℩}x) (\phi x \mathpunct{.} \psi x)\} \mathpunct{.} \psi \{(\text{℩}x) (\phi x \mathpunct{.} \psi x)\}</m>, so that, applying <xref ref="star-14-prop-14-1" text="custom">*14·1</xref>, the
+        proposition on the right in the first line becomes
+        <md>
+            <mrow>(\exists b) : \phi x \mathpunct{.} \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \phi b \mathpunct{.} \psi b</mrow>
+        </md>
+        which, by <xref ref="star-10-prop-10-5" text="custom">*10·5</xref> and *3·26,<!-- XREF: *3·26, in star-3 --> implies
+        <md>
+            <mrow>\amp (\exists b) : \phi x \mathpunct{.} \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \phi b,</mrow>
+            <mrow>\textit{i.e.} \qquad \amp \phi \{(\text{℩}x) (\phi x \mathpunct{.} \psi x)\}.</mrow>
+        </md>
+    </p>
+    <!-- Original: *14·24 -->
+    <paragraphs xml:id="star-14-prop-14-24">
+        <title>*14·24</title>
+        <p>
+            <m>\vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv : [(\text{℩}x) (\phi x)] : \phi y \mathpunct{.} \equiv_y \mathpunct{.} y = (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- PDF 234: a small dot touches the assertion sign before ":." in the first line; read as a speck, the group as ":.". -->
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \supset \vdash :. [(\text{℩}x) (\phi x)] : \phi y \mathpunct{.} \equiv_y \mathpunct{.} y = (\text{℩}x) (\phi x) :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \equiv : (\exists b) : \phi y \mathpunct{.} \equiv_y \mathpunct{.} y = b : \phi y \mathpunct{.} \equiv_y \mathpunct{.} y = b :</mrow>
+
+                <!-- page 183 (PDF 235) -->
+                <mrow>\text{[*4·24.*10·281]} \amp \qquad\qquad\qquad\qquad \equiv : (\exists b) : \phi y \mathpunct{.} \equiv_y \mathpunct{.} y = b :</mrow>
+                <mrow>\text{[*14·11]} \amp \qquad\qquad\qquad\qquad \equiv : E! (\text{℩}x) (\phi x) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition should be compared with <xref ref="star-14-prop-14-241" text="custom">*14·241</xref>, where, in virtue of the
+        smaller scope of <m>(\text{℩}x) (\phi x)</m>, we get an implication instead of an equivalence.
+    </p>
+    <!-- Original: *14·241 -->
+    <paragraphs xml:id="star-14-prop-14-241">
+        <title>*14·241</title>
+        <p>
+            <m>\vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \supset : \phi y \mathpunct{.} \equiv_y \mathpunct{.} y = (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·203} \mathpunct{.} \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. \phi y \mathpunct{.} \phi x \mathpunct{.} \supset \mathpunct{.} y = x :.</mrow>
+                <mrow>\text{[Exp]} \amp \qquad\qquad\qquad\qquad \supset :. \phi y \mathpunct{.} \supset : \phi x \mathpunct{.} \supset \mathpunct{.} y = x ::</mrow>
+                <mrow>\text{[*10·11·21]} \amp \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. \phi y \mathpunct{.} \supset : \phi x \mathpunct{.} \supset_x \mathpunct{.} y = x :.</mrow>
+                <mrow>\text{[*4·71]} \amp \qquad\qquad\qquad\qquad \supset :. \phi y \mathpunct{.} \equiv : \phi y : \phi x \mathpunct{.} \supset_x \mathpunct{.} y = x :</mrow>
+                <mrow>\text{[*13·191]} \amp \qquad\qquad\qquad\qquad\qquad\quad \equiv : y = x \mathpunct{.} \supset_x \mathpunct{.} \phi x : \phi x \mathpunct{.} \supset_x \mathpunct{.} y = x :</mrow>
+                <mrow>\text{[*10·22]} \amp \qquad\qquad\qquad\qquad\qquad\quad \equiv : \phi x \mathpunct{.} \equiv_x \mathpunct{.} y = x :</mrow>
+                <mrow>\text{[*14·202]} \amp \qquad\qquad\qquad\qquad\qquad\quad \equiv : y = (\text{℩}x) (\phi x) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·242 -->
+    <paragraphs xml:id="star-14-prop-14-242">
+        <title>*14·242</title>
+        <p>
+            <m>\vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset : \psi b \mathpunct{.} \equiv \mathpunct{.} \psi (\text{℩}x) (\phi x) \qquad \text{[*14·202·15]}</m>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·25 -->
+    <paragraphs xml:id="star-14-prop-14-25">
+        <title>*14·25</title>
+        <p>
+            <m>\vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \supset : \phi x \supset_x \psi x \mathpunct{.} \equiv \mathpunct{.} \psi (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*4·84} \mathpunct{.} \text{*10·27·271} \mathpunct{.} \supset \vdash :: \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset :. \phi x \supset_x \psi x \mathpunct{.} \equiv : x = b \mathpunct{.} \supset_x \mathpunct{.} \psi x :</mrow>
+                <mrow>\text{[*13·191]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv : \psi b :</mrow>
+                <mrow>\text{[*14·242]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathpunct{.} \psi (\text{℩}x) (\phi x) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \supset \vdash :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \supset : \phi x \supset_x \psi x \mathpunct{.} \equiv \mathpunct{.} \psi (\text{℩}x) (\phi x) \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{*14·11} \mathpunct{.} \quad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·26 -->
+    <paragraphs xml:id="star-14-prop-14-26">
+        <title>*14·26</title>
+        <p>
+            <m>\vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \supset : (\exists x) \mathpunct{.} \phi x \mathpunct{.} \psi x \mathpunct{.} \equiv \mathpunct{.} \psi \{(\text{℩}x) (\phi x)\} \mathpunct{.} \equiv \mathpunct{.} \phi x \supset_x \psi x</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·11} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. \text{Hp} \mathpunct{.} \supset : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*10·311} \mathpunct{.} \supset \vdash :: \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset :. \phi x \mathpunct{.} \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b \mathpunct{.} \psi x :.</mrow>
+                <mrow>\amp \text{[*10·281]} \qquad\qquad\qquad \supset :. (\exists x) \mathpunct{.} \phi x \mathpunct{.} \psi x \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} x = b \mathpunct{.} \psi x \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*13·195]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathpunct{.} \psi b \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*14·242]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathpunct{.} \psi \{(\text{℩}x) (\phi x)\} \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset : (\exists x) \mathpunct{.} \phi x \mathpunct{.} \psi x \mathpunct{.} \equiv \mathpunct{.} \psi \{(\text{℩}x) (\phi x)\} \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \text{*14·25} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·27 -->
+    <paragraphs xml:id="star-14-prop-14-27">
+        <title>*14·27</title>
+        <p>
+            <m>\vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \supset : \phi x \equiv_x \psi x \mathpunct{.} \equiv \mathpunct{.} (\text{℩}x) (\phi x) = (\text{℩}x) (\psi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·86·21} \mathpunct{.} \amp \supset \vdash :: \phi x \mathpunct{.} \equiv \mathpunct{.} x = b : \supset :. \phi x \mathpunct{.} \equiv \mathpunct{.} \psi x : \equiv : \psi x \mathpunct{.} \equiv \mathpunct{.} x = b \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·27} \mathpunct{.} \amp \supset \vdash :: \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset :. (x) :. \phi x \mathpunct{.} \equiv \mathpunct{.} \psi x : \equiv : \psi x \mathpunct{.} \equiv \mathpunct{.} x = b :.</mrow>
+                <mrow>\text{[*10·271]} \amp \qquad\qquad\qquad\qquad \supset :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : \equiv : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b :</mrow>
+                <mrow>\text{[*14·202]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv : b = (\text{℩}x) (\psi x) :</mrow>
+                <mrow>\text{[*14·242]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv : (\text{℩}x) (\phi x) = (\text{℩}x) (\psi x) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \text{*14·11} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 184 (PDF 236) -->
+    <!-- Original: *14·271 -->
+    <paragraphs xml:id="star-14-prop-14-271">
+        <title>*14·271</title>
+        <p>
+            <m>\vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : \supset : E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} E! (\text{℩}x) (\psi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·86} \mathpunct{.} \quad \supset \vdash :: \phi x \equiv \psi x \mathpunct{.} \amp \supset :. \phi x \mathpunct{.} \equiv \mathpunct{.} x = b : \equiv : \psi x \mathpunct{.} \equiv \mathpunct{.} x = b ::</mrow>
+                <mrow>\text{[*10·11·27]} \supset \vdash :: \text{Hp} \mathpunct{.} \amp \supset :. (x) :. \phi x \mathpunct{.} \equiv \mathpunct{.} x = b : \equiv : \psi x \mathpunct{.} \equiv \mathpunct{.} x = b :.</mrow>
+                <mrow>\text{[*10·271]} \amp \supset :. (x) : \phi x \mathpunct{.} \equiv \mathpunct{.} x = b : \equiv : (x) : \psi x \mathpunct{.} \equiv \mathpunct{.} x = b ::</mrow>
+                <mrow>\text{[*10·11·21]} \supset \vdash :: \text{Hp} \mathpunct{.} \amp \supset :. (b) :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \equiv : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b :.</mrow>
+                <mrow>\text{[*10·281]} \amp \supset :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \equiv : (\exists b) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b ::</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·272 -->
+    <paragraphs xml:id="star-14-prop-14-272">
+        <title>*14·272</title>
+        <p>
+            <m>\vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} \psi x : \supset : \chi (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} \chi (\text{℩}x) (\psi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·86} \mathpunct{.} \quad \supset \vdash :: \phi x \equiv \psi x \mathpunct{.} \amp \supset :. \phi x \mathpunct{.} \equiv \mathpunct{.} x = b : \equiv : \psi x \mathpunct{.} \equiv \mathpunct{.} x = b :.</mrow>
+                <mrow>\text{[*10·11·414]} \supset \vdash :: \text{Hp} \mathpunct{.} \amp \supset :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \equiv : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b :.</mrow>
+                <mrow>\text{[Fact]} \amp \supset :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \chi b : \equiv : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \chi b :.</mrow>
+                <mrow>\text{[*10·11·21]} \supset \vdash :: \text{Hp} \mathpunct{.} \amp \supset :. (b) :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \chi b : \equiv : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \chi b :.</mrow>
+                <mrow>\text{[*10·281]} \amp \supset :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \chi b : \equiv</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad : (\exists b) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \chi b :.</mrow>
+                <mrow>\text{[*14·101]} \amp \supset :. \chi (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} \chi (\text{℩}x) (\psi x) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The above two propositions show that <m>E! (\text{℩}x) (\phi x)</m> and <m>\chi (\text{℩}x) (\phi x)</m> are
+        <q>extensional</q> properties of <m>\phi\hat{x}</m>, <em>i.e.</em> their truth-value is unchanged by the
+        substitution, for <m>\phi\hat{x}</m>, of any formally equivalent function <m>\psi\hat{x}</m>.
+    </p>
+    <!-- Original: *14·28 -->
+    <paragraphs xml:id="star-14-prop-14-28">
+        <title>*14·28</title>
+        <p>
+            <m>\vdash : E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} (\text{℩}x) (\phi x) = (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*13·15} \mathpunct{.} \text{*4·73} \mathpunct{.} \supset \vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \equiv : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : b = b \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·281} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \qquad\qquad\qquad \vdash :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \equiv : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : b = b \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{*14·1·11} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition states that <m>(\text{℩}x) (\phi x)</m> is identical with itself whenever it
+        exists, but not otherwise. Thus for example the proposition <q>the present
+        King of France is the present King of France</q> is false.
+    </p>
+    <p>
+        The purpose of the following propositions is to show that, when <m>E! (\text{℩}x) (\phi x)</m>,
+        the scope of <m>(\text{℩}x) (\phi x)</m> does not matter to the truth-value of any proposition
+        in which <m>(\text{℩}x) (\phi x)</m> occurs. This proposition cannot be proved generally, but
+        it can be proved in each particular case. The following propositions show
+        the method, which proceeds always by means of <xref ref="star-14-prop-14-242" text="custom">*14·242</xref>, <xref ref="star-10-prop-10-23" text="custom">*10·23</xref> and <xref ref="star-14-prop-14-11" text="custom">*14·11</xref>.
+        The proposition can be proved generally when <m>(\text{℩}x) (\phi x)</m> occurs in the form
+        <m>\chi (\text{℩}x) (\phi x)</m>, and <m>\chi (\text{℩}x) (\phi x)</m> occurs in what we may call a <q>truth-function,</q> <em>i.e.</em>
+        a function whose truth or falsehood depends only upon the truth or falsehood
+        of its argument or arguments. This covers all the cases with which we are
+        ever concerned. That is to say, if <m>\chi (\text{℩}x) (\phi x)</m> occurs in any of the ways which
+        can be generated by the processes of <xref ref="star-1" text="custom">*1</xref><mdash/><xref ref="star-11" text="custom">*11</xref>, then, provided <m>E! (\text{℩}x) (\phi x)</m>,
+        the truth-value of <m>f \{[(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x)\}</m> is the same as that of
+        <md>
+            <mrow>[(\text{℩}x) (\phi x)] \mathpunct{.} f \{\chi (\text{℩}x) (\phi x)\}.</mrow>
+        </md>
+
+        <!-- page 185 (PDF 237) -->
+        This is proved in the following proposition. In this proposition, however, the
+        use of propositions as apparent variables involves an apparatus not required
+        elsewhere, and we have therefore not used this proposition in subsequent
+        proofs.
+    </p>
+    <!-- Original: *14·3 -->
+    <paragraphs xml:id="star-14-prop-14-3">
+        <title>*14·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :. p \equiv q \mathpunct{.} \supset_{p,q} \mathpunct{.} f (p) \equiv f (q) : E! (\text{℩}x) (\phi x) : \supset :</mrow>
+                <mrow>\qquad f \{[(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x)\} \mathpunct{.} \equiv \mathpunct{.} [(\text{℩}x) (\phi x)] \mathpunct{.} f \{\chi (\text{℩}x) (\phi x)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- PDF 237: a speck beside the dot between "(2)" and "(3)"; read as one dot. -->
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·242} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset : [(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} \chi b \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \supset \vdash :. p \equiv q \mathpunct{.} \supset_{p,q} \mathpunct{.} f (p) \equiv f (q) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad f \{[(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x)\} \mathpunct{.} \equiv \mathpunct{.} f (\chi b) \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·242} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset : [(\text{℩}x) (\phi x)] \mathpunct{.} f \{\chi (\text{℩}x) (\phi x)\} \mathpunct{.} \equiv \mathpunct{.} f (\chi b) \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. p \equiv q \mathpunct{.} \supset_{p,q} \mathpunct{.} f (p) \equiv f (q) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \supset :</mrow>
+                <mrow>\amp \qquad\qquad f \{[(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x)\} \mathpunct{.} \equiv \mathpunct{.} [(\text{℩}x) (\phi x)] \mathpunct{.} f \{\chi (\text{℩}x) (\phi x)\} \tag{4}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (4) \mathpunct{.} \text{*10·23} \mathpunct{.} \text{*14·11} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The following propositions are immediate applications of the above. They
+        are, however, independently proved, because <xref ref="star-14-prop-14-3" text="custom">*14·3</xref> introduces propositions
+        (<m>p</m>, <m>q</m> namely) as apparent variables, which we have not done elsewhere, and
+        cannot do legitimately without the explicit introduction of the hierarchy of
+        propositions with a reducibility-axiom such as <xref ref="star-12-prop-12-1" text="custom">*12·1</xref>.
+    </p>
+    <!-- Original: *14·31 -->
+    <paragraphs xml:id="star-14-prop-14-31">
+        <title>*14·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :: E! (\text{℩}x) (\phi x) \mathpunct{.} \supset :. [(\text{℩}x) (\phi x)] \mathpunct{.} p \vee \chi (\text{℩}x) (\phi x) \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad \equiv : p \mathpunct{.} \vee \mathpunct{.} [(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- PDF 237: lines (2) and (3) print "[(℩x)(φx)] χ(℩x)(φx)" with no dot after the bracket; kept as printed. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·242} \mathpunct{.} \supset \vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \amp \supset : [(\text{℩}x) (\phi x)] \mathpunct{.} p \vee \chi (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} p \vee \chi b \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*14·242} \mathpunct{.} \supset \vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \amp \supset : [(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} \chi b :</mrow>
+                <mrow>\text{[*4·37]} \amp \supset : p \vee [(\text{℩}x) (\phi x)] \chi (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} p \vee \chi b \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \amp \supset : [(\text{℩}x) (\phi x)] \mathpunct{.} p \vee \chi (\text{℩}x) (\phi x) \mathpunct{.}</mrow>
+                <mrow>\amp \qquad\qquad \equiv \mathpunct{.} p \vee [(\text{℩}x) (\phi x)] \chi (\text{℩}x) (\phi x) \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*10·23} \mathpunct{.} \text{*14·11} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The following propositions are proved in precisely the same way as <xref ref="star-14-prop-14-31" text="custom">*14·31</xref>;
+        hence we shall merely give references to the propositions used in the proofs.
+    </p>
+    <!-- Original: *14·32 -->
+    <paragraphs xml:id="star-14-prop-14-32">
+        <title>*14·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :. E! (\text{℩}x) (\phi x) \mathpunct{.} \equiv : [(\text{℩}x) (\phi x)] \mathpunct{.} \sim \chi (\text{℩}x) (\phi x) \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad \equiv \mathpunct{.} \sim \{[(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x)\}</mrow>
+                <mrow>\text{[*14·242 . *4·11 . *10·23 . *14·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The equivalence asserted here fails when <m>\sim E! (\text{℩}x) (\phi x)</m>. Thus, for example,
+        let <m>\phi y</m> be <q><m>y</m> is King of France.</q> Then <m>(\text{℩}x) (\phi x) =</m> the King of France. Let
+        <m>\chi y</m> be <q><m>y</m> is bald.</q> Then <m>[(\text{℩}x) (\phi x)] \mathpunct{.} \sim \chi (\text{℩}x) (\phi x) \mathpunct{.} = \mathpunct{.}</m> the King of France
+        exists and is not bald; but <m>\sim \{[(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x)\} \mathpunct{.} = \mathpunct{.}</m> it is false that the
+        King of France exists and is bald. Of these the first is false, the second true.
+        <!-- page 186 (PDF 238) -->
+        Either might be meant by <q>the King of France is not bald,</q> which is ambiguous;
+        but it would be more natural to take the first (false) interpretation
+        as the meaning of the words. If the King of France existed, the two would be
+        equivalent; thus as applied to the King of England, both are true or both false.
+    </p>
+    <!-- Original: *14·33 -->
+    <paragraphs xml:id="star-14-prop-14-33">
+        <title>*14·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :: E! (\text{℩}x) (\phi x) \mathpunct{.} \supset :. [(\text{℩}x) (\phi x)] \mathpunct{.} p \supset \chi (\text{℩}x) (\phi x) \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad \equiv : p \mathpunct{.} \supset \mathpunct{.} [(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x)</mrow>
+                <mrow>\text{[*14·242 . *4·85 . *10·23 . *14·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·331 -->
+    <paragraphs xml:id="star-14-prop-14-331">
+        <title>*14·331</title>
+        <p>
+            <md>
+                <mrow>\vdash :: E! (\text{℩}x) (\phi x) \mathpunct{.} \supset :. [(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x) \supset p \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad \equiv : [(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x) \mathpunct{.} \supset \mathpunct{.} p</mrow>
+                <mrow>\text{[*4·84 . *14·242 . *10·23 . *14·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·332 -->
+    <paragraphs xml:id="star-14-prop-14-332">
+        <title>*14·332</title>
+        <p>
+            <md>
+                <mrow>\vdash :: E! (\text{℩}x) (\phi x) \mathpunct{.} \supset :. [(\text{℩}x) (\phi x)] \mathpunct{.} p \equiv \chi (\text{℩}x) (\phi x) \mathpunct{.} \equiv</mrow>
+                <mrow>\qquad\qquad\qquad\qquad : p \mathpunct{.} \equiv \mathpunct{.} [(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x)</mrow>
+                <mrow>\text{[*4·86 . *14·242 . *10·23 . *14·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *14·34 -->
+    <paragraphs xml:id="star-14-prop-14-34">
+        <title>*14·34</title>
+        <p>
+            <m>\vdash :. p : [(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x) : \equiv : [(\text{℩}x) (\phi x)] : p \mathpunct{.} \chi (\text{℩}x) (\phi x)</m>
+        </p>
+        <p>
+            This proposition does not require the hypothesis <m>E! (\text{℩}x) (\phi x)</m>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·1} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. p : [(\text{℩}x) (\phi x)] \mathpunct{.} \chi (\text{℩}x) (\phi x) : \equiv : p : (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \chi b :</mrow>
+                <mrow>\text{[*10·35]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv : (\exists b) : p : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \chi b :</mrow>
+                <mrow>\text{[*14·1]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv : [(\text{℩}x) (\phi x)] : p \mathpunct{.} \chi (\text{℩}x) (\phi x) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        Propositions of the above type might be continued indefinitely, but as they
+        are proved on a uniform plan, it is unnecessary to go beyond the fundamental
+        cases of <m>p \vee q</m>, <m>\sim p</m>, <m>p \supset q</m> and <m>p \mathpunct{.} q</m>.
+    </p>
+    <p>
+        It should be observed that the proposition in which <m>(\text{℩}x) (\phi x)</m> has the
+        larger scope always implies the corresponding one in which it has the smaller
+        scope, but the converse implication only holds if either (<m>a</m>) we have <m>E! (\text{℩}x) (\phi x)</m>
+        or (<m>b</m>) the proposition in which <m>(\text{℩}x) (\phi x)</m> has the smaller scope implies
+        <m>E! (\text{℩}x) (\phi x)</m>. The second case occurs in <xref ref="star-14-prop-14-34" text="custom">*14·34</xref>, and is the reason why we
+        get an equivalence without the hypothesis <m>E! (\text{℩}x) (\phi x)</m>. The proposition in
+        which <m>(\text{℩}x) (\phi x)</m> has the larger scope always implies <m>E! (\text{℩}x) (\phi x)</m>, in virtue of
+        <xref ref="star-14-prop-14-21" text="custom">*14·21</xref>.
     </p>
 </chapter>
