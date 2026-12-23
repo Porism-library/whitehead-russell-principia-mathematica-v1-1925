@@ -1,0 +1,25 @@
+entry: star-3
+decisions:
+  - pdf_page: 161
+    where: "Summary of *3, paragraph 'When we are given two asserted propositional functions ...': 'proved for any functions in *9'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-9 is still a placeholder; the live xref is replaced by the printed '*9' with an XREF comment"
+  - pdf_page: 162
+    where: "Summary of *3, paragraph after display (2): '(as everywhere in Section A)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "part-1-section-a is still a placeholder; the live xref is replaced by the printed 'Section A' with an XREF comment"
+  - pdf_page: 161
+    pdf_pages: [161, 162, 163, 164, 165]
+    where: "references to *1 and *2 in the running text (*1·7, *1·72, *2·11, *2·32, *1·01, *1·11 on PDF 161; *1·7·71, *1·1 on PDF 162; *2·31 on PDF 163; *2·02, *2·05, *2·06 on PDF 164; *1·6 on PDF 165)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-1 and star-2 are transcribed and carry the targets (star-1-prop-1-7, -1-71, -1-72, -1-01, -1-1, -1-11, -1-6; star-2-prop-2-02, -2-05, -2-06, -2-11, -2-31, -2-32), so the XREF comments become xrefs with the printed words as text; '*1·7·71' is split as star-1 does ('*1·7' + '·71'). *2·31 on PDF 163 was not in the reviewer's list but is the same case. *4·3 (star-4, a placeholder) keeps its XREF comment."
+summary: "The only findings were cross-reference markup: live xrefs into the placeholders star-9 and part-1-section-a are now printed words with XREF comments, and the XREF comments for propositions of the transcribed *1 and *2 are now live xrefs. Nothing in the text or mathematics needed changing."

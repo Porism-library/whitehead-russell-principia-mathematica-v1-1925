@@ -1,8 +1,542 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *3. The Logical Product of Two Propositions -->
 <chapter xml:id="star-3" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*3. THE LOGICAL PRODUCT OF TWO PROPOSITIONS";        -->
+    <!-- the star number is the chapter's label.                                             -->
     <title>The Logical Product of Two Propositions</title>
+    <!-- As in star-2: the printed propositions keep their printed numbers (*3·01, *3·1, ...),  -->
+    <!-- written by hand at the head of each display, as transcription/conventions.md asks;   -->
+    <!-- PreTeXt numbers none of them.  Each proposition of the body of the number has an      -->
+    <!-- xml:id star-3-prop-3-NNN; the restatements in the Summary have none.  References      -->
+    <!-- inside a display (the hints in square brackets) are written as printed.  The italic   -->
+    <!-- "Dem." that opens a proof is a word, not a PreTeXt proof.  Proof-line labels (1),     -->
+    <!-- (2), ... restart in each proof.                                                       -->
+
+    <!-- page 109 (PDF 161) -->
+    <!-- Original: unnumbered italic heading "Summary of *3." -->
+    <paragraphs xml:id="star-3-summary">
+        <title>Summary of *3</title>
+        <p>
+            The logical product of two propositions <m>p</m> and <m>q</m> is practically the
+            proposition <q><m>p</m> and <m>q</m> are both true.</q> But this as it stands would have to be a
+            new primitive idea. We therefore take as the logical product the proposition
+            <m>{\sim}({\sim}p \vee {\sim}q)</m>, <em>i.e.</em> <q>it is false that either <m>p</m> is false or <m>q</m> is false,</q> which is
+            obviously true when and only when <m>p</m> and <m>q</m> are both true. Thus we put
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*3·01.}\quad p \mathpunct{.} q \mathpunct{.} = \mathpunct{.} {\sim}({\sim}p \vee {\sim}q) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            where <q><m>p \mathpunct{.} q</m></q> is the logical product of <m>p</m> and <m>q</m>.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*3·02.}\quad p \supset q \supset r \mathpunct{.} = \mathpunct{.} p \supset q \mathpunct{.} q \supset r \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            This definition serves merely to abbreviate proofs.
+        </p>
+        <p>
+            When we are given two asserted propositional functions <q><m>\vdash \mathpunct{.} \phi x</m></q> and
+            <q><m>\vdash \mathpunct{.} \psi x</m>,</q> we shall have <q><m>\vdash \mathpunct{.} \phi x \mathpunct{.} \psi x</m></q> whenever <m>\phi</m> and <m>\psi</m> take arguments of
+            the same type. This will be proved for any functions in *9<!-- XREF: *9 in star-9 -->; for the present,
+            we are confined to <em>elementary</em> propositional functions of elementary
+            propositions. In this case, the result is proved as follows:
+        </p>
+        <p>
+            By <xref ref="star-1-prop-1-7" text="custom">*1·7</xref>, <m>{\sim}\phi p</m> and <m>{\sim}\psi p</m> are elementary propositional functions, and
+            therefore, by <xref ref="star-1-prop-1-72" text="custom">*1·72</xref>, <m>{\sim}\phi p \vee {\sim}\psi p</m> is an elementary propositional function. Hence
+            by <xref ref="star-2-prop-2-11" text="custom">*2·11</xref>,
+            <md>
+                <mrow>\vdash : {\sim}\phi p \vee {\sim}\psi p \mathpunct{.} \vee \mathpunct{.} {\sim}({\sim}\phi p \vee {\sim}\psi p).</mrow>
+            </md>
+            Hence by <xref ref="star-2-prop-2-32" text="custom">*2·32</xref> and <xref ref="star-1-prop-1-01" text="custom">*1·01</xref>,
+            <md>
+                <mrow>\vdash :. \phi p \mathpunct{.} \supset : \psi p \mathpunct{.} \supset \mathpunct{.} {\sim}({\sim}\phi p \vee {\sim}\psi p),</mrow>
+            </md>
+            <em>i.e.</em> by <xref ref="star-3-prop-3-01" text="custom">*3·01</xref>,
+            <md>
+                <mrow>\vdash :. \phi p \mathpunct{.} \supset : \psi p \mathpunct{.} \supset \mathpunct{.} \phi p \mathpunct{.} \psi p.</mrow>
+            </md>
+            Hence by <xref ref="star-1-prop-1-11" text="custom">*1·11</xref>, when we have <q><m>\vdash \mathpunct{.} \phi p</m></q> and <q><m>\vdash \mathpunct{.} \psi p</m></q> we have <q><m>\vdash \mathpunct{.} \phi p \mathpunct{.} \psi p</m>.</q>
+            This proposition is <xref ref="star-3-prop-3-03" text="custom">*3·03</xref>. It is to be understood, like <xref ref="star-1-prop-1-72" text="custom">*1·72</xref>, as applying also
+            to functions of two or more variables.
+        </p>
+        <p>
+            The above is the practically most useful form of the axiom of identification
+            of real variables (cf. <xref ref="star-1-prop-1-72" text="custom">*1·72</xref>). In practice, when the restriction to <em>elementary</em>
+            propositions and propositional functions has been removed, a convenient means
+            by which two functions can often be recognized as taking arguments of the
+            same type is the following:
+        </p>
+        <p>
+            If <m>\phi x</m> contains, in any way, a constituent <m>\chi(x, y, z, \ldots)</m> and <m>\psi x</m> contains,
+            in any way, a constituent <m>\chi(x, u, v, \ldots)</m>, then both <m>\phi x</m> and <m>\psi x</m> take arguments
+            of the type of the argument <m>x</m> in <m>\chi(x, y, z, \ldots)</m>, and therefore both <m>\phi x</m> and <m>\psi x</m>
+            take arguments of the same type. Hence, in such a case, if both <m>\phi x</m> and <m>\psi x</m>
+            can be asserted, so can <m>\phi x \mathpunct{.} \psi x</m>.
+        </p>
+        <!-- page 110 (PDF 162) -->
+        <p>
+            As an example of the use of this proposition, take the proof of <xref ref="star-3-prop-3-47" text="custom">*3·47</xref>. We
+            there prove
+            <md>
+                <mrow>\vdash :. p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r \tag{1}</mrow>
+            </md>
+            <!-- "and" is printed at the left margin, on the line of display (2). -->
+            and
+            <md>
+                <mrow>\vdash :. p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : q \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} r \mathpunct{.} s \tag{2}</mrow>
+            </md>
+            and what we wish to prove is
+            <md>
+                <mrow>p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r \mathpunct{.} s,</mrow>
+            </md>
+            which is <xref ref="star-3-prop-3-47" text="custom">*3·47</xref>. Now in (1) and (2), <m>p</m>, <m>q</m>, <m>r</m>, <m>s</m> are elementary propositions
+            (as everywhere in Section A<!-- XREF: Section A in part-1-section-a -->); hence by <xref ref="star-1-prop-1-7" text="custom">*1·7</xref><xref ref="star-1-prop-1-71" text="custom">·71</xref>, applied repeatedly,
+            <q><m>p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r</m></q> and <q><m>p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : q \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} r \mathpunct{.} s</m></q> are
+            elementary propositional functions. Hence by <xref ref="star-3-prop-3-03" text="custom">*3·03</xref>, we have
+            <md>
+                <mrow>\vdash :: p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r :. p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : q \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} r \mathpunct{.} s,</mrow>
+            </md>
+            whence the result follows by <xref ref="star-3-prop-3-43" text="custom">*3·43</xref> and <xref ref="star-3-prop-3-33" text="custom">*3·33</xref>.
+        </p>
+        <p>
+            The principal propositions of the present number are the following:
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*3·2.}\quad \vdash :. p \mathpunct{.} \supset : q \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <q><m>p</m> implies that <m>q</m> implies <m>p \mathpunct{.} q</m>,</q> <em>i.e.</em> if each of two propositions is true,
+            so is their logical product.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*3·26.}\quad \vdash : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} p</mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*3·27.}\quad \vdash : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if the logical product of two propositions is true, then each of the two
+            propositions severally is true.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*3·3.}\quad \vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r : \supset : p \mathpunct{.} \supset \mathpunct{.} q \supset r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if <m>p</m> and <m>q</m> jointly imply <m>r</m>, then <m>p</m> implies that <m>q</m> implies <m>r</m>. This
+            principle (following Peano) will be called <q>exportation,</q> because <m>q</m> is <q>exported</q>
+            from the hypothesis. It will be referred to as <q>Exp.</q>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*3·31.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r</mrow>
+            </md>
+        </p>
+        <p>
+            This is the correlative of the above, and will be called (following Peano)
+            <q>importation</q> (referred to as <q>Imp</q>).
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*3·35.}\quad \vdash : p \mathpunct{.} p \supset q \mathpunct{.} \supset \mathpunct{.} q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <q>if <m>p</m> is true, and <m>q</m> follows from it, then <m>q</m> is true.</q> This will be called
+            the <q>principle of assertion</q> (referred to as <q>Ass</q>). It differs from <xref ref="star-1-prop-1-1" text="custom">*1·1</xref> by
+            the fact that it does not apply only when <m>p</m> really is true, but requires merely
+            the <em>hypothesis</em> that <m>p</m> is true.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*3·43.}\quad \vdash :. p \supset q \mathpunct{.} p \supset r \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if a proposition implies each of two propositions, then it implies their
+            logical product. This is called by Peano the <q>principle of composition.</q> It
+            will be referred to as <q>Comp.</q>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*3·45.}\quad \vdash :. p \supset q \mathpunct{.} \supset : p \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> both sides of an implication may be multiplied by a common factor.
+            This is called by Peano the <q>principle of the factor.</q> It will be referred to
+            as <q>Fact.</q>
+        </p>
+        <!-- page 111 (PDF 163) -->
+        <p>
+            <md>
+                <mrow>\text{*3·47.}\quad \vdash :. p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r \mathpunct{.} s</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if <m>p</m> implies <m>q</m> and <m>r</m> implies <m>s</m>, then <m>p</m> and <m>q</m> jointly imply <m>r</m> and <m>s</m>
+            jointly. The law of contradiction, <q><m>\vdash \mathpunct{.} {\sim}(p \mathpunct{.} {\sim}p)</m>,</q> is proved in this number
+            (<xref ref="star-3-prop-3-24" text="custom">*3·24</xref>); but in spite of its fame we have found few occasions for its use.
+        </p>
+    </paragraphs>
+    <!-- A short horizontal rule closes the Summary (PDF 163). -->
+
+    <!-- Original: *3·01 -->
+    <p xml:id="star-3-prop-3-01">
+        <md>
+            <mrow>\text{*3·01.}\quad p \mathpunct{.} q \mathpunct{.} = \mathpunct{.} {\sim}({\sim}p \vee {\sim}q) \qquad \text{Df}</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·02 -->
+    <p xml:id="star-3-prop-3-02">
+        <md>
+            <mrow>\text{*3·02.}\quad p \supset q \supset r \mathpunct{.} = \mathpunct{.} p \supset q \mathpunct{.} q \supset r \qquad \text{Df}</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·03 (stated in words) -->
+    <paragraphs xml:id="star-3-prop-3-03">
+        <title>*3·03</title>
+        <p>
+            Given two asserted elementary propositional functions <q><m>\vdash \mathpunct{.} \phi p</m></q> and
+            <q><m>\vdash \mathpunct{.} \psi p</m></q> whose arguments are elementary propositions, we have <m>\vdash \mathpunct{.} \phi p \mathpunct{.} \psi p</m>.
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 109-114).
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*1·7·72} \mathpunct{.} \text{*2·11} \mathpunct{.} \amp\amp \supset \vdash : {\sim}\phi p \vee {\sim}\psi p \mathpunct{.} \vee \mathpunct{.} {\sim}({\sim}\phi p \vee {\sim}\psi p) \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*2·32} \mathpunct{.} (\text{*1·01}) \mathpunct{.} \amp\amp \supset \vdash :. \phi p \mathpunct{.} \supset : \psi p \mathpunct{.} \supset \mathpunct{.} {\sim}({\sim}\phi p \vee {\sim}\psi p) \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (\text{*3·01}) \mathpunct{.} \amp\amp \supset \vdash :. \phi p \mathpunct{.} \supset : \psi p \mathpunct{.} \supset \mathpunct{.} \phi p \mathpunct{.} \psi p \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \text{*1·11} \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·1 -->
+    <p xml:id="star-3-prop-3-1">
+        <md>
+            <mrow>\text{*3·1.}\quad \vdash : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} {\sim}({\sim}p \vee {\sim}q) \qquad [\text{Id} \mathpunct{.} (\text{*3·01})]</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·11 -->
+    <p xml:id="star-3-prop-3-11">
+        <md>
+            <mrow>\text{*3·11.}\quad \vdash : {\sim}({\sim}p \vee {\sim}q) \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q \qquad [\text{Id} \mathpunct{.} (\text{*3·01})]</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·12 -->
+    <p xml:id="star-3-prop-3-12">
+        <md>
+            <mrow>\text{*3·12.}\quad \vdash : {\sim}p \mathpunct{.} \vee \mathpunct{.} {\sim}q \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} q \qquad \left[\text{*2·11}\,\frac{{\sim}p \vee {\sim}q}{p}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·13 -->
+    <p xml:id="star-3-prop-3-13">
+        <md>
+            <mrow>\text{*3·13.}\quad \vdash : {\sim}(p \mathpunct{.} q) \mathpunct{.} \supset \mathpunct{.} {\sim}p \vee {\sim}q \qquad [\text{*3·11} \mathpunct{.} \text{Transp}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·14 -->
+    <p xml:id="star-3-prop-3-14">
+        <md>
+            <mrow>\text{*3·14.}\quad \vdash : {\sim}p \vee {\sim}q \mathpunct{.} \supset \mathpunct{.} {\sim}(p \mathpunct{.} q) \qquad [\text{*3·1} \mathpunct{.} \text{Transp}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·2 -->
+    <p xml:id="star-3-prop-3-2">
+        <md>
+            <mrow>\text{*3·2.}\quad \vdash :. p \mathpunct{.} \supset : q \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q \qquad [\text{*3·12}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·21 -->
+    <p xml:id="star-3-prop-3-21">
+        <md>
+            <mrow>\text{*3·21.}\quad \vdash :. q \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q \qquad [\text{*3·2} \mathpunct{.} \text{Comm}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·22 -->
+    <p xml:id="star-3-prop-3-22">
+        <md>
+            <mrow>\text{*3·22.}\quad \vdash : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} p</mrow>
+        </md>
+    </p>
+    <p>
+        This is one form of the commutative law for logical multiplication. A
+        more complete form is given in *4·3<!-- XREF: *4·3 in star-4 -->.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{*3·13}\,\frac{q,\ p}{p,\ q}\right] \amp\amp \vdash : {\sim}(q \mathpunct{.} p) \mathpunct{.} \supset \mathpunct{.} {\sim}q \vee {\sim}p \mathpunct{.}</mrow>
+            <mrow>\amp [\text{Perm}] \amp\amp \qquad \supset \mathpunct{.} {\sim}p \vee {\sim}q \mathpunct{.}</mrow>
+            <mrow>\amp [\text{*3·14}] \amp\amp \qquad \supset \mathpunct{.} {\sim}(p \mathpunct{.} q) \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{Transp} \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <p>
+        Note that, in the above proof, <q>(1)</q> stands for the proposition
+        <!-- The display is printed inside quotation marks, which MathJax and LaTeX set here as text. -->
+        <md>
+            <mrow>\text{“}{\sim}(q \mathpunct{.} p) \mathpunct{.} \supset \mathpunct{.} {\sim}(p \mathpunct{.} q)\text{,”}</mrow>
+        </md>
+        as was explained in the proof of <xref ref="star-2-prop-2-31" text="custom">*2·31</xref>.
+    </p>
+    <!-- Original: *3·24 -->
+    <p xml:id="star-3-prop-3-24">
+        <md>
+            <mrow>\text{*3·24.}\quad \vdash \mathpunct{.} {\sim}(p \mathpunct{.} {\sim}p)</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \left[\text{*2·11}\,\frac{{\sim}p}{p}\right] \amp\amp \vdash \mathpunct{.} {\sim}p \vee {\sim}({\sim}p) \mathpunct{.} \supset</mrow>
+            <mrow>\amp \left[\text{*3·14}\,\frac{{\sim}p}{q}\right] \amp\amp \vdash \mathpunct{.} {\sim}(p \mathpunct{.} {\sim}p)</mrow>
+        </md>
+    </p>
+    <p>
+        The above is the law of contradiction.
+    </p>
+    <!-- page 112 (PDF 164) -->
+    <!-- Original: *3·26 -->
+    <p xml:id="star-3-prop-3-26">
+        <md>
+            <mrow>\text{*3·26.}\quad \vdash : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} p</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- A speck to the right of the end of line (1), before the label, is not a sign. -->
+        <md>
+            <mrow>\amp \left[\text{*2·02}\,\frac{q,\ p}{p,\ q}\right] \amp\amp \vdash : p \mathpunct{.} \supset \mathpunct{.} q \supset p \tag{1}</mrow>
+            <mrow>\amp [(1) \mathpunct{.} (\text{*1·01})] \amp\amp \vdash : {\sim}p \mathpunct{.} \vee \mathpunct{.} {\sim}q \vee p :</mrow>
+            <mrow>\amp [\text{*2·31}] \amp\amp \supset \vdash : {\sim}p \vee {\sim}q \mathpunct{.} \vee \mathpunct{.} p :</mrow>
+            <mrow>\amp \left[\text{*2·53}\,\frac{{\sim}p \vee {\sim}q,\ p}{p,\qquad q}\right] \amp\amp \supset \vdash : {\sim}({\sim}p \vee {\sim}q) \mathpunct{.} \supset \mathpunct{.} p \tag{2}</mrow>
+            <mrow>\amp [(2) \mathpunct{.} (\text{*3·01})] \amp\amp \vdash : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} p</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·27 -->
+    <p xml:id="star-3-prop-3-27">
+        <md>
+            <mrow>\text{*3·27.}\quad \vdash : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp [\text{*3·22}] \amp\amp \vdash : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} p \mathpunct{.}</mrow>
+            <mrow>\amp \left[\text{*3·26}\,\frac{q,\ p}{p,\ q}\right] \amp\amp \qquad \supset \mathpunct{.} q : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <p>
+        <xref ref="star-3-prop-3-26" text="custom">*3·26</xref>·<xref ref="star-3-prop-3-27" text="custom">27</xref> will both be called the <q>principle of simplification,</q> like <xref ref="star-2-prop-2-02" text="custom">*2·02</xref>,
+        from which they are deduced. They will be referred to as <q>Simp.</q>
+    </p>
+    <!-- Original: *3·3 -->
+    <p xml:id="star-3-prop-3-3">
+        <md>
+            <mrow>\text{*3·3.}\quad \vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r : \supset : p \mathpunct{.} \supset \mathpunct{.} q \supset r</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp [\text{Id} \mathpunct{.} (\text{*3·01})] \amp\amp \vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r : \supset : {\sim}({\sim}p \vee {\sim}q) \mathpunct{.} \supset \mathpunct{.} r :</mrow>
+            <mrow>\amp [\text{Transp}] \amp\amp \qquad \supset : {\sim}r \mathpunct{.} \supset \mathpunct{.} {\sim}p \vee {\sim}q :</mrow>
+            <mrow>\amp [\text{Id} \mathpunct{.} (\text{*1·01})] \amp\amp \qquad \supset : {\sim}r \mathpunct{.} \supset \mathpunct{.} p \supset {\sim}q :</mrow>
+            <mrow>\amp [\text{Comm}] \amp\amp \qquad \supset : p \mathpunct{.} \supset \mathpunct{.} {\sim}r \supset {\sim}q :</mrow>
+            <mrow>\amp [\text{Transp} \mathpunct{.} \text{Syll}] \amp\amp \qquad \supset : p \mathpunct{.} \supset \mathpunct{.} q \supset r :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·31 -->
+    <p xml:id="star-3-prop-3-31">
+        <md>
+            <mrow>\text{*3·31.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp [\text{Id} \mathpunct{.} (\text{*1·01})] \amp\amp \vdash :. p \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset : {\sim}p \mathpunct{.} \vee \mathpunct{.} {\sim}q \vee r :</mrow>
+            <mrow>\amp [\text{*2·31}] \amp\amp \qquad \supset : {\sim}p \vee {\sim}q \mathpunct{.} \vee \mathpunct{.} r :</mrow>
+            <mrow>\amp \left[\text{*2·53}\,\frac{{\sim}p \vee {\sim}q,\ r}{p,\qquad q}\right] \amp\amp \qquad \supset : {\sim}({\sim}p \vee {\sim}q) \mathpunct{.} \supset \mathpunct{.} r :</mrow>
+            <mrow>\amp [\text{Id} \mathpunct{.} (\text{*3·01})] \amp\amp \qquad \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·33 -->
+    <p xml:id="star-3-prop-3-33">
+        <md>
+            <mrow>\text{*3·33.}\quad \vdash : p \supset q \mathpunct{.} q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r \qquad [\text{Syll} \mathpunct{.} \text{Imp}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·34 -->
+    <p xml:id="star-3-prop-3-34">
+        <md>
+            <mrow>\text{*3·34.}\quad \vdash : q \supset r \mathpunct{.} p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r \qquad [\text{Syll} \mathpunct{.} \text{Imp}]</mrow>
+        </md>
+    </p>
+    <p>
+        These two propositions will hereafter be referred to as <q>Syll</q>; they are
+        usually more convenient than either <xref ref="star-2-prop-2-05" text="custom">*2·05</xref> or <xref ref="star-2-prop-2-06" text="custom">*2·06</xref>.
+    </p>
+    <!-- Original: *3·35 -->
+    <p xml:id="star-3-prop-3-35">
+        <md>
+            <mrow>\text{*3·35.}\quad \vdash : p \mathpunct{.} p \supset q \mathpunct{.} \supset \mathpunct{.} q \qquad [\text{*2·27} \mathpunct{.} \text{Imp}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·37 -->
+    <p xml:id="star-3-prop-3-37">
+        <md>
+            <mrow>\text{*3·37.}\quad \vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r : \supset : p \mathpunct{.} {\sim}r \mathpunct{.} \supset \mathpunct{.} {\sim}q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{Transp} \mathpunct{.} \amp\amp \supset \vdash : q \supset r \mathpunct{.} \supset \mathpunct{.} {\sim}r \supset {\sim}q :</mrow>
+            <mrow>\amp [\text{Syll}] \amp\amp \supset \vdash :. p \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset : p \mathpunct{.} \supset \mathpunct{.} {\sim}r \supset {\sim}q \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{Exp} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r : \supset : p \mathpunct{.} \supset \mathpunct{.} q \supset r \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{Imp} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} \supset \mathpunct{.} {\sim}r \supset {\sim}q : \supset : p \mathpunct{.} {\sim}r \mathpunct{.} \supset \mathpunct{.} {\sim}q \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \text{Syll} \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- page 113 (PDF 165) -->
+    <p>
+        This is another form of transposition.
+    </p>
+    <!-- Original: *3·4 -->
+    <p xml:id="star-3-prop-3-4">
+        <md>
+            <mrow>\text{*3·4.}\quad \vdash : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} p \supset q \qquad [\text{*2·51} \mathpunct{.} \text{Transp} \mathpunct{.} (\text{*1·01} \mathpunct{.} \text{*3·01})]</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·41 -->
+    <p xml:id="star-3-prop-3-41">
+        <md>
+            <mrow>\text{*3·41.}\quad \vdash :. p \supset r \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r \qquad [\text{*3·26} \mathpunct{.} \text{Syll}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·42 -->
+    <p xml:id="star-3-prop-3-42">
+        <md>
+            <mrow>\text{*3·42.}\quad \vdash :. q \supset r \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r \qquad [\text{*3·27} \mathpunct{.} \text{Syll}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·43 -->
+    <p xml:id="star-3-prop-3-43">
+        <md>
+            <mrow>\text{*3·43.}\quad \vdash :. p \supset q \mathpunct{.} p \supset r \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·2} \mathpunct{.} \amp\amp \supset \vdash :. q \mathpunct{.} \supset : r \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{Syll} \mathpunct{.} \amp\amp \supset \vdash :: p \supset q \mathpunct{.} \supset :. p \mathpunct{.} \supset : r \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r :.</mrow>
+            <mrow>\amp [\text{*2·77}] \amp\amp \qquad \supset :. p \supset r \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{Imp} \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·44 -->
+    <p xml:id="star-3-prop-3-44">
+        <md>
+            <mrow>\text{*3·44.}\quad \vdash :. q \supset p \mathpunct{.} r \supset p \mathpunct{.} \supset : q \vee r \mathpunct{.} \supset \mathpunct{.} p</mrow>
+        </md>
+    </p>
+    <p>
+        This principle is analogous to <xref ref="star-3-prop-3-43" text="custom">*3·43</xref>. The analogy between <xref ref="star-3-prop-3-43" text="custom">*3·43</xref> and
+        <xref ref="star-3-prop-3-44" text="custom">*3·44</xref> is of a sort which generally subsists between formulae concerning
+        products and formulae concerning sums.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- A speck at the left of line 3, before the assertion sign, is not a sign. -->
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{Syll} \mathpunct{.} \amp\amp \supset \vdash :. {\sim}q \supset r \mathpunct{.} r \supset p \mathpunct{.} \supset : {\sim}q \supset p :</mrow>
+            <mrow>\amp [\text{*2·6}] \amp\amp \qquad \supset : q \supset p \mathpunct{.} \supset \mathpunct{.} p \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{Exp} \mathpunct{.} \amp\amp \supset \vdash :: {\sim}q \supset r \mathpunct{.} \supset :. r \supset p \mathpunct{.} \supset : q \supset p \mathpunct{.} \supset \mathpunct{.} p :.</mrow>
+            <mrow>\amp [\text{Comm} \mathpunct{.} \text{Imp}] \amp\amp \qquad \supset :. q \supset p \mathpunct{.} r \supset p \mathpunct{.} \supset \mathpunct{.} p \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{Comm} \mathpunct{.} \amp\amp \supset \vdash :. q \supset p \mathpunct{.} r \supset p \mathpunct{.} \supset : {\sim}q \supset r \mathpunct{.} \supset \mathpunct{.} p :.</mrow>
+            <mrow>\amp [\text{*2·53} \mathpunct{.} \text{Syll}] \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·45 -->
+    <p xml:id="star-3-prop-3-45">
+        <md>
+            <mrow>\text{*3·45.}\quad \vdash :. p \supset q \mathpunct{.} \supset : p \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r</mrow>
+        </md>
+    </p>
+    <p>
+        This principle shows that we may multiply both sides of an implication
+        by a common factor; hence it is called by Peano the <q>principle of the factor.</q>
+        We shall refer to it as <q>Fact.</q> It is the analogue, for multiplication, of the
+        primitive proposition <xref ref="star-1-prop-1-6" text="custom">*1·6</xref>.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{Syll}\,\frac{{\sim}r}{r} \mathpunct{.} \amp\amp \supset \vdash :. p \supset q \mathpunct{.} \supset : q \supset {\sim}r \mathpunct{.} \supset \mathpunct{.} p \supset {\sim}r :</mrow>
+            <mrow>\amp [\text{Transp}] \amp\amp \qquad \supset : {\sim}(p \supset {\sim}r) \mathpunct{.} \supset \mathpunct{.} {\sim}(q \supset {\sim}r) :.</mrow>
+            <mrow>\amp [\text{Id} \mathpunct{.} (\text{*1·01} \mathpunct{.} \text{*3·01})] \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·47 -->
+    <p xml:id="star-3-prop-3-47">
+        <md>
+            <mrow>\text{*3·47.}\quad \vdash :. p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r \mathpunct{.} s</mrow>
+        </md>
+    </p>
+    <p>
+        This proposition, or rather its analogue for classes, was proved by Leibniz,
+        and evidently pleased him, since he calls it <q>præclarum theorema.</q><!-- Original: footnote *, printed inside the quotation, before its full stop ("theorema*."); PreTeXt allows no fn inside q --><fn><pubtitle>Philosophical works</pubtitle>, Gerhardt's edition, Vol. VII. p. 223.</fn>
+        <!-- The footnote prints the volume number in small capitals ("vii"). -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·26} \mathpunct{.} \amp\amp \supset \vdash :. p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : p \supset r :</mrow>
+            <mrow>\amp [\text{Fact}] \amp\amp \qquad \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r \mathpunct{.} q :</mrow>
+            <mrow>\amp [\text{*3·22}] \amp\amp \qquad \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r \tag{1}</mrow>
+            <!-- page 114 (PDF 166) -->
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·27} \mathpunct{.} \amp\amp \supset \vdash :. p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : q \supset s :</mrow>
+            <mrow>\amp [\text{Fact}] \amp\amp \qquad \supset : q \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} s \mathpunct{.} r :</mrow>
+            <mrow>\amp [\text{*3·22}] \amp\amp \qquad \supset : q \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} r \mathpunct{.} s \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*3·03} \mathpunct{.} \text{*2·83} \mathpunct{.} \amp\amp \supset</mrow>
+            <mrow>\amp \amp\amp \qquad \vdash :. p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r \mathpunct{.} s :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *3·48 -->
+    <p xml:id="star-3-prop-3-48">
+        <md>
+            <mrow>\text{*3·48.}\quad \vdash :. p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} r \vee s</mrow>
+        </md>
+    </p>
+    <p>
+        This theorem is the analogue of <xref ref="star-3-prop-3-47" text="custom">*3·47</xref>.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·26} \mathpunct{.} \amp\amp \supset \vdash :. p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : p \supset r :</mrow>
+            <mrow>\amp [\text{Sum}] \amp\amp \qquad \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} r \vee q :</mrow>
+            <mrow>\amp [\text{Perm}] \amp\amp \qquad \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} q \vee r \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·27} \mathpunct{.} \amp\amp \supset \vdash :. p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : q \supset s :</mrow>
+            <mrow>\amp [\text{Sum}] \amp\amp \qquad \supset : q \vee r \mathpunct{.} \supset \mathpunct{.} s \vee r :</mrow>
+            <mrow>\amp [\text{Perm}] \amp\amp \qquad \supset : q \vee r \mathpunct{.} \supset \mathpunct{.} r \vee s \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*2·83} \mathpunct{.} \amp\amp \supset</mrow>
+            <mrow>\amp \amp\amp \qquad \vdash :. p \supset r \mathpunct{.} q \supset s \mathpunct{.} \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} r \vee s :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
     </p>
 </chapter>
