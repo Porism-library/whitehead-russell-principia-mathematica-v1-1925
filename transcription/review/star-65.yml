@@ -1,0 +1,10 @@
+entry: star-65
+decisions:
+  - pdf_page: 467
+    where: "Summary of *65, paragraph after the display α = t‘x ∩ 1 . ≡ . α ⊂ t‘x . α = 1: 'The converse implication follows from *22·621.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The target is transcribed: source/entries/star-22.ptx has paragraphs xml:id star-22-prop-22-621. The plain text and its XREF comment are now <xref ref=\"star-22-prop-22-621\" text=\"custom\">*22·621</xref>. The printed text and the full stop are unchanged."
+summary: "The one finding was right. The prose reference to *22·621 on page 415 is now an xref, because its target in star-22 is transcribed. Nothing else changed."
