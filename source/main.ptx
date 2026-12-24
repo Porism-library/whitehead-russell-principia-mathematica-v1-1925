@@ -17,6 +17,8 @@
             \newcommand{\larrowstroke}{\mathrel{\mkern8mu{|}\mkern-13mu{\leftarrow}}}
             \newcommand{\uparrowstroke}{\mathrel{{\uparrow}\mkern-11.5mu{-}}}
             \newcommand{\msign}{\text{♂}}
+            \newcommand{\sm}{\mathrel{\mathrm{sm}}}
+            \newcommand{\smbar}{\mathrel{\overline{\mathrm{sm}}}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
         <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->
