@@ -225,7 +225,7 @@
                 <mrow>\vdash \mathpunct{.} \text{*24·104} \mathpunct{.} \text{*11·57} \mathpunct{.} \amp \supset \vdash \mathpunct{.} (x, y) \mathpunct{.} x \in \mathrm{V} \mathpunct{.} y \in \mathrm{V} \mathpunct{.}</mrow>
                 <mrow>\text{[*31·11]} \amp \supset \vdash \mathpunct{.} (x, y) \mathpunct{.} x \in \mathrm{V} \mathpunct{.} \mathrm{V} \mathrel{\breve{\in}} y \mathpunct{.}</mrow>
                 <mrow>\text{[*10·24]} \amp \supset \vdash : (x, y) : (\exists \alpha) \mathpunct{.} x \in \alpha \mathpunct{.} \alpha \mathrel{\breve{\in}} y :</mrow>
-                <mrow>\text{[*34·1]} \amp \supset \vdash : (x, y) : x \mathrel{({\in} | \breve{\in})} y :</mrow>
+                <mrow>\text{[*34·1]} \amp \supset \vdash : (x, y) : x \mathrel{{\in} | \breve{\in}} y :</mrow>
                 <mrow>\text{[*25·14]} \amp \supset \vdash \mathpunct{.} {\in} | \breve{\in} = \dot{V}</mrow>
             </md>
         </p>

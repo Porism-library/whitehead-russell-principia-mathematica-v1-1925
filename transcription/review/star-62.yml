@@ -1,0 +1,10 @@
+entry: star-62
+decisions:
+  - pdf_page: 448
+    where: "*62·24, Dem., line [*34·1]"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The page prints x ε|ε̆ y with no parentheses round ε|ε̆ (unlike *62·25 and *62·26). I removed the added parentheses and kept the relation spacing."
+summary: "The single finding was right: parentheses had been added round ε|ε̆ in the demonstration of *62·24 on PDF 448, and I removed them. Bash was not available, so I checked against the whole page image at 150 dpi and could not zoom in."
