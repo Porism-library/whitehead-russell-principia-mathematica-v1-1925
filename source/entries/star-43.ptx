@@ -1,8 +1,484 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *43. The Relations of a Relative Product to its Factors -->
 <chapter xml:id="star-43" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*43. THE RELATIONS OF A RELATIVE PRODUCT TO ITS FACTORS"; -->
+    <!-- the star number is the chapter's label. -->
     <title>The Relations of a Relative Product to its Factors</title>
-    <p>
-        Not yet transcribed (printed pages 324-326).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *38, *41 and *42: the      -->
+    <!-- relative product R | S with a single bar, the double bar R \Vert S (43·01); the relations of    -->
+    <!-- *38 written R | and | R with the plain bar; converse \breve{R}; the dotted s of a class of       -->
+    <!-- relations \dot{s}; Q \upharpoonright \alpha and \beta \upharpoonleft R; domain \mathrm{D},        -->
+    <!-- converse domain \convdom, field C; the inverted commas \text{‘}, \text{“} and the triple       -->
+    <!-- \text{‘‘‘}.  Each numbered definition or proposition after the rule on page 324 is a titled     -->
+    <!-- paragraphs element with the printed star number as its title and an xml:id star-43-prop-43-NNN; -->
+    <!-- PreTeXt numbers none.  The propositions restated in the Summary are plain paragraphs.  The       -->
+    <!-- labels (1), (2) of the demonstrations are hand tags.                                              -->
+
+    <!-- page 324 (PDF 376) -->
+    <!-- Original: unnumbered italic heading "Summary of *43.", running to the rule on page 324 -->
+    <paragraphs xml:id="star-43-summary">
+        <title>Summary of *43</title>
+        <p>
+            The purpose of the present number is to give certain propositions on the
+            relation which holds between <m>P</m> and <m>Q</m> whenever <m>P = Q | R</m>, or whenever
+            <m>P = R | Q</m>, or whenever <m>P = R | Q | S</m>, where <m>R</m> and <m>S</m> are fixed. In virtue of
+            the general definitions of <xref ref="star-38" text="custom">*38</xref>, these relations are respectively <m>| R</m>, <m>R |</m>, and
+            <m>(R |) | (| S)</m>. Such relations are of great utility both in cardinal and in ordinal
+            arithmetic; they are also much used in the theory of induction (<xref ref="part-2-section-e" text="custom">Part II,
+            Section E</xref>). In place of the notation <m>(R |) | (| S)</m>, which is cumbrous, we adopt
+            the more compact notation <m>R \Vert S</m>. If <m>\lambda</m> is a class of relations, <m>R |\text{“}\lambda</m> will be the
+            class of relations <m>R | P</m> where <m>P \in \lambda</m>, <m>| R\text{“}\lambda</m> will be the class of relations <m>P | R</m>
+            where <m>P \in \lambda</m>, and <m>(R \Vert S)\text{“}\lambda</m> will be the class of relations <m>R | P | S</m> where <m>P \in \lambda</m>.
+            These classes of relations are often required in subsequent work.
+        </p>
+        <p>
+            In virtue of our definitions, we have
+        </p>
+        <!-- Original: *43·112, stated in the summary -->
+        <p>
+            *43·112.
+            <md>
+                <mrow>\vdash \mathpunct{.} (R \Vert S)\text{‘}Q = R | Q | S</mrow>
+            </md>
+        </p>
+        <p>
+            The propositions most used in the present number (except such as merely
+            embody definitions) are the following:
+        </p>
+        <!-- Original: *43·302, stated in the summary -->
+        <p>
+            *43·302.
+            <md>
+                <mrow>\vdash \mathpunct{.} (P) \mathpunct{.} P \in \convdom\text{‘}(R \Vert S)</mrow>
+            </md>
+        </p>
+        <!-- Original: *43·411, stated in the summary -->
+        <p>
+            *43·411.
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{R}\text{‘‘‘}\convdom\text{“}\lambda = \convdom\text{“} | R\text{“}\lambda</mrow>
+            </md>
+        </p>
+        <!-- Original: *43·421, stated in the summary -->
+        <p>
+            *43·421.
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘} | R\text{“}\lambda = (\dot{s}\text{‘}\lambda) | R</mrow>
+            </md>
+        </p>
+        <p>
+            The remaining propositions are used seldom, but their uses, when they are
+            used, are important.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+    <!-- Original: *43·01 (definition) -->
+    <paragraphs xml:id="star-43-prop-43-01">
+        <title>*43·01</title>
+        <p>
+            <md>
+                <mrow>R \Vert S = (R |) | (| S) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            At a later stage (in *150<!-- XREF: *150, Volume II, not in this book -->) we shall introduce a simpler notation for the
+            special case of <m>R \Vert \breve{R}</m>. The following propositions are for the most part
+            immediate consequences of the definitions, and proofs are therefore usually
+            omitted.
+        </p>
+    </paragraphs>
+    <!-- Original: *43·1 -->
+    <paragraphs xml:id="star-43-prop-43-1">
+        <title>*43·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : P (R |) Q \mathpunct{.} \equiv \mathpunct{.} P = R | Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·101 -->
+    <paragraphs xml:id="star-43-prop-43-101">
+        <title>*43·101</title>
+        <p>
+            <md>
+                <mrow>\vdash : P (| R) Q \mathpunct{.} \equiv \mathpunct{.} P = Q | R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·102 -->
+    <paragraphs xml:id="star-43-prop-43-102">
+        <title>*43·102</title>
+        <p>
+            <md>
+                <mrow>\vdash : P (R \Vert S) Q \mathpunct{.} \equiv \mathpunct{.} P = R | Q | S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·11 -->
+    <paragraphs xml:id="star-43-prop-43-11">
+        <title>*43·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R |\text{‘}Q = R | Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·111 -->
+    <paragraphs xml:id="star-43-prop-43-111">
+        <title>*43·111</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} | R\text{‘}Q = Q | R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·112 -->
+    <paragraphs xml:id="star-43-prop-43-112">
+        <title>*43·112</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R \Vert S)\text{‘}Q = R | Q | S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·12 -->
+    <paragraphs xml:id="star-43-prop-43-12">
+        <title>*43·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! R |\text{‘}Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 325 (PDF 377) -->
+    <!-- Original: *43·121 -->
+    <paragraphs xml:id="star-43-prop-43-121">
+        <title>*43·121</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! | R\text{‘}Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·122 -->
+    <paragraphs xml:id="star-43-prop-43-122">
+        <title>*43·122</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! (R \Vert S)\text{‘}Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·2 -->
+    <paragraphs xml:id="star-43-prop-43-2">
+        <title>*43·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R |) | (S |) = (R | S) |</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*43·1} \mathpunct{.} \supset \vdash : L \{(R |) | (S |)\} N \mathpunct{.} \amp \equiv \mathpunct{.} (\exists M) \mathpunct{.} L = R | M \mathpunct{.} M = S | N \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195 . *34·21]} \amp \equiv \mathpunct{.} L = R | S | N \mathpunct{.}</mrow>
+                <mrow>\text{[*43·1]} \amp \equiv \mathpunct{.} L \{(R | S) |\} N : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·201 -->
+    <paragraphs xml:id="star-43-prop-43-201">
+        <title>*43·201</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (| R) | (| S) = | (S | R) \qquad \text{[Proof as in *43·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·202 -->
+    <paragraphs xml:id="star-43-prop-43-202">
+        <title>*43·202</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (| R) | (S |) = (S |) | (| R) = S \Vert R \qquad \text{[Proof as in *43·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·21 -->
+    <paragraphs xml:id="star-43-prop-43-21">
+        <title>*43·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P \Vert Q) | (R |) = (P | R) \Vert Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·211 -->
+    <paragraphs xml:id="star-43-prop-43-211">
+        <title>*43·211</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R |) | (P \Vert Q) = (R | P) \Vert Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·212 -->
+    <paragraphs xml:id="star-43-prop-43-212">
+        <title>*43·212</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P \Vert Q) | (| R) = P \Vert (R | Q)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·213 -->
+    <paragraphs xml:id="star-43-prop-43-213">
+        <title>*43·213</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (| R) | (P \Vert Q) = P \Vert (Q | R)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·22 -->
+    <paragraphs xml:id="star-43-prop-43-22">
+        <title>*43·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P \Vert Q) | (R \Vert S) = (P | R) \Vert (S | Q)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·3 -->
+    <paragraphs xml:id="star-43-prop-43-3">
+        <title>*43·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P) \mathpunct{.} P \in \convdom\text{‘}R | \qquad \text{[*43·12 . *33·43]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·301 -->
+    <paragraphs xml:id="star-43-prop-43-301">
+        <title>*43·301</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P) \mathpunct{.} P \in \convdom\text{‘} | R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·302 -->
+    <paragraphs xml:id="star-43-prop-43-302">
+        <title>*43·302</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P) \mathpunct{.} P \in \convdom\text{‘}(R \Vert S)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·31 -->
+    <paragraphs xml:id="star-43-prop-43-31">
+        <title>*43·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P \upharpoonright \convdom\text{‘}R | = P \upharpoonright C\text{‘}R | = P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*43·12} \mathpunct{.} \text{*33·431} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \convdom\text{‘}P \subset \convdom\text{‘}R | \tag{1}</mrow>
+                <mrow>\text{[*33·161]} \amp \supset \vdash \mathpunct{.} \convdom\text{‘}P \subset C\text{‘}R | \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*35·452} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·311 -->
+    <paragraphs xml:id="star-43-prop-43-311">
+        <title>*43·311</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P \upharpoonright \convdom\text{‘} | R = P \upharpoonright C\text{‘} | R = P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·312 -->
+    <paragraphs xml:id="star-43-prop-43-312">
+        <title>*43·312</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P \upharpoonright \convdom\text{‘}(R \Vert S) = P \upharpoonright C\text{‘}(R \Vert S) = P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·34 -->
+    <paragraphs xml:id="star-43-prop-43-34">
+        <title>*43·34</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R |\text{‘}R = | R\text{‘}R = R^2 \qquad \text{[*43·11·111]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·4 -->
+    <paragraphs xml:id="star-43-prop-43-4">
+        <title>*43·4</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R\text{“}\mathrm{D}\text{‘}P = \mathrm{D}\text{‘}R |\text{‘}P \qquad \text{[*37·32 . *43·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·401 -->
+    <paragraphs xml:id="star-43-prop-43-401">
+        <title>*43·401</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{R}\text{“}\convdom\text{‘}P = \convdom\text{‘} | R\text{‘}P \qquad \text{[*37·32 . *43·101]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·41 -->
+    <paragraphs xml:id="star-43-prop-43-41">
+        <title>*43·41</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R\text{‘‘‘}\mathrm{D}\text{“}\lambda = \mathrm{D}\text{“}R |\text{“}\lambda \qquad \text{[*43·4 . *37·355]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·411 -->
+    <paragraphs xml:id="star-43-prop-43-411">
+        <title>*43·411</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{R}\text{‘‘‘}\convdom\text{“}\lambda = \convdom\text{“} | R\text{“}\lambda \qquad \text{[*43·401 . *37·355]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·42 -->
+    <paragraphs xml:id="star-43-prop-43-42">
+        <title>*43·42</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}R |\text{“}\lambda = R | \dot{s}\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*41·11} \mathpunct{.} \text{*37·1} \mathpunct{.} \text{*43·1} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. x (\dot{s}\text{‘}R |\text{“}\lambda) z \mathpunct{.} \amp \equiv : (\exists T) \mathpunct{.} T \in \lambda \mathpunct{.} x (R | T) z :</mrow>
+                <mrow>\text{[*34·1]} \amp \equiv : (\exists T) : T \in \lambda : (\exists y) \mathpunct{.} xRy \mathpunct{.} yTz :</mrow>
+                <mrow>\text{[*11·6]} \amp \equiv : (\exists y) : xRy : (\exists T) \mathpunct{.} T \in \lambda \mathpunct{.} yTz :</mrow>
+                <mrow>\text{[*41·11 . *34·1]} \amp \equiv : x (R | \dot{s}\text{‘}\lambda) z :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 326 (PDF 378) -->
+    <!-- Original: *43·421 -->
+    <paragraphs xml:id="star-43-prop-43-421">
+        <title>*43·421</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘} | R\text{“}\lambda = (\dot{s}\text{‘}\lambda) | R \qquad \text{[Proof as in *43·42]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·43 -->
+    <paragraphs xml:id="star-43-prop-43-43">
+        <title>*43·43</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}(R \Vert S)\text{“}\lambda = (R \Vert S)\text{‘}\dot{s}\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·33} \mathpunct{.} \supset \vdash \mathpunct{.} \dot{s}\text{‘}(R \Vert S)\text{“}\lambda \amp = \dot{s}\text{‘}R |\text{“} | S\text{“}\lambda</mrow>
+                <mrow>\text{[*43·42]} \amp = R | (\dot{s}\text{‘} | S\text{“}\lambda)</mrow>
+                <mrow>\text{[*43·421]} \amp = R | \dot{s}\text{‘}\lambda | S</mrow>
+                <mrow>\text{[*43·112]} \amp = (R \Vert S)\text{‘}\dot{s}\text{‘}\lambda \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·48 -->
+    <paragraphs xml:id="star-43-prop-43-48">
+        <title>*43·48</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}P \subset \alpha \mathpunct{.} \supset \mathpunct{.} Q |\text{‘}P = (Q \upharpoonright \alpha) |\text{‘}P \qquad \text{[*35·481]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·481 -->
+    <paragraphs xml:id="star-43-prop-43-481">
+        <title>*43·481</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}P \subset \beta \mathpunct{.} \supset \mathpunct{.} | R\text{‘}P = | (\beta \upharpoonleft R)\text{‘}P \qquad \text{[*35·48]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·49 -->
+    <paragraphs xml:id="star-43-prop-43-49">
+        <title>*43·49</title>
+        <p>
+            <md>
+                <mrow>\vdash : s\text{‘}\mathrm{D}\text{“}\lambda \subset \alpha \mathpunct{.} \supset \mathpunct{.} (Q |) \upharpoonright \lambda = \{(Q \upharpoonright \alpha) |\} \upharpoonright \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·43} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \supset : P \in \lambda \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}P \subset \alpha \mathpunct{.} \amp</mrow>
+                <mrow>\text{[*43·48]} \amp \supset \mathpunct{.} Q |\text{‘}P = \{(Q \upharpoonright \alpha) |\}\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*35·71} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·491 -->
+    <paragraphs xml:id="star-43-prop-43-491">
+        <title>*43·491</title>
+        <p>
+            <md>
+                <mrow>\vdash : s\text{‘}\convdom\text{“}\lambda \subset \beta \mathpunct{.} \supset \mathpunct{.} (| R) \upharpoonright \lambda = \{| (\beta \upharpoonleft R)\} \upharpoonright \lambda \qquad \text{[Proof as in *43·49]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·5 -->
+    <paragraphs xml:id="star-43-prop-43-5">
+        <title>*43·5</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash : \mathrm{D}\text{‘}P \subset \alpha \mathpunct{.} \convdom\text{‘}P \subset \beta \mathpunct{.} \supset \mathpunct{.} (Q \Vert R)\text{‘}P = \{(Q \upharpoonright \alpha) \Vert (\beta \upharpoonleft R)\}\text{‘}P</mrow>
+                <mrow>\amp \text{[*35·48·481 . *43·112]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *43·51 -->
+    <paragraphs xml:id="star-43-prop-43-51">
+        <title>*43·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : s\text{‘}\mathrm{D}\text{“}\lambda \subset \alpha \mathpunct{.} s\text{‘}\convdom\text{“}\lambda \subset \beta \mathpunct{.} \supset \mathpunct{.} (Q \Vert R) \upharpoonright \lambda = \{(Q \upharpoonright \alpha) \Vert (\beta \upharpoonleft R)\} \upharpoonright \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- After "⊃" before "D‘P" in the first line the page prints a low, comma-like mark; read as the dot, as in *43·49. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·43} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \supset : P \in \lambda \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}P \subset \alpha \mathpunct{.} \convdom\text{‘}P \subset \beta \mathpunct{.} \amp</mrow>
+                <mrow>\text{[*43·5]} \amp \supset \mathpunct{.} (Q \Vert R)\text{‘}P = \{(Q \upharpoonright \alpha) \Vert (\beta \upharpoonleft R)\}\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*35·71} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is used in the proof of *74·773<!-- XREF: *74·773, proposition in star-74, not yet transcribed -->.
+        </p>
+    </paragraphs>
 </chapter>
