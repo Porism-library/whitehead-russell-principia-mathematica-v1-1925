@@ -944,6 +944,7 @@
                 <mrow>\vdash \mathpunct{.} \text{*63·38·18} \mathpunct{.} \text{*10·11·23·35} \mathpunct{.} \supset \vdash : \alpha \in t_0\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} t\text{‘}t_1\text{‘}\kappa \amp = t\text{‘}t_0\text{‘}\alpha</mrow>
                 <mrow>\text{[*63·19]} \amp = t\text{‘}\alpha</mrow>
                 <mrow>\text{[*63·11]} \amp = t_0\text{‘}\kappa \tag{1}</mrow>
+                <!-- PDF 458: the page prints "*63:18" here, a colon for the decimal point (a printer's slip); read *63·18. -->
                 <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \text{*63·18} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
             </md>
         </p>

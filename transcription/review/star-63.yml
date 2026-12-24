@@ -1,0 +1,17 @@
+entry: star-63
+decisions:
+  - pdf_page: 457
+    where: "*63·34, Dem., line [*53·02] (= α ∪ − α)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed, the last letter looks like σ, whether it is a worn α or a σ printed by mistake. Only α makes sense: the line before has s‘ι‘α ∪ − s‘ι‘α, and *53·02 gives s‘ι‘α = α. The file reads α, and its comment already records what the page shows."
+  - pdf_page: 458
+    where: "*63·383, Dem., last line (*63·18)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page does print \"*63:18\" with a colon (zoom confirms). It is a printer's slip for the decimal point. The reference stays *63·18, and a comment now records what the page prints."
+summary: "Two low-confidence findings settled. The σ-shaped α in *63·34 is rejected: the file's reading and comment already cover it. The colon printed in \"*63:18\" in *63·383 was real, so a comment now records it and the reference stays *63·18."
