@@ -55,7 +55,7 @@
             Consider <m>y \in \alpha</m>. If <m>\alpha = t\text{‘}x \cap 1</m>, <m>y \in \alpha \mathpunct{.} \equiv \mathpunct{.} y \in t\text{‘}x \mathpunct{.} y \in 1</m>. But we have <m>(y) \mathpunct{.} y \in t\text{‘}x</m>.
             Hence <m>y \in \alpha \mathpunct{.} \equiv \mathpunct{.} y \in 1</m>, whence <m>\alpha = 1</m>. Also if <m>\alpha = t\text{‘}x \cap 1</m>, of course <m>\alpha \subset t\text{‘}x</m>.
             Thus <m>\alpha = t\text{‘}x \cap 1 \mathpunct{.} \supset \mathpunct{.} \alpha \subset t\text{‘}x \mathpunct{.} \alpha = 1</m>. The converse implication follows from
-            *22·621.<!-- XREF: *22·621, in star-22 --> The reason for the proposition is that a symbol such as <q>1,</q> if it
+            <xref ref="star-22-prop-22-621" text="custom">*22·621</xref>. The reason for the proposition is that a symbol such as <q>1,</q> if it
             occurs in such a proposition as <m>\alpha = t\text{‘}x \cap 1</m>, must, for significance, be determined
             as meaning that 1 which is of the same type as <m>\alpha</m>, <em>i.e.</em> the class of all
             unit classes which are of the same type as members of <m>\alpha</m>. And similarly,
