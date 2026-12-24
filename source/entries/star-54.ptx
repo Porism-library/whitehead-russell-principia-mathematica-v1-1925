@@ -1,8 +1,678 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *54. Cardinal Couples -->
 <chapter xml:id="star-54" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*54. CARDINAL COUPLES"; the star number is the chapter's label. -->
     <title>Cardinal Couples</title>
-    <p>
-        Not yet transcribed (printed pages 359-365).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *52 and *53: the unit     -->
+    <!-- class \iota\text{‘}x, the plural \iota\text{“}\alpha; membership \in, its negation             -->
+    <!-- \sim\in (printed ~ε); \neq for the old not-equal sign (= with a vertical stroke); the         -->
+    <!-- abstract \hat{\alpha}; Hp as \mathrm{Hp}.  Each numbered proposition after the rule on page   -->
+    <!-- 359 is a titled paragraphs element with the printed star number as its title and an xml:id    -->
+    <!-- star-54-prop-54-NNN; PreTeXt numbers none.  The propositions restated in the Summary are      -->
+    <!-- plain paragraphs.  The labels (1), (2), ... of the demonstrations are hand tags.              -->
+
+    <!-- page 359 (PDF 411) -->
+    <!-- Original: unnumbered italic heading "Summary of *54.", running to the rule on page 359 -->
+    <paragraphs xml:id="star-54-summary">
+        <title>Summary of *54</title>
+        <p>
+            Couples are of two kinds, namely (1) <m>\iota\text{‘}x \cup \iota\text{‘}y</m>, in which there is no order
+            as between <m>x</m> and <m>y</m>, and (2) <m>\iota\text{‘}x \uparrow \iota\text{‘}y</m>, in which there is an order. We may
+            distinguish these two kinds of couples as cardinal and ordinal respectively,
+            since (as will be shown hereafter) the class of all couples of the form <m>\iota\text{‘}x \cup \iota\text{‘}y</m>
+            (where <m>x \neq y</m>) is the cardinal number 2, while the class of all couples of the
+            form <m>\iota\text{‘}x \uparrow \iota\text{‘}y</m> (where <m>x \neq y</m>) is the ordinal number 2, to which, for the sake of
+            distinction, we assign the symbol <q><m>2_r</m>,</q> where the suffix <q><m>r</m></q> stands for
+            <q>relational,</q> because the ordinal 2 is a class of relations. In the present and
+            the following numbers, we shall define 2 and <m>2_r</m> as the classes of cardinal and
+            ordinal couples respectively, leaving it to a later stage to show that 2 and <m>2_r</m>,
+            so defined, are respectively a cardinal and an ordinal number. An ordinal
+            couple will also be called an <em>ordered</em> couple or a <em>couple with sense</em>. Thus a
+            couple with sense is a couple of which one comes first and the other second.
+        </p>
+        <p>
+            We introduce here the cardinal number 0, defined as <m>\iota\text{‘}\Lambda</m>. That 0 so
+            defined is a cardinal number, will be proved at a later stage; for the present,
+            we postpone the proof that 0 so defined has the arithmetical properties of
+            zero.
+        </p>
+        <p>
+            Cardinal couples are much less important, even in cardinal arithmetic,
+            than ordinal couples, which will be considered in the two following numbers
+            (<xref ref="star-55" text="custom">*55</xref> and <xref ref="star-56" text="custom">*56</xref>). It is necessary, however, to prove some of the properties of
+            cardinal couples, and this will be done in the present number. Some properties
+            of cardinal couples which have been already proved are here repeated for
+            convenience of reference. The definitions of 0 and 2 are:
+        </p>
+        <!-- Original: *54·01, stated in the summary -->
+        <p>
+            *54·01.
+            <md>
+                <mrow>0 = \iota\text{‘}\Lambda \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <!-- Original: *54·02, stated in the summary -->
+        <p>
+            *54·02.
+            <md>
+                <mrow>2 = \hat{\alpha} \{(\exists x, y) \mathpunct{.} x \neq y \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            Most of the propositions of the present number, except those that merely
+            embody the definitions (<xref ref="star-54-prop-54-1" text="custom">*54·1</xref><xref ref="star-54-prop-54-101" text="custom">·101</xref><xref ref="star-54-prop-54-102" text="custom">·102</xref>), are used very seldom. The following
+            are among the most important.
+        </p>
+        <!-- Original: *54·26, stated in the summary -->
+        <p>
+            *54·26.
+            <md>
+                <mrow>\vdash : \iota\text{‘}x \cup \iota\text{‘}y \in 2 \mathpunct{.} \equiv \mathpunct{.} x \neq y</mrow>
+            </md>
+        </p>
+        <!-- Original: *54·3, stated in the summary -->
+        <p>
+            *54·3.
+            <md>
+                <mrow>\vdash \mathpunct{.} 2 = \hat{\alpha} \{(\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} \alpha - \iota\text{‘}x \in 1\}</mrow>
+            </md>
+        </p>
+        <!-- Original: *54·4, stated in the summary -->
+        <p>
+            *54·4.
+            <md>
+                <mrow>\vdash :. \beta \subset \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \equiv : \beta = \Lambda \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}x \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}y \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}x \cup \iota\text{‘}y</mrow>
+            </md>
+        </p>
+        <!-- Original: *54·53, stated in the summary -->
+        <p>
+            *54·53.
+            <md>
+                <mrow>\vdash : \alpha \in 2 \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y</mrow>
+            </md>
+        </p>
+        <!-- Original: *54·56, stated in the summary -->
+        <p>
+            *54·56.
+            <md>
+                <mrow>\vdash : \alpha \sim\in 0 \cup 1 \cup 2 \mathpunct{.} \equiv \mathpunct{.} (\exists x, y, z) \mathpunct{.} x, y, z \in \alpha \mathpunct{.} x \neq y \mathpunct{.} x \neq z \mathpunct{.} y \neq z</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+
+    <!-- page 360 (PDF 412) -->
+    <!-- Original: *54·01 (definition) -->
+    <paragraphs xml:id="star-54-prop-54-01">
+        <title>*54·01</title>
+        <p>
+            <md>
+                <mrow>0 = \iota\text{‘}\Lambda \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·02 (definition) -->
+    <paragraphs xml:id="star-54-prop-54-02">
+        <title>*54·02</title>
+        <p>
+            <md>
+                <mrow>2 = \hat{\alpha} \{(\exists x, y) \mathpunct{.} x \neq y \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·1 -->
+    <paragraphs xml:id="star-54-prop-54-1">
+        <title>*54·1</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} 0 = \iota\text{‘}\Lambda \qquad \text{[(*54·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·101 -->
+    <paragraphs xml:id="star-54-prop-54-101">
+        <title>*54·101</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in 2 \mathpunct{.} \equiv \mathpunct{.} (\exists x, y) \mathpunct{.} x \neq y \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y \qquad \text{[(*54·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·102 -->
+    <paragraphs xml:id="star-54-prop-54-102">
+        <title>*54·102</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in 0 \mathpunct{.} \equiv \mathpunct{.} \alpha = \Lambda \qquad \text{[*54·1]}</mrow>
+            </md>
+        </p>
+        <p>
+            The two following propositions have already occurred in <xref ref="star-51" text="custom">*51</xref>, but are here
+            repeated, because they belong to the subject of the present number.
+        </p>
+    </paragraphs>
+    <!-- Original: *54·21 -->
+    <paragraphs xml:id="star-54-prop-54-21">
+        <title>*54·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}x \cup \iota\text{‘}z \mathpunct{.} \equiv \mathpunct{.} y = z \qquad \text{[*51·41]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·22 -->
+    <paragraphs xml:id="star-54-prop-54-22">
+        <title>*54·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}z \cup \iota\text{‘}w \mathpunct{.} \equiv : x = z \mathpunct{.} y = w \mathpunct{.} \vee \mathpunct{.} x = w \mathpunct{.} y = z \qquad \text{[*51·43]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·25 -->
+    <paragraphs xml:id="star-54-prop-54-25">
+        <title>*54·25</title>
+        <p>
+            <md>
+                <mrow>\vdash : \iota\text{‘}x \cup \iota\text{‘}y \in 1 \mathpunct{.} \equiv \mathpunct{.} x = y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*52·46·1} \mathpunct{.} \text{*22·58} \mathpunct{.} \supset \vdash : \iota\text{‘}x \cup \iota\text{‘}y \in 1 \mathpunct{.} \amp \supset \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}x \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*20·23]} \amp \supset \mathpunct{.} \iota\text{‘}x = \iota\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*22·56} \mathpunct{.} \supset \vdash : \iota\text{‘}x = \iota\text{‘}y \mathpunct{.} \amp \supset \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*52·22]} \amp \supset \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y \in 1 \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash : \iota\text{‘}x \cup \iota\text{‘}y \in 1 \mathpunct{.} \amp \equiv \mathpunct{.} \iota\text{‘}x = \iota\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*51·23]} \amp \equiv \mathpunct{.} x = y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·26 -->
+    <paragraphs xml:id="star-54-prop-54-26">
+        <title>*54·26</title>
+        <p>
+            <md>
+                <mrow>\vdash : \iota\text{‘}x \cup \iota\text{‘}y \in 2 \mathpunct{.} \equiv \mathpunct{.} x \neq y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*54·101} \mathpunct{.} \supset \vdash :: \iota\text{‘}x \cup \iota\text{‘}y \in 2 \mathpunct{.} \amp</mrow>
+                <mrow>\amp \equiv :. (\exists z, w) \mathpunct{.} z \neq w \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}z \cup \iota\text{‘}w :.</mrow>
+                <mrow>\text{[*54·22]} \amp \equiv :. (\exists z, w) : z \neq w : x = z \mathpunct{.} y = w \mathpunct{.} \vee \mathpunct{.} x = w \mathpunct{.} y = z :.</mrow>
+                <mrow>\text{[*4·4.*11·41]} \amp \equiv :. (\exists z, w) \mathpunct{.} z \neq w \mathpunct{.} x = z \mathpunct{.} y = w \mathpunct{.} \vee \mathpunct{.} (\exists z, w) \mathpunct{.} z \neq w \mathpunct{.} x = w \mathpunct{.} y = z :.</mrow>
+                <mrow>\text{[*13·22]} \amp \equiv :. x \neq y \mathpunct{.} \vee \mathpunct{.} y \neq x :.</mrow>
+                <mrow>\text{[*13·16]} \amp \equiv :. x \neq y :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·27 -->
+    <paragraphs xml:id="star-54-prop-54-27">
+        <title>*54·27</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y \in 1 \cup 2 \qquad \text{[*54·25·26]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·271 -->
+    <paragraphs xml:id="star-54-prop-54-271">
+        <title>*54·271</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} 1 \cup 2 = \hat{\alpha} \{(\exists x, y) \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·42} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \equiv : x = y \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \vee \mathpunct{.} x \neq y \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·341·41} \mathpunct{.} \supset \vdash :. (\exists x, y) \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \amp</mrow>
+                <mrow>\amp \equiv : (\exists x, y) \mathpunct{.} x = y \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \vee \mathpunct{.} (\exists x, y) \mathpunct{.} x \neq y \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y :</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv : (\exists x) \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}x \mathpunct{.} \vee \mathpunct{.} (\exists x, y) \mathpunct{.} x \neq y \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y :</mrow>
+                <mrow>\text{[*22·56]} \amp \equiv : (\exists x) \mathpunct{.} \alpha = \iota\text{‘}x \mathpunct{.} \vee \mathpunct{.} (\exists x, y) \mathpunct{.} x \neq y \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y :</mrow>
+                <mrow>\text{[*52·1.*54·101]} \amp \equiv : \alpha \in 1 \mathpunct{.} \vee \mathpunct{.} \alpha \in 2 :</mrow>
+                <mrow>\text{[*22·34]} \amp \equiv : \alpha \in 1 \cup 2 :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 361 (PDF 413) -->
+    <!-- Original: *54·3 -->
+    <paragraphs xml:id="star-54-prop-54-3">
+        <title>*54·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} 2 = \hat{\alpha} \{(\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} \alpha - \iota\text{‘}x \in 1\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*52·1} \mathpunct{.} \text{*10·35} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : (\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} \alpha - \iota\text{‘}x \in 1 \mathpunct{.} \amp \equiv \mathpunct{.} (\exists x, y) \mathpunct{.} x \in \alpha \mathpunct{.} \alpha - \iota\text{‘}x = \iota\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\left[\text{*51·22}\, \dfrac{\iota\text{‘}y, \alpha}{\alpha, \beta}\right] \amp \equiv \mathpunct{.} (\exists x, y) \mathpunct{.} \iota\text{‘}x \cap \iota\text{‘}y = \Lambda \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y = \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*51·231.*54·101]} \amp \equiv \mathpunct{.} \alpha \in 2 : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·4 -->
+    <paragraphs xml:id="star-54-prop-54-4">
+        <title>*54·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \beta \subset \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \equiv : \beta = \Lambda \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}x \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}y \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}x \cup \iota\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In the line "⊢ . (2) . (3) . *3·48 . ⊃" the point after (2) is printed low, like a comma; read as a point. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·2} \mathpunct{.} \amp \supset \vdash : x, y \in \beta \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y \subset \beta :</mrow>
+                <mrow>\text{[Fact]} \amp \supset \vdash : \beta \subset \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} x, y \in \beta \mathpunct{.} \supset \mathpunct{.} \beta \subset \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y \subset \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*22·41]} \amp \qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \beta = \iota\text{‘}x \cup \iota\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*51·25} \mathpunct{.} \amp \supset \vdash :. \beta \subset \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} y \sim\in \beta \mathpunct{.} \supset : \beta \subset \iota\text{‘}x :</mrow>
+                <mrow>\text{[*51·401]} \amp \qquad\qquad\qquad\qquad\qquad \supset : \beta = \Lambda \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}x \tag{2}</mrow>
+                <mrow>\text{Similarly} \amp \vdash :. \beta \subset \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} x \sim\in \beta \mathpunct{.} \supset : \beta = \Lambda \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}y \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*3·48} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \beta \subset \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \sim (x, y \in \beta) \mathpunct{.} \supset : \beta = \Lambda \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}x \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}y \amp \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \text{*34·8} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \beta \subset \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset : \beta = \Lambda \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}x \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}y \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}x \cup \iota\text{‘}y \amp \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*24·12} \mathpunct{.} \text{*22·58·42} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \beta = \Lambda \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}x \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}y \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}x \cup \iota\text{‘}y : \supset \mathpunct{.} \beta \subset \iota\text{‘}x \cup \iota\text{‘}y \amp \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (5) \mathpunct{.} (6) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition shows that a class contained in a couple is either the
+            null-class or a unit class or the couple itself, whence it will follow that 0 and
+            1 are the only numbers which are less than 2.
+        </p>
+    </paragraphs>
+    <!-- Original: *54·41 -->
+    <paragraphs xml:id="star-54-prop-54-41">
+        <title>*54·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \alpha \in 2 \mathpunct{.} \supset :. \beta \subset \alpha \mathpunct{.} \supset : \beta = \Lambda \mathpunct{.} \vee \mathpunct{.} \beta \in 1 \mathpunct{.} \vee \mathpunct{.} \beta \in 2</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- "[11·11·35]" is printed without the star; and line (3) has ":. β ⊂ α : β = Λ" with no ⊃ -->
+            <!-- after "β ⊂ α"; both kept as printed.                                                  -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*52·1} \mathpunct{.} \supset \vdash :. \beta = \iota\text{‘}x \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}y : \supset \mathpunct{.} \beta \in 1 \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*54·26} \mathpunct{.} \supset \vdash :. x \neq y \mathpunct{.} \supset : \beta = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset \mathpunct{.} \beta \in 2 \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*54·4} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: x \neq y \mathpunct{.} \supset :. \beta \subset \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset : \beta = \Lambda \mathpunct{.} \vee \mathpunct{.} \beta \in 1 \mathpunct{.} \vee \mathpunct{.} \beta \in 2 :: \amp</mrow>
+                <mrow>\text{[*13·12]} \supset \vdash :: \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} x \neq y \mathpunct{.} \supset :. \beta \subset \alpha \mathpunct{.} \supset : \beta = \Lambda \mathpunct{.} \vee \mathpunct{.} \beta \in 1 \mathpunct{.} \vee \mathpunct{.} \beta \in 2 :: \amp</mrow>
+                <mrow>\text{[11·11·35]} \supset \amp</mrow>
+                <mrow>\vdash :. (\exists x, y) \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} x \neq y \mathpunct{.} \supset :. \beta \subset \alpha : \beta = \Lambda \mathpunct{.} \vee \mathpunct{.} \beta \in 1 \mathpunct{.} \vee \mathpunct{.} \beta \in 2 \amp \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*54·101} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·411 -->
+    <paragraphs xml:id="star-54-prop-54-411">
+        <title>*54·411</title>
+        <p>
+            <!-- A faint speck stands above and to the right of the second ∪; read as a plain ∪ (a sum of classes). -->
+            <md>
+                <mrow>\vdash :. \alpha \in 2 \mathpunct{.} \supset : \beta \subset \alpha \mathpunct{.} \supset \mathpunct{.} \beta \in 0 \cup 1 \cup 2 \qquad \text{[*54·41·102]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 362 (PDF 414) -->
+    <!-- Original: *54·42 -->
+    <paragraphs xml:id="star-54-prop-54-42">
+        <title>*54·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \alpha \in 2 \mathpunct{.} \supset :. \beta \subset \alpha \mathpunct{.} \exists ! \beta \mathpunct{.} \beta \neq \alpha \mathpunct{.} \equiv \mathpunct{.} \beta \in \iota\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*54·4} \mathpunct{.} \supset \vdash :: \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset :. \amp</mrow>
+                <mrow>\beta \subset \alpha \mathpunct{.} \exists ! \beta \mathpunct{.} \amp \equiv : \beta = \Lambda \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}x \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}y \mathpunct{.} \vee \mathpunct{.} \beta = \alpha : \exists ! \beta :</mrow>
+                <mrow>\text{[*24·53·56.*51·161]} \amp \equiv : \beta = \iota\text{‘}x \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}y \mathpunct{.} \vee \mathpunct{.} \beta = \alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*54·25} \mathpunct{.} \text{Transp} \mathpunct{.} \text{*52·22} \mathpunct{.} \supset \vdash : x \neq y \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y \neq \iota\text{‘}x \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y \neq \iota\text{‘}y : \amp</mrow>
+                <mrow>\text{[*13·12]} \quad \supset \vdash : \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} x \neq y \mathpunct{.} \supset \mathpunct{.} \alpha \neq \iota\text{‘}x \mathpunct{.} \alpha \neq \iota\text{‘}y \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :: \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} x \neq y \mathpunct{.} \supset :. \amp</mrow>
+                <mrow>\beta \subset \alpha \mathpunct{.} \exists ! \beta \mathpunct{.} \beta \neq \alpha \mathpunct{.} \amp \equiv : \beta = \iota\text{‘}x \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*51·235]} \amp \equiv : (\exists z) \mathpunct{.} z \in \alpha \mathpunct{.} \beta = \iota\text{‘}z :</mrow>
+                <mrow>\text{[*37·6]} \amp \equiv : \beta \in \iota\text{“}\alpha \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*11·11·35} \mathpunct{.} \text{*54·101} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·43 -->
+    <paragraphs xml:id="star-54-prop-54-43">
+        <title>*54·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha, \beta \in 1 \mathpunct{.} \supset : \alpha \cap \beta = \Lambda \mathpunct{.} \equiv \mathpunct{.} \alpha \cup \beta \in 2</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*54·26} \mathpunct{.} \supset \vdash :. \alpha = \iota\text{‘}x \mathpunct{.} \beta = \iota\text{‘}y \mathpunct{.} \supset : \alpha \cup \beta \in 2 \mathpunct{.} \amp \equiv \mathpunct{.} x \neq y \mathpunct{.}</mrow>
+                <mrow>\text{[*51·231]} \amp \equiv \mathpunct{.} \iota\text{‘}x \cap \iota\text{‘}y = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*13·12]} \amp \equiv \mathpunct{.} \alpha \cap \beta = \Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·35} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. (\exists x, y) \mathpunct{.} \alpha = \iota\text{‘}x \mathpunct{.} \beta = \iota\text{‘}y \mathpunct{.} \supset : \alpha \cup \beta \in 2 \mathpunct{.} \amp \equiv \mathpunct{.} \alpha \cap \beta = \Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*11·54} \mathpunct{.} \text{*52·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+        <p>
+            From this proposition it will follow, when arithmetical addition has been
+            defined, that <m>1 + 1 = 2</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *54·44 -->
+    <paragraphs xml:id="star-54-prop-54-44">
+        <title>*54·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :. z, w \in \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset_{z,w} \mathpunct{.} \phi(z, w) : \equiv \mathpunct{.} \phi(x, x) \mathpunct{.} \phi(x, y) \mathpunct{.} \phi(y, x) \mathpunct{.} \phi(y, y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·234} \mathpunct{.} \text{*11·62} \mathpunct{.} \supset \vdash :. z, w \in \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset_{z,w} \mathpunct{.} \phi(z, w) : \equiv : \amp</mrow>
+                <mrow>\amp z \in \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset_{z} \mathpunct{.} \phi(z, x) \mathpunct{.} \phi(z, y) :</mrow>
+                <mrow>\text{[*51·234.*10·29]} \amp \equiv : \phi(x, x) \mathpunct{.} \phi(x, y) \mathpunct{.} \phi(y, x) \mathpunct{.} \phi(y, y) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·441 -->
+    <paragraphs xml:id="star-54-prop-54-441">
+        <title>*54·441</title>
+        <p>
+            <md>
+                <mrow>\vdash :: z, w \in \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} z \neq w \mathpunct{.} \supset_{z,w} \mathpunct{.} \phi(z, w) : \equiv :. x = y : \vee : \phi(x, y) \mathpunct{.} \phi(y, x)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The demonstration ends without ". ⊃ ⊢ . Prop" on the page; kept as printed. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*5·6} \mathpunct{.} \supset \vdash :: z, w \in \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} z \neq w \mathpunct{.} \supset_{z,w} \mathpunct{.} \phi(z, w) : \equiv :. \amp</mrow>
+                <mrow>\amp z, w \in \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset_{z,w} : z = w \mathpunct{.} \vee \mathpunct{.} \phi(z, w) :.</mrow>
+                <mrow>\text{[*54·44]} \amp \equiv : x = x \mathpunct{.} \vee \mathpunct{.} \phi(x, x) : x = y \mathpunct{.} \vee \mathpunct{.} \phi(x, y) :</mrow>
+                <mrow>\amp \qquad\qquad y = x \mathpunct{.} \vee \mathpunct{.} \phi(y, x) : y = y \mathpunct{.} \vee \mathpunct{.} \phi(y, y) :</mrow>
+                <mrow>\text{[*13·15]} \amp \equiv : x = y \mathpunct{.} \vee \mathpunct{.} \phi(x, y) : y = x \mathpunct{.} \vee \mathpunct{.} \phi(y, x) :</mrow>
+                <mrow>\text{[*13·16.*4·41]} \amp \equiv : x = y \mathpunct{.} \vee \mathpunct{.} \phi(x, y) \mathpunct{.} \phi(y, x)</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is used in *163·42<!-- XREF: *163·42, in Volume II, not in this book -->, in the theory of relations of mutually
+            exclusive relations.
+        </p>
+    </paragraphs>
+    <!-- Original: *54·442 -->
+    <paragraphs xml:id="star-54-prop-54-442">
+        <title>*54·442</title>
+        <p>
+            <md>
+                <mrow>\vdash :: x \neq y \mathpunct{.} \supset :. z, w \in \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} z \neq w \mathpunct{.} \supset_{z,w} \mathpunct{.} \phi(z, w) : \equiv \mathpunct{.} \phi(x, y) \mathpunct{.} \phi(y, x) \qquad \text{[*54·441]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 363 (PDF 415) -->
+    <!-- Original: *54·443 -->
+    <paragraphs xml:id="star-54-prop-54-443">
+        <title>*54·443</title>
+        <p>
+            <!-- The page prints "z; w" (a semicolon) in the second line, where every other place has "z, w"; kept as printed. -->
+            <md>
+                <mrow>\vdash :: x \neq y : \phi(x, y) \mathpunct{.} \equiv \mathpunct{.} \phi(y, x) : \supset :.</mrow>
+                <mrow>\qquad\qquad z; w \in \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} z \neq w \mathpunct{.} \supset_{z,w} \mathpunct{.} \phi(z, w) : \equiv \mathpunct{.} \phi(x, y) \qquad \text{[*54·442]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·45 -->
+    <paragraphs xml:id="star-54-prop-54-45">
+        <title>*54·45</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (\exists z, w) \mathpunct{.} z, w \in \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \phi(z, w) \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad \equiv : \phi(x, x) \mathpunct{.} \vee \mathpunct{.} \phi(x, y) \mathpunct{.} \vee \mathpunct{.} \phi(y, x) \mathpunct{.} \vee \mathpunct{.} \phi(y, y) \qquad \text{[*51·235]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·451 -->
+    <paragraphs xml:id="star-54-prop-54-451">
+        <title>*54·451</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \sim \phi(x, x) \mathpunct{.} \sim \phi(y, y) \mathpunct{.} \supset :. (\exists z, w) \mathpunct{.} z, w \in \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \phi(z, w) \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad \equiv : \phi(x, y) \mathpunct{.} \vee \mathpunct{.} \phi(y, x) \qquad \text{[*54·45]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·452 -->
+    <paragraphs xml:id="star-54-prop-54-452">
+        <title>*54·452</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \sim \phi(x, x) \mathpunct{.} \sim \phi(y, y) : \phi(x, y) \mathpunct{.} \equiv \mathpunct{.} \phi(y, x) : \supset :</mrow>
+                <mrow>\qquad\qquad (\exists z, w) \mathpunct{.} z, w \in \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \phi(z, w) \mathpunct{.} \equiv \mathpunct{.} \phi(x, y) \qquad \text{[*54·451]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·46 -->
+    <paragraphs xml:id="star-54-prop-54-46">
+        <title>*54·46</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\exists z, w) \mathpunct{.} z, w \in \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} z \neq w \mathpunct{.} \equiv \mathpunct{.} x \neq y \qquad \text{[*54·452 . *13·15·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·5 -->
+    <paragraphs xml:id="star-54-prop-54-5">
+        <title>*54·5</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \in 2 \mathpunct{.} \supset : \alpha \subset \iota\text{‘}z \cup \iota\text{‘}w \mathpunct{.} \equiv \mathpunct{.} \alpha = \iota\text{‘}z \cup \iota\text{‘}w</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*54·4} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \alpha \subset \iota\text{‘}z \cup \iota\text{‘}w \mathpunct{.} \supset : \alpha = \Lambda \mathpunct{.} \vee \mathpunct{.} \alpha = \iota\text{‘}z \mathpunct{.} \vee \mathpunct{.} \alpha = \iota\text{‘}w \mathpunct{.} \vee \mathpunct{.} \alpha = \iota\text{‘}z \cup \iota\text{‘}w \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*54·3} \mathpunct{.} \text{*24·54} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \alpha \neq \Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*54·26}\, \dfrac{z, z}{x, y} \mathpunct{.} \text{*13·15} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \alpha \neq \iota\text{‘}z \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3)\, \dfrac{w}{z} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \alpha \neq \iota\text{‘}w \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \text{*2·53} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \alpha \subset \iota\text{‘}z \cup \iota\text{‘}w \mathpunct{.} \supset \mathpunct{.} \alpha = \iota\text{‘}z \cup \iota\text{‘}w \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*22·42} \mathpunct{.} \amp \supset \vdash : \alpha = \iota\text{‘}z \cup \iota\text{‘}w \mathpunct{.} \supset \mathpunct{.} \alpha \subset \iota\text{‘}z \cup \iota\text{‘}w \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (5) \mathpunct{.} (6) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·51 -->
+    <paragraphs xml:id="star-54-prop-54-51">
+        <title>*54·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \in 2 \mathpunct{.} \beta \in 1 \cup 2 \mathpunct{.} \supset : \alpha \subset \beta \mathpunct{.} \equiv \mathpunct{.} \alpha = \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*54·5} \mathpunct{.} \supset \vdash :. \alpha \in 2 \mathpunct{.} \beta = \iota\text{‘}z \cup \iota\text{‘}w \mathpunct{.} \supset : \alpha \subset \beta \mathpunct{.} \equiv \mathpunct{.} \alpha = \beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·35·45} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \alpha \in 2 : (\exists z, w) \mathpunct{.} \beta = \iota\text{‘}z \cup \iota\text{‘}w : \supset : \alpha \subset \beta \mathpunct{.} \equiv \mathpunct{.} \alpha = \beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*54·271} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·52 -->
+    <paragraphs xml:id="star-54-prop-54-52">
+        <title>*54·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha, \beta \in 2 \mathpunct{.} \supset : \alpha \subset \beta \mathpunct{.} \equiv \mathpunct{.} \alpha = \beta \mathpunct{.} \equiv \mathpunct{.} \beta \subset \alpha \qquad \text{[*54·51]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·53 -->
+    <paragraphs xml:id="star-54-prop-54-53">
+        <title>*54·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in 2 \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·2} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \subset \alpha \mathpunct{.} \iota\text{‘}y \subset \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*22·59]} \amp \qquad\qquad\quad \supset \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y \subset \alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*54·26} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y \in 2 \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*54·52} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·531 -->
+    <paragraphs xml:id="star-54-prop-54-531">
+        <title>*54·531</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \in 2 \mathpunct{.} \supset : x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \equiv \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*54·53} \mathpunct{.} \text{Exp} \mathpunct{.} \amp \supset \vdash :. \alpha \in 2 \mathpunct{.} \supset : x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*54·26} \mathpunct{.} \amp \supset \vdash :. \alpha \in 2 \mathpunct{.} \supset : \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset \mathpunct{.} x \neq y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*51·16} \mathpunct{.} \amp \supset \vdash : \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset \mathpunct{.} x, y \in \alpha \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash :. \alpha \in 2 \mathpunct{.} \supset : \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 364 (PDF 416) -->
+    <!-- Original: *54·54 -->
+    <paragraphs xml:id="star-54-prop-54-54">
+        <title>*54·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \in 2 \mathpunct{.} \equiv : x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset_{x,y} \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y : (\exists x, y) \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*54·531} \mathpunct{.} \text{*11·11·3} \mathpunct{.} \amp \supset \vdash :. \alpha \in 2 \mathpunct{.} \supset : x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset_{x,y} \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*51·16} \mathpunct{.} \text{*54·101} \mathpunct{.} \amp \supset \vdash : \alpha \in 2 \mathpunct{.} \supset \mathpunct{.} (\exists x, y) \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*5·3} \mathpunct{.} \text{*3·27} \mathpunct{.} \amp \supset \vdash :. x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y : \supset :</mrow>
+                <mrow>\amp \qquad\qquad x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset \mathpunct{.} x \neq y \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y :.</mrow>
+                <mrow>\text{[*11·11·32·34]} \amp \supset \vdash :. x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset_{x,y} \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y : \supset :</mrow>
+                <mrow>\amp (\exists x, y) \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset \mathpunct{.} (\exists x, y) \mathpunct{.} x \neq y \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{Imp} \mathpunct{.} \text{*54·101} \mathpunct{.} \amp \supset \vdash :. x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset_{x,y} \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y :</mrow>
+                <mrow>\amp \qquad\qquad (\exists x, y) \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y : \supset \mathpunct{.} \alpha \in 2 \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In the above proposition, <q><m>x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset_{x,y} \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y</m></q> secures that
+            <m>\alpha</m> has not <em>more</em> than two members, while <q><m>(\exists x, y) \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y</m></q> secures
+            that <m>\alpha</m> has not <em>fewer</em> than two members.
+        </p>
+    </paragraphs>
+    <!-- Original: *54·55 -->
+    <paragraphs xml:id="star-54-prop-54-55">
+        <title>*54·55</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} 0 \cup 1 \cup 2 = \hat{\alpha} \{x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset_{x,y} \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·42} \mathpunct{.} \amp \supset \vdash :: x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset_{x,y} \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y : \equiv :.</mrow>
+                <mrow>\amp \qquad x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset_{x,y} \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y : \sim (\exists x, y) \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y :.</mrow>
+                <mrow>\amp \quad \vee :. x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset_{x,y} \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y : (\exists x, y) \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*11·63} \mathpunct{.} \amp \supset \vdash :. \sim (\exists x, y) \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset : x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset_{x,y} \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y :.</mrow>
+                <mrow>\text{[*4·71]} \amp \supset \vdash :. x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset_{x,y} \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y : \sim (\exists x, y) \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y : \equiv :</mrow>
+                <mrow>\amp \qquad \sim (\exists x, y) \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y :</mrow>
+                <mrow>\text{[*11·521]} \amp \equiv : x, y \in \alpha \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*52·4]} \amp \equiv : \alpha \in 0 \cup 1 \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*54·54} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \supset_{x,y} \mathpunct{.} \alpha = \iota\text{‘}x \cup \iota\text{‘}y : \amp \equiv : \alpha \in 0 \cup 1 \mathpunct{.} \vee \mathpunct{.} \alpha \in 2 :</mrow>
+                <mrow>\text{[*22·34]} \amp \equiv : \alpha \in 0 \cup 1 \cup 2 :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *54·56 -->
+    <paragraphs xml:id="star-54-prop-54-56">
+        <title>*54·56</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \sim\in 0 \cup 1 \cup 2 \mathpunct{.} \equiv \mathpunct{.} (\exists x, y, z) \mathpunct{.} x, y, z \in \alpha \mathpunct{.} x \neq y \mathpunct{.} x \neq z \mathpunct{.} y \neq z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*54·55} \mathpunct{.} \text{*11·52} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \alpha \sim\in 0 \cup 1 \cup 2 \mathpunct{.} \amp \equiv : (\exists x, y) \mathpunct{.} x, y \in \alpha \mathpunct{.} x \neq y \mathpunct{.} \alpha \neq \iota\text{‘}x \cup \iota\text{‘}y :</mrow>
+                <mrow>\text{[*51·2.*22·59]} \amp \equiv : (\exists x, y) \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y \subset \alpha \mathpunct{.} x \neq y \mathpunct{.} \alpha \neq \iota\text{‘}x \cup \iota\text{‘}y :</mrow>
+                <mrow>\text{[*24·6]} \amp \equiv : (\exists x, y) \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y \subset \alpha \mathpunct{.} x \neq y \mathpunct{.} \exists ! \alpha - (\iota\text{‘}x \cup \iota\text{‘}y) :</mrow>
+                <mrow>\text{[*51·232.Transp]} \amp \equiv : (\exists x, y) : \iota\text{‘}x \cup \iota\text{‘}y \subset \alpha \mathpunct{.} x \neq y : (\exists z) \mathpunct{.} z \in \alpha \mathpunct{.} z \neq x \mathpunct{.} z \neq y :</mrow>
+                <mrow>\text{[*51·2.*22·59]} \amp \equiv : (\exists x, y, z) \mathpunct{.} x, y, z \in \alpha \mathpunct{.} x \neq y \mathpunct{.} x \neq z \mathpunct{.} y \neq z :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In virtue of this proposition, a class which is neither null nor a unit class
+            nor a couple contains at least three distinct members. Hence it will follow
+            that any cardinal number other than 0 or 1 or 2 is equal to or greater than 3.
+            The above proposition is used in *104·43<!-- XREF: *104·43, in Volume II, not in this book -->, which is an existence-theorem of
+            considerable importance in cardinal arithmetic.
+        </p>
+    </paragraphs>
+
+    <!-- page 365 (PDF 417) -->
+    <!-- Original: *54·6 -->
+    <paragraphs xml:id="star-54-prop-54-6">
+        <title>*54·6</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \cap \beta = \Lambda \mathpunct{.} x, x' \in \alpha \mathpunct{.} y, y' \in \beta \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad\qquad \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}x' \cup \iota\text{‘}y' \mathpunct{.} \equiv \mathpunct{.} x = x' \mathpunct{.} y = y'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·2} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : \iota\text{‘}x \subset \alpha \mathpunct{.} \iota\text{‘}x' \subset \alpha \mathpunct{.} \iota\text{‘}y \subset \beta \mathpunct{.} \iota\text{‘}y' \subset \beta \mathpunct{.} \alpha \cap \beta = \Lambda :</mrow>
+                <mrow>\text{[*24·48]} \amp \supset : \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}x' \cup \iota\text{‘}y' \mathpunct{.} \equiv \mathpunct{.} \iota\text{‘}x = \iota\text{‘}x' \mathpunct{.} \iota\text{‘}y = \iota\text{‘}y' \mathpunct{.}</mrow>
+                <mrow>\text{[*51·23]} \amp \qquad\qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} x = x' \mathpunct{.} y = y' :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is useful in dealing with sets of couples formed of
+            one member of a class <m>\alpha</m> and one member of a class <m>\beta</m>, where <m>\alpha</m> and <m>\beta</m> have no
+            members in common. It is used in the theory of cardinal multiplication
+            (*113·148<!-- XREF: *113·148, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
 </chapter>
