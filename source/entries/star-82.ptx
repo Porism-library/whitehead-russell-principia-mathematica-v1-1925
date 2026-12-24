@@ -45,8 +45,8 @@
             </md>
         </p>
         <p>
-            In the applications of propositions of the present number in <xref ref="star-85" text="custom">*85</xref>, <m>P</m> and <m>Q</m>
-            are replaced by <m>\in</m> and <m>\overrightarrow{Q}</m>. By *62·26<!-- XREF: *62·26, in star-62 -->, <m>\in | \overrightarrow{Q} = Q</m>; thus we obtain relations
+            In the applications of propositions of the present number in *85<!-- XREF: *85, star-85 (placeholder) -->, <m>P</m> and <m>Q</m>
+            are replaced by <m>\in</m> and <m>\overrightarrow{Q}</m>. By <xref ref="star-62-prop-62-26" text="custom">*62·26</xref>,<m>\in | \overrightarrow{Q} = Q</m>; thus we obtain relations
             between <m>Q_\Delta\text{‘}\lambda</m> and <m>\in_\Delta\text{‘}\overrightarrow{Q}\text{“}\lambda</m>.
         </p>
     </paragraphs>
