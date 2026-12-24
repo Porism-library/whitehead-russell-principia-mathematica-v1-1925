@@ -39,7 +39,7 @@
             the class of ordinal couples in which <m>x</m> is referent and a member of <m>\beta</m> is relatum,
             while <m>\downarrow y\text{“}\alpha</m> or <m>\alpha \underset{\text{„}}{\downarrow} y</m> denotes the class of couples having <m>y</m> as relatum and a
             member of <m>\alpha</m> as referent; <m>\alpha \underset{\text{„}}{\downarrow}\text{“}\beta</m> denotes all such classes of couples as <m>\downarrow y\text{“}\alpha</m>,
-            where <m>y</m> is any member of <m>\beta</m>; and in virtue of *40·7<!-- XREF: *40·7, in star-40 -->, <m>s\text{‘}\alpha \underset{\text{„}}{\downarrow}\text{“}\beta</m> denotes all
+            where <m>y</m> is any member of <m>\beta</m>; and in virtue of <xref ref="star-40-prop-40-7" text="custom">*40·7</xref>, <m>s\text{‘}\alpha \underset{\text{„}}{\downarrow}\text{“}\beta</m> denotes all
             ordinal couples of which the referent is a member of <m>\alpha</m>, while the relatum is
             a member of <m>\beta</m>. This is a very important class, which will be used to define
             the product of two cardinal numbers; for it is evident that the number of
@@ -82,7 +82,7 @@
         </p>
         <!-- page 367 (PDF 419) -->
         <p>
-            This proposition should be contrasted with *54·22<!-- XREF: *54·22, star-54-prop-54-22 -->, as giving one reason
+            This proposition should be contrasted with <xref ref="star-54-prop-54-22" text="custom">*54·22</xref>, as giving one reason
             why ordinal couples are more useful in arithmetic than cardinal couples. In
             virtue of the above proposition, when two ordinal couples are identical, their
             referents are identical, and their relata are identical.
@@ -119,7 +119,7 @@
             </md>
         </p>
         <p>
-            This is the analogue of *51·31<!-- XREF: *51·31, in star-51 -->.
+            This is the analogue of <xref ref="star-51-prop-51-31" text="custom">*51·31</xref>.
         </p>
         <!-- Original: *55·34, stated in the summary -->
         <p>
@@ -129,7 +129,7 @@
             </md>
         </p>
         <p>
-            This is the analogue of *51·4<!-- XREF: *51·4, in star-51 -->.
+            This is the analogue of <xref ref="star-51-prop-51-4" text="custom">*51·4</xref>.
         </p>
         <!-- Original: *55·5, stated in the summary -->
         <p>
@@ -140,7 +140,7 @@
             </md>
         </p>
         <p>
-            This is the analogue of *54·4<!-- XREF: *54·4, star-54-prop-54-4 -->.
+            This is the analogue of <xref ref="star-54-prop-54-4" text="custom">*54·4</xref>.
         </p>
         <p>
             We then proceed to such properties of ordinal couples as are not analogous
@@ -721,9 +721,9 @@
             </md>
         </p>
         <p>
-            The first half of this proposition is the analogue of *51·2<!-- XREF: *51·2, star-51-prop-51-2 -->; like that
+            The first half of this proposition is the analogue of <xref ref="star-51-prop-51-2" text="custom">*51·2</xref>; like that
             proposition, it gives a means of reducing propositions to the form of inclusions.
-            For the second half, compare *51·31<!-- XREF: *51·31, star-51-prop-51-31 -->.
+            For the second half, compare <xref ref="star-51-prop-51-31" text="custom">*51·31</xref>.
         </p>
     </paragraphs>
     <!-- Original: *55·31 -->
@@ -735,7 +735,7 @@
             </md>
         </p>
         <p>
-            This proposition is the analogue of *51·23<!-- XREF: *51·23, star-51-prop-51-23 -->.
+            This proposition is the analogue of <xref ref="star-51-prop-51-23" text="custom">*51·23</xref>.
         </p>
         <p>
             <em>Dem.</em>
@@ -863,7 +863,7 @@
             </md>
         </p>
         <p>
-            The following proposition is the analogue of *51·232<!-- XREF: *51·232, star-51-prop-51-232 -->.
+            The following proposition is the analogue of <xref ref="star-51-prop-51-232" text="custom">*51·232</xref>.
         </p>
     </paragraphs>
     <!-- Original: *55·4 -->
@@ -895,8 +895,8 @@
             </md>
         </p>
         <p>
-            The above proposition is the analogue of *51·234<!-- XREF: *51·234, star-51-prop-51-234 -->. The following proposition
-            (<xref ref="star-55-prop-55-42" text="custom">*55·42</xref>) is the analogue of *51·235<!-- XREF: *51·235, star-51-prop-51-235 -->.
+            The above proposition is the analogue of <xref ref="star-51-prop-51-234" text="custom">*51·234</xref>. The following proposition
+            (<xref ref="star-55-prop-55-42" text="custom">*55·42</xref>) is the analogue of <xref ref="star-51-prop-51-235" text="custom">*51·235</xref>.
         </p>
     </paragraphs>
     <!-- Original: *55·42 -->
@@ -929,7 +929,7 @@
             </md>
         </p>
         <p>
-            This proposition is the analogue of *51·41<!-- XREF: *51·41, star-51-prop-51-41 -->.
+            This proposition is the analogue of <xref ref="star-51-prop-51-41" text="custom">*51·41</xref>.
         </p>
         <p>
             <em>Dem.</em>
@@ -996,7 +996,7 @@
             </md>
         </p>
         <p>
-            The above proposition is the analogue of *51·43<!-- XREF: *51·43, star-51-prop-51-43 --><!-- No full stop is printed after "*51·43". -->
+            The above proposition is the analogue of <xref ref="star-51-prop-51-43" text="custom">*51·43</xref><!-- No full stop is printed after "*51·43". -->
         </p>
     </paragraphs>
 
@@ -1032,7 +1032,7 @@
             </md>
         </p>
         <p>
-            The above proposition is the analogue of *54·4<!-- XREF: *54·4, star-54-prop-54-4 -->.
+            The above proposition is the analogue of <xref ref="star-54-prop-54-4" text="custom">*54·4</xref>.
         </p>
     </paragraphs>
     <!-- Original: *55·51 -->
