@@ -1,8 +1,1199 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *74. On One-Many and Many-One Relations with Limited Fields -->
 <chapter xml:id="star-74" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*74. ON ONE-MANY AND MANY-ONE RELATIONS WITH LIMITED FIELDS"; -->
+    <!-- the star number is the chapter's label. -->
     <title>On One-Many and Many-One Relations with Limited Fields</title>
+    <!-- Notation, after transcription/conventions.md and the house style of *43, *72 and *73:          -->
+    <!-- membership \in; the inverted commas \text{‘}, \text{“}; converse \breve{R}; domain \mathrm{D},  -->
+    <!-- converse domain \convdom, field C; limited converse domain R \upharpoonright \beta, limited    -->
+    <!-- domain \alpha \upharpoonleft R; the double bar Q \Vert R (43·01) and the relations R | and | R   -->
+    <!-- of *38 with the plain bar; the classes 1 \rightarrow 1, 1 \rightarrow \mathrm{Cls},              -->
+    <!-- \mathrm{Cls} \rightarrow 1; Cls, Cl, Cnv, Hp, Prop upright; the barred "sm" of *73·01 is \smbar.  -->
+    <!-- Each numbered proposition after the rule on page 469 is a titled paragraphs element with the   -->
+    <!-- printed star number as its title and an xml:id star-74-prop-74-NNN; PreTeXt numbers none.  The  -->
+    <!-- propositions restated in the Summary are plain paragraphs.  The labels (1), (2), ... of the     -->
+    <!-- demonstrations are hand tags.                                                                     -->
+
+    <!-- page 468 (PDF 520) -->
+    <!-- Original: unnumbered italic heading "Summary of *74.", running to the rule on page 469 -->
+    <paragraphs xml:id="star-74-summary">
+        <title>Summary of *74</title>
+        <p>
+            The purpose of the present number is to collect together various propositions
+            in which we have such hypotheses as
+            <md>
+                <mrow>R \upharpoonright \lambda \in 1 \rightarrow \mathrm{Cls},\ \kappa \upharpoonleft R \in 1 \rightarrow \mathrm{Cls}, \text{ etc.}</mrow>
+            </md>
+            or in which such hypotheses are shown to be deducible from others. Hypotheses
+            of this kind occur very frequently, and it is important to be able to
+            deal with them easily. For the sake of completeness, we shall here repeat
+            propositions previously proved on this subject.
+        </p>
+        <p>
+            The propositions of this number are mostly of the nature of lemmas, to be
+            used in the theory of selections (<xref ref="part-2-section-d" text="custom">Part II, Section D</xref>), and in cardinal and
+            ordinal arithmetic. The most useful of them are <xref ref="star-74-prop-74-772" text="custom">*74·772</xref><xref ref="star-74-prop-74-773" text="custom">·773</xref><xref ref="star-74-prop-74-774" text="custom">·774</xref><xref ref="star-74-prop-74-775" text="custom">·775</xref>. These
+            propositions are concerned with circumstances under which <m>Q \Vert \breve{R}</m> or <m>| \breve{R}</m>, with
+            or without some limitation of the converse domain, is a one-one relation. The
+            reason they are important is that the correlators by means of which many of
+            the fundamental theorems of cardinal and ordinal arithmetic are proved are
+            such relations as <m>Q \Vert \breve{R}</m> (with the converse domain limited) for suitable values
+            of <m>Q</m> and <m>R</m>. The above-mentioned propositions are as follows:
+        </p>
+        <!-- Original: *74·772, stated in the summary -->
+        <p>
+            *74·772.
+            <md>
+                <mrow>\vdash :. (x) \mathpunct{.} E!\, Q\text{‘}x : (y) \mathpunct{.} E!\, R\text{‘}y : Q, R \in \mathrm{Cls} \rightarrow 1 : \supset \mathpunct{.} Q \Vert \breve{R} \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            The hypothesis of this proposition will be verified if we put, for example,
+            <m>Q = R = \downarrow x</m>. Thus <m>(\downarrow x) \Vert (\mathrm{Cnv}\text{‘} \downarrow x) \in 1 \rightarrow 1</m>. This proposition is used in
+            *116·531<!-- XREF: *116·531, Volume II, not in this book -->, which is used in proving one of the formal laws of exponentiation,
+            namely <m>\mu^\varpi \times \nu^\varpi = (\mu \times \nu)^\varpi</m>.
+        </p>
+        <!-- Original: *74·773, stated in the summary -->
+        <p>
+            *74·773.
+            <md>
+                <mrow>\vdash : Q \upharpoonright \alpha, R \upharpoonright \beta \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \alpha \subset \convdom\text{‘}Q \mathpunct{.} \beta \subset \convdom\text{‘}R \mathpunct{.} s\text{‘}\mathrm{D}\text{“}\lambda \subset \alpha \mathpunct{.} s\text{‘}\convdom\text{“}\lambda \subset \beta \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>(Q \Vert \breve{R}) \upharpoonright \lambda \in 1 \rightarrow 1 \mathpunct{.} (Q \Vert \breve{R}) \upharpoonright \lambda \in \{(Q \Vert \breve{R})\text{“}\lambda\} \smbar \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is used in connection with both cardinal and ordinal
+            multiplication and exponentiation. If <m>Q \upharpoonright \alpha</m> and <m>R \upharpoonright \beta</m> correlate <m>\gamma</m> with <m>\alpha</m>
+            and <m>\delta</m> with <m>\beta</m>, then if we take for <m>\lambda</m> the class of all ordinal couples that
+            can be formed of an <m>\alpha</m> and a <m>\beta</m>, <m>(Q \Vert \breve{R})\text{“}\lambda</m> will be the class of all couples
+            that can be formed of a <m>\gamma</m> and a <m>\delta</m>. Thus in virtue of the above proposition,
+            if <m>\gamma</m> is similar to <m>\alpha</m> and <m>\delta</m> is similar to <m>\beta</m>, the class of ordinal couples formed
+            of a <m>\gamma</m> and a <m>\delta</m> is similar to the class of ordinal couples formed of an <m>\alpha</m> and
+            a <m>\beta</m>. This result is useful because we define the product of the number of
+            members of <m>\alpha</m> and the number of members of <m>\beta</m> as the number of ordinal
+            couples formed of an <m>\alpha</m> and a <m>\beta</m>.
+        </p>
+        <!-- page 469 (PDF 521) -->
+        <!-- Original: *74·774, stated in the summary -->
+        <p>
+            *74·774.
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 : (y) \mathpunct{.} E!\, R\text{‘}y : \supset \mathpunct{.} | \breve{R} \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is useful when, for example, <m>R</m> is <m>\downarrow x</m>.
+        </p>
+        <!-- Original: *74·775, stated in the summary -->
+        <p>
+            *74·775.
+            <md>
+                <mrow>\vdash : Q \upharpoonright s\text{‘}\mathrm{D}\text{“}\lambda, R \upharpoonright s\text{‘}\convdom\text{“}\lambda \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} s\text{‘}\mathrm{D}\text{“}\lambda \subset \convdom\text{‘}Q \mathpunct{.} s\text{‘}\convdom\text{“}\lambda \subset \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>(Q \Vert \breve{R}) \upharpoonright \lambda \in 1 \rightarrow 1 \mathpunct{.} (Q \Vert \breve{R}) \upharpoonright \lambda \in \{(Q \Vert \breve{R})\text{“}\lambda\} \smbar \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            This is a particular case of <xref ref="star-74-prop-74-773" text="custom">*74·773</xref>, and has similar uses.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered propositions -->
+    <!-- Original: *74·1 -->
+    <paragraphs xml:id="star-74-prop-74-1">
+        <title>*74·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \upharpoonright \beta \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset :. R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \equiv : y, z \in \beta \mathpunct{.} R\text{‘}y = R\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·55} \mathpunct{.} \supset \vdash :: \text{Hp} \mathpunct{.} \amp</mrow>
+                <mrow>\amp \supset :. (R \upharpoonright \beta) \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \equiv : y, z \in \beta \mathpunct{.} (R \upharpoonright \beta)\text{‘}y = (R \upharpoonright \beta)\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z :.</mrow>
+                <mrow>\text{[*35·31·7]} \amp \supset :. R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \equiv : y, z \in \beta \mathpunct{.} R\text{‘}y = R\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·11 -->
+    <paragraphs xml:id="star-74-prop-74-11">
+        <title>*74·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \upharpoonright \beta \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \beta \subset \convdom\text{‘}R \mathpunct{.} \equiv : E!!\, R\text{“}\beta \qquad [\text{*71·571} \mathpunct{.} (\text{*37·05})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·12 -->
+    <paragraphs xml:id="star-74-prop-74-12">
+        <title>*74·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \beta \subset \convdom\text{‘}R \mathpunct{.} \equiv :. y, z \in \beta \mathpunct{.} \supset_{y,z} : R\text{‘}y = R\text{‘}z \mathpunct{.} \equiv \mathpunct{.} y = z</mrow>
+                <mrow>\text{[*71·59]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·13 -->
+    <paragraphs xml:id="star-74-prop-74-13">
+        <title>*74·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} (\breve{R})_\in \upharpoonright \mathrm{Cl}\text{‘}\mathrm{D}\text{‘}R \in 1 \rightarrow 1 \qquad \text{[*72·45]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·131 -->
+    <paragraphs xml:id="star-74-prop-74-131">
+        <title>*74·131</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R_\in \upharpoonright \mathrm{Cl}\text{‘}\convdom\text{‘}R \in 1 \rightarrow 1 \qquad \text{[*72·451]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·14 -->
+    <paragraphs xml:id="star-74-prop-74-14">
+        <title>*74·14</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \beta = \breve{R}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha \upharpoonleft R = R \upharpoonright \beta = \alpha \upharpoonleft R \upharpoonright \beta \qquad \text{[*72·55]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·141 -->
+    <paragraphs xml:id="star-74-prop-74-141">
+        <title>*74·141</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \alpha = R\text{“}\beta \mathpunct{.} \supset \mathpunct{.} \alpha \upharpoonleft R = R \upharpoonright \beta = \alpha \upharpoonleft R \upharpoonright \beta \qquad \text{[*72·551]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·15 -->
+    <paragraphs xml:id="star-74-prop-74-15">
+        <title>*74·15</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \upharpoonright \lambda \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \lambda = \breve{Q}\text{“}\kappa \mathpunct{.} \supset \mathpunct{.} \kappa \cap \mathrm{D}\text{‘}Q = Q\text{“}\lambda \qquad \text{[*72·57]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·151 -->
+    <paragraphs xml:id="star-74-prop-74-151">
+        <title>*74·151</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \upharpoonleft Q \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \kappa = Q\text{“}\lambda \mathpunct{.} \supset \mathpunct{.} \lambda \cap \convdom\text{‘}Q = \breve{Q}\text{“}\kappa</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·16 -->
+    <paragraphs xml:id="star-74-prop-74-16">
+        <title>*74·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \upharpoonright \lambda \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \kappa \subset \mathrm{D}\text{‘}Q \mathpunct{.} \lambda = \breve{Q}\text{“}\kappa \mathpunct{.} \supset \mathpunct{.} \kappa = Q\text{“}\lambda \qquad \text{[*74·15} \mathpunct{.} \text{*22·621]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·161 -->
+    <paragraphs xml:id="star-74-prop-74-161">
+        <title>*74·161</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \upharpoonleft Q \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \lambda \subset \convdom\text{‘}Q \mathpunct{.} \kappa = Q\text{“}\lambda \mathpunct{.} \supset \mathpunct{.} \lambda = \breve{Q}\text{“}\kappa</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·17 -->
+    <paragraphs xml:id="star-74-prop-74-17">
+        <title>*74·17</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \upharpoonright \breve{Q}\text{“}\kappa \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \kappa \subset \mathrm{D}\text{‘}Q \mathpunct{.} \supset \mathpunct{.} \kappa = Q\text{“}\breve{Q}\text{“}\kappa \qquad \text{[*74·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·171 -->
+    <paragraphs xml:id="star-74-prop-74-171">
+        <title>*74·171</title>
+        <p>
+            <md>
+                <mrow>\vdash : (Q\text{“}\lambda) \upharpoonleft Q \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \lambda \subset \convdom\text{‘}Q \mathpunct{.} \supset \mathpunct{.} \lambda = \breve{Q}\text{“}Q\text{“}\lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·2 -->
+    <paragraphs xml:id="star-74-prop-74-2">
+        <title>*74·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : \breve{Q}\text{“}\alpha \subset \beta \mathpunct{.} \supset \mathpunct{.} \alpha \upharpoonleft Q = \alpha \upharpoonleft Q \upharpoonright \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*37·4} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}(\alpha \upharpoonleft Q) \subset \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*35·454]} \amp \qquad \supset \mathpunct{.} \alpha \upharpoonleft Q = \alpha \upharpoonleft Q \upharpoonright \beta : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·201 -->
+    <paragraphs xml:id="star-74-prop-74-201">
+        <title>*74·201</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q\text{“}\beta \subset \alpha \mathpunct{.} \supset \mathpunct{.} Q \upharpoonright \beta = \alpha \upharpoonleft Q \upharpoonright \beta \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·21 -->
+    <paragraphs xml:id="star-74-prop-74-21">
+        <title>*74·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \upharpoonleft Q = \alpha \upharpoonleft Q \upharpoonright \breve{Q}\text{“}\alpha \qquad \text{[*74·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·211 -->
+    <paragraphs xml:id="star-74-prop-74-211">
+        <title>*74·211</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} Q \upharpoonright \beta = (Q\text{“}\beta) \upharpoonleft Q \upharpoonright \beta \qquad \text{[*74·201]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·22 -->
+    <paragraphs xml:id="star-74-prop-74-22">
+        <title>*74·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}Q \subset \alpha \mathpunct{.} \supset \mathpunct{.} Q = \alpha \upharpoonleft Q \qquad \text{[*35·451]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·221 -->
+    <paragraphs xml:id="star-74-prop-74-221">
+        <title>*74·221</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}Q \subset \beta \mathpunct{.} \supset \mathpunct{.} Q = Q \upharpoonright \beta \qquad \text{[*35·452]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 470 (PDF 522) -->
+    <!-- Original: *74·23 -->
+    <paragraphs xml:id="star-74-prop-74-23">
+        <title>*74·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha = Q\text{“}\breve{Q}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha \upharpoonleft Q = Q \upharpoonright \breve{Q}\text{“}\alpha = \alpha \upharpoonleft Q \upharpoonright \breve{Q}\text{“}\alpha \qquad \text{[*74·21·211]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·231 -->
+    <paragraphs xml:id="star-74-prop-74-231">
+        <title>*74·231</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta = \breve{Q}\text{“}Q\text{“}\beta \mathpunct{.} \supset \mathpunct{.} Q \upharpoonright \beta = (Q\text{“}\beta) \upharpoonleft Q = (Q\text{“}\beta) \upharpoonleft Q \upharpoonright \beta \qquad \text{[*74·21·211]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·24 -->
+    <paragraphs xml:id="star-74-prop-74-24">
+        <title>*74·24</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha = Q\text{“}\beta \mathpunct{.} \beta = \breve{Q}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha \upharpoonleft Q = Q \upharpoonright \beta = \alpha \upharpoonleft Q \upharpoonright \beta \qquad \text{[*74·23]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·25 -->
+    <paragraphs xml:id="star-74-prop-74-25">
+        <title>*74·25</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \upharpoonright \beta \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \alpha \subset \mathrm{D}\text{‘}Q \mathpunct{.} \beta = \breve{Q}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha \upharpoonleft Q = Q \upharpoonright \beta = \alpha \upharpoonleft Q \upharpoonright \beta</mrow>
+                <mrow>\text{[*74·16·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·251 -->
+    <paragraphs xml:id="star-74-prop-74-251">
+        <title>*74·251</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \upharpoonleft Q \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \beta \subset \convdom\text{‘}Q \mathpunct{.} \alpha = Q\text{“}\beta \mathpunct{.} \supset \mathpunct{.} \alpha \upharpoonleft Q = Q \upharpoonright \beta = \alpha \upharpoonleft Q \upharpoonright \beta</mrow>
+                <mrow>\text{[*74·161·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·26 -->
+    <paragraphs xml:id="star-74-prop-74-26">
+        <title>*74·26</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \alpha \subset \mathrm{D}\text{‘}Q \mathpunct{.} \beta = \breve{Q}\text{“}\alpha \mathpunct{.} \equiv \mathpunct{.} \alpha \upharpoonleft Q \in 1 \rightarrow 1 \mathpunct{.} \beta \subset \convdom\text{‘}Q \mathpunct{.} \alpha = Q\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*74·25} \mathpunct{.} \supset \vdash : Q \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \alpha \subset \mathrm{D}\text{‘}Q \mathpunct{.} \beta = \breve{Q}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha \upharpoonleft Q = Q \upharpoonright \beta \mathpunct{.} \amp</mrow>
+                <mrow>\text{[*13·12]} \qquad \amp \supset \mathpunct{.} \alpha \upharpoonleft Q \in 1 \rightarrow 1 \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·16} \mathpunct{.} \supset \vdash : \beta = \breve{Q}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \beta \subset \convdom\text{‘}Q \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*74·16} \mathpunct{.} \supset \vdash : Q \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \alpha \subset \mathrm{D}\text{‘}Q \mathpunct{.} \beta = \breve{Q}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha = Q\text{“}\beta \amp \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : Q \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \alpha \subset \mathrm{D}\text{‘}Q \mathpunct{.} \beta = \breve{Q}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha \upharpoonleft Q \in 1 \rightarrow 1 \mathpunct{.} \beta \subset \convdom\text{‘}Q \mathpunct{.} \alpha = Q\text{“}\beta \amp \tag{4}</mrow>
+                <mrow>\text{Similarly} \amp</mrow>
+                <mrow>\vdash : \alpha \upharpoonleft Q \in 1 \rightarrow 1 \mathpunct{.} \beta \subset \convdom\text{‘}Q \mathpunct{.} \alpha = Q\text{“}\beta \mathpunct{.} \supset \mathpunct{.} Q \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \alpha \subset \mathrm{D}\text{‘}Q \mathpunct{.} \beta = \breve{Q}\text{“}\alpha \amp \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·27 -->
+    <paragraphs xml:id="star-74-prop-74-27">
+        <title>*74·27</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \beta = \breve{Q}\text{“}Q\text{“}\beta \mathpunct{.} \equiv \mathpunct{.} (Q\text{“}\beta) \upharpoonleft Q \in 1 \rightarrow 1 \mathpunct{.} \beta \subset \convdom\text{‘}Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*74·26} \dfrac{Q\text{“}\beta}{\alpha} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : Q \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} Q\text{“}\beta \subset \mathrm{D}\text{‘}Q \mathpunct{.} \beta = \breve{Q}\text{“}Q\text{“}\beta \mathpunct{.} \equiv \mathpunct{.} \amp</mrow>
+                <mrow>\amp \qquad (Q\text{“}\beta) \upharpoonleft Q \in 1 \rightarrow 1 \mathpunct{.} \beta \subset \convdom\text{‘}Q \mathpunct{.} Q\text{“}\beta = Q\text{“}\beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*37·15} \mathpunct{.} \text{*20·2} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·271 -->
+    <paragraphs xml:id="star-74-prop-74-271">
+        <title>*74·271</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \upharpoonleft Q \in 1 \rightarrow 1 \mathpunct{.} \alpha = Q\text{“}\breve{Q}\text{“}\alpha \mathpunct{.} \equiv \mathpunct{.} Q \upharpoonright \breve{Q}\text{“}\alpha \in 1 \rightarrow 1 \mathpunct{.} \alpha \subset \mathrm{D}\text{‘}Q</mrow>
+                <mrow>\left[\text{*74·26} \dfrac{\breve{Q}\text{“}\alpha}{\beta}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·3 -->
+    <paragraphs xml:id="star-74-prop-74-3">
+        <title>*74·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :. Q \upharpoonright \beta \in 1 \rightarrow \mathrm{Cls} : (\exists \alpha) \mathpunct{.} \beta = \breve{Q}\text{“}\alpha : \supset \mathpunct{.} \breve{Q}\text{“}Q\text{“}\beta = \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*74·15} \mathpunct{.} \supset \vdash : Q \upharpoonright \beta \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \beta = \breve{Q}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \breve{Q}\text{“}Q\text{“}\beta \amp = \breve{Q}\text{“}(\alpha \cap \mathrm{D}\text{‘}Q)</mrow>
+                <mrow>\text{[*37·261]} \qquad \amp = \breve{Q}\text{“}\alpha</mrow>
+                <mrow>\text{[Hp]} \qquad \amp = \beta \tag{1}</mrow>
+                <!-- The page prints "*10 11·23·35" with no point between 10 and 11 (worn); read as *10·11·23·35. -->
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·23·35} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 471 (PDF 523) -->
+    <!-- Original: *74·301 -->
+    <paragraphs xml:id="star-74-prop-74-301">
+        <title>*74·301</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \upharpoonleft Q \in \mathrm{Cls} \rightarrow 1 : (\exists \beta) \mathpunct{.} \alpha = Q\text{“}\beta : \supset \mathpunct{.} Q\text{“}\breve{Q}\text{“}\alpha = \alpha \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·31 -->
+    <paragraphs xml:id="star-74-prop-74-31">
+        <title>*74·31</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \upharpoonright \beta \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \beta \in \mathrm{D}\text{‘}(\breve{Q})_\in \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\beta = \breve{Q}\text{“}Q\text{“}\beta \mathpunct{.} \beta \subset \convdom\text{‘}Q \mathpunct{.} Q \upharpoonright \beta = (Q\text{“}\beta) \upharpoonleft Q \mathpunct{.} (Q\text{“}\beta) \upharpoonleft Q \in 1 \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*74·3} \mathpunct{.} \text{*37·23} \mathpunct{.} \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \beta = \breve{Q}\text{“}Q\text{“}\beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·23·16} \mathpunct{.} \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \beta \subset \convdom\text{‘}Q \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*74·231} \mathpunct{.} \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} Q \upharpoonright \beta = (Q\text{“}\beta) \upharpoonleft Q \tag{3}</mrow>
+                <mrow>\text{[*13·12]} \amp \qquad \qquad \supset \mathpunct{.} (Q\text{“}\beta) \upharpoonleft Q \in 1 \rightarrow \mathrm{Cls} \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·311 -->
+    <paragraphs xml:id="star-74-prop-74-311">
+        <title>*74·311</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \upharpoonleft Q \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \alpha \in \mathrm{D}\text{‘}Q_\in \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\alpha = Q\text{“}\breve{Q}\text{“}\alpha \mathpunct{.} \alpha \subset \mathrm{D}\text{‘}Q \mathpunct{.} \alpha \upharpoonleft Q = Q \upharpoonright \breve{Q}\text{“}\alpha \mathpunct{.} Q \upharpoonright \breve{Q}\text{“}\alpha \in \mathrm{Cls} \rightarrow 1</mrow>
+                <mrow>\text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·32 -->
+    <paragraphs xml:id="star-74-prop-74-32">
+        <title>*74·32</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \subset \convdom\text{‘}R \mathpunct{.} R \upharpoonright \kappa \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R} \upharpoonright \kappa \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·41} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \supset : y, z \in \kappa \mathpunct{.} \overrightarrow{R}\text{‘}y = \overrightarrow{R}\text{‘}z \mathpunct{.} \amp \supset \mathpunct{.} (\exists x) \mathpunct{.} xRy \mathpunct{.} xRz \mathpunct{.}</mrow>
+                <mrow>\text{[*35·101]} \amp \supset \mathpunct{.} (\exists x) \mathpunct{.} x (R \upharpoonright \kappa) y \mathpunct{.} x (R \upharpoonright \kappa) z \mathpunct{.}</mrow>
+                <mrow>\text{[*71·171.Hp]} \amp \supset \mathpunct{.} y = z \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*71·55} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·4 -->
+    <paragraphs xml:id="star-74-prop-74-4">
+        <title>*74·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : P | (Q \upharpoonright \lambda) = P | Q \mathpunct{.} \equiv \mathpunct{.} \breve{Q}\text{“}\convdom\text{‘}P \subset \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·23} \mathpunct{.} \supset \vdash : P | (Q \upharpoonright \lambda) = P | Q \mathpunct{.} \amp \equiv \mathpunct{.} (P | Q) \upharpoonright \lambda = P | Q \mathpunct{.}</mrow>
+                <mrow>\text{[*35·66]} \amp \equiv \mathpunct{.} \convdom\text{‘}(P | Q) \subset \lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*37·32]} \amp \equiv \mathpunct{.} \breve{Q}\text{“}\convdom\text{‘}P \subset \lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·41 -->
+    <paragraphs xml:id="star-74-prop-74-41">
+        <title>*74·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}P \cap \mathrm{D}\text{‘}Q \subset \kappa \mathpunct{.} \supset \mathpunct{.} P | \kappa \upharpoonleft Q = P | Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·13·131} \mathpunct{.} \text{*10·23} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \text{Hp} \mathpunct{.} \amp \equiv : xPy \mathpunct{.} yQz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} y \in \kappa :</mrow>
+                <mrow>\text{[*4·71]} \amp \equiv : xPy \mathpunct{.} yQz \mathpunct{.} \equiv_{x,y,z} \mathpunct{.} xPy \mathpunct{.} yQz \mathpunct{.} y \in \kappa :</mrow>
+                <mrow>\text{[*10·281]} \amp \supset : (\exists y) \mathpunct{.} xPy \mathpunct{.} yQz \mathpunct{.} \equiv_{x,z} \mathpunct{.} (\exists y) \mathpunct{.} xPy \mathpunct{.} yQz \mathpunct{.} y \in \kappa :</mrow>
+                <mrow>\text{[*34·1.*35·1]} \amp \supset : x (P | Q) z \mathpunct{.} \equiv_{x,z} \mathpunct{.} x (P | \kappa \upharpoonleft Q) z :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·42 -->
+    <paragraphs xml:id="star-74-prop-74-42">
+        <title>*74·42</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}P \subset Q\text{“}\lambda \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}(P | Q \upharpoonright \lambda) = \mathrm{D}\text{‘}P \qquad \text{[*37·321·401]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·43 -->
+    <paragraphs xml:id="star-74-prop-74-43">
+        <title>*74·43</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q\text{“}\lambda \subset \convdom\text{‘}P \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}(P | Q \upharpoonright \lambda) = \convdom\text{‘}Q \cap \lambda \qquad [\text{*37·322·401} \mathpunct{.} \text{*35·64}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·44 -->
+    <paragraphs xml:id="star-74-prop-74-44">
+        <title>*74·44</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}P = Q\text{“}\lambda \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}(P | Q \upharpoonright \lambda) = \mathrm{D}\text{‘}P \mathpunct{.} \convdom\text{‘}(P | Q \upharpoonright \lambda) = \convdom\text{‘}Q \cap \lambda</mrow>
+                <mrow>\text{[*74·42·43]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 472 (PDF 524) -->
+    <!-- Original: *74·5 -->
+    <paragraphs xml:id="star-74-prop-74-5">
+        <title>*74·5</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!\, (P \upharpoonright \beta)\text{‘}y \mathpunct{.} \equiv \mathpunct{.} y \in \beta \mathpunct{.} E!\, P\text{‘}y \mathpunct{.} \equiv \mathpunct{.} (P \upharpoonright \beta)\text{‘}y = P\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·7} \mathpunct{.} \amp \supset \vdash : x = (P \upharpoonright \beta)\text{‘}y \mathpunct{.} \equiv \mathpunct{.} y \in \beta \mathpunct{.} x = P\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·281} \mathpunct{.} \amp \supset \vdash :. (\exists x) \mathpunct{.} x = (P \upharpoonright \beta)\text{‘}y \mathpunct{.} \equiv : y \in \beta : (\exists x) \mathpunct{.} x = P\text{‘}y :.</mrow>
+                <mrow>\text{[*14·204]} \amp \supset \vdash :. E!\, (P \upharpoonright \beta)\text{‘}y \mathpunct{.} \equiv \mathpunct{.} y \in \beta \mathpunct{.} E!\, P\text{‘}y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·7} \mathpunct{.} \amp \supset \vdash : (P \upharpoonright \beta)\text{‘}y = P\text{‘}y \mathpunct{.} \equiv \mathpunct{.} y \in \beta \mathpunct{.} P\text{‘}y = P\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*14·28]} \amp \qquad \qquad \equiv \mathpunct{.} y \in \beta \mathpunct{.} E!\, P\text{‘}y \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·51 -->
+    <paragraphs xml:id="star-74-prop-74-51">
+        <title>*74·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \overrightarrow{P}\text{‘}y \subset \alpha \mathpunct{.} \supset : E!\, (\alpha \upharpoonleft P)\text{‘}y \mathpunct{.} \equiv \mathpunct{.} E!\, P\text{‘}y \mathpunct{.} \equiv \mathpunct{.} P\text{‘}y = (\alpha \upharpoonleft P)\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·18} \mathpunct{.} \text{*35·1} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \amp \supset : xPy \mathpunct{.} \equiv_x \mathpunct{.} x (\alpha \upharpoonleft P) y : \tag{1}</mrow>
+                <mrow>\text{[*30·34]} \amp \supset : E!\, (\alpha \upharpoonleft P)\text{‘}y \mathpunct{.} \equiv \mathpunct{.} E!\, P\text{‘}y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*30·341} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \amp \supset : E!\, P\text{‘}y \mathpunct{.} \equiv \mathpunct{.} P\text{‘}y = (\alpha \upharpoonleft P)\text{‘}y \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·511 -->
+    <paragraphs xml:id="star-74-prop-74-511">
+        <title>*74·511</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \overleftarrow{P}\text{‘}x \subset \beta \mathpunct{.} \supset : E!\, (\beta \upharpoonleft \breve{P})\text{‘}x \mathpunct{.} \equiv \mathpunct{.} E!\, \breve{P}\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \breve{P}\text{‘}x = (\beta \upharpoonleft \breve{P})\text{‘}x</mrow>
+                <mrow>\text{[Proof as in *74·51]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·52 -->
+    <paragraphs xml:id="star-74-prop-74-52">
+        <title>*74·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : (S\text{“}\beta) \upharpoonleft S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \beta \subset \convdom\text{‘}S \mathpunct{.} y \in \beta \mathpunct{.} \supset \mathpunct{.} \{(S\text{“}\beta) \upharpoonleft S\}\text{‘}y = S\text{‘}y \mathpunct{.} E!\, S\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·18} \mathpunct{.} \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \overrightarrow{S}\text{‘}y \subset S\text{“}\beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·1} \mathpunct{.} \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} xSy \mathpunct{.} x \in S\text{“}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*33·131]} \amp \qquad \qquad \supset \mathpunct{.} y \in \convdom\text{‘}\{(S\text{“}\beta) \upharpoonleft S\} \mathpunct{.}</mrow>
+                <mrow>\text{[*71·16]} \amp \qquad \qquad \supset \mathpunct{.} E!\, \{(S\text{“}\beta) \upharpoonleft S\}\text{‘}y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*74·51} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·521 -->
+    <paragraphs xml:id="star-74-prop-74-521">
+        <title>*74·521</title>
+        <p>
+            <md>
+                <mrow>\vdash : S \upharpoonright \breve{S}\text{“}\beta \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \beta \subset \mathrm{D}\text{‘}S \mathpunct{.} y \in \beta \mathpunct{.} \supset \mathpunct{.} \{(\breve{S}\text{“}\beta) \upharpoonleft \breve{S}\}\text{‘}y = \breve{S}\text{‘}y \mathpunct{.} E!\, \breve{S}\text{‘}y</mrow>
+                <mrow>\left[\text{*74·52} \dfrac{\breve{S}}{S}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·53 -->
+    <paragraphs xml:id="star-74-prop-74-53">
+        <title>*74·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : (S\text{“}\beta) \upharpoonleft S \in 1 \rightarrow 1 \mathpunct{.} \beta \subset \convdom\text{‘}S \mathpunct{.} y \in \beta \mathpunct{.} \supset \mathpunct{.} \breve{S}\text{‘}S\text{‘}y = y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·1} \mathpunct{.} \text{*33·131} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \amp \supset \mathpunct{.} y \in \convdom\text{‘}\{(S\text{“}\beta) \upharpoonleft S\} \mathpunct{.}</mrow>
+                <mrow>\text{[*72·241.*35·51]} \amp \supset \mathpunct{.} (\breve{S} \upharpoonright S\text{“}\beta)\text{‘}\{(S\text{“}\beta) \upharpoonleft S\}\text{‘}y = y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*74·52} \mathpunct{.} \qquad \supset \vdash : \text{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \{(S\text{“}\beta) \upharpoonleft S\}\text{‘}y = S\text{‘}y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \qquad \supset \vdash : \text{Hp} \mathpunct{.} \amp \supset \mathpunct{.} (\breve{S} \upharpoonright S\text{“}\beta)\text{‘}S\text{‘}y = y \mathpunct{.}</mrow>
+                <mrow>\text{[*35·7]} \amp \supset \mathpunct{.} \breve{S}\text{‘}S\text{‘}y = y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·531 -->
+    <paragraphs xml:id="star-74-prop-74-531">
+        <title>*74·531</title>
+        <p>
+            <md>
+                <mrow>\vdash : S \upharpoonright \breve{S}\text{“}\beta \in 1 \rightarrow 1 \mathpunct{.} \beta \subset \mathrm{D}\text{‘}S \mathpunct{.} y \in \beta \mathpunct{.} \supset \mathpunct{.} S\text{‘}\breve{S}\text{‘}y = y</mrow>
+                <mrow>\left[\text{*74·53} \dfrac{\breve{S}}{S}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 473 (PDF 525) -->
+    <!-- Original: *74·6 -->
+    <paragraphs xml:id="star-74-prop-74-6">
+        <title>*74·6</title>
+        <p>
+            <md>
+                <mrow>\vdash :. T \in 1 \rightarrow 1 \mathpunct{.} \lambda \subset \mathrm{Cl}\text{‘}\convdom\text{‘}T \mathpunct{.} \kappa \subset \mathrm{Cl}\text{‘}\mathrm{D}\text{‘}T \mathpunct{.} \supset : \kappa = T_\in\text{“}\lambda \mathpunct{.} \equiv \mathpunct{.} \lambda = (\breve{T})_\in\text{“}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·421} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} T_\in\text{“}\lambda = (T_\in \upharpoonright \mathrm{Cl}\text{‘}\convdom\text{‘}T)\text{“}\lambda \mathpunct{.} \amp</mrow>
+                <mrow>\amp \qquad (\breve{T})_\in\text{“}\kappa = \{(\breve{T})_\in \upharpoonright \mathrm{Cl}\text{‘}\mathrm{D}\text{‘}T\}\text{“}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*72·451·52} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \text{Hp} \mathpunct{.} \supset : \kappa = (T_\in \upharpoonright \mathrm{Cl}\text{‘}\convdom\text{‘}T)\text{“}\lambda \mathpunct{.} \amp \equiv \mathpunct{.} \lambda = \{\mathrm{Cnv}\text{‘}(T_\in \upharpoonright \mathrm{Cl}\text{‘}\convdom\text{‘}T)\}\text{“}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*72·54]} \amp \equiv \mathpunct{.} \lambda = \{(\breve{T})_\in \upharpoonright \mathrm{Cl}\text{‘}\mathrm{D}\text{‘}T\}\text{“}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·61 -->
+    <paragraphs xml:id="star-74-prop-74-61">
+        <title>*74·61</title>
+        <p>
+            <md>
+                <mrow>\vdash :. T \in 1 \rightarrow 1 \mathpunct{.} \supset : \lambda \subset \mathrm{Cl}\text{‘}\convdom\text{‘}T \mathpunct{.} \kappa = T\text{‘‘‘}\lambda \mathpunct{.} \equiv \mathpunct{.} \kappa \subset \mathrm{Cl}\text{‘}\mathrm{D}\text{‘}T \mathpunct{.} \lambda = \breve{T}\text{‘‘‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*74·6} \mathpunct{.} \text{*37·103} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \supset : \kappa \subset \mathrm{Cl}\text{‘}\mathrm{D}\text{‘}T \mathpunct{.} \lambda \subset \mathrm{Cl}\text{‘}\convdom\text{‘}T \mathpunct{.} \kappa = T\text{‘‘‘}\lambda \mathpunct{.} \equiv \mathpunct{.} \amp</mrow>
+                <mrow>\amp \qquad \kappa \subset \mathrm{Cl}\text{‘}\mathrm{D}\text{‘}T \mathpunct{.} \lambda \subset \mathrm{Cl}\text{‘}\convdom\text{‘}T \mathpunct{.} \lambda = \breve{T}\text{‘‘‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·15·16} \mathpunct{.} \supset \vdash : \kappa = T\text{‘‘‘}\lambda \mathpunct{.} \supset \mathpunct{.} \kappa \subset \mathrm{Cl}\text{‘}\mathrm{D}\text{‘}T : \lambda = \breve{T}\text{‘‘‘}\kappa \mathpunct{.} \supset \mathpunct{.} \lambda \subset \mathrm{Cl}\text{‘}\convdom\text{‘}T \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*4·71} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·62 -->
+    <paragraphs xml:id="star-74-prop-74-62">
+        <title>*74·62</title>
+        <p>
+            <md>
+                <mrow>\vdash :. y, z \in \beta \mathpunct{.} y \neq z \mathpunct{.} \supset_{y,z} \mathpunct{.} \overrightarrow{S}\text{‘}y \cap \overrightarrow{S}\text{‘}z = \Lambda : \equiv \mathpunct{.} S \upharpoonright \beta \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash :. y, z \in \beta \mathpunct{.} y \neq z \mathpunct{.} \supset_{y,z} \mathpunct{.} \overrightarrow{S}\text{‘}y \cap \overrightarrow{S}\text{‘}z = \Lambda : \equiv : \amp</mrow>
+                <mrow>\amp \qquad y, z \in \beta \mathpunct{.} \exists !\, \overrightarrow{S}\text{‘}y \cap \overrightarrow{S}\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z :</mrow>
+                <mrow>\text{[*32·18]} \amp \equiv : y, z \in \beta \mathpunct{.} xSy \mathpunct{.} xSz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} y = z :</mrow>
+                <mrow>\text{[*35·101]} \amp \equiv : x (S \upharpoonright \beta) y \mathpunct{.} x (S \upharpoonright \beta) z \mathpunct{.} \supset_{x,y,z} \mathpunct{.} y = z :</mrow>
+                <mrow>\text{[*71·171]} \amp \equiv : S \upharpoonright \beta \in \mathrm{Cls} \rightarrow 1 :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·63 -->
+    <paragraphs xml:id="star-74-prop-74-63">
+        <title>*74·63</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P, Q \in \lambda \mathpunct{.} P \neq Q \mathpunct{.} \supset_{P,Q} \mathpunct{.} \mathrm{D}\text{‘}P \cap \mathrm{D}\text{‘}Q = \Lambda : \equiv \mathpunct{.} \in | \mathrm{D} \upharpoonright \lambda \in \mathrm{Cls} \rightarrow 1</mrow>
+                <mrow>[\text{*74·62} \mathpunct{.} \text{*72·27}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·631 -->
+    <paragraphs xml:id="star-74-prop-74-631">
+        <title>*74·631</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P, Q \in \lambda \mathpunct{.} P \neq Q \mathpunct{.} \supset_{P,Q} \mathpunct{.} \convdom\text{‘}P \cap \convdom\text{‘}Q = \Lambda : \equiv \mathpunct{.} \in | \convdom \upharpoonright \lambda \in \mathrm{Cls} \rightarrow 1</mrow>
+                <mrow>[\text{*74·62} \mathpunct{.} \text{*72·27}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·632 -->
+    <paragraphs xml:id="star-74-prop-74-632">
+        <title>*74·632</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P, Q \in \lambda \mathpunct{.} P \neq Q \mathpunct{.} \supset_{P,Q} \mathpunct{.} C\text{‘}P \cap C\text{‘}Q = \Lambda : \equiv \mathpunct{.} F \upharpoonright \lambda \in \mathrm{Cls} \rightarrow 1</mrow>
+                <mrow>[\text{*74·62} \mathpunct{.} \text{*33·5}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·7 -->
+    <paragraphs xml:id="star-74-prop-74-7">
+        <title>*74·7</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} P | Q = P' | Q \mathpunct{.} \supset \mathpunct{.} P \upharpoonright \mathrm{D}\text{‘}Q = P' \upharpoonright \mathrm{D}\text{‘}Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·27} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \amp \supset \mathpunct{.} P | Q | \breve{Q} = P' | Q | \breve{Q} \mathpunct{.}</mrow>
+                <mrow>\text{[*72·59]} \amp \supset \mathpunct{.} P \upharpoonright \mathrm{D}\text{‘}Q = P' \upharpoonright \mathrm{D}\text{‘}Q : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·701 -->
+    <paragraphs xml:id="star-74-prop-74-701">
+        <title>*74·701</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} Q | P = Q | P' \mathpunct{.} \supset \mathpunct{.} (\convdom\text{‘}Q) \upharpoonleft P = (\convdom\text{‘}Q) \upharpoonleft P'</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·71 -->
+    <paragraphs xml:id="star-74-prop-74-71">
+        <title>*74·71</title>
+        <p>
+            <md>
+                <mrow>\vdash :. Q \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}P \subset \mathrm{D}\text{‘}Q \mathpunct{.} \convdom\text{‘}P' \subset \mathrm{D}\text{‘}Q \mathpunct{.} \supset : P | Q = P' | Q \mathpunct{.} \equiv \mathpunct{.} P = P'</mrow>
+                <mrow>[\text{*74·7} \mathpunct{.} \text{*35·66} \mathpunct{.} \text{*34·28}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·711 -->
+    <paragraphs xml:id="star-74-prop-74-711">
+        <title>*74·711</title>
+        <p>
+            <md>
+                <mrow>\vdash :. Q \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \mathrm{D}\text{‘}P \subset \convdom\text{‘}Q \mathpunct{.} \mathrm{D}\text{‘}P' \subset \convdom\text{‘}Q \mathpunct{.} \supset : Q | P = Q | P' \mathpunct{.} \equiv \mathpunct{.} P = P'</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 474 (PDF 526) -->
+    <!-- Original: *74·72 -->
+    <paragraphs xml:id="star-74-prop-74-72">
+        <title>*74·72</title>
+        <p>
+            <md>
+                <mrow>\vdash :. Q \in 1 \rightarrow \mathrm{Cls} : P \in \lambda \mathpunct{.} \supset_P \mathpunct{.} \convdom\text{‘}P \subset \mathrm{D}\text{‘}Q : \supset \mathpunct{.} (| Q) \upharpoonright \lambda \in (| Q\text{“}\lambda) \smbar \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*74·71} \mathpunct{.} \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. P, P' \in \lambda \mathpunct{.} \supset_{P,P'} : P | Q = P' | Q \mathpunct{.} \equiv \mathpunct{.} P = P' \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*73·28} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·721 -->
+    <paragraphs xml:id="star-74-prop-74-721">
+        <title>*74·721</title>
+        <p>
+            <md>
+                <mrow>\vdash :. Q \in \mathrm{Cls} \rightarrow 1 : P \in \lambda \mathpunct{.} \supset_P \mathpunct{.} \mathrm{D}\text{‘}P \subset \convdom\text{‘}Q : \supset \mathpunct{.} (Q |) \upharpoonright \lambda \in (Q | \text{“}\lambda) \smbar \lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·73 -->
+    <paragraphs xml:id="star-74-prop-74-73">
+        <title>*74·73</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} s\text{‘}\convdom\text{“}\lambda \subset \mathrm{D}\text{‘}Q \mathpunct{.} \supset \mathpunct{.} (| Q) \upharpoonright \lambda \in (| Q\text{“}\lambda) \smbar \lambda</mrow>
+                <mrow>[\text{*74·72} \mathpunct{.} \text{*40·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·731 -->
+    <paragraphs xml:id="star-74-prop-74-731">
+        <title>*74·731</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} s\text{‘}\mathrm{D}\text{“}\lambda \subset \convdom\text{‘}Q \mathpunct{.} \supset \mathpunct{.} (Q |) \upharpoonright \lambda \in (Q | \text{“}\lambda) \smbar \lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·74 -->
+    <paragraphs xml:id="star-74-prop-74-74">
+        <title>*74·74</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}\dot{s}\text{‘}\lambda \subset \mathrm{D}\text{‘}Q \mathpunct{.} \supset \mathpunct{.} (| Q) \upharpoonright \lambda \in (| Q\text{“}\lambda) \smbar \lambda</mrow>
+                <mrow>[\text{*74·73} \mathpunct{.} \text{*41·44}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·741 -->
+    <paragraphs xml:id="star-74-prop-74-741">
+        <title>*74·741</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \mathrm{D}\text{‘}\dot{s}\text{‘}\lambda \subset \convdom\text{‘}Q \mathpunct{.} \supset \mathpunct{.} (Q |) \upharpoonright \lambda \in (Q | \text{“}\lambda) \smbar \lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·75 -->
+    <paragraphs xml:id="star-74-prop-74-75">
+        <title>*74·75</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \upharpoonleft Q \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \alpha \subset \mathrm{D}\text{‘}Q \mathpunct{.} s\text{‘}\convdom\text{“}\lambda \subset \alpha \mathpunct{.} \supset \mathpunct{.} (| Q) \upharpoonright \lambda \in (| Q\text{“}\lambda) \smbar \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·43} \mathpunct{.} \amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : P \in \lambda \mathpunct{.} \supset_P \mathpunct{.} \convdom\text{‘}P \subset \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*43·481]} \amp \qquad \qquad \qquad \supset_P \mathpunct{.} | Q\text{‘}P = | (\alpha \upharpoonleft Q)\text{‘}P :</mrow>
+                <mrow>\text{[*37·69]} \amp \qquad \qquad \supset : | Q\text{“}\lambda = | (\alpha \upharpoonleft Q)\text{“}\lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*43·491} \mathpunct{.} \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} (| Q) \upharpoonright \lambda = \{| (\alpha \upharpoonleft Q)\} \upharpoonright \lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*74·73} \mathpunct{.} \text{*35·62} \mathpunct{.} \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \{| (\alpha \upharpoonleft Q)\} \upharpoonright \lambda \in \{| (\alpha \upharpoonleft Q)\text{“}\lambda\} \smbar \lambda \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·751 -->
+    <paragraphs xml:id="star-74-prop-74-751">
+        <title>*74·751</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \upharpoonright \alpha \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \alpha \subset \convdom\text{‘}Q \mathpunct{.} s\text{‘}\mathrm{D}\text{“}\lambda \subset \alpha \mathpunct{.} \supset \mathpunct{.} (Q |) \upharpoonright \lambda \in (Q | \text{“}\lambda) \smbar \lambda</mrow>
+                <mrow>\text{[Proof as in *74·75, using *74·731, *43·48·49]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·76 -->
+    <paragraphs xml:id="star-74-prop-74-76">
+        <title>*74·76</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} Q | P | R = Q | P' | R \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>(\convdom\text{‘}Q) \upharpoonleft P \upharpoonright \mathrm{D}\text{‘}R = (\convdom\text{‘}Q) \upharpoonleft P' \upharpoonright \mathrm{D}\text{‘}R \qquad \text{[*74·7·701]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·761 -->
+    <paragraphs xml:id="star-74-prop-74-761">
+        <title>*74·761</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \text{Hp *74·76} \mathpunct{.} \mathrm{D}\text{‘}P \subset \convdom\text{‘}Q \mathpunct{.} \convdom\text{‘}P \subset \mathrm{D}\text{‘}R \mathpunct{.} \mathrm{D}\text{‘}P' \subset \convdom\text{‘}Q \mathpunct{.} \convdom\text{‘}P' \subset \mathrm{D}\text{‘}R \mathpunct{.} \supset :</mrow>
+                <mrow>Q | P | R = Q | P' | R \mathpunct{.} \equiv \mathpunct{.} P = P' \qquad \text{[*74·71·711]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·77 -->
+    <paragraphs xml:id="star-74-prop-74-77">
+        <title>*74·77</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q, R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} s\text{‘}\mathrm{D}\text{“}\lambda \subset \mathrm{D}\text{‘}Q \mathpunct{.} s\text{‘}\convdom\text{“}\lambda \subset \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>(\breve{Q} \Vert R) \upharpoonright \lambda \in 1 \rightarrow 1 \mathpunct{.} (\breve{Q} \Vert R) \upharpoonright \lambda \in \{(\breve{Q} \Vert R)\text{“}\lambda\} \smbar \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*74·761} \dfrac{\breve{Q}}{Q} \mathpunct{.} \text{*40·43} \mathpunct{.} \supset \amp</mrow>
+                <!-- The page prints this implication sign with no subscript (zoom p526g, 600 dpi), where the like line of *74·72 has the subscript P, P'. -->
+                <mrow>\vdash :: \text{Hp} \mathpunct{.} \supset :. P, P' \in \lambda \mathpunct{.} \supset : \breve{Q} | P | R = \breve{Q} | P' | R \mathpunct{.} \equiv \mathpunct{.} P = P' : \amp</mrow>
+                <mrow>\text{[*43·112]} \qquad \amp \supset : (\breve{Q} \Vert R)\text{‘}P = (\breve{Q} \Vert R)\text{‘}P' \mathpunct{.} \equiv \mathpunct{.} P = P' \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*73·28} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·771 -->
+    <paragraphs xml:id="star-74-prop-74-771">
+        <title>*74·771</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q, R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} s\text{‘}\mathrm{D}\text{“}\lambda \subset \convdom\text{‘}Q \mathpunct{.} s\text{‘}\convdom\text{“}\lambda \subset \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>(Q \Vert \breve{R}) \upharpoonright \lambda \in 1 \rightarrow 1 \mathpunct{.} (Q \Vert \breve{R}) \upharpoonright \lambda \in \{(Q \Vert \breve{R})\text{“}\lambda\} \smbar \lambda</mrow>
+                <mrow>\left[\text{*74·77} \dfrac{\breve{Q}, \breve{R}}{Q, R}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 475 (PDF 527) -->
     <p>
-        Not yet transcribed (printed pages 468-477).
+        <xref ref="star-74-prop-74-772" text="custom">*74·772</xref> and its immediate successors are of very great use in cardinal and
+        ordinal arithmetic.
     </p>
+    <!-- Original: *74·772 -->
+    <paragraphs xml:id="star-74-prop-74-772">
+        <title>*74·772</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (x) \mathpunct{.} E!\, Q\text{‘}x : (y) \mathpunct{.} E!\, R\text{‘}y : Q, R \in \mathrm{Cls} \rightarrow 1 : \supset \mathpunct{.} Q \Vert \breve{R} \in 1 \rightarrow 1</mrow>
+                <mrow>[\text{*74·771} \mathpunct{.} \text{*33·431}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·773 -->
+    <paragraphs xml:id="star-74-prop-74-773">
+        <title>*74·773</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \upharpoonright \alpha, R \upharpoonright \beta \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \alpha \subset \convdom\text{‘}Q \mathpunct{.} \beta \subset \convdom\text{‘}R \mathpunct{.} s\text{‘}\mathrm{D}\text{“}\lambda \subset \alpha \mathpunct{.} s\text{‘}\convdom\text{“}\lambda \subset \beta \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>(Q \Vert \breve{R}) \upharpoonright \lambda \in 1 \rightarrow 1 \mathpunct{.} (Q \Vert \breve{R}) \upharpoonright \lambda \in \{(Q \Vert \breve{R})\text{“}\lambda\} \smbar \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·64} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} s\text{‘}\mathrm{D}\text{“}\lambda \subset \convdom\text{‘}(Q \upharpoonright \alpha) \mathpunct{.} s\text{‘}\convdom\text{“}\lambda \subset \convdom\text{‘}(R \upharpoonright \beta) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*43·51} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \{(Q \upharpoonright \alpha) \Vert (\beta \upharpoonleft \breve{R})\} \upharpoonright \lambda = (Q \Vert \breve{R}) \upharpoonright \lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*74·771} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·774 -->
+    <paragraphs xml:id="star-74-prop-74-774">
+        <title>*74·774</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 : (y) \mathpunct{.} E!\, R\text{‘}y : \supset \mathpunct{.} | \breve{R} \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·166} \mathpunct{.} \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \breve{R} \in \mathrm{Cls} \rightarrow 1 \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*33·431} \mathpunct{.} \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} (P) \mathpunct{.} \convdom\text{‘}P \subset \mathrm{D}\text{‘}\breve{R} \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*74·71} \dfrac{\breve{R}}{Q} \mathpunct{.} \amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : P | \breve{R} = P' | \breve{R} \mathpunct{.} \equiv_{P,P'} \mathpunct{.} P = P' \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*71·57} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·775 -->
+    <paragraphs xml:id="star-74-prop-74-775">
+        <title>*74·775</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \upharpoonright s\text{‘}\mathrm{D}\text{“}\lambda, R \upharpoonright s\text{‘}\convdom\text{“}\lambda \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} s\text{‘}\mathrm{D}\text{“}\lambda \subset \convdom\text{‘}Q \mathpunct{.} s\text{‘}\convdom\text{“}\lambda \subset \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>(Q \Vert \breve{R}) \upharpoonright \lambda \in 1 \rightarrow 1 \mathpunct{.} (Q \Vert \breve{R}) \upharpoonright \lambda \in \{(Q \Vert \breve{R})\text{“}\lambda\} \smbar \lambda \qquad \text{[*74·773]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·8 -->
+    <paragraphs xml:id="star-74-prop-74-8">
+        <title>*74·8</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \upharpoonright (\beta \cup \gamma) \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} R \upharpoonright \beta, R \upharpoonright \gamma \in 1 \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·572} \mathpunct{.} \supset \vdash : R \upharpoonright (\beta \cup \gamma) \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \amp \equiv : y \in \convdom\text{‘}R \cap (\beta \cup \gamma) \mathpunct{.} \supset_y \mathpunct{.} E!\, R\text{‘}y :</mrow>
+                <mrow>\text{[*22·68.*10·41]} \amp \equiv : y \in \convdom\text{‘}R \cap \beta \mathpunct{.} \supset_y \mathpunct{.} E!\, R\text{‘}y : y \in \convdom\text{‘}R \cap \gamma \mathpunct{.} \supset_y \mathpunct{.} E!\, R\text{‘}y :</mrow>
+                <mrow>\text{[*71·572]} \amp \equiv : R \upharpoonright \beta, R \upharpoonright \gamma \in 1 \rightarrow \mathrm{Cls} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·801 -->
+    <paragraphs xml:id="star-74-prop-74-801">
+        <title>*74·801</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\beta \cup \gamma) \upharpoonleft R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \beta \upharpoonleft R, \gamma \upharpoonleft R \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·81 -->
+    <paragraphs xml:id="star-74-prop-74-81">
+        <title>*74·81</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \upharpoonright s\text{‘}\kappa \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} R \upharpoonright\text{“}\kappa \subset 1 \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·572} \mathpunct{.} \supset \vdash :. R \upharpoonright s\text{‘}\kappa \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \amp \equiv : y \in \convdom\text{‘}R \cap s\text{‘}\kappa \mathpunct{.} \supset_y \mathpunct{.} E!\, R\text{‘}y :</mrow>
+                <mrow>\text{[*40·11.*10·35·23]} \amp \equiv : \alpha \in \kappa \mathpunct{.} y \in \convdom\text{‘}R \cap \alpha \mathpunct{.} \supset_{\alpha,y} \mathpunct{.} E!\, R\text{‘}y :</mrow>
+                <mrow>\text{[*11·62.*71·572]} \amp \equiv : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} R \upharpoonright \alpha \in 1 \rightarrow \mathrm{Cls} :</mrow>
+                <mrow>\text{[*37·61]} \amp \equiv : R \upharpoonright\text{“}\kappa \subset 1 \rightarrow \mathrm{Cls} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·811 -->
+    <paragraphs xml:id="star-74-prop-74-811">
+        <title>*74·811</title>
+        <p>
+            <md>
+                <mrow>\vdash : (s\text{‘}\kappa) \upharpoonleft R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \upharpoonleft R\text{“}\kappa \subset \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·82 -->
+    <paragraphs xml:id="star-74-prop-74-82">
+        <title>*74·82</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\beta \cup \gamma) \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} \beta \upharpoonleft R, \gamma \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \breve{R}\text{“}(\beta - \gamma) \cap \breve{R}\text{“}\gamma = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·1} \mathpunct{.} \text{*71·17} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: (\beta \cup \gamma) \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \amp \equiv :. x, y \in \beta \cup \gamma \mathpunct{.} xRz \mathpunct{.} yRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} x = y :.</mrow>
+                <mrow>\text{[*13·12]} \amp \supset :. x \in \beta \mathpunct{.} y \in \gamma \mathpunct{.} xRz \mathpunct{.} yRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} x \in \gamma :.</mrow>
+                <!-- page 476 (PDF 528) -->
+                <mrow>\text{[Transp]} \amp \supset :. x \in \beta - \gamma \mathpunct{.} xRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} \sim (y \in \gamma \mathpunct{.} yRz) :.</mrow>
+                <mrow>\text{[*10·21·252]} \amp \supset :. x \in \beta - \gamma \mathpunct{.} xRz \mathpunct{.} \supset_{x,z} \mathpunct{.} \sim (\exists y) \mathpunct{.} y \in \gamma \mathpunct{.} yRz :.</mrow>
+                <mrow>\text{[*10·28.*37·105]} \amp \supset :. z \in \breve{R}\text{“}(\beta - \gamma) \mathpunct{.} \supset_z \mathpunct{.} z \sim\in \breve{R}\text{“}\gamma :.</mrow>
+                <mrow>\text{[*24·39]} \amp \supset :. \breve{R}\text{“}(\beta - \gamma) \cap \breve{R}\text{“}\gamma = \Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*71·22} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : (\beta \cup \gamma) \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \beta \upharpoonleft R, \gamma \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \breve{R}\text{“}(\beta - \gamma) \cap \breve{R}\text{“}\gamma = \Lambda \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*71·22} \mathpunct{.} \supset \vdash : \beta \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} (\beta - \gamma) \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \amp \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·4} \mathpunct{.} \quad \supset \vdash : \breve{R}\text{“}(\beta - \gamma) \cap \breve{R}\text{“}\gamma = \Lambda \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}(\beta - \gamma) \upharpoonleft R \cap \convdom\text{‘}(\gamma \upharpoonleft R) = \Lambda \amp \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \text{*71·24} \mathpunct{.} \supset \vdash : \beta \upharpoonleft R, \gamma \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \breve{R}\text{“}(\beta - \gamma) \cap \breve{R}\text{“}\gamma = \Lambda \mathpunct{.} \supset \mathpunct{.} \amp</mrow>
+                <mrow>\amp \qquad (\beta - \gamma) \upharpoonleft R \mathbin{\dot\cup} \gamma \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.}</mrow>
+                <mrow>\text{[*35·41]} \amp \qquad \supset \mathpunct{.} (\beta \cup \gamma) \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (5) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·821 -->
+    <paragraphs xml:id="star-74-prop-74-821">
+        <title>*74·821</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \upharpoonright (\beta \cup \gamma) \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.}</mrow>
+                <mrow>R \upharpoonright \beta, R \upharpoonright \gamma \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} R\text{“}(\beta - \gamma) \cap R\text{“}\gamma = \Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·822 -->
+    <paragraphs xml:id="star-74-prop-74-822">
+        <title>*74·822</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\beta \cup \gamma) \upharpoonleft R \in 1 \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \beta \upharpoonleft R, \gamma \upharpoonleft R \in 1 \rightarrow 1 \mathpunct{.} \breve{R}\text{“}(\beta - \gamma) \cap \breve{R}\text{“}\gamma = \Lambda</mrow>
+                <mrow>\text{[*74·82·801]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·823 -->
+    <paragraphs xml:id="star-74-prop-74-823">
+        <title>*74·823</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \upharpoonright (\beta \cup \gamma) \in 1 \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} R \upharpoonright \beta, R \upharpoonright \gamma \in 1 \rightarrow 1 \mathpunct{.} R\text{“}(\beta - \gamma) \cap R\text{“}\gamma = \Lambda</mrow>
+                <mrow>\text{[*74·8·821]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·83 -->
+    <paragraphs xml:id="star-74-prop-74-83">
+        <title>*74·83</title>
+        <p>
+            <!-- A speck stands over the γ of "(β ∪ γ)"; read as plain γ. -->
+            <md>
+                <mrow>\vdash :. \breve{R}\text{“}\beta \cap \breve{R}\text{“}\gamma = \Lambda \mathpunct{.} \supset : (\beta \cup \gamma) \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} \beta \upharpoonleft R, \gamma \upharpoonleft R \in 1 \rightarrow \mathrm{Cls}</mrow>
+                <mrow>\text{[*74·82]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·831 -->
+    <paragraphs xml:id="star-74-prop-74-831">
+        <title>*74·831</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R\text{“}\beta \cap R\text{“}\gamma = \Lambda \mathpunct{.} \supset : R \upharpoonright (\beta \cup \gamma) \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} R \upharpoonright \beta, R \upharpoonright \gamma \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·832 -->
+    <paragraphs xml:id="star-74-prop-74-832">
+        <title>*74·832</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \breve{R}\text{“}\beta \cap \breve{R}\text{“}\gamma = \Lambda \mathpunct{.} \supset : (\beta \cup \gamma) \upharpoonleft R \in 1 \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \beta \upharpoonleft R, \gamma \upharpoonleft R \in 1 \rightarrow 1</mrow>
+                <mrow>\text{[*74·83·801]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·833 -->
+    <paragraphs xml:id="star-74-prop-74-833">
+        <title>*74·833</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R\text{“}\beta \cap R\text{“}\gamma = \Lambda \mathpunct{.} \supset : R \upharpoonright (\beta \cup \gamma) \in 1 \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} R \upharpoonright \beta, R \upharpoonright \gamma \in 1 \rightarrow 1</mrow>
+                <mrow>\text{[*74·8·831]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·84 -->
+    <paragraphs xml:id="star-74-prop-74-84">
+        <title>*74·84</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (s\text{‘}\kappa) \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv :</mrow>
+                <mrow>\upharpoonleft R\text{“}\kappa \subset 1 \rightarrow \mathrm{Cls} : \beta, \gamma \in \kappa \mathpunct{.} \supset_{\beta,\gamma} \mathpunct{.} \breve{R}\text{“}(\beta - \gamma) \cap \breve{R}\text{“}\gamma = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·13} \mathpunct{.} \text{*35·43} \mathpunct{.} \supset \vdash : \beta \in \kappa \mathpunct{.} \supset \mathpunct{.} \beta \upharpoonleft R \mathrel{\dot\subset} (s\text{‘}\kappa) \upharpoonleft R : \amp</mrow>
+                <mrow>\text{[*71·22]} \qquad \amp \supset \vdash :. (s\text{‘}\kappa) \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : \beta \in \kappa \mathpunct{.} \supset \mathpunct{.} \beta \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} :</mrow>
+                <mrow>\text{[*37·61]} \qquad \amp \qquad \qquad \qquad \supset : \upharpoonleft R\text{“}\kappa \subset 1 \rightarrow \mathrm{Cls} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*72·41} \mathpunct{.} \text{*37·421} \mathpunct{.} \supset \vdash :. (s\text{‘}\kappa) \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : \amp</mrow>
+                <mrow>\amp \qquad \qquad \beta, \gamma \in \kappa \mathpunct{.} \supset_{\beta,\gamma} \mathpunct{.} \breve{R}\text{“}(\beta - \gamma) \cap \breve{R}\text{“}\gamma = \Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·105} \mathpunct{.} \text{*24·39} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \beta, \gamma \in \kappa \mathpunct{.} \supset_{\beta,\gamma} \mathpunct{.} \breve{R}\text{“}(\beta - \gamma) \cap \breve{R}\text{“}\gamma = \Lambda : \equiv : \amp</mrow>
+                <!-- The subscript of this implication sign is printed "β, γ" (zoom p528i, 600 dpi). -->
+                <mrow>\amp \qquad \beta, \gamma \in \kappa \mathpunct{.} x \in \beta - \gamma \mathpunct{.} xRz \mathpunct{.} \supset_{\beta,\gamma} \mathpunct{.} \sim (\exists y) \mathpunct{.} y \in \gamma \mathpunct{.} yRz :</mrow>
+                <!-- page 477 (PDF 529) -->
+                <mrow>\text{[Transp]} \qquad \amp \supset : \beta, \gamma \in \kappa \mathpunct{.} x \in \beta \mathpunct{.} y \in \gamma \mathpunct{.} xRz \mathpunct{.} yRz \mathpunct{.} \supset_{\beta,\gamma} \mathpunct{.} x \in \gamma \mathpunct{.}</mrow>
+                <mrow>\text{[*4·7]} \qquad \amp \qquad \qquad \supset_{\beta,\gamma} \mathpunct{.} x, y \in \gamma \mathpunct{.} xRz \mathpunct{.} yRz \mathpunct{.}</mrow>
+                <mrow>\text{[*35·1]} \qquad \amp \qquad \qquad \supset_{\beta,\gamma} \mathpunct{.} x (\gamma \upharpoonleft R) z \mathpunct{.} y (\gamma \upharpoonleft R) z \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*71·17} \mathpunct{.} \supset \vdash :. \beta, \gamma \in \kappa \mathpunct{.} \supset_{\beta,\gamma} \mathpunct{.} \breve{R}\text{“}(\beta - \gamma) \cap \breve{R}\text{“}\gamma = \Lambda : \upharpoonleft R\text{“}\kappa \subset 1 \rightarrow \mathrm{Cls} : \supset : \amp</mrow>
+                <mrow>\amp \qquad \beta, \gamma \in \kappa \mathpunct{.} x \in \beta \mathpunct{.} y \in \gamma \mathpunct{.} xRz \mathpunct{.} yRz \mathpunct{.} \supset_{\beta,\gamma,x,y,z} \mathpunct{.} x = y :</mrow>
+                <!-- A speck below the point before this implication sign; read as a single point. -->
+                <mrow>\text{[*10·23.*40·11.*37·1]} \qquad \amp \supset : x \{(s\text{‘}\kappa) \upharpoonleft R\} z \mathpunct{.} y \{(s\text{‘}\kappa) \upharpoonleft R\} z \mathpunct{.} \supset_{x,y,z} \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*71·17]} \qquad \amp \supset : s\text{‘}\kappa \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·841 -->
+    <paragraphs xml:id="star-74-prop-74-841">
+        <title>*74·841</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \upharpoonright s\text{‘}\kappa \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv :</mrow>
+                <mrow>R \upharpoonright\text{“}\kappa \subset \mathrm{Cls} \rightarrow 1 : \beta, \gamma \in \kappa \mathpunct{.} \supset_{\beta,\gamma} \mathpunct{.} R\text{“}(\beta - \gamma) \cap R\text{“}\gamma = \Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·842 -->
+    <paragraphs xml:id="star-74-prop-74-842">
+        <title>*74·842</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (s\text{‘}\kappa) \upharpoonleft R \in 1 \rightarrow 1 \mathpunct{.} \equiv :</mrow>
+                <mrow>\upharpoonleft R\text{“}\kappa \subset 1 \rightarrow 1 : \beta, \gamma \in \kappa \mathpunct{.} \supset_{\beta,\gamma} \mathpunct{.} \breve{R}\text{“}(\beta - \gamma) \cap \breve{R}\text{“}\gamma = \Lambda \qquad \text{[*74·84·811]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *74·843 -->
+    <paragraphs xml:id="star-74-prop-74-843">
+        <title>*74·843</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \upharpoonright s\text{‘}\kappa \in 1 \rightarrow 1 \mathpunct{.} \equiv :</mrow>
+                <mrow>R \upharpoonright\text{“}\kappa \subset 1 \rightarrow 1 : \beta, \gamma \in \kappa \mathpunct{.} \supset_{\beta,\gamma} \mathpunct{.} R\text{“}(\beta - \gamma) \cap R\text{“}\gamma = \Lambda \qquad \text{[*74·81·841]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- The entry ends here, two thirds of the way down page 477; the rest of the page is blank. -->
 </chapter>

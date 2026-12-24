@@ -1,0 +1,10 @@
+entry: star-74
+decisions:
+  - pdf_page: 522
+    where: "*74·3, Dem., last line (citation *10·11·23·35)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the page shows '*10 11·23·35' with a gap the width of a point between 10 and 11, i.e. a point that failed to print, not a different citation. *10·11 is the only sensible reading and does not change the sense; the transcription keeps it with an XML comment recording what the page shows, which is how a faint or missing mark that leaves the sense unchanged is handled. No reader note needed."
+summary: "One finding, rejected: the citation *10·11·23·35 on PDF 522 already carries a comment noting the point that did not print, and the reading is certain. No changes to the entry."
