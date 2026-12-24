@@ -65,6 +65,8 @@
             <md>
                 <mrow>\mathrm{min}_P = \hat{x}\hat{\alpha}(x \in \alpha \cap C\text{‘}P - \breve{P}\text{“}\alpha) \qquad \text{Df.}</mrow>
             </md>
+        </p>
+        <p>
             We shall also, when convenient, write <q><m>\mathrm{min}\,(P)</m></q> in place of <q><m>\mathrm{min}_P</m>.</q>
             We have
             <md>
