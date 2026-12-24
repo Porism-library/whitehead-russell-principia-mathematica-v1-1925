@@ -1,8 +1,747 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *64. Relative Types of Relations -->
 <chapter xml:id="star-64" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*64. RELATIVE TYPES OF RELATIONS"; the star number is the chapter's label. -->
     <title>Relative Types of Relations</title>
-    <p>
-        Not yet transcribed (printed pages 410-414).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *35, *55, *61 and *63:  -->
+    <!-- membership \in; the inverted comma \text{‘}; the type signs t, t_0, t_{00}, t^{11}, t_0{}^1,   -->
+    <!-- {}^1t_0 ... as in the List of Definitions; the Cartesian relation \uparrow and x\downarrow y; -->
+    <!-- Rl and Hp upright; the dotted signs for relations \mathrel{\dot\subset}, \dot\cap, \dot{-},   -->
+    <!-- \dot\exists, and the dotted s of *41 \dot{s}; =|= is \neq (scans.md).  Each numbered item    -->
+    <!-- after the rule on page 410 is a titled paragraphs element with the printed star number as   -->
+    <!-- its title and an xml:id star-64-prop-64-NNN; PreTeXt numbers none.  The propositions        -->
+    <!-- restated in the Summary are plain paragraphs.  The labels (1), (2) of the demonstrations    -->
+    <!-- are hand tags.  Continuation lines are aligned on the sign under which the page sets them    -->
+    <!-- as nearly as one alignment column allows; the indents are typographic.                      -->
+
+    <!-- page 410 (PDF 462) -->
+    <!-- Original: unnumbered italic heading "Summary of *64.", running to the rule on page 410 -->
+    <paragraphs xml:id="star-64-summary">
+        <title>Summary of *64</title>
+        <p>
+            In the present number, we introduce notations defining the type of a
+            relation relatively to the types of its domain and converse domain, when
+            these types are given relatively to some fixed class <m>\alpha</m>. If <m>R</m> is any relation,
+            it is of the same type as <m>t_0\text{‘}\mathrm{D}\text{‘}R \uparrow t_0\text{‘}\convdom\text{‘}R</m>. If <m>\mathrm{D}\text{‘}R</m> and <m>\convdom\text{‘}R</m> are both of the
+            same type as <m>\alpha</m>, <m>R</m> is of the same type as <m>t_0\text{‘}\alpha \uparrow t_0\text{‘}\alpha</m>, which is of the same type
+            as <m>\alpha \uparrow \alpha</m>. The type of <m>t_0\text{‘}\alpha \uparrow t_0\text{‘}\alpha</m> we call <m>t_{00}\text{‘}\alpha</m>, and the type of <m>t^{m}\text{‘}\alpha \uparrow t^{n}\text{‘}\alpha</m> we call
+            <m>t^{mn}\text{‘}\alpha</m>, and the type of <m>t_m\text{‘}\alpha \uparrow t_n\text{‘}\alpha</m> we call <m>t_{mn}\text{‘}\alpha</m>, and the type of <m>t_m\text{‘}\alpha \uparrow t^{n}\text{‘}\alpha</m> we
+            call <m>t_m{}^n\text{‘}\alpha</m>, and the type of <m>t^{m}\text{‘}\alpha \uparrow t_n\text{‘}\alpha</m> we call <m>{}^m t_n\text{‘}\alpha</m>. We thus have a means of
+            expressing the type of any relation <m>R</m> in terms of the type of <m>\alpha</m>, provided the
+            types of the domain and converse domain of <m>R</m> are given relatively to <m>\alpha</m>.
+        </p>
+        <p>
+            The most useful propositions of the present number are the following:
+        </p>
+        <!-- Original: *64·16, stated in the summary -->
+        <p>
+            *64·16.
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} R \in t\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta)</mrow>
+            </md>
+        </p>
+        <!-- Original: *64·201, stated in the summary -->
+        <p>
+            *64·201.
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} R \in t\text{‘}S \mathpunct{.} t\text{‘}R = t\text{‘}S</mrow>
+            </md>
+        </p>
+        <!-- Original: *64·231, stated in the summary -->
+        <p>
+            *64·231.
+            <md>
+                <mrow>\vdash : R \in t\text{‘}Q \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R \in t\text{‘}\mathrm{D}\text{‘}Q \mathpunct{.} \convdom\text{‘}R \in t\text{‘}\convdom\text{‘}Q \mathpunct{.} C\text{‘}R \in t\text{‘}C\text{‘}Q</mrow>
+            </md>
+        </p>
+        <p>
+            Here <q><m>C\text{‘}R \in t\text{‘}C\text{‘}Q</m></q> will only be significant if <m>R</m> and <m>Q</m> are homogeneous
+            relations, which is not required by the rest of the proposition. When <m>R</m> and
+            <m>Q</m> are homogeneous relations we have
+        </p>
+        <!-- Original: *64·24, stated in the summary -->
+        <p>
+            *64·24.
+            <md>
+                <mrow>\vdash : R \in t\text{‘}Q \mathpunct{.} \equiv \mathpunct{.} C\text{‘}R \in t\text{‘}C\text{‘}Q \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}C\text{‘}R = t_0\text{‘}C\text{‘}Q</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is useful in connecting ordinal and cardinal existence-theorems.
+        </p>
+        <!-- Original: *64·312, stated in the summary -->
+        <p>
+            *64·312.
+            <md>
+                <mrow>\vdash \mathpunct{.} t^{22}\text{‘}x = t^{11}\text{‘}t\text{‘}x = t_{00}\text{‘}t^{2}\text{‘}x</mrow>
+            </md>
+        </p>
+        <!-- Original: *64·5, stated in the summary -->
+        <p>
+            *64·5.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl}\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta) = t\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta) = t\text{‘}(\alpha \uparrow \beta)</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is frequently used. It states that the class of relations
+            whose referents are of the type of members of <m>\alpha</m> while their relata are of the
+            type of members of <m>\beta</m> (<em>i.e.</em> the class of all relations contained in <m>t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta</m>) is
+            the type of <m>t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta</m> and is also the type of <m>\alpha \uparrow \beta</m>.
+        </p>
+        <!-- Original: *64·55, stated in the summary -->
+        <p>
+            *64·55.
+            <md>
+                <mrow>\vdash : C\text{‘}P \subset t_0\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} P \in t_{00}\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *64·57, stated in the summary -->
+        <p>
+            *64·57.
+            <md>
+                <mrow>\vdash : C\text{‘}P \subset t\text{‘}x \mathpunct{.} \equiv \mathpunct{.} P \in t^{11}\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            The propositions of the present number are mostly obvious, though formal
+            proofs are sometimes not very easily found. The use of the propositions of this
+            number occurs chiefly in the first section on relation-arithmetic and in the
+            proofs of existence-theorems in ordinal arithmetic and the theory of ratio.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+
+    <!-- page 411 (PDF 463) -->
+    <!-- Original: *64·01 (definition) -->
+    <paragraphs xml:id="star-64-prop-64-01">
+        <title>*64·01</title>
+        <p>
+            <md>
+                <mrow>t_{00}\text{‘}\alpha = t\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\alpha) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·011 (definition) -->
+    <paragraphs xml:id="star-64-prop-64-011">
+        <title>*64·011</title>
+        <p>
+            <md>
+                <mrow>t^{11}\text{‘}x = t\text{‘}(t\text{‘}x \uparrow t\text{‘}x) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·012 (definition) -->
+    <paragraphs xml:id="star-64-prop-64-012">
+        <title>*64·012</title>
+        <p>
+            <md>
+                <mrow>t^{12}\text{‘}x = t\text{‘}(t\text{‘}x \uparrow t^{2}\text{‘}x) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·013 (definition) -->
+    <paragraphs xml:id="star-64-prop-64-013">
+        <title>*64·013</title>
+        <p>
+            <md>
+                <mrow>t^{21}\text{‘}x = t\text{‘}(t^{2}\text{‘}x \uparrow t\text{‘}x) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·014 (definition), followed by "etc." on a line of its own -->
+    <paragraphs xml:id="star-64-prop-64-014">
+        <title>*64·014</title>
+        <p>
+            <md>
+                <mrow>t^{22}\text{‘}x = t\text{‘}(t^{2}\text{‘}x \uparrow t^{2}\text{‘}x) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            etc.
+        </p>
+    </paragraphs>
+    <!-- Original: *64·02 (definition) -->
+    <paragraphs xml:id="star-64-prop-64-02">
+        <title>*64·02</title>
+        <p>
+            <md>
+                <mrow>t_{01}\text{‘}\alpha = t\text{‘}(t_0\text{‘}\alpha \uparrow t_1\text{‘}\alpha) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·021 (definition) -->
+    <paragraphs xml:id="star-64-prop-64-021">
+        <title>*64·021</title>
+        <p>
+            <md>
+                <mrow>t_{10}\text{‘}\alpha = t\text{‘}(t_1\text{‘}\alpha \uparrow t_0\text{‘}\alpha) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·022 (definition), followed by "etc." -->
+    <paragraphs xml:id="star-64-prop-64-022">
+        <title>*64·022</title>
+        <p>
+            <md>
+                <mrow>t_{11}\text{‘}\alpha = t\text{‘}(t_1\text{‘}\alpha \uparrow t_1\text{‘}\alpha) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            etc.
+        </p>
+    </paragraphs>
+    <!-- Original: *64·03 (definition) -->
+    <paragraphs xml:id="star-64-prop-64-03">
+        <title>*64·03</title>
+        <p>
+            <md>
+                <mrow>t_0{}^1\text{‘}\alpha = t\text{‘}(t_0\text{‘}\alpha \uparrow t\text{‘}\alpha) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·031 (definition), followed by "etc." -->
+    <paragraphs xml:id="star-64-prop-64-031">
+        <title>*64·031</title>
+        <p>
+            <md>
+                <mrow>t_1{}^1\text{‘}\alpha = t\text{‘}(t_1\text{‘}\alpha \uparrow t\text{‘}\alpha) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            etc.
+        </p>
+    </paragraphs>
+    <!-- Original: *64·04 (definition) -->
+    <paragraphs xml:id="star-64-prop-64-04">
+        <title>*64·04</title>
+        <p>
+            <md>
+                <mrow>{}^1t_0\text{‘}\alpha = t\text{‘}(t\text{‘}\alpha \uparrow t_0\text{‘}\alpha) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·041 (definition), followed by "etc." -->
+    <paragraphs xml:id="star-64-prop-64-041">
+        <title>*64·041</title>
+        <p>
+            <md>
+                <mrow>{}^1t_1\text{‘}\alpha = t\text{‘}(t\text{‘}\alpha \uparrow t_1\text{‘}\alpha) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            etc.
+        </p>
+    </paragraphs>
+    <!-- Original: *64·1 -->
+    <paragraphs xml:id="star-64-prop-64-1">
+        <title>*64·1</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \uparrow \alpha \in t_{00}\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- ≠ is printed as =|=. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*21·2} \mathpunct{.} \amp \supset \vdash : \alpha = t_0\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha \uparrow \alpha = t_0\text{‘}\alpha \uparrow t_0\text{‘}\alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·9} \mathpunct{.} \amp \supset \vdash : \alpha \uparrow \alpha = t_0\text{‘}\alpha \uparrow t_0\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha = t_0\text{‘}\alpha :</mrow>
+                <mrow>\text{[Transp]} \amp \supset \vdash : \alpha \neq t_0\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha \uparrow \alpha \neq t_0\text{‘}\alpha \uparrow t_0\text{‘}\alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash :. \alpha = t_0\text{‘}\alpha \mathpunct{.} \vee \mathpunct{.} \alpha \neq t_0\text{‘}\alpha : \supset : \alpha \uparrow \alpha = t_0\text{‘}\alpha \uparrow t_0\text{‘}\alpha \mathpunct{.} \vee \mathpunct{.} \alpha \uparrow \alpha \neq t_0\text{‘}\alpha \uparrow t_0\text{‘}\alpha \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*51·15} \mathpunct{.} \text{*63·101·191} \mathpunct{.} \amp \supset \vdash : \alpha \uparrow \alpha = t_0\text{‘}\alpha \uparrow t_0\text{‘}\alpha \mathpunct{.} \vee \mathpunct{.} \alpha \uparrow \alpha \neq t_0\text{‘}\alpha \uparrow t_0\text{‘}\alpha \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} \text{*51·15} \mathpunct{.} \text{*63·101} \mathpunct{.} (\text{*64·01}) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·11 -->
+    <paragraphs xml:id="star-64-prop-64-11">
+        <title>*64·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t_{00}\text{‘}\alpha = t\text{‘}(\alpha \uparrow \alpha) \qquad \text{[*64·1 . *63·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·12 -->
+    <paragraphs xml:id="star-64-prop-64-12">
+        <title>*64·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \uparrow \beta \in t\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- ≠ is printed as =|=.  As printed (checked at 600 dpi): the fifth line reads           -->
+            <!-- "α ↑ β =|= (t_0‘α ↑ t_0‘β)", with no t‘ before the bracket.                             -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·85·86} \mathpunct{.} \text{*63·18} \mathpunct{.} \amp \supset \vdash : \alpha \uparrow \beta = t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} \alpha = t_0\text{‘}\alpha \mathpunct{.} \beta = t_0\text{‘}\beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{Transp} \mathpunct{.} \amp \supset \vdash : \alpha = t_0\text{‘}\alpha \mathpunct{.} \beta = t_0\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} \alpha \uparrow \beta = t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta :</mrow>
+                <mrow>\amp \qquad \alpha = t_0\text{‘}\alpha \mathpunct{.} \beta \neq t_0\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} \alpha \uparrow \beta \neq t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta :</mrow>
+                <mrow>\text{[*63·101.*51·15]} \amp \supset \vdash : \alpha = t_0\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha \uparrow \beta \in t\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{Transp} \mathpunct{.} \amp \supset \vdash : \alpha \neq t_0\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha \uparrow \beta \neq (t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta) \mathpunct{.}</mrow>
+                <mrow>\text{[*63·101.*51·15.Transp]} \amp \qquad\quad \supset \mathpunct{.} \alpha \uparrow \beta \in t\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta) \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·13 -->
+    <paragraphs xml:id="star-64-prop-64-13">
+        <title>*64·13</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta) = t\text{‘}(\alpha \uparrow \beta) \qquad \text{[*64·12 . *63·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·14 -->
+    <paragraphs xml:id="star-64-prop-64-14">
+        <title>*64·14</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (x, y) \mathpunct{.} x (t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta) y \qquad \text{[*63·1 . *35·103]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·15 -->
+    <paragraphs xml:id="star-64-prop-64-15">
+        <title>*64·15</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R) \mathpunct{.} R \mathrel{\dot\subset} t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \qquad \text{[*64·14 . *25·14·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 412 (PDF 464) -->
+    <!-- Original: *64·16 -->
+    <paragraphs xml:id="star-64-prop-64-16">
+        <title>*64·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} R \in t\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- ≠ is printed as =|=. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*2·11} \mathpunct{.} \amp \supset \vdash : R = t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \mathpunct{.} \vee \mathpunct{.} R \neq t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta :</mrow>
+                <mrow>\text{[*23·42]} \amp \supset \vdash : R = t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \mathpunct{.} R \mathrel{\dot\subset} t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \mathpunct{.} \vee \mathpunct{.} R \neq t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*64·15} \mathpunct{.} \text{*10·221·13} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\amp \vdash : R \mathrel{\dot\subset} t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta : R = t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \mathpunct{.} R \mathrel{\dot\subset} t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \mathpunct{.} \vee \mathpunct{.} R \neq t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*5·1} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\amp \vdash :. R \mathrel{\dot\subset} t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \mathpunct{.} \equiv : R = t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \mathpunct{.} R \mathrel{\dot\subset} t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \mathpunct{.} \vee \mathpunct{.} R \neq t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta :</mrow>
+                <mrow>\text{[*23·42]} \amp \qquad\qquad \equiv : R = t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta \mathpunct{.} \vee \mathpunct{.} R \neq t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            By putting <m>t_s{}^i\text{‘}\alpha</m> (where <m>i</m> and <m>s</m> are some index and suffix which have been
+            defined) for <m>\alpha</m> and <m>t_{s'}{}^{i'}\text{‘}\alpha</m> for <m>\beta</m>, the above propositions give results applicable
+            to any of the types defined at the beginning of this number, because of
+            <m>t_0\text{‘}t_s{}^i\text{‘}\alpha = t_s{}^i\text{‘}\alpha</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *64·2 -->
+    <paragraphs xml:id="star-64-prop-64-2">
+        <title>*64·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! R \dot\cap S \mathpunct{.} \supset \mathpunct{.} S \in t\text{‘}R \mathpunct{.} t\text{‘}R = t\text{‘}S \qquad \text{[*63·13·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·201 -->
+    <paragraphs xml:id="star-64-prop-64-201">
+        <title>*64·201</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} R \in t\text{‘}S \mathpunct{.} t\text{‘}R = t\text{‘}S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- ≠ is printed as =|=. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*25·6} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : R = S \mathpunct{.} \vee \mathpunct{.} \dot\exists ! S \dot{-} R :</mrow>
+                <mrow>\text{[*13·14]} \amp \qquad\qquad\quad \supset : R = S \mathpunct{.} \vee \mathpunct{.} R \neq S :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·21 -->
+    <paragraphs xml:id="star-64-prop-64-21">
+        <title>*64·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : xRy \mathpunct{.} \supset \mathpunct{.} R \in t\text{‘}(t\text{‘}x \uparrow t\text{‘}y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·103} \mathpunct{.} \text{*35·103} \mathpunct{.} \amp \supset \vdash \mathpunct{.} x (t\text{‘}x \uparrow t\text{‘}y) y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \dot\exists ! R \dot\cap (t\text{‘}x \uparrow t\text{‘}y) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*64·2} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·22 -->
+    <paragraphs xml:id="star-64-prop-64-22">
+        <title>*64·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \in t\text{‘}(t_0\text{‘}\mathrm{D}\text{‘}R \uparrow t_0\text{‘}\convdom\text{‘}R) \qquad \text{[*64·16 . *63·105 . *35·83]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·23 -->
+    <paragraphs xml:id="star-64-prop-64-23">
+        <title>*64·23</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t\text{‘}R = t\text{‘}\dot{s}\text{‘}t\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·103} \mathpunct{.} \text{*41·13} \mathpunct{.} \amp \supset \vdash \mathpunct{.} R \mathrel{\dot\subset} \dot{s}\text{‘}t\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*64·201} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·231 -->
+    <paragraphs xml:id="star-64-prop-64-231">
+        <title>*64·231</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in t\text{‘}Q \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R \in t\text{‘}\mathrm{D}\text{‘}Q \mathpunct{.} \convdom\text{‘}R \in t\text{‘}\convdom\text{‘}Q \mathpunct{.} C\text{‘}R \in t\text{‘}C\text{‘}Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·12} \mathpunct{.} \amp \supset \vdash ::. \mathrm{Hp} \mathpunct{.} \supset :: xRy \mathpunct{.} \supset_{x,y} :. xQy \mathpunct{.} \vee \mathpunct{.} \sim (xQy) ::</mrow>
+                <mrow>\text{[*10·28]} \amp \supset :: (\exists y) \mathpunct{.} xRy \mathpunct{.} \supset_x :. (\exists y) \mathpunct{.} xQy \mathpunct{.} \vee \mathpunct{.} (\exists y) \mathpunct{.} \sim (xQy) :.</mrow>
+                <mrow>\text{[*5·63]} \amp \qquad\qquad \supset_x :. (\exists y) \mathpunct{.} xQy :. \vee :. \sim (\exists y) \mathpunct{.} xQy : (\exists y) \mathpunct{.} \sim xQy :.</mrow>
+                <mrow>\text{[*3·26]} \amp \qquad\qquad \supset_x :. (\exists y) \mathpunct{.} xQy \mathpunct{.} \vee \mathpunct{.} \sim (\exists y) \mathpunct{.} xQy \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*33·13} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : x \in \mathrm{D}\text{‘}R \mathpunct{.} \supset_x \mathpunct{.} x \in \mathrm{D}\text{‘}Q \cup - \mathrm{D}\text{‘}Q :</mrow>
+                <mrow>\text{[(*63·02)]} \amp \qquad\qquad \supset : \mathrm{D}\text{‘}R \subset t_0\text{‘}\mathrm{D}\text{‘}Q :</mrow>
+                <mrow>\text{[*63·371]} \amp \qquad\qquad \supset : \mathrm{D}\text{‘}R \in t\text{‘}\mathrm{D}\text{‘}Q \tag{2}</mrow>
+                <mrow>\text{Similarly} \amp \quad \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}R \in t\text{‘}\convdom\text{‘}Q \mathpunct{.} C\text{‘}R \in t\text{‘}C\text{‘}Q \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 413 (PDF 465) -->
+    <!-- Original: *64·24 -->
+    <paragraphs xml:id="star-64-prop-64-24">
+        <title>*64·24</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in t\text{‘}Q \mathpunct{.} \equiv \mathpunct{.} C\text{‘}R \in t\text{‘}C\text{‘}Q \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}C\text{‘}R = t_0\text{‘}C\text{‘}Q</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is only significant when <m>R</m> and <m>Q</m> are homogeneous
+            relations.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*64·22} \mathpunct{.} \text{*63·181} \mathpunct{.} \amp \supset \vdash \mathpunct{.} R \in t\text{‘}(t_0\text{‘}C\text{‘}R \uparrow t_0\text{‘}C\text{‘}R) \mathpunct{.}</mrow>
+                <mrow>\text{[*13·12]} \amp \supset \vdash : t_0\text{‘}C\text{‘}R = t_0\text{‘}C\text{‘}Q \mathpunct{.} \supset \mathpunct{.} R \in t\text{‘}(t_0\text{‘}C\text{‘}Q \uparrow t_0\text{‘}C\text{‘}Q) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*64·22} \mathpunct{.} \text{*63·181} \mathpunct{.} \amp \supset \vdash \mathpunct{.} Q \in t\text{‘}(t_0\text{‘}C\text{‘}Q \uparrow t_0\text{‘}C\text{‘}Q) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*63·16} \mathpunct{.} \amp \supset \vdash : t_0\text{‘}C\text{‘}R = t_0\text{‘}C\text{‘}Q \mathpunct{.} \supset \mathpunct{.} R \in t\text{‘}Q \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*64·231} \mathpunct{.} \text{*63·16·37} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\amp \vdash : R \in t\text{‘}Q \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}C\text{‘}R = t_0\text{‘}C\text{‘}Q \mathpunct{.} \equiv \mathpunct{.} C\text{‘}R \in t\text{‘}C\text{‘}Q : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·3 -->
+    <paragraphs xml:id="star-64-prop-64-3">
+        <title>*64·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : t_{00}\text{‘}\alpha = t_{00}\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} \alpha \in t\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} t\text{‘}\alpha = t\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}\alpha = t_0\text{‘}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In the line justified by [*64·16] the suffix of the first t_0 is broken in the print; read 0. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} (\text{*64·01}) \mathpunct{.} \amp \supset \vdash : t_0\text{‘}\alpha = t_0\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} t_{00}\text{‘}\alpha = t_{00}\text{‘}\beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*64·1} \mathpunct{.} \amp \supset \vdash : t_{00}\text{‘}\alpha = t_{00}\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} \alpha \uparrow \alpha \in t_{00}\text{‘}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*64·16]} \amp \qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \alpha \uparrow \alpha \mathrel{\dot\subset} t_0\text{‘}\beta \uparrow t_0\text{‘}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*35·9·91]} \amp \qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \alpha \subset t_0\text{‘}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*63·181]} \amp \qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} t_0\text{‘}\alpha = t_0\text{‘}\beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*63·16·37} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·31 -->
+    <paragraphs xml:id="star-64-prop-64-31">
+        <title>*64·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t^{11}\text{‘}x = t_{00}\text{‘}t\text{‘}x \qquad \text{[*63·15 . (*64·01·011)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·311 -->
+    <paragraphs xml:id="star-64-prop-64-311">
+        <title>*64·311</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t_{11}\text{‘}\alpha = t_{00}\text{‘}t_1\text{‘}\alpha \qquad \text{[*63·321 . (*64·022·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·312 -->
+    <paragraphs xml:id="star-64-prop-64-312">
+        <title>*64·312</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t^{22}\text{‘}x = t^{11}\text{‘}t\text{‘}x = t_{00}\text{‘}t^{2}\text{‘}x \qquad \text{[*63·15 . (*63·04) . (*64·014·011·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·313 -->
+    <paragraphs xml:id="star-64-prop-64-313">
+        <title>*64·313</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t_{22}\text{‘}\alpha = t_{11}\text{‘}t_1\text{‘}\alpha = t_{00}\text{‘}t_2\text{‘}\alpha \qquad \text{[*63·321 . (*63·05)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·32 -->
+    <paragraphs xml:id="star-64-prop-64-32">
+        <title>*64·32</title>
+        <p>
+            <!-- The print of *64·32 is worn: the second t_{00} has its suffix half gone, and the point -->
+            <!-- after "α ε t‘β" sits low, like a comma; read t_{00} and ".". -->
+            <md>
+                <mrow>\vdash : t_{22}\text{‘}\alpha = t_{22}\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} t_{11}\text{‘}\alpha = t_{11}\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} t_{00}\text{‘}\alpha = t_{00}\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} t^{11}\text{‘}\alpha = t^{11}\text{‘}\beta \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad \equiv \mathpunct{.} t^{22}\text{‘}\alpha = t^{22}\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} \alpha \in t\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} t\text{‘}\alpha = t\text{‘}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*64·313·3} \mathpunct{.} \amp \supset \vdash : t_{22}\text{‘}\alpha = t_{22}\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} t\text{‘}t_2\text{‘}\alpha = t\text{‘}t_2\text{‘}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*63·41·39]} \amp \qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} t\text{‘}\alpha = t\text{‘}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            Similarly the other equivalences are proved.
+        </p>
+    </paragraphs>
+    <!-- Original: *64·33 -->
+    <paragraphs xml:id="star-64-prop-64-33">
+        <title>*64·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in t_0\text{‘}\mu \mathpunct{.} \equiv \mathpunct{.} t_{11}\text{‘}\alpha = t_{22}\text{‘}\mu \mathpunct{.} \equiv \mathpunct{.} t_{00}\text{‘}\alpha = t_{11}\text{‘}\mu \mathpunct{.} \equiv \mathpunct{.} t^{11}\text{‘}\alpha = t_{00}\text{‘}\mu \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad \equiv \mathpunct{.} t^{22}\text{‘}\alpha = t^{11}\text{‘}\mu \mathpunct{.} \equiv \mathpunct{.} t\text{‘}\alpha = t_0\text{‘}\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*64·311·313} \mathpunct{.} \amp \supset \vdash : t_{11}\text{‘}\alpha = t_{22}\text{‘}\mu \mathpunct{.} \equiv \mathpunct{.} t_{00}\text{‘}t_1\text{‘}\alpha = t_{00}\text{‘}t_2\text{‘}\mu \mathpunct{.}</mrow>
+                <mrow>\text{[*64·3]} \amp \qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} t\text{‘}t_1\text{‘}\alpha = t\text{‘}t_2\text{‘}\mu \mathpunct{.}</mrow>
+                <mrow>\text{[*63·383·41·55]} \amp \qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} t\text{‘}\alpha = t_0\text{‘}\mu \tag{1}</mrow>
+            </md>
+        </p>
+        <p>
+            Similarly the other equivalences are proved.
+        </p>
+    </paragraphs>
+    <!-- Original: *64·34 -->
+    <paragraphs xml:id="star-64-prop-64-34">
+        <title>*64·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in t_1\text{‘}\mu \mathpunct{.} \equiv \mathpunct{.} t_{00}\text{‘}\alpha = t_{22}\text{‘}\mu \mathpunct{.} \equiv \mathpunct{.} t^{11}\text{‘}\alpha = t_{11}\text{‘}\mu \mathpunct{.} \equiv \mathpunct{.} t^{22}\text{‘}\alpha = t_{00}\text{‘}\mu \mathpunct{.} \equiv \mathpunct{.} t^{2}\text{‘}\alpha = t_0\text{‘}\mu</mrow>
+            </md>
+        </p>
+        <p>
+            [Proof as in <xref ref="star-64-prop-64-33" text="custom">*64·33</xref>]
+        </p>
+    </paragraphs>
+
+    <!-- page 414 (PDF 466) -->
+    <!-- Original: *64·5 -->
+    <paragraphs xml:id="star-64-prop-64-5">
+        <title>*64·5</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl}\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta) = t\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta) = t\text{‘}(\alpha \uparrow \beta) \qquad \text{[*64·13·16 . *61·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·51 -->
+    <paragraphs xml:id="star-64-prop-64-51">
+        <title>*64·51</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x \downarrow y \in t\text{‘}(t\text{‘}x \uparrow t\text{‘}y) \qquad \text{[*64·21 . *55·132]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·52 -->
+    <paragraphs xml:id="star-64-prop-64-52">
+        <title>*64·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} y \in t_0\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} x \downarrow y \in t\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta) \qquad \text{[*63·11 . *64·51]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·53 -->
+    <paragraphs xml:id="star-64-prop-64-53">
+        <title>*64·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} \delta \subset t_0\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} (\iota\text{‘}x) \downarrow \delta \in t\text{‘}(t\text{‘}\alpha \uparrow t\text{‘}\beta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*64·51} \mathpunct{.} \amp \supset \vdash \mathpunct{.} (\iota\text{‘}x) \downarrow \delta \in t\text{‘}(t\text{‘}\iota\text{‘}x \uparrow t\text{‘}\delta) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*63·62} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} t\text{‘}\iota\text{‘}x = t\text{‘}\alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*63·181·37} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} t\text{‘}\delta = t\text{‘}\beta \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is used in connection with cardinal addition (*110·18<!-- XREF: *110·18, in *110 (Volume II, not in this book) -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *64·54 -->
+    <paragraphs xml:id="star-64-prop-64-54">
+        <title>*64·54</title>
+        <p>
+            <!-- The page sets the reference bracket on a second line, under the formula. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl}\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\alpha) = t_{00}\text{‘}\alpha = t\text{‘}(\alpha \uparrow \alpha) = t_0\text{‘}\mathrm{Rl}\text{‘}(\alpha \uparrow \alpha)</mrow>
+                <mrow>\text{[*64·5 . *61·34 . *63·105·11 . (*64·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·55 -->
+    <paragraphs xml:id="star-64-prop-64-55">
+        <title>*64·55</title>
+        <p>
+            <md>
+                <mrow>\vdash : C\text{‘}P \subset t_0\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} P \in t_{00}\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·91} \mathpunct{.} \amp \supset \vdash : C\text{‘}P \subset t_0\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} P \mathrel{\dot\subset} t_0\text{‘}\alpha \uparrow t_0\text{‘}\alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*64·54]} \amp \qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} P \in t_{00}\text{‘}\alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·56 -->
+    <paragraphs xml:id="star-64-prop-64-56">
+        <title>*64·56</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl}\text{‘}(t\text{‘}x \uparrow t\text{‘}x) = t^{11}\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*64·5} \mathpunct{.} \text{*63·15} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \mathrm{Rl}\text{‘}(t\text{‘}x \uparrow t\text{‘}x) = t\text{‘}(t\text{‘}x \uparrow t\text{‘}x)</mrow>
+                <mrow>\text{[(*64·011)]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\quad = t^{11}\text{‘}x \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·57 -->
+    <paragraphs xml:id="star-64-prop-64-57">
+        <title>*64·57</title>
+        <p>
+            <md>
+                <mrow>\vdash : C\text{‘}P \subset t\text{‘}x \mathpunct{.} \equiv \mathpunct{.} P \in t^{11}\text{‘}x \qquad \text{[*64·56 . *35·91 . *61·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·6 -->
+    <paragraphs xml:id="star-64-prop-64-6">
+        <title>*64·6</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t\text{‘}P = \mathrm{Rl}\text{‘}(t_0\text{‘}\mathrm{D}\text{‘}P \uparrow t_0\text{‘}\convdom\text{‘}P)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·83} \mathpunct{.} \text{*63·105} \mathpunct{.} \amp \supset \vdash \mathpunct{.} P \mathrel{\dot\subset} t_0\text{‘}\mathrm{D}\text{‘}P \uparrow t_0\text{‘}\convdom\text{‘}P \mathpunct{.}</mrow>
+                <mrow>\text{[*64·201]} \amp \supset \vdash \mathpunct{.} t\text{‘}P = t\text{‘}(t_0\text{‘}\mathrm{D}\text{‘}P \uparrow t_0\text{‘}\convdom\text{‘}P)</mrow>
+                <mrow>\text{[*64·5]} \amp \qquad\qquad\quad = \mathrm{Rl}\text{‘}(t_0\text{‘}\mathrm{D}\text{‘}P \uparrow t_0\text{‘}\convdom\text{‘}P) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·61 -->
+    <paragraphs xml:id="star-64-prop-64-61">
+        <title>*64·61</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}P \in t\text{‘}\alpha \mathpunct{.} \convdom\text{‘}P \in t\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} t\text{‘}P = t\text{‘}(\alpha \uparrow \beta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·16·35} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} t_0\text{‘}\mathrm{D}\text{‘}P = t_0\text{‘}\alpha \mathpunct{.} t_0\text{‘}\convdom\text{‘}P = t_0\text{‘}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*64·6]} \amp \qquad\qquad\qquad \supset \mathpunct{.} t\text{‘}P = t\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta)</mrow>
+                <mrow>\text{[*64·5]} \amp \qquad\qquad\qquad\qquad\quad = t\text{‘}(\alpha \uparrow \beta) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·62 -->
+    <paragraphs xml:id="star-64-prop-64-62">
+        <title>*64·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}P \in t\text{‘}\mathrm{D}\text{‘}Q \mathpunct{.} \convdom\text{‘}P \in t\text{‘}\convdom\text{‘}Q \mathpunct{.} \equiv \mathpunct{.} P \in t\text{‘}Q \mathpunct{.} \equiv \mathpunct{.} t\text{‘}P = t\text{‘}Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*64·61} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} t\text{‘}P = t\text{‘}(\mathrm{D}\text{‘}Q \uparrow \convdom\text{‘}Q)</mrow>
+                <mrow>\text{[*64·5·22.*63·16]} \amp \qquad\qquad\qquad\qquad\quad = t\text{‘}Q \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*64·231} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *64·63 -->
+    <paragraphs xml:id="star-64-prop-64-63">
+        <title>*64·63</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}P \in t\text{‘}\alpha \mathpunct{.} \convdom\text{‘}P \in t\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} t\text{‘}P = t\text{‘}(\alpha \uparrow \beta) \mathpunct{.} \equiv \mathpunct{.} P \in t\text{‘}(\alpha \uparrow \beta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*64·5} \mathpunct{.} \amp \supset \vdash : t\text{‘}P = t\text{‘}(\alpha \uparrow \beta) \mathpunct{.} \supset \mathpunct{.} t\text{‘}P = t\text{‘}(t_0\text{‘}\alpha \uparrow t_0\text{‘}\beta) \mathpunct{.}</mrow>
+                <mrow>\text{[*64·231.*35·85·86]} \amp \qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \mathrm{D}\text{‘}P \in t\text{‘}t_0\text{‘}\alpha \mathpunct{.} \convdom\text{‘}P \in t\text{‘}t_0\text{‘}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*63·19]} \amp \qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \mathrm{D}\text{‘}P \in t\text{‘}\alpha \mathpunct{.} \convdom\text{‘}P \in t\text{‘}\beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*64·61} \mathpunct{.} \text{*63·16} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
