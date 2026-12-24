@@ -1,8 +1,774 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *60. The Sub-Classes of a Given Class -->
 <chapter xml:id="star-60" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*60. THE SUB-CLASSES OF A GIVEN CLASS"; the star number is the chapter's label. -->
     <title>The Sub-Classes of a Given Class</title>
-    <p>
-        Not yet transcribed (printed pages 388-392).
-    </p>
+    <!-- Notation, after transcription/conventions.md, the List of Definitions and the house style  -->
+    <!-- of *52 to *56: Cl, Cl ex and Cls as upright \mathrm{Cl}, \mathrm{Cl\ ex}, \mathrm{Cls}       -->
+    <!-- (Cls^2, Cls^3 with the printed superscripts); the relation form "κ Cl α" with \mathrel;      -->
+    <!-- the unit class \iota\text{‘}x, the plural \iota\text{“}\alpha; membership \in, its negation    -->
+    <!-- \sim\in (printed ~ε); \neq for the old not-equal sign (= with a vertical stroke); the        -->
+    <!-- abstracts \hat{\kappa}\hat{\alpha}, \hat{\beta}, \hat{z}; the shriek \phi \,!\, z; E! (upright -->
+    <!-- E) for "exists"; s‘κ, p‘κ italic.  Each numbered definition or proposition after the rule on -->
+    <!-- page 388 is a titled paragraphs element with the printed star number as its title and an     -->
+    <!-- xml:id star-60-prop-60-NNN; PreTeXt numbers none.  The definitions and propositions restated -->
+    <!-- in the Summary are plain paragraphs.  The labels (1), (2), ... of the demonstrations are hand -->
+    <!-- tags.  Continuation lines of a demonstration are aligned on the sign under which the page    -->
+    <!-- sets them as nearly as one alignment column allows; the indents are typographic.             -->
+
+    <!-- page 388 (PDF 440) -->
+    <!-- Original: unnumbered italic heading "Summary of *60.", running to the rule on page 388 -->
+    <paragraphs xml:id="star-60-summary">
+        <title>Summary of *60</title>
+        <p>
+            Our definitions in this number are as follows:
+        </p>
+        <!-- Original: *60·01, stated in the summary -->
+        <p>
+            *60·01.
+            <md>
+                <mrow>\mathrm{Cl} = \hat{\kappa}\hat{\alpha} \{\kappa = \hat{\beta} (\beta \subset \alpha)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            This defines the relation to a class <m>\alpha</m> of the class of all its sub-classes.
+        </p>
+        <!-- Original: *60·02, stated in the summary -->
+        <p>
+            *60·02.
+            <md>
+                <mrow>\mathrm{Cl\ ex} = \hat{\kappa}\hat{\alpha} \{\kappa = \hat{\beta} (\beta \subset \alpha \mathpunct{.} \exists ! \beta)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            This defines the relation to a class <m>\alpha</m> of the class of all its <em>existent</em> sub-classes,
+            <em>i.e.</em> of all its sub-classes except <m>\Lambda</m>. This is often required, as, for
+            example, in the statement of Zermelo's axiom: <q>Given any class <m>\alpha</m>, there is
+            a relation <m>R</m> such that, if <m>\beta</m> is any existent sub-class of <m>\alpha</m>, <m>R\text{‘}\beta</m> is a member
+            of <m>\beta</m>,</q> <em>i.e.</em>
+            <!-- The display is printed between double quotation marks; inside mathematics they are typed characters, since PreTeXt's q cannot stand in an md. -->
+            <md>
+                <mrow>\text{“}(\exists R) : \beta \in \mathrm{Cl\ ex}\text{‘}\alpha \mathpunct{.} \supset_{\beta} \mathpunct{.} R\text{‘}\beta \in \beta \text{.”}</mrow>
+            </md>
+            This axiom, or its equivalent the multiplicative axiom, plays (as will appear
+            hereafter) an important part as the hypothesis to many propositions in
+            cardinal arithmetic.
+        </p>
+        <!-- Original: *60·03, stated in the summary -->
+        <p>
+            *60·03.
+            <md>
+                <mrow>\mathrm{Cls}^2 = \mathrm{Cl}\text{‘}\mathrm{Cls} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            A <m>\mathrm{Cls}^2</m> is a class whose members are classes.
+        </p>
+        <!-- Original: *60·04, stated in the summary -->
+        <p>
+            *60·04.
+            <md>
+                <mrow>\mathrm{Cls}^3 = \mathrm{Cl}\text{‘}\mathrm{Cls}^2 \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            A <m>\mathrm{Cls}^3</m> is a class whose members are classes whose members are classes,
+            <em>i.e.</em> a <m>\mathrm{Cls}^3</m> is a class of classes of classes.
+        </p>
+        <p>
+            Apart from propositions which merely embody the definitions, the most
+            useful propositions in this number are the following:
+        </p>
+        <!-- Original: *60·3, stated in the summary -->
+        <p>
+            *60·3.
+            <md>
+                <mrow>\vdash \mathpunct{.} \Lambda \in \mathrm{Cl}\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *60·32, stated in the summary -->
+        <p>
+            *60·32.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{‘}\Lambda = \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <!-- Original: *60·34, stated in the summary -->
+        <p>
+            *60·34.
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \in \mathrm{Cl}\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *60·362, stated in the summary -->
+        <p>
+            *60·362.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{‘}\iota\text{‘}x = \iota\text{‘}\Lambda \cup \iota\text{‘}\iota\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <m>\Lambda</m> and <m>\iota\text{‘}x</m> are the only sub-classes of a unit class <m>\iota\text{‘}x</m>.
+        </p>
+        <!-- Original: *60·5, stated in the summary -->
+        <p>
+            *60·5.
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\mathrm{Cl}\text{‘}\alpha = \alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *60·57, stated in the summary -->
+        <p>
+            *60·57.
+            <md>
+                <mrow>\vdash \mathpunct{.} \kappa \subset \mathrm{Cl}\text{‘}s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <!-- Original: *60·6, stated in the summary -->
+        <p>
+            *60·6.
+            <md>
+                <mrow>\vdash : x \in \alpha \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \in \mathrm{Cl\ ex}\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            The propositions of this number are chiefly useful in cardinal and ordinal
+            arithmetic, but uses also occur in the theory of series; hardly any uses occur
+            before cardinal arithmetic.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+
+    <!-- page 389 (PDF 441) -->
+    <!-- Original: *60·01 (definition) -->
+    <paragraphs xml:id="star-60-prop-60-01">
+        <title>*60·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Cl} = \hat{\kappa}\hat{\alpha} \{\kappa = \hat{\beta} (\beta \subset \alpha)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·02 (definition) -->
+    <paragraphs xml:id="star-60-prop-60-02">
+        <title>*60·02</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Cl\ ex} = \hat{\kappa}\hat{\alpha} \{\kappa = \hat{\beta} (\beta \subset \alpha \mathpunct{.} \exists ! \beta)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·03 (definition) -->
+    <paragraphs xml:id="star-60-prop-60-03">
+        <title>*60·03</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Cls}^2 = \mathrm{Cl}\text{‘}\mathrm{Cls} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·04 (definition) -->
+    <paragraphs xml:id="star-60-prop-60-04">
+        <title>*60·04</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Cls}^3 = \mathrm{Cl}\text{‘}\mathrm{Cls}^2 \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·1 -->
+    <paragraphs xml:id="star-60-prop-60-1">
+        <title>*60·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \mathrel{\mathrm{Cl}} \alpha \mathpunct{.} \equiv \mathpunct{.} \kappa = \hat{\beta} (\beta \subset \alpha) \qquad \text{[*21·3 . (*60·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·11 -->
+    <paragraphs xml:id="star-60-prop-60-11">
+        <title>*60·11</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \mathrel{\mathrm{Cl\ ex}} \alpha \mathpunct{.} \equiv \mathpunct{.} \kappa = \hat{\beta} (\beta \subset \alpha \mathpunct{.} \exists ! \beta) \qquad \text{[*21·3 . (*60·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·12 -->
+    <paragraphs xml:id="star-60-prop-60-12">
+        <title>*60·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{‘}\alpha = \hat{\beta} (\beta \subset \alpha) \qquad \text{[*30·3 . *60·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·13 -->
+    <paragraphs xml:id="star-60-prop-60-13">
+        <title>*60·13</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl\ ex}\text{‘}\alpha = \hat{\beta} (\beta \subset \alpha \mathpunct{.} \exists ! \beta) \qquad \text{[*30·3 . *60·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·14 -->
+    <paragraphs xml:id="star-60-prop-60-14">
+        <title>*60·14</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E!\, \mathrm{Cl}\text{‘}\alpha \qquad \text{[*60·12 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·15 -->
+    <paragraphs xml:id="star-60-prop-60-15">
+        <title>*60·15</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E!\, \mathrm{Cl\ ex}\text{‘}\alpha \qquad \text{[*60·13 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·2 -->
+    <paragraphs xml:id="star-60-prop-60-2">
+        <title>*60·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \beta \subset \alpha \qquad \text{[*60·12 . *20·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·21 -->
+    <paragraphs xml:id="star-60-prop-60-21">
+        <title>*60·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \in \mathrm{Cl\ ex}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \beta \subset \alpha \mathpunct{.} \exists ! \beta \qquad \text{[*60·13 . *20·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·22 -->
+    <paragraphs xml:id="star-60-prop-60-22">
+        <title>*60·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \in \mathrm{Cl\ ex}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \beta \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \exists ! \beta \qquad \text{[*60·2·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·23 -->
+    <paragraphs xml:id="star-60-prop-60-23">
+        <title>*60·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \in \mathrm{Cl\ ex}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \beta \in \mathrm{Cl}\text{‘}\alpha - \iota\text{‘}\Lambda \qquad \text{[*60·22 . *53·52]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·24 -->
+    <paragraphs xml:id="star-60-prop-60-24">
+        <title>*60·24</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl\ ex}\text{‘}\alpha = \mathrm{Cl}\text{‘}\alpha - \iota\text{‘}\Lambda \qquad \text{[*60·23 . *20·43]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·3 -->
+    <paragraphs xml:id="star-60-prop-60-3">
+        <title>*60·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \Lambda \in \mathrm{Cl}\text{‘}\alpha \qquad \text{[*24·12 . *60·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·31 -->
+    <paragraphs xml:id="star-60-prop-60-31">
+        <title>*60·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \exists ! \mathrm{Cl}\text{‘}\alpha \qquad \text{[*60·3 . *10·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·32 -->
+    <paragraphs xml:id="star-60-prop-60-32">
+        <title>*60·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{‘}\Lambda = \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*60·2} \mathpunct{.} \text{*24·13} \mathpunct{.} \supset \vdash : \alpha \in \mathrm{Cl}\text{‘}\Lambda \mathpunct{.} \amp \equiv \mathpunct{.} \alpha = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv \mathpunct{.} \alpha \in \iota\text{‘}\Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·321 -->
+    <paragraphs xml:id="star-60-prop-60-321">
+        <title>*60·321</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha = \Lambda \mathpunct{.} \equiv \mathpunct{.} \mathrm{Cl}\text{‘}\alpha = \iota\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*60·32} \mathpunct{.} \supset \vdash : \alpha = \Lambda \mathpunct{.} \supset \mathpunct{.} \mathrm{Cl}\text{‘}\alpha = \iota\text{‘}\alpha \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*60·2} \mathpunct{.} \text{*51·15} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \mathrm{Cl}\text{‘}\alpha = \iota\text{‘}\alpha \mathpunct{.} \amp \equiv : \beta \subset \alpha \mathpunct{.} \equiv_{\beta} \mathpunct{.} \beta = \alpha :</mrow>
+                <mrow>\text{[*10·1]} \amp \supset : \Lambda \subset \alpha \mathpunct{.} \equiv \mathpunct{.} \Lambda = \alpha :</mrow>
+                <mrow>\text{[*24·12]} \amp \supset : \Lambda = \alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·33 -->
+    <paragraphs xml:id="star-60-prop-60-33">
+        <title>*60·33</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl\ ex}\text{‘}\Lambda = \Lambda \cap \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            We write <q><m>\Lambda \cap \mathrm{Cls}</m></q> on the right, to indicate that the <m>\Lambda</m> concerned is of
+            higher type than the <m>\Lambda</m> on the left.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*60·22·32} \mathpunct{.} \supset \vdash : \beta \in \mathrm{Cl\ ex}\text{‘}\Lambda \mathpunct{.} \amp \equiv \mathpunct{.} \beta \in \iota\text{‘}\Lambda \mathpunct{.} \exists ! \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*51·15.*24·54]} \amp \equiv \mathpunct{.} \beta = \Lambda \mathpunct{.} \beta \neq \Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*3·24} \mathpunct{.} \supset \vdash \mathpunct{.} \beta \sim\in \mathrm{Cl\ ex}\text{‘}\Lambda \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11} \mathpunct{.} \text{*24·15} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 390 (PDF 442) -->
+    <!-- Original: *60·34 -->
+    <paragraphs xml:id="star-60-prop-60-34">
+        <title>*60·34</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \in \mathrm{Cl}\text{‘}\alpha \qquad \text{[*22·42 . *60·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·35 -->
+    <paragraphs xml:id="star-60-prop-60-35">
+        <title>*60·35</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \supset \mathpunct{.} \alpha \in \mathrm{Cl\ ex}\text{‘}\alpha \qquad \text{[*60·22·34]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·36 -->
+    <paragraphs xml:id="star-60-prop-60-36">
+        <title>*60·36</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \supset \mathpunct{.} \exists ! \mathrm{Cl\ ex}\text{‘}\alpha \qquad \text{[*60·35 . *10·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·361 -->
+    <paragraphs xml:id="star-60-prop-60-361">
+        <title>*60·361</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \equiv \mathpunct{.} \exists ! \mathrm{Cl\ ex}\text{‘}\alpha \qquad \text{[*60·36·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·362 -->
+    <paragraphs xml:id="star-60-prop-60-362">
+        <title>*60·362</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{‘}\iota\text{‘}x = \iota\text{‘}\Lambda \cup \iota\text{‘}\iota\text{‘}x \qquad \text{[*51·401 . *60·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·37 -->
+    <paragraphs xml:id="star-60-prop-60-37">
+        <title>*60·37</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl\ ex}\text{‘}\iota\text{‘}x = \iota\text{‘}\iota\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*60·21} \mathpunct{.} \supset \vdash : \beta \in \mathrm{Cl\ ex}\text{‘}\iota\text{‘}x \mathpunct{.} \amp \equiv \mathpunct{.} \beta \subset \iota\text{‘}x \mathpunct{.} \exists ! \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*51·4]} \amp \equiv \mathpunct{.} \beta = \iota\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv \mathpunct{.} \beta \in \iota\text{‘}\iota\text{‘}x : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·371 -->
+    <paragraphs xml:id="star-60-prop-60-371">
+        <title>*60·371</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in 1 \mathpunct{.} \supset \mathpunct{.} \mathrm{Cl}\text{‘}\alpha \subset 0 \cup 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·401} \mathpunct{.} \supset \vdash :: \alpha = \iota\text{‘}x \mathpunct{.} \supset :. \beta \subset \alpha \mathpunct{.} \amp \equiv : \beta = \Lambda \mathpunct{.} \vee \mathpunct{.} \beta = \iota\text{‘}x :</mrow>
+                <mrow>\text{[*54·102.*52·22]} \amp \supset : \beta \in 0 \mathpunct{.} \vee \mathpunct{.} \beta \in 1 :.</mrow>
+                <mrow>\text{[*60·2.*22·34]} \amp \supset :. \beta \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} \beta \in 0 \cup 1 \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \text{*52·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·38 -->
+    <paragraphs xml:id="star-60-prop-60-38">
+        <title>*60·38</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in 1 \mathpunct{.} \equiv \mathpunct{.} \mathrm{Cl\ ex}\text{‘}\alpha = \iota\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In the line labelled (1) the iota of "= ι‘α" is printed with its foot broken off; read as ι. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*60·37} \mathpunct{.} \amp \supset \vdash : \alpha = \iota\text{‘}x \mathpunct{.} \supset \mathpunct{.} \mathrm{Cl\ ex}\text{‘}\alpha = \iota\text{‘}\alpha :</mrow>
+                <mrow>\text{[*10·11·23]} \amp \supset \vdash : (\exists x) \mathpunct{.} \alpha = \iota\text{‘}x \mathpunct{.} \supset \mathpunct{.} \mathrm{Cl\ ex}\text{‘}\alpha = \iota\text{‘}\alpha :</mrow>
+                <mrow>\text{[*52·1]} \amp \supset \vdash : \alpha \in 1 \mathpunct{.} \supset \mathpunct{.} \mathrm{Cl\ ex}\text{‘}\alpha = \iota\text{‘}\alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*60·361} \mathpunct{.} \text{*51·161} \mathpunct{.} \amp \supset \vdash : \mathrm{Cl\ ex}\text{‘}\alpha = \iota\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} \exists ! \alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*60·21} \mathpunct{.} \text{*10·1} \mathpunct{.} \amp \supset \vdash :. \mathrm{Cl\ ex}\text{‘}\alpha = \iota\text{‘}\alpha \mathpunct{.} \supset : \iota\text{‘}x \subset \alpha \mathpunct{.} \exists ! \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \iota\text{‘}x = \alpha :</mrow>
+                <mrow>\text{[*51·161]} \amp \qquad\qquad\qquad\qquad\qquad\quad \supset : \iota\text{‘}x \subset \alpha \mathpunct{.} \equiv \mathpunct{.} \iota\text{‘}x = \alpha :</mrow>
+                <mrow>\text{[*51·2]} \amp \qquad\qquad\qquad\qquad\qquad\quad \supset : x \in \alpha \mathpunct{.} \equiv \mathpunct{.} \iota\text{‘}x = \alpha \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*10·11·21·281} \mathpunct{.} \amp \supset \vdash :. \mathrm{Cl\ ex}\text{‘}\alpha = \iota\text{‘}\alpha \mathpunct{.} \supset : \exists ! \alpha \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} \iota\text{‘}x = \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*52·1]} \amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathpunct{.} \alpha \in 1 :</mrow>
+                <mrow>\text{[(2)]} \amp \qquad\qquad\qquad\qquad\qquad\quad \supset : \alpha \in 1 \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·39 -->
+    <paragraphs xml:id="star-60-prop-60-39">
+        <title>*60·39</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{‘}(\iota\text{‘}x \cup \iota\text{‘}y) = \iota\text{‘}\Lambda \cup \iota\text{‘}\iota\text{‘}x \cup \iota\text{‘}\iota\text{‘}y \cup \iota\text{‘}(\iota\text{‘}x \cup \iota\text{‘}y) \qquad \text{[*54·4 . *60·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·391 -->
+    <paragraphs xml:id="star-60-prop-60-391">
+        <title>*60·391</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in 2 \mathpunct{.} \supset \mathpunct{.} \mathrm{Cl}\text{‘}\alpha \subset 0 \cup 1 \cup 2 \qquad \text{[*54·411 . *60·2]}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is used in the theory of the continuity of functions
+            (*234·202<!-- XREF: *234·202, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *60·4 -->
+    <paragraphs xml:id="star-60-prop-60-4">
+        <title>*60·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \gamma \subset \beta \mathpunct{.} \supset \mathpunct{.} \gamma \in \mathrm{Cl}\text{‘}\alpha \qquad \text{[*60·2 . *22·44]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·41 -->
+    <paragraphs xml:id="star-60-prop-60-41">
+        <title>*60·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} \beta \cap \gamma \in \mathrm{Cl}\text{‘}\alpha \qquad \text{[*60·4 . *22·43]}</mrow>
+            </md>
+        </p>
+        <p>
+            The following proposition is used in the theory of well-ordered series
+            (*250·14<!-- XREF: *250·14, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *60·42 -->
+    <paragraphs xml:id="star-60-prop-60-42">
+        <title>*60·42</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \gamma \subset \beta \mathpunct{.} \exists ! \gamma \mathpunct{.} \supset \mathpunct{.} \gamma \in \mathrm{Cl\ ex}\text{‘}\alpha \qquad \text{[*60·4·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 391 (PDF 443) -->
+    <!-- Original: *60·43 -->
+    <paragraphs xml:id="star-60-prop-60-43">
+        <title>*60·43</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta, \gamma \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \beta \cup \gamma \in \mathrm{Cl}\text{‘}\alpha \qquad \text{[*22·59 . *60·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·44 -->
+    <paragraphs xml:id="star-60-prop-60-44">
+        <title>*60·44</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \gamma \in \mathrm{Cl\ ex}\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} \beta \cup \gamma \in \mathrm{Cl\ ex}\text{‘}\alpha \qquad \text{[*60·43 . *24·56 . *60·22]}</mrow>
+            </md>
+        </p>
+        <p>
+            The following proposition is required in the theory of <q>first differences</q>
+            (*170·65<!-- XREF: *170·65, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *60·45 -->
+    <paragraphs xml:id="star-60-prop-60-45">
+        <title>*60·45</title>
+        <p>
+            <md>
+                <mrow>\vdash : \rho \in \mathrm{Cl}\text{‘}(\alpha \cup \beta) \mathpunct{.} \equiv \mathpunct{.} (\exists \gamma, \delta) \mathpunct{.} \gamma \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \delta \in \mathrm{Cl}\text{‘}\beta \mathpunct{.} \rho = \gamma \cup \delta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*60·2} \mathpunct{.} \text{*22·621·68} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : \rho \in \mathrm{Cl}\text{‘}(\alpha \cup \beta) \mathpunct{.} \supset \mathpunct{.} \rho = (\rho \cap \alpha) \cup (\rho \cap \beta) \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*60·2} \mathpunct{.} \text{*22·43} \mathpunct{.} \supset \vdash \mathpunct{.} \rho \cap \alpha \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \rho \cap \beta \in \mathrm{Cl}\text{‘}\beta \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*10·24} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : \rho \in \mathrm{Cl}\text{‘}(\alpha \cup \beta) \mathpunct{.} \supset \mathpunct{.} (\exists \gamma, \delta) \mathpunct{.} \gamma \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \delta \in \mathrm{Cl}\text{‘}\beta \mathpunct{.} \rho = \gamma \cup \delta \amp \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*60·2} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : (\exists \gamma, \delta) \mathpunct{.} \gamma \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \delta \in \mathrm{Cl}\text{‘}\beta \mathpunct{.} \rho = \gamma \cup \delta \mathpunct{.} \amp \supset \mathpunct{.} (\exists \gamma, \delta) \mathpunct{.} \gamma \subset \alpha \mathpunct{.} \delta \subset \beta \mathpunct{.} \rho = \gamma \cup \delta \mathpunct{.}</mrow>
+                <mrow>\text{[*22·72]} \amp \supset \mathpunct{.} \rho \subset \alpha \cup \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*60·2]} \amp \supset \mathpunct{.} \rho \in \mathrm{Cl}\text{‘}(\alpha \cup \beta) \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·5 -->
+    <paragraphs xml:id="star-60-prop-60-5">
+        <title>*60·5</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\mathrm{Cl}\text{‘}\alpha = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·11} \mathpunct{.} \text{*60·2} \mathpunct{.} \supset \vdash : x \in s\text{‘}\mathrm{Cl}\text{‘}\alpha \mathpunct{.} \amp \equiv \mathpunct{.} (\exists \beta) \mathpunct{.} \beta \subset \alpha \mathpunct{.} x \in \beta \mathpunct{.} \tag{1}</mrow>
+                <mrow>\text{[*22·441]} \amp \supset \mathpunct{.} x \in \alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*22·42} \mathpunct{.} \supset \vdash : x \in \alpha \mathpunct{.} \amp \supset \mathpunct{.} \alpha \subset \alpha \mathpunct{.} x \in \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \amp \supset \mathpunct{.} (\exists \beta) \mathpunct{.} \beta \subset \alpha \mathpunct{.} x \in \beta \mathpunct{.}</mrow>
+                <mrow>\text{[(1)]} \amp \supset \mathpunct{.} x \in s\text{‘}\mathrm{Cl}\text{‘}\alpha \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·501 (the 0 of the number is worn on the page) -->
+    <paragraphs xml:id="star-60-prop-60-501">
+        <title>*60·501</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\mathrm{Cl\ ex}\text{‘}\alpha = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·11} \mathpunct{.} \text{*60·21} \mathpunct{.} \supset \vdash : x \in s\text{‘}\mathrm{Cl\ ex}\text{‘}\alpha \mathpunct{.} \amp \equiv \mathpunct{.} (\exists \beta) \mathpunct{.} \beta \subset \alpha \mathpunct{.} \exists ! \beta \mathpunct{.} x \in \beta \mathpunct{.} \tag{1}</mrow>
+                <mrow>\text{[*22·441]} \amp \supset \mathpunct{.} x \in \alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*22·42} \mathpunct{.} \supset \vdash : x \in \alpha \mathpunct{.} \amp \supset \mathpunct{.} \alpha \subset \alpha \mathpunct{.} x \in \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24.*24·5.*4·7]} \amp \supset \mathpunct{.} \alpha \subset \alpha \mathpunct{.} \exists ! \alpha \mathpunct{.} x \in \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \amp \supset \mathpunct{.} (\exists \beta) \mathpunct{.} \beta \subset \alpha \mathpunct{.} \exists ! \beta \mathpunct{.} x \in \beta \mathpunct{.}</mrow>
+                <mrow>\text{[(1)]} \amp \supset \mathpunct{.} x \in s\text{‘}\mathrm{Cl\ ex}\text{‘}\alpha \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is used in the theory of cardinal multiplication
+            (*115·17<!-- XREF: *115·17, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *60·51 -->
+    <paragraphs xml:id="star-60-prop-60-51">
+        <title>*60·51</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\mathrm{Cl}\text{‘}\alpha = \Lambda \qquad \text{[*40·22 . *60·3]}</mrow>
+            </md>
+        </p>
+        <p>
+            The following proposition is used in the cardinal theory of finite and
+            infinite (*124·541<!-- XREF: *124·541, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *60·52 -->
+    <paragraphs xml:id="star-60-prop-60-52">
+        <title>*60·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : s\text{‘}\kappa \subset \beta \mathpunct{.} \equiv \mathpunct{.} \kappa \subset \mathrm{Cl}\text{‘}\beta \qquad \text{[*40·151 . *60·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 392 (PDF 444) -->
+    <!-- Original: *60·53 -->
+    <paragraphs xml:id="star-60-prop-60-53">
+        <title>*60·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \subset p\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} \beta \in p\text{‘}\mathrm{Cl}\text{“}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·15} \mathpunct{.} \text{*60·2} \mathpunct{.} \supset \vdash :. \beta \subset p\text{‘}\kappa \mathpunct{.} \amp \equiv : \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} \beta \in \mathrm{Cl}\text{‘}\gamma :</mrow>
+                <mrow>\text{[*40·41.*60·14]} \amp \equiv : \beta \in p\text{‘}\mathrm{Cl}\text{“}\kappa :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·54 -->
+    <paragraphs xml:id="star-60-prop-60-54">
+        <title>*60·54</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{‘}p\text{‘}\kappa = p\text{‘}\mathrm{Cl}\text{“}\kappa \qquad \text{[*60·53·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·55 -->
+    <paragraphs xml:id="star-60-prop-60-55">
+        <title>*60·55</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{Cl}\text{‘}\alpha = \mathrm{Cl}\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} \alpha = \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \text{*60·14} \mathpunct{.} \supset \vdash : \alpha = \beta \mathpunct{.} \supset \mathpunct{.} \mathrm{Cl}\text{‘}\alpha = \mathrm{Cl}\text{‘}\beta \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \supset \vdash : \mathrm{Cl}\text{‘}\alpha = \mathrm{Cl}\text{‘}\beta \mathpunct{.} \amp \supset \mathpunct{.} s\text{‘}\mathrm{Cl}\text{‘}\alpha = s\text{‘}\mathrm{Cl}\text{‘}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*60·5]} \amp \supset \mathpunct{.} \alpha = \beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·56 -->
+    <paragraphs xml:id="star-60-prop-60-56">
+        <title>*60·56</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{Cl\ ex}\text{‘}\alpha = \mathrm{Cl\ ex}\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} \alpha = \beta \qquad \text{[Proof as in *60·55]}</mrow>
+            </md>
+        </p>
+        <p>
+            The following proposition is used frequently.
+        </p>
+    </paragraphs>
+    <!-- Original: *60·57 -->
+    <paragraphs xml:id="star-60-prop-60-57">
+        <title>*60·57</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \kappa \subset \mathrm{Cl}\text{‘}s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·13} \mathpunct{.} \text{*60·2} \mathpunct{.} \supset \vdash : \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} \alpha \in \mathrm{Cl}\text{‘}s\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11} \mathpunct{.} \text{*22·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·6 -->
+    <paragraphs xml:id="star-60-prop-60-6">
+        <title>*60·6</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in \alpha \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \in \mathrm{Cl\ ex}\text{‘}\alpha \qquad \text{[*51·2·161 . *60·21]}</mrow>
+            </md>
+        </p>
+        <p>
+            The following proposition is used in connection with cardinal multiplication
+            and with greater and less (*115·17<!-- XREF: *115·17, in Volume II, not in this book --> and
+            *117·66<!-- XREF: *117·66, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *60·61 -->
+    <paragraphs xml:id="star-60-prop-60-61">
+        <title>*60·61</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \iota\text{“}\alpha \subset \mathrm{Cl\ ex}\text{‘}\alpha \qquad \text{[*37·61 . *51·12 . *60·6]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·62 -->
+    <paragraphs xml:id="star-60-prop-60-62">
+        <title>*60·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : x, y \in \alpha \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y \in \mathrm{Cl\ ex}\text{‘}\alpha \qquad \text{[*60·6·44]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·7 -->
+    <paragraphs xml:id="star-60-prop-60-7">
+        <title>*60·7</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{‘}\alpha \in \mathrm{Cls}^2</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The citation "[*22·1.*20·1·3]" is printed with two raised points after 20 (600-dpi zoom). -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*60·2} \mathpunct{.} \supset \vdash : \beta \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \amp \equiv \mathpunct{.} \beta \subset \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*22·1.*20·1·3]} \amp \equiv \mathpunct{.} (\exists \phi, \psi) \mathpunct{.} \alpha = \hat{z}\,(\phi \,!\, z) \mathpunct{.} \beta = \hat{z}\,(\psi \,!\, z) \mathpunct{.} \psi \,!\, x \supset_x \phi \,!\, x \mathpunct{.}</mrow>
+                <mrow>\text{[*10·5]} \amp \supset \mathpunct{.} (\exists \psi) \mathpunct{.} \beta = \hat{z}\,(\psi \,!\, z) \mathpunct{.}</mrow>
+                <mrow>\text{[*20·4]} \amp \supset \mathpunct{.} \beta \in \mathrm{Cls} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*60·2} \mathpunct{.} \text{(*60·03)} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·71 -->
+    <paragraphs xml:id="star-60-prop-60-71">
+        <title>*60·71</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cls}^2 = \mathrm{Cl}\text{‘}\mathrm{Cls} \qquad \text{[(*60·03)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *60·72 (the superscript 3 of Cls is slightly broken on the page) -->
+    <paragraphs xml:id="star-60-prop-60-72">
+        <title>*60·72</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cls}^3 = \mathrm{Cl}\text{‘}\mathrm{Cls}^2 \qquad \text{[(*60·04)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
