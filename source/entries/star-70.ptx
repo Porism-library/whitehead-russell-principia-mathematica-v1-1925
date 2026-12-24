@@ -1,8 +1,705 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *70. Relations whose Classes of Referents and of Relata Belong to Given Classes -->
 <chapter xml:id="star-70" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*70. RELATIONS WHOSE CLASSES OF REFERENTS AND OF RELATA BELONG TO GIVEN CLASSES"; the star number is the chapter's label. -->
     <title>Relations whose Classes of Referents and of Relata Belong to Given Classes</title>
-    <p>
-        Not yet transcribed (printed pages 420-425).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *64 and *65:        -->
+    <!-- membership \in; the inverted commas \text{‘}, \text{“}, \text{‘‘‘}; the arrows of *32      -->
+    <!-- \overrightarrow{R}, \overleftarrow{R}; the converse domain \convdom, the domain          -->
+    <!-- \mathrm{D}; the sign of *70·01 \alpha \rightarrow \beta (as in the List of Definitions);  -->
+    <!-- Cls, Cnv, sg, gs, Hp and the universal class V upright; the dotted signs for relations    -->
+    <!-- \mathbin{\dot\cup}, \mathbin{\dot\cap}; the limitation signs \upharpoonright (after R)   -->
+    <!-- and \upharpoonleft (before R).  Each numbered item after the rule on page 420 is a titled -->
+    <!-- paragraphs element with the printed star number as its title and an xml:id               -->
+    <!-- star-70-prop-70-NNN; PreTeXt numbers none.  The propositions restated in the Summary are -->
+    <!-- plain paragraphs.  The labels (1) to (6) of the demonstrations are hand tags.            -->
+
+    <!-- page 420 (PDF 472) -->
+    <!-- Original: unnumbered italic heading "Summary of *70.", running to the rule on page 420 -->
+    <paragraphs xml:id="star-70-summary">
+        <title>Summary of *70</title>
+        <p>
+            If <m>\alpha</m> and <m>\beta</m> are two given classes of classes, a relation <m>R</m> is said to belong
+            to the class <m>\alpha \rightarrow \beta</m> if <m>\overrightarrow{R}\text{‘}y \in \alpha</m> whenever <m>y \in \convdom\text{‘}R</m>, and <m>\overleftarrow{R}\text{‘}x \in \beta</m> whenever <m>x \in \mathrm{D}\text{‘}R</m>.
+            If only one of these conditions is to be imposed, this result is secured by replacing
+            the class involved in the other condition by <q>Cls,</q> since <q><m>\overrightarrow{R}\text{‘}y \in \mathrm{Cls}</m></q>
+            always holds, and so does <q><m>\overleftarrow{R}\text{‘}x \in \mathrm{Cls}</m>,</q> and therefore neither imposes any
+            limitation on <m>R</m>. In the most important cases, <m>\alpha</m> and <m>\beta</m> are either both cardinal
+            numbers, or one is a cardinal number while the other is Cls.
+        </p>
+        <p>
+            In virtue of <xref ref="star-37-prop-37-702" text="custom">*37·702</xref><xref ref="star-37-prop-37-703" text="custom">·703</xref>, the conditions above mentioned as imposed upon
+            <m>R</m> by membership of <m>\alpha \rightarrow \beta</m> are equivalent to
+            <md>
+                <mrow>\overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta.</mrow>
+            </md>
+            This form is used in the definition (<xref ref="star-70-prop-70-01" text="custom">*70·01</xref>).
+        </p>
+        <p>
+            The propositions of the present number are hardly ever used except in <xref ref="star-71" text="custom">*71</xref>,
+            where <m>\alpha</m> and <m>\beta</m> are both replaced by 1 or Cls. The most useful propositions are
+        </p>
+        <!-- Original: *70·1, stated in the summary -->
+        <p>
+            *70·1.
+            <md>
+                <mrow>\vdash : R \in \alpha \rightarrow \beta \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta</mrow>
+            </md>
+            (This merely embodies the definition.)
+        </p>
+        <!-- Original: *70·13, stated in the summary -->
+        <p>
+            *70·13.
+            <md>
+                <mrow>\vdash :. R \in \alpha \rightarrow \beta \mathpunct{.} \equiv : (y) \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda : (x) \mathpunct{.} \overleftarrow{R}\text{‘}x \in \beta \cup \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <!-- Original: *70·22, stated in the summary -->
+        <p>
+            *70·22.
+            <md>
+                <mrow>\vdash \mathpunct{.} \beta \rightarrow \alpha = \mathrm{Cnv}\text{“}(\alpha \rightarrow \beta)</mrow>
+            </md>
+        </p>
+        <!-- Original: *70·4, stated in the summary -->
+        <p>
+            *70·4.
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \rightarrow \mathrm{Cls} = \hat{R}\,(\overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha)</mrow>
+            </md>
+        </p>
+        <!-- Original: *70·41, stated in the summary -->
+        <p>
+            *70·41.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cls} \rightarrow \beta = \hat{R}\,(\overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta)</mrow>
+            </md>
+        </p>
+        <!-- Original: *70·42, stated in the summary -->
+        <p>
+            *70·42.
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \rightarrow \beta = (\alpha \rightarrow \mathrm{Cls}) \cap (\mathrm{Cls} \rightarrow \beta)</mrow>
+            </md>
+        </p>
+        <!-- Original: *70·54, stated in the summary -->
+        <p>
+            *70·54.
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \cap \convdom\text{‘}S = \Lambda \mathpunct{.} R, S \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in \alpha \rightarrow \mathrm{Cls}</mrow>
+            </md>
+            <!-- The page prints a small dot over the start of the arrow in the last "α → β" of this line; read as a speck, since *70 has no dotted arrow (the same speck over "Cls → β" in *70·431). -->
+            with similar propositions for <m>\mathrm{Cls} \rightarrow \beta</m> and <m>\alpha \rightarrow \beta</m>.
+        </p>
+        <!-- Original: *70·62, stated in the summary -->
+        <p>
+            *70·62.
+            <md>
+                <mrow>\vdash : R \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \gamma \in \alpha \rightarrow \mathrm{Cls}</mrow>
+            </md>
+            with a similar proposition for <m>\mathrm{Cls} \rightarrow \beta</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+
+    <!-- Original: *70·01 (definition) -->
+    <paragraphs xml:id="star-70-prop-70-01">
+        <title>*70·01</title>
+        <p>
+            <md>
+                <mrow>\alpha \rightarrow \beta = \hat{R}\,(\overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·1 -->
+    <paragraphs xml:id="star-70-prop-70-1">
+        <title>*70·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \alpha \rightarrow \beta \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta \qquad \text{[*20·3} \mathpunct{.} (\text{*70·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·11 -->
+    <paragraphs xml:id="star-70-prop-70-11">
+        <title>*70·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \alpha \rightarrow \beta \mathpunct{.} \equiv : y \in \convdom\text{‘}R \mathpunct{.} \supset_y \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha : x \in \mathrm{D}\text{‘}R \mathpunct{.} \supset_x \mathpunct{.} \overleftarrow{R}\text{‘}x \in \beta</mrow>
+                <mrow>\text{[*37·702·703} \mathpunct{.} \text{*70·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 421 (PDF 473) -->
+    <!-- Original: *70·12 -->
+    <paragraphs xml:id="star-70-prop-70-12">
+        <title>*70·12</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \alpha \rightarrow \beta \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} \subset \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{V} \subset \beta \cup \iota\text{‘}\Lambda \qquad \text{[*70·1} \mathpunct{.} \text{*53·62·621]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·13 -->
+    <paragraphs xml:id="star-70-prop-70-13">
+        <title>*70·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \alpha \rightarrow \beta \mathpunct{.} \equiv : (y) \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda : (x) \mathpunct{.} \overleftarrow{R}\text{‘}x \in \beta \cup \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·702} \mathpunct{.} \supset \vdash :. \overrightarrow{R}\text{“}\mathrm{V} \subset \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} \amp \equiv : y \in \mathrm{V} \mathpunct{.} \supset_y \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda :</mrow>
+                <mrow>\text{[*24·104.*5·5]} \amp \equiv : (y) \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \tag{1}</mrow>
+                <mrow>\text{Similarly} \quad \vdash :. \overleftarrow{R}\text{“}\mathrm{V} \subset \beta \cup \iota\text{‘}\Lambda \mathpunct{.} \amp \equiv : (x) \mathpunct{.} \overleftarrow{R}\text{‘}x \in \beta \cup \iota\text{‘}\Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*70·12} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·14 -->
+    <paragraphs xml:id="star-70-prop-70-14">
+        <title>*70·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in \alpha \rightarrow \beta \mathpunct{.} \equiv :. (y) : \overrightarrow{R}\text{‘}y \in \alpha \mathpunct{.} \vee \mathpunct{.} \overrightarrow{R}\text{‘}y = \Lambda :. (x) : \overleftarrow{R}\text{‘}x \in \beta \mathpunct{.} \vee \mathpunct{.} \overleftarrow{R}\text{‘}x = \Lambda</mrow>
+                <mrow>\text{[*70·13} \mathpunct{.} \text{*51·236]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·15 -->
+    <paragraphs xml:id="star-70-prop-70-15">
+        <title>*70·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \alpha \rightarrow \beta \mathpunct{.} \equiv : \exists ! \overrightarrow{R}\text{‘}y \mathpunct{.} \supset_y \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha : \exists ! \overleftarrow{R}\text{‘}x \mathpunct{.} \supset_x \mathpunct{.} \overleftarrow{R}\text{‘}x \in \beta</mrow>
+                <mrow>\text{[*24·51} \mathpunct{.} \text{*4·6} \mathpunct{.} \text{*70·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·16 -->
+    <paragraphs xml:id="star-70-prop-70-16">
+        <title>*70·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \alpha \rightarrow \beta \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}\overrightarrow{R} \subset \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} \mathrm{D}\text{‘}\overleftarrow{R} \subset \beta \cup \iota\text{‘}\Lambda \qquad \text{[*37·78·781} \mathpunct{.} \text{*70·12]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·17 -->
+    <paragraphs xml:id="star-70-prop-70-17">
+        <title>*70·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \Lambda \in \alpha \mathpunct{.} \supset :. R \in \alpha \rightarrow \beta \mathpunct{.} \equiv : (y) \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha : \exists ! \overleftarrow{R}\text{‘}x \mathpunct{.} \supset_x \mathpunct{.} \overleftarrow{R}\text{‘}x \in \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·2} \mathpunct{.} \text{*22·62} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \alpha = \alpha \cup \iota\text{‘}\Lambda \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*70·13} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \mathrm{Hp} \mathpunct{.} \supset :. R \in \alpha \rightarrow \beta \mathpunct{.} \equiv : (y) \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha : (x) \mathpunct{.} \overleftarrow{R}\text{‘}x \in \beta \cup \iota\text{‘}\Lambda \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*51·236} \mathpunct{.} \supset \vdash :. \overleftarrow{R}\text{‘}x \in \beta \cup \iota\text{‘}\Lambda \mathpunct{.} \amp \equiv : \overleftarrow{R}\text{‘}x \in \beta \mathpunct{.} \vee \mathpunct{.} \overleftarrow{R}\text{‘}x = \Lambda :</mrow>
+                <mrow>\text{[*24·51.*4·6]} \amp \equiv : \exists ! \overleftarrow{R}\text{‘}x \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}\text{‘}x \in \beta \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·171 -->
+    <paragraphs xml:id="star-70-prop-70-171">
+        <title>*70·171</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \Lambda \in \beta \mathpunct{.} \supset :. R \in \alpha \rightarrow \beta \mathpunct{.} \equiv : \exists ! \overrightarrow{R}\text{‘}y \mathpunct{.} \supset_y \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha : (x) \mathpunct{.} \overleftarrow{R}\text{‘}x \in \beta</mrow>
+            </md>
+        </p>
+        <p>
+            [Proof as in <xref ref="star-70-prop-70-17" text="custom">*70·17</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *70·18 -->
+    <paragraphs xml:id="star-70-prop-70-18">
+        <title>*70·18</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \Lambda \in \alpha \mathpunct{.} \Lambda \in \beta \mathpunct{.} \supset :. R \in \alpha \rightarrow \beta \mathpunct{.} \equiv : (y) \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha : (x) \mathpunct{.} \overleftarrow{R}\text{‘}x \in \beta</mrow>
+            </md>
+        </p>
+        <p>
+            [Proof as in <xref ref="star-70-prop-70-17" text="custom">*70·17</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *70·2 -->
+    <paragraphs xml:id="star-70-prop-70-2">
+        <title>*70·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \rightarrow \beta = (\alpha \cup \iota\text{‘}\Lambda) \rightarrow \beta = \alpha \rightarrow (\beta \cup \iota\text{‘}\Lambda) = (\alpha \cup \iota\text{‘}\Lambda) \rightarrow (\beta \cup \iota\text{‘}\Lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·58·62} \mathpunct{.} \supset \vdash \mathpunct{.} (\alpha \cup \iota\text{‘}\Lambda) \cup \iota\text{‘}\Lambda = \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} (\beta \cup \iota\text{‘}\Lambda) \cup \iota\text{‘}\Lambda = \beta \cup \iota\text{‘}\Lambda \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*70·12} \mathpunct{.} (1) \mathpunct{.} \supset \vdash : R \in \alpha \rightarrow \beta \mathpunct{.} \amp \equiv \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} \subset (\alpha \cup \iota\text{‘}\Lambda) \cup \iota\text{‘}\Lambda \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{V} \subset \beta \cup \iota\text{‘}\Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*70·12]} \amp \equiv \mathpunct{.} R \in (\alpha \cup \iota\text{‘}\Lambda) \rightarrow \beta \mathpunct{.} \tag{2}</mrow>
+                <mrow>\text{[*70·12.(1)]} \amp \equiv \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} \subset (\alpha \cup \iota\text{‘}\Lambda) \cup \iota\text{‘}\Lambda \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{V} \subset (\beta \cup \iota\text{‘}\Lambda) \cup \iota\text{‘}\Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*70·12]} \amp \equiv \mathpunct{.} R \in (\alpha \cup \iota\text{‘}\Lambda) \rightarrow (\beta \cup \iota\text{‘}\Lambda) \mathpunct{.} \tag{3}</mrow>
+                <mrow>\text{[*70·12.(1)]} \amp \equiv \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} \subset \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{V} \subset (\beta \cup \iota\text{‘}\Lambda) \cup \iota\text{‘}\Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*70·12]} \amp \equiv \mathpunct{.} R \in \alpha \rightarrow (\beta \cup \iota\text{‘}\Lambda) \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 422 (PDF 474) -->
+    <!-- Original: *70·21 -->
+    <paragraphs xml:id="star-70-prop-70-21">
+        <title>*70·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \rightarrow \beta = (\alpha - \iota\text{‘}\Lambda) \rightarrow \beta = \alpha \rightarrow (\beta - \iota\text{‘}\Lambda) = (\alpha - \iota\text{‘}\Lambda) \rightarrow (\beta - \iota\text{‘}\Lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line (2) ends "(β − ι‘Λ) ∪ β = β" as printed (zoomed at 600 dpi), where the first half of the line, "(α − ι‘Λ) ∪ ι‘Λ = α", leads one to expect "∪ ι‘Λ". -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·222} \mathpunct{.} \supset \vdash : \Lambda \sim\in \alpha \mathpunct{.} \supset \mathpunct{.} \alpha - \iota\text{‘}\Lambda = \alpha : \Lambda \sim\in \beta \mathpunct{.} \supset \mathpunct{.} \beta - \iota\text{‘}\Lambda = \beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*51·221} \mathpunct{.} \supset \vdash : \Lambda \in \alpha \mathpunct{.} \supset \mathpunct{.} (\alpha - \iota\text{‘}\Lambda) \cup \iota\text{‘}\Lambda = \alpha : \Lambda \in \beta \mathpunct{.} \supset \mathpunct{.} (\beta - \iota\text{‘}\Lambda) \cup \beta = \beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : \Lambda \sim\in \alpha \mathpunct{.} \supset \mathpunct{.} (\alpha - \iota\text{‘}\Lambda) \rightarrow \beta = \alpha \rightarrow \beta \mathpunct{.} (\alpha - \iota\text{‘}\Lambda) \rightarrow (\beta - \iota\text{‘}\Lambda) = \alpha \rightarrow (\beta - \iota\text{‘}\Lambda) \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*70·2} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : \Lambda \in \alpha \mathpunct{.} \supset \mathpunct{.} (\alpha - \iota\text{‘}\Lambda) \rightarrow \beta = \alpha \rightarrow \beta \mathpunct{.} (\alpha - \iota\text{‘}\Lambda) \rightarrow (\beta - \iota\text{‘}\Lambda) = \alpha \rightarrow (\beta - \iota\text{‘}\Lambda) \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \text{*4·83} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash \mathpunct{.} (\alpha - \iota\text{‘}\Lambda) \rightarrow \beta = \alpha \rightarrow \beta \mathpunct{.} (\alpha - \iota\text{‘}\Lambda) \rightarrow (\beta - \iota\text{‘}\Lambda) = \alpha \rightarrow (\beta - \iota\text{‘}\Lambda) \tag{5}</mrow>
+                <mrow>\text{Similarly} \ \vdash \mathpunct{.} \alpha \rightarrow (\beta - \iota\text{‘}\Lambda) = \alpha \rightarrow \beta \mathpunct{.} (\alpha - \iota\text{‘}\Lambda) \rightarrow (\beta - \iota\text{‘}\Lambda) = (\alpha - \iota\text{‘}\Lambda) \rightarrow \beta \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (5) \mathpunct{.} (6) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·22 -->
+    <paragraphs xml:id="star-70-prop-70-22">
+        <title>*70·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \beta \rightarrow \alpha = \mathrm{Cnv}\text{“}(\alpha \rightarrow \beta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·6} \mathpunct{.} \text{*31·13} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. Q \in \mathrm{Cnv}\text{“}(\alpha \rightarrow \beta) \mathpunct{.} \amp \equiv : (\exists R) \mathpunct{.} R \in \alpha \rightarrow \beta \mathpunct{.} Q = \mathrm{Cnv}\text{‘}R :</mrow>
+                <mrow>\text{[*70·12]} \amp \equiv : (\exists R) \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} \subset \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{V} \subset \beta \cup \iota\text{‘}\Lambda : Q = \mathrm{Cnv}\text{‘}R :</mrow>
+                <mrow>\text{[*32·24·241]} \amp \equiv : (\exists R) \mathpunct{.} (\mathrm{gs}\text{‘}\mathrm{Cnv}\text{‘}R)\text{“}\mathrm{V} \subset \alpha \cup \iota\text{‘}\Lambda \mathpunct{.}</mrow>
+                <mrow>\amp \qquad\qquad (\mathrm{sg}\text{‘}\mathrm{Cnv}\text{‘}R)\text{“}\mathrm{V} \subset \beta \cup \iota\text{‘}\Lambda \mathpunct{.} Q = \mathrm{Cnv}\text{‘}R :</mrow>
+                <mrow>\text{[*13·193]} \amp \equiv : (\exists R) \mathpunct{.} (\mathrm{gs}\text{‘}Q)\text{“}\mathrm{V} \subset \alpha \cup \iota\text{‘}\Lambda \mathpunct{.}</mrow>
+                <mrow>\amp \qquad\qquad (\mathrm{sg}\text{‘}Q)\text{“}\mathrm{V} \subset \beta \cup \iota\text{‘}\Lambda \mathpunct{.} Q = \mathrm{Cnv}\text{‘}R :</mrow>
+                <mrow>\text{[*32·23·231.*10·35]} \amp \equiv : \overleftarrow{Q}\text{“}\mathrm{V} \subset \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} \overrightarrow{Q}\text{“}\mathrm{V} \subset \beta \cup \iota\text{‘}\Lambda : (\exists R) \mathpunct{.} Q = \mathrm{Cnv}\text{‘}R :</mrow>
+                <mrow>\text{[*31·33.*10·24]} \amp \equiv : \overleftarrow{Q}\text{“}\mathrm{V} \subset \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} \overrightarrow{Q}\text{“}\mathrm{V} \subset \beta \cup \iota\text{‘}\Lambda :</mrow>
+                <mrow>\text{[*70·12]} \amp \equiv : Q \in \beta \rightarrow \alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·3 -->
+    <paragraphs xml:id="star-70-prop-70-3">
+        <title>*70·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \subset \gamma \mathpunct{.} \beta \subset \delta \mathpunct{.} \supset \mathpunct{.} \alpha \rightarrow \beta \subset \gamma \rightarrow \delta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*70·1} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} R \in \alpha \rightarrow \beta \mathpunct{.} \amp \supset \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta \mathpunct{.} \alpha \subset \gamma \mathpunct{.} \beta \subset \delta \mathpunct{.}</mrow>
+                <mrow>\text{[*22·44]} \amp \supset \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \gamma \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \delta \mathpunct{.}</mrow>
+                <mrow>\text{[*70·1]} \amp \supset \mathpunct{.} R \in \gamma \rightarrow \delta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{Exp} \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·31 -->
+    <paragraphs xml:id="star-70-prop-70-31">
+        <title>*70·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (\alpha \rightarrow \beta) \cap (\gamma \rightarrow \delta) = (\alpha \cap \gamma) \rightarrow (\beta \cap \delta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*70·1} \mathpunct{.} \supset \vdash : R \in (\alpha \rightarrow \beta) \cap (\gamma \rightarrow \delta) \mathpunct{.} \equiv \mathpunct{.} \amp</mrow>
+                <mrow>\amp \quad \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \gamma \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \delta \mathpunct{.}</mrow>
+                <mrow>\text{[*22·45]} \quad \amp \equiv \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha \cap \gamma \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta \cap \delta \mathpunct{.}</mrow>
+                <mrow>\text{[*70·1]} \quad \amp \equiv \mathpunct{.} R \in (\alpha \cap \gamma) \rightarrow (\beta \cap \delta) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 423 (PDF 475) -->
+    <!-- Original: *70·32 -->
+    <paragraphs xml:id="star-70-prop-70-32">
+        <title>*70·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (\alpha \rightarrow \beta) \cup (\gamma \rightarrow \delta) \subset (\alpha \cup \gamma) \rightarrow (\beta \cup \delta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*70·1} \mathpunct{.} \supset \vdash :. R \in (\alpha \rightarrow \beta) \cup (\gamma \rightarrow \delta) \mathpunct{.} \equiv : \amp</mrow>
+                <mrow>\amp \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta \mathpunct{.} \vee \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \gamma \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \delta :</mrow>
+                <mrow>\text{[*3·26·27·48]} \amp \supset : \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha \mathpunct{.} \vee \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \gamma : \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta \mathpunct{.} \vee \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \delta :</mrow>
+                <mrow>\text{[*22·65]} \amp \supset : \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha \cup \gamma \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta \cup \delta :</mrow>
+                <mrow>\text{[*70·1]} \amp \supset : R \in (\alpha \cup \gamma) \rightarrow (\beta \cup \delta) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·4 -->
+    <paragraphs xml:id="star-70-prop-70-4">
+        <title>*70·4</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \rightarrow \mathrm{Cls} = \hat{R}\,(\overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*70·1} \mathpunct{.} \supset \vdash : R \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \amp \equiv \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \mathrm{Cls} \mathpunct{.}</mrow>
+                <mrow>\text{[*37·761]} \amp \equiv \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·41 -->
+    <paragraphs xml:id="star-70-prop-70-41">
+        <title>*70·41</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cls} \rightarrow \beta = \hat{R}\,(\overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta) \qquad \text{[Proof as in *70·4]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·42 -->
+    <paragraphs xml:id="star-70-prop-70-42">
+        <title>*70·42</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \rightarrow \beta = (\alpha \rightarrow \mathrm{Cls}) \cap (\mathrm{Cls} \rightarrow \beta) \qquad \text{[*70·4·41]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·43 -->
+    <paragraphs xml:id="star-70-prop-70-43">
+        <title>*70·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \equiv : y \in \convdom\text{‘}R \mathpunct{.} \supset_y \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha \qquad \text{[As in *70·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·431 -->
+    <!-- The page prints a small dot over the start of the arrow of "Cls → β"; read as a speck (as in the summary's last "α → β"). -->
+    <paragraphs xml:id="star-70-prop-70-431">
+        <title>*70·431</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow \beta \mathpunct{.} \equiv : x \in \mathrm{D}\text{‘}R \mathpunct{.} \supset_x \mathpunct{.} \overleftarrow{R}\text{‘}x \in \beta \qquad \text{[As in *70·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·44 -->
+    <paragraphs xml:id="star-70-prop-70-44">
+        <title>*70·44</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} \subset \alpha \cup \iota\text{‘}\Lambda \qquad \text{[As in *70·12]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·441 -->
+    <paragraphs xml:id="star-70-prop-70-441">
+        <title>*70·441</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow \beta \mathpunct{.} \equiv \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{V} \subset \beta \cup \iota\text{‘}\Lambda \qquad \text{[As in *70·12]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·45 -->
+    <paragraphs xml:id="star-70-prop-70-45">
+        <title>*70·45</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} (y) \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \qquad \text{[As in *70·13]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·451 -->
+    <paragraphs xml:id="star-70-prop-70-451">
+        <title>*70·451</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow \beta \mathpunct{.} \equiv \mathpunct{.} (x) \mathpunct{.} \overleftarrow{R}\text{‘}x \in \beta \cup \iota\text{‘}\Lambda \qquad \text{[As in *70·13]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·46 -->
+    <paragraphs xml:id="star-70-prop-70-46">
+        <title>*70·46</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \equiv : (y) : \overrightarrow{R}\text{‘}y \in \alpha \mathpunct{.} \vee \mathpunct{.} \overrightarrow{R}\text{‘}y = \Lambda \qquad \text{[As in *70·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·461 -->
+    <paragraphs xml:id="star-70-prop-70-461">
+        <title>*70·461</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow \beta \mathpunct{.} \equiv : (x) : \overleftarrow{R}\text{‘}x \in \beta \mathpunct{.} \vee \mathpunct{.} \overleftarrow{R}\text{‘}x = \Lambda \qquad \text{[As in *70·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·47 -->
+    <paragraphs xml:id="star-70-prop-70-47">
+        <title>*70·47</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \equiv : \exists ! \overrightarrow{R}\text{‘}y \mathpunct{.} \supset_y \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha \qquad \text{[As in *70·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·471 -->
+    <paragraphs xml:id="star-70-prop-70-471">
+        <title>*70·471</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow \beta \mathpunct{.} \equiv : \exists ! \overleftarrow{R}\text{‘}x \mathpunct{.} \supset_x \mathpunct{.} \overleftarrow{R}\text{‘}x \in \beta \qquad \text{[As in *70·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·48 -->
+    <paragraphs xml:id="star-70-prop-70-48">
+        <title>*70·48</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}\overrightarrow{R} \subset \alpha \cup \iota\text{‘}\Lambda \qquad \text{[As in *70·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·481 -->
+    <paragraphs xml:id="star-70-prop-70-481">
+        <title>*70·481</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow \beta \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}\overleftarrow{R} \subset \beta \cup \iota\text{‘}\Lambda \qquad \text{[As in *70·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·5 -->
+    <paragraphs xml:id="star-70-prop-70-5">
+        <title>*70·5</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cls} \rightarrow \alpha = \mathrm{Cnv}\text{“}(\alpha \rightarrow \mathrm{Cls}) \mathpunct{.} \alpha \rightarrow \mathrm{Cls} = \mathrm{Cnv}\text{“}(\mathrm{Cls} \rightarrow \alpha) \qquad \text{[*70·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·51 -->
+    <paragraphs xml:id="star-70-prop-70-51">
+        <title>*70·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \xi, \eta \in \alpha \mathpunct{.} \supset_{\xi,\eta} \mathpunct{.} \xi \cap \eta \in \alpha \cup \iota\text{‘}\Lambda : \supset : R, S \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S \in \alpha \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·3} \mathpunct{.} \supset \quad \amp \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \overrightarrow{R}\text{‘}y \in \alpha \mathpunct{.} \overrightarrow{S}\text{‘}y \in \alpha \mathpunct{.} \supset \mathpunct{.} \{\mathrm{sg}\text{‘}(R \mathbin{\dot\cap} S)\}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*32·3} \mathpunct{.} \text{*51·15} \mathpunct{.} \text{*24·34} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\amp \vdash : \overrightarrow{R}\text{‘}y \in \alpha \mathpunct{.} \overrightarrow{S}\text{‘}y \in \iota\text{‘}\Lambda \mathpunct{.} \supset \mathpunct{.} \{\mathrm{sg}\text{‘}(R \mathbin{\dot\cap} S)\}\text{‘}y = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*51·236]} \amp \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \{\mathrm{sg}\text{‘}(R \mathbin{\dot\cap} S)\}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \tag{2}</mrow>
+                <!-- page 424 (PDF 476) -->
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*4·4} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \overrightarrow{R}\text{‘}y \in \alpha \mathpunct{.} \overrightarrow{S}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} \supset \mathpunct{.} \{\mathrm{sg}\text{‘}(R \mathbin{\dot\cap} S)\}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \amp \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*32·3} \mathpunct{.} \text{*51·15} \mathpunct{.} \text{*24·34} \mathpunct{.} \text{*51·236} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\amp \vdash : \overrightarrow{R}\text{‘}y \in \iota\text{‘}\Lambda \mathpunct{.} \overrightarrow{S}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} \supset \mathpunct{.} \{\mathrm{sg}\text{‘}(R \mathbin{\dot\cap} S)\}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \text{*4·4} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \overrightarrow{R}\text{‘}y, \overrightarrow{S}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} \supset \mathpunct{.} \{\mathrm{sg}\text{‘}(R \mathbin{\dot\cap} S)\}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda : \amp</mrow>
+                <mrow>\text{[*10·11·21·27.*70·45]} \amp \supset : R, S \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} (y) \mathpunct{.} \{\mathrm{sg}\text{‘}(R \mathbin{\dot\cap} S)\}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*70·45.*32·23]} \amp \qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} R \mathbin{\dot\cap} S \in \alpha \rightarrow \mathrm{Cls} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·52 -->
+    <paragraphs xml:id="star-70-prop-70-52">
+        <title>*70·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \xi, \eta \in \beta \mathpunct{.} \supset_{\xi,\eta} \mathpunct{.} \xi \cap \eta \in \beta \cup \iota\text{‘}\Lambda : \supset : R, S \in \mathrm{Cls} \rightarrow \beta \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S \in \mathrm{Cls} \rightarrow \beta</mrow>
+            </md>
+        </p>
+        <p>
+            [Proof as in <xref ref="star-70-prop-70-51" text="custom">*70·51</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *70·53 -->
+    <paragraphs xml:id="star-70-prop-70-53">
+        <title>*70·53</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \xi, \eta \in \alpha \mathpunct{.} \supset_{\xi,\eta} \mathpunct{.} \xi \cap \eta \in \alpha \cup \iota\text{‘}\Lambda : \xi, \eta \in \beta \mathpunct{.} \supset_{\xi,\eta} \mathpunct{.} \xi \cap \eta \in \beta \cup \iota\text{‘}\Lambda : \supset :</mrow>
+                <mrow>\qquad\qquad\qquad\qquad\qquad\qquad R, S \in \alpha \rightarrow \beta \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S \in \alpha \rightarrow \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*70·5·51} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : R, S \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} R, S \in \mathrm{Cls} \rightarrow \beta \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad\qquad\qquad R \mathbin{\dot\cap} S \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} R \mathbin{\dot\cap} S \in \mathrm{Cls} \rightarrow \beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*70·42} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·54 -->
+    <paragraphs xml:id="star-70-prop-70-54">
+        <title>*70·54</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \cap \convdom\text{‘}S = \Lambda \mathpunct{.} R, S \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in \alpha \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In the line marked (1)-(2), the page prints a raised speck after "Hp" ("Hp•"); read as "Hp". -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·15} \mathpunct{.} \text{*22·33} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \convdom\text{‘}R \cap \convdom\text{‘}S = \Lambda \mathpunct{.} \amp \supset : (y) : \sim \{y \in \convdom\text{‘}R \mathpunct{.} y \in \convdom\text{‘}S\} :</mrow>
+                <mrow>\text{[*33·41]} \amp \supset : (y) : \sim \{\exists ! \overrightarrow{R}\text{‘}y \mathpunct{.} \exists ! \overrightarrow{S}\text{‘}y\} :</mrow>
+                <mrow>\text{[*4·51.*24·51]} \amp \supset : (y) : \overrightarrow{R}\text{‘}y = \Lambda \mathpunct{.} \vee \mathpunct{.} \overrightarrow{S}\text{‘}y = \Lambda :</mrow>
+                <mrow>\text{[*24·36]} \amp \supset : (y) : \overrightarrow{R}\text{‘}y \cup \overrightarrow{S}\text{‘}y = \overrightarrow{S}\text{‘}y \mathpunct{.} \vee \mathpunct{.} \overrightarrow{R}\text{‘}y \cup \overrightarrow{S}\text{‘}y = \overrightarrow{R}\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*70·45} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. R, S \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \amp \supset : (y) \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda : (y) \mathpunct{.} \overrightarrow{S}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : (y) \mathpunct{.} \overrightarrow{R}\text{‘}y \cup \overrightarrow{S}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda :</mrow>
+                <mrow>\text{[*32·32]} \amp \supset : (y) \mathpunct{.} \{\mathrm{sg}\text{‘}(R \mathbin{\dot\cup} S)\}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda :</mrow>
+                <mrow>\text{[*70·45]} \amp \supset : R \mathbin{\dot\cup} S \in \alpha \rightarrow \mathrm{Cls} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·55 -->
+    <paragraphs xml:id="star-70-prop-70-55">
+        <title>*70·55</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S = \Lambda \mathpunct{.} R, S \in \mathrm{Cls} \rightarrow \beta \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in \mathrm{Cls} \rightarrow \beta</mrow>
+            </md>
+        </p>
+        <p>
+            [Proof as in <xref ref="star-70-prop-70-54" text="custom">*70·54</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *70·56 -->
+    <paragraphs xml:id="star-70-prop-70-56">
+        <title>*70·56</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S = \Lambda \mathpunct{.} \convdom\text{‘}R \cap \convdom\text{‘}S = \Lambda \mathpunct{.} R, S \in \alpha \rightarrow \beta \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in \alpha \rightarrow \beta</mrow>
+                <mrow>\text{[*70·54·55·42]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·57 -->
+    <!-- The dotted cup of "R ∪̇ S" is blotted in the print (the bowl filled in); read as ∪̇, as in *70·54-*70·56, which the demonstration (*70·56) requires. -->
+    <paragraphs xml:id="star-70-prop-70-57">
+        <title>*70·57</title>
+        <p>
+            <md>
+                <mrow>\vdash : C\text{‘}R \cap C\text{‘}S = \Lambda \mathpunct{.} R, S \in \alpha \rightarrow \beta \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in \alpha \rightarrow \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·161} \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S \subset C\text{‘}R \cap C\text{‘}S \mathpunct{.} \convdom\text{‘}R \cap \convdom\text{‘}S \subset C\text{‘}R \cap C\text{‘}S \mathpunct{.}</mrow>
+                <mrow>\text{[*24·13]} \quad \supset \vdash : C\text{‘}R \cap C\text{‘}S = \Lambda \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S = \Lambda \mathpunct{.} \convdom\text{‘}R \cap \convdom\text{‘}S = \Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*70·56} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 425 (PDF 477) -->
+    <!-- Original: *70·6 -->
+    <paragraphs xml:id="star-70-prop-70-6">
+        <title>*70·6</title>
+        <p>
+            <md>
+                <mrow>\vdash : S \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} R\text{‘‘‘}\alpha \subset \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} \supset \mathpunct{.} R | S \in \alpha \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·31} \mathpunct{.} \quad \supset \vdash \mathpunct{.} \{\mathrm{sg}\text{‘}(R | S)\}\text{“}\mathrm{V} \amp = (R_\in | \overrightarrow{S})\text{“}\mathrm{V}</mrow>
+                <mrow>\text{[*37·33]} \amp = R_\in\text{“}\overrightarrow{S}\text{“}\mathrm{V} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*70·44} \mathpunct{.} \supset \vdash : S \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \{\mathrm{sg}\text{‘}(R | S)\}\text{“}\mathrm{V} \subset R_\in\text{“}(\alpha \cup \iota\text{‘}\Lambda) \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·22} \mathpunct{.} \quad \supset \vdash \mathpunct{.} R_\in\text{“}(\alpha \cup \iota\text{‘}\Lambda) \amp = R_\in\text{“}\alpha \cup R_\in\text{“}\iota\text{‘}\Lambda</mrow>
+                <mrow>\text{[*53·31]} \amp = R_\in\text{“}\alpha \cup \iota\text{‘}R_\in\text{‘}\Lambda</mrow>
+                <mrow>\text{[(*37·04).*37·11·29]} \amp = R\text{‘‘‘}\alpha \cup \iota\text{‘}\Lambda \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*22·66} \mathpunct{.} \supset \vdash : R\text{‘‘‘}\alpha \subset \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} \supset \mathpunct{.} R_\in\text{“}(\alpha \cup \iota\text{‘}\Lambda) \subset \alpha \cup \iota\text{‘}\Lambda \cup \iota\text{‘}\Lambda \mathpunct{.} \amp</mrow>
+                <mrow>\text{[*22·56]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} R_\in\text{“}(\alpha \cup \iota\text{‘}\Lambda) \subset \alpha \cup \iota\text{‘}\Lambda \amp \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (4) \mathpunct{.} \quad \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \{\mathrm{sg}\text{‘}(R | S)\}\text{“}\mathrm{V} \subset \alpha \cup \iota\text{‘}\Lambda \mathpunct{.} \amp</mrow>
+                <mrow>\text{[*70·44]} \qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} R | S \in \alpha \rightarrow \mathrm{Cls} : \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·61 -->
+    <paragraphs xml:id="star-70-prop-70-61">
+        <title>*70·61</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow \beta \mathpunct{.} \breve{S}\text{‘‘‘}\beta \subset \beta \cup \iota\text{‘}\Lambda \mathpunct{.} \supset \mathpunct{.} R | S \in \mathrm{Cls} \rightarrow \beta \qquad \text{[As in *70·6]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·62 -->
+    <paragraphs xml:id="star-70-prop-70-62">
+        <title>*70·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \alpha \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \gamma \in \alpha \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·64} \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash : y \sim\in \gamma \mathpunct{.} \amp \supset \mathpunct{.} y \sim\in \convdom\text{‘}(R \upharpoonright \gamma) \mathpunct{.}</mrow>
+                <mrow>\text{[*33·41.*24·51]} \amp \supset \mathpunct{.} \{\mathrm{sg}\text{‘}(R \upharpoonright \gamma)\}\text{‘}y = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*51·236]} \amp \supset \mathpunct{.} \{\mathrm{sg}\text{‘}(R \upharpoonright \gamma)\}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·101} \mathpunct{.} \text{*4·73} \mathpunct{.} \supset \vdash :. y \in \gamma \mathpunct{.} \amp \supset : x (R \upharpoonright \gamma) y \mathpunct{.} \equiv_x \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*20·15.*32·13·23]} \amp \supset : \{\mathrm{sg}\text{‘}(R \upharpoonright \gamma)\}\text{‘}y = \overrightarrow{R}\text{‘}y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*70·45} \mathpunct{.} \quad \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \overrightarrow{R}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \quad \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : y \in \gamma \mathpunct{.} \supset \mathpunct{.} \{\mathrm{sg}\text{‘}(R \upharpoonright \gamma)\}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \text{*4·83} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \{\mathrm{sg}\text{‘}(R \upharpoonright \gamma)\}\text{‘}y \in \alpha \cup \iota\text{‘}\Lambda \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (5) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \text{*70·45} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *70·63 -->
+    <paragraphs xml:id="star-70-prop-70-63">
+        <title>*70·63</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow \beta \mathpunct{.} \supset \mathpunct{.} \delta \upharpoonleft R \in \mathrm{Cls} \rightarrow \beta \qquad \text{[As in *70·62]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
