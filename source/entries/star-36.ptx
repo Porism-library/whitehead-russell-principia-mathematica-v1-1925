@@ -1,8 +1,347 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *36. Relations with Limited Fields -->
 <chapter xml:id="star-36" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*36. RELATIONS WITH LIMITED FIELDS"; -->
+    <!-- the star number is the chapter's label. -->
     <title>Relations with Limited Fields</title>
+    <!-- Notation, after transcription/conventions.md and the house style of *35: the field-limiting -->
+    <!-- sign P \fieldlim \alpha; limited domain \alpha \upharpoonleft R and limited converse domain   -->
+    <!-- R \upharpoonright \beta; the up arrow \uparrow; dotted signs for relations \mathbin{\dot\cap},  -->
+    <!-- \mathbin{\dot\cup}, \mathrel{\dot\subset}, \dot\Lambda; undotted signs for classes; converse  -->
+    <!-- \breve; domain \mathrm{D}, converse domain \convdom, field C; the inverted comma \text{‘};     -->
+    <!-- membership \in; dot groups \mathpunct{.}, :, :..  Each numbered definition or proposition     -->
+    <!-- after the rule on page 277 is a titled paragraphs element with the printed star number as its -->
+    <!-- title and an xml:id star-36-prop-36-NNN; PreTeXt numbers none.  The propositions restated in  -->
+    <!-- the Summary are plain paragraphs.  The labels (1) and (2) of the demonstrations are hand tags. -->
+
+    <!-- page 277 (PDF 329) -->
+    <!-- Original: unnumbered italic heading "Summary of *36.", running to the rule on page 277 -->
+    <paragraphs xml:id="star-36-summary">
+        <title>Summary of *36</title>
+        <p>
+            In this number we are concerned with the special case in which the same
+            limitation is imposed upon the domain and the converse domain of a relation.
+            In this case, the same result is achieved by imposing the limitation on the
+            field. It is convenient to be able to regard <m>\alpha \upharpoonleft P \upharpoonright \alpha</m> as a descriptive function
+            of <m>\alpha</m> or of <m>P</m>, which we secure by the notation <m>P \fieldlim \alpha</m>, whence, as will be
+            explained in <xref ref="star-38" text="custom">*38</xref>, <m>P \fieldlim \text{‘}\alpha</m> and <m>\fieldlim \alpha\text{‘}P</m> will both mean <m>P \fieldlim \alpha</m>. If <m>P</m> is a serial relation,
+            and <m>\alpha \subset C\text{‘}P</m>, <q><m>P \fieldlim \alpha</m></q> will stand for <q>the terms of <m>\alpha</m> arranged in the order
+            determined by <m>P</m>,</q> or, as we may call it briefly, <q><m>\alpha</m> in the <m>P</m>-order.</q> <m>P \fieldlim \alpha</m> is
+            defined as follows:
+        </p>
+        <!-- Original: *36·01, stated in the summary -->
+        <p>
+            *36·01.
+            <md>
+                <mrow>P \fieldlim \alpha = \alpha \upharpoonleft P \upharpoonright \alpha \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            We thus have
+        </p>
+        <!-- Original: *36·13, stated in the summary -->
+        <p>
+            *36·13.
+            <md>
+                <mrow>\vdash : x (P \fieldlim \alpha) y \mathpunct{.} \equiv \mathpunct{.} x, y \in \alpha \mathpunct{.} xPy</mrow>
+            </md>
+        </p>
+        <p>
+            Most of the propositions concerning <m>P \fieldlim \alpha</m> demand that <m>P</m> should have
+            some at least of the characteristics of a <em>serial</em> relation. Hence the propositions
+            concerning <m>P \fieldlim \alpha</m> which can be given in the present number are, for the most
+            part, not the most useful propositions concerning <m>P \fieldlim \alpha</m>. The most useful
+            propositions in the present number are the following:
+        </p>
+        <!-- Original: *36·25, stated in the summary -->
+        <p>
+            *36·25.
+            <md>
+                <mrow>\vdash : C\text{‘}P \subset \alpha \mathpunct{.} \equiv \mathpunct{.} P \fieldlim \alpha = P</mrow>
+            </md>
+        </p>
+        <!-- Original: *36·29, stated in the summary -->
+        <p>
+            *36·29.
+            <md>
+                <mrow>\vdash \mathpunct{.} P \fieldlim \alpha = P \mathbin{\dot\cap} \alpha \uparrow \alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *36·3, stated in the summary -->
+        <p>
+            *36·3.
+            <md>
+                <mrow>\vdash \mathpunct{.} P \fieldlim \alpha = P \fieldlim (\alpha \cap C\text{‘}P)</mrow>
+            </md>
+        </p>
+        <!-- Original: *36·33, stated in the summary -->
+        <p>
+            *36·33.
+            <md>
+                <mrow>\vdash \mathpunct{.} P \fieldlim C\text{‘}P = P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definition and propositions -->
+    <!-- Original: *36·01 (definition) -->
+    <paragraphs xml:id="star-36-prop-36-01">
+        <title>*36·01</title>
+        <p>
+            <md>
+                <mrow>P \fieldlim \alpha = \alpha \upharpoonleft P \upharpoonright \alpha \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·11 -->
+    <paragraphs xml:id="star-36-prop-36-11">
+        <title>*36·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P \fieldlim \alpha = \alpha \upharpoonleft P \upharpoonright \alpha \qquad \text{[(*36·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·13 -->
+    <paragraphs xml:id="star-36-prop-36-13">
+        <title>*36·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : x (P \fieldlim \alpha) y \mathpunct{.} \equiv \mathpunct{.} x, y \in \alpha \mathpunct{.} xPy \qquad \text{[*36·11 . *35·102]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 277-278).
+        The following propositions are obtained from those of <xref ref="star-35" text="custom">*35</xref> by means of
+        <xref ref="star-36-prop-36-11" text="custom">*36·11</xref>, which, as it is used in each case, is not referred to again.
     </p>
+    <!-- Original: *36·2 -->
+    <paragraphs xml:id="star-36-prop-36-2">
+        <title>*36·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P \fieldlim \alpha \mathbin{\dot\cap} Q \fieldlim \beta = (P \mathbin{\dot\cap} Q) \fieldlim (\alpha \cap \beta) \qquad \text{[*35·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·201 -->
+    <paragraphs xml:id="star-36-prop-36-201">
+        <title>*36·201</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P \fieldlim \alpha \mathbin{\dot\cap} P \fieldlim \beta = P \fieldlim (\alpha \cap \beta) \qquad \text{[*36·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·202 -->
+    <paragraphs xml:id="star-36-prop-36-202">
+        <title>*36·202</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P \fieldlim \alpha \mathbin{\dot\cap} Q \fieldlim \alpha = (P \mathbin{\dot\cap} Q) \fieldlim \alpha \qquad \text{[*36·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·203 -->
+    <paragraphs xml:id="star-36-prop-36-203">
+        <title>*36·203</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P \fieldlim \alpha \mathbin{\dot\cap} Q = (P \mathbin{\dot\cap} Q) \fieldlim \alpha \qquad \text{[*35·18]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·21 -->
+    <paragraphs xml:id="star-36-prop-36-21">
+        <title>*36·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P \fieldlim \alpha) \fieldlim \beta = P \fieldlim (\alpha \cap \beta) \qquad \text{[*35·33·34]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 278 (PDF 330) -->
+    <!-- Original: *36·22 -->
+    <paragraphs xml:id="star-36-prop-36-22">
+        <title>*36·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P \fieldlim \alpha)|(Q \fieldlim \alpha) \mathrel{\dot\subset} (P|Q) \fieldlim \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*36·13} \mathpunct{.} \text{*34·1} \mathpunct{.} \supset \vdash : x \{(P \fieldlim \alpha)|(Q \fieldlim \alpha)\} z \mathpunct{.} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} x, y, z \in \alpha \mathpunct{.} xPy \mathpunct{.} yQz \mathpunct{.}</mrow>
+                <mrow>\text{[*10·5]} \amp \supset \mathpunct{.} (\exists y) \mathpunct{.} x, z \in \alpha \mathpunct{.} xPy \mathpunct{.} yQz \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·35} \mathpunct{.} \text{*34·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·23 -->
+    <paragraphs xml:id="star-36-prop-36-23">
+        <title>*36·23</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P \mathbin{\dot\cup} Q) \fieldlim \alpha = P \fieldlim \alpha \mathbin{\dot\cup} Q \fieldlim \alpha \qquad \text{[*35·422]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·24 -->
+    <paragraphs xml:id="star-36-prop-36-24">
+        <title>*36·24</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset \beta \mathpunct{.} \supset \mathpunct{.} P \fieldlim \alpha \mathrel{\dot\subset} P \fieldlim \beta \qquad \text{[*35·432]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·241 -->
+    <paragraphs xml:id="star-36-prop-36-241">
+        <title>*36·241</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathrel{\dot\subset} Q \mathpunct{.} \supset \mathpunct{.} P \fieldlim \alpha \mathrel{\dot\subset} Q \fieldlim \alpha \qquad \text{[*35·462]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·25 -->
+    <paragraphs xml:id="star-36-prop-36-25">
+        <title>*36·25</title>
+        <p>
+            <md>
+                <mrow>\vdash : C\text{‘}P \subset \alpha \mathpunct{.} \equiv \mathpunct{.} P \fieldlim \alpha = P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*36·13} \mathpunct{.} \text{*4·7} \mathpunct{.} \supset \vdash :. P \fieldlim \alpha = P \mathpunct{.} \amp \equiv : xPy \mathpunct{.} \supset_{x, y} \mathpunct{.} x, y \in \alpha :</mrow>
+                <mrow>\text{[*33·352]} \amp \equiv : C\text{‘}P \subset \alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·26 -->
+    <paragraphs xml:id="star-36-prop-36-26">
+        <title>*36·26</title>
+        <p>
+            <md>
+                <mrow>\vdash : C\text{‘}P \cap \alpha = \Lambda \mathpunct{.} \supset \mathpunct{.} P|(Q \fieldlim \alpha) = \dot\Lambda \mathpunct{.} (Q \fieldlim \alpha)|P = \dot\Lambda \qquad \text{[*35·473·474]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·27 -->
+    <paragraphs xml:id="star-36-prop-36-27">
+        <title>*36·27</title>
+        <p>
+            <!-- The page prints a colon after the assertion sign here. -->
+            <md>
+                <mrow>\vdash : P \fieldlim \Lambda = \dot\Lambda \qquad \text{[*35·75]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·28 -->
+    <paragraphs xml:id="star-36-prop-36-28">
+        <title>*36·28</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P \fieldlim V = P \qquad \text{[*35·76]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·29 -->
+    <paragraphs xml:id="star-36-prop-36-29">
+        <title>*36·29</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P \fieldlim \alpha = P \mathbin{\dot\cap} \alpha \uparrow \alpha \qquad \text{[*35·822]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·3 -->
+    <paragraphs xml:id="star-36-prop-36-3">
+        <title>*36·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P \fieldlim \alpha = P \fieldlim (\alpha \cap C\text{‘}P)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·17} \mathpunct{.} \text{*4·71} \mathpunct{.} \supset \vdash : xPy \mathpunct{.} \equiv \mathpunct{.} x, y \in C\text{‘}P \mathpunct{.} xPy : \amp</mrow>
+                <mrow>\text{[Fact]} \quad \supset \vdash : x, y \in \alpha \mathpunct{.} xPy \mathpunct{.} \amp \equiv \mathpunct{.} x, y \in \alpha \mathpunct{.} x, y \in C\text{‘}P \mathpunct{.} xPy \mathpunct{.}</mrow>
+                <mrow>\text{[*22·33]} \amp \equiv \mathpunct{.} x, y \in \alpha \cap C\text{‘}P \mathpunct{.} xPy \mathpunct{.}</mrow>
+                <mrow>\text{[*36·13]} \amp \equiv \mathpunct{.} x \{P \fieldlim (\alpha \cap C\text{‘}P)\} y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*36·13} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·31 -->
+    <paragraphs xml:id="star-36-prop-36-31">
+        <title>*36·31</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \cap C\text{‘}P = \Lambda \mathpunct{.} \supset \mathpunct{.} P \fieldlim \alpha = \dot\Lambda \qquad \text{[*36·3·27]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·32 -->
+    <paragraphs xml:id="star-36-prop-36-32">
+        <title>*36·32</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \cap C\text{‘}P = \beta \cap C\text{‘}P \mathpunct{.} \supset \mathpunct{.} P \fieldlim \alpha = P \fieldlim \beta \qquad \text{[*36·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·33 -->
+    <paragraphs xml:id="star-36-prop-36-33">
+        <title>*36·33</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P \fieldlim C\text{‘}P = P \qquad \text{[*36·25]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·34 -->
+    <paragraphs xml:id="star-36-prop-36-34">
+        <title>*36·34</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{‘}P \fieldlim \alpha = (\breve{P}) \fieldlim \alpha \qquad \text{[*35·53]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·35 -->
+    <paragraphs xml:id="star-36-prop-36-35">
+        <title>*36·35</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (P \fieldlim \alpha)^2 \mathrel{\dot\subset} (P^2) \fieldlim \alpha \qquad \text{[*36·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *36·4 -->
+    <paragraphs xml:id="star-36-prop-36-4">
+        <title>*36·4</title>
+        <p>
+            <!-- A small speck stands above the S on the right of the statement; it is not a breve, -->
+            <!-- and the demonstration's lines (1) and (2) end with plain S, so it is read as S.      -->
+            <md>
+                <mrow>\vdash :. \alpha \cap \mathrm{D}\text{‘}R = \Lambda \mathpunct{.} \vee \mathpunct{.} \alpha \cap \convdom\text{‘}R = \Lambda : \supset \mathpunct{.} (R \mathbin{\dot\cup} S) \fieldlim \alpha = S \fieldlim \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck after the label (1) is not a mark of the text. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·643} \mathpunct{.} \supset \vdash : \alpha \cap \mathrm{D}\text{‘}R = \Lambda \mathpunct{.} \amp \supset \mathpunct{.} \alpha \upharpoonleft (R \mathbin{\dot\cup} S) = \alpha \upharpoonleft S \mathpunct{.}</mrow>
+                <mrow>\text{[*35·21]} \amp \supset \mathpunct{.} (R \mathbin{\dot\cup} S) \fieldlim \alpha = S \fieldlim \alpha \tag{1}</mrow>
+                <mrow>\text{Similarly} \quad \vdash : \alpha \cap \convdom\text{‘}R = \Lambda \mathpunct{.} \amp \supset \mathpunct{.} (R \mathbin{\dot\cup} S) \fieldlim \alpha = S \fieldlim \alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
