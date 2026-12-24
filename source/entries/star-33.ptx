@@ -118,7 +118,7 @@
             properties of series, and with many propositions which, though only important
             in connection with serial relations, hold much more generally. In such cases,
             the field of a relation is likely to be important. Thus in the section on
-            Induction (<xref ref="part-2-section-e" text="custom">Part II, Section E</xref>), where we are preparing the way for the construction
+            Induction (Part II, Section E<!-- XREF: part-2-section-e, not yet transcribed -->), where we are preparing the way for the construction
             of serial relations by means of a certain kind of non-serial relation,
             and throughout relation-arithmetic (Part IV)<!-- XREF: Part IV (Volume II) -->, the fields of relations will occur
             constantly. But in the earlier parts of the work, it is chiefly domains and
@@ -824,8 +824,8 @@
         </p>
     </paragraphs>
     <p>
-        The three following propositions are used in the theory of selections (<xref ref="star-80" text="custom">*80</xref>,
-        <xref ref="star-83" text="custom">*83</xref> and <xref ref="star-85" text="custom">*85</xref>). The second of them is also used in the theory of greater and
+        The three following propositions are used in the theory of selections (*80<!-- XREF: star-80, not yet transcribed -->,
+        *83<!-- XREF: star-83, not yet transcribed --> and *85<!-- XREF: star-85, not yet transcribed -->). The second of them is also used in the theory of greater and
         less (*117<!-- XREF: *117, in Volume II -->) and in the theory of transitive relations (*201<!-- XREF: *201, in Volume II -->).
     </p>
     <!-- Original: *33·32 -->
