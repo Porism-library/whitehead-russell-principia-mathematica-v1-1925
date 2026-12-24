@@ -1,8 +1,635 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *41. The Product and Sum of a Class of Relations -->
 <chapter xml:id="star-41" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*41. THE PRODUCT AND SUM OF A CLASS OF RELATIONS"; -->
+    <!-- the star number is the chapter's label. -->
     <title>The Product and Sum of a Class of Relations</title>
+    <!-- Notation, after transcription/conventions.md and the house style of *37, *38 and *40: the     -->
+    <!-- dotted p and s of relations \dot{p}\text{‘}\lambda, \dot{s}\text{‘}\lambda (as in the List of   -->
+    <!-- Definitions); the relation signs \dot\cup, \dot\cap, \mathrel{\dot\subset}, \dot{V},           -->
+    <!-- \dot\Lambda, \dot\exists; \alpha \upharpoonleft P, P \upharpoonright \alpha, P \fieldlim \alpha; -->
+    <!-- \lambda \underset{\text{„}}{|}\text{“}\mu (the sign of *38 with the double comma below);       -->
+    <!-- \mathrm{Cnv}; domain \mathrm{D}, converse domain \convdom, field C.  Each numbered definition  -->
+    <!-- or proposition after the rule on page 315 is a titled paragraphs element with the printed     -->
+    <!-- star number as its title and an xml:id star-41-prop-41-NNN; PreTeXt numbers none.  The        -->
+    <!-- propositions restated in the Summary are plain paragraphs.                                   -->
+
+    <!-- page 315 (PDF 367) -->
+    <!-- Original: unnumbered italic heading "Summary of *41.", running to the rule on page 315 -->
+    <paragraphs xml:id="star-41-summary">
+        <title>Summary of *41</title>
+        <p>
+            The propositions to be given in this number, down to <xref ref="star-41-prop-41-3" text="custom">*41·3</xref> exclusive, are
+            the analogues of those of <xref ref="star-40" text="custom">*40</xref>, excluding those from <xref ref="star-40-prop-40-3" text="custom">*40·3</xref> onwards, which
+            have no analogues. Proofs will not be given, in this number, when they are
+            exactly analogous to those of propositions with the same decimal part in <xref ref="star-40" text="custom">*40</xref>.
+            The smaller importance of <m>\dot{p}\text{‘}\lambda</m> and <m>\dot{s}\text{‘}\lambda</m>, as compared with <m>p\text{‘}\lambda</m> and <m>s\text{‘}\lambda</m>, is
+            illustrated by the smaller number of propositions in <xref ref="star-41" text="custom">*41</xref> as compared with
+            <xref ref="star-40" text="custom">*40</xref>.
+        </p>
+        <p>
+            Our definitions are
+        </p>
+        <!-- Original: *41·01, stated in the summary -->
+        <p>
+            *41·01.
+            <md>
+                <mrow>\dot{p}\text{‘}\lambda = \hat{x}\hat{y} (R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} xRy) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <!-- Original: *41·02, stated in the summary -->
+        <p>
+            *41·02.
+            <md>
+                <mrow>\dot{s}\text{‘}\lambda = \hat{x}\hat{y} \{(\exists R) \mathpunct{.} R \in \lambda \mathpunct{.} xRy\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            Of the propositions preceding <xref ref="star-41-prop-41-3" text="custom">*41·3</xref>, which are analogues of propositions
+            in <xref ref="star-40" text="custom">*40</xref>, the only two that are frequently used are
+        </p>
+        <!-- Original: *41·13, stated in the summary -->
+        <p>
+            *41·13.
+            <md>
+                <mrow>\vdash : R \in \lambda \mathpunct{.} \supset \mathpunct{.} R \mathrel{\dot\subset} \dot{s}\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <!-- Original: *41·151, stated in the summary -->
+        <p>
+            *41·151.
+            <md>
+                <mrow>\vdash :. \dot{s}\text{‘}\lambda \mathrel{\dot\subset} S \mathpunct{.} \equiv : R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} R \mathrel{\dot\subset} S</mrow>
+            </md>
+        </p>
+        <p>
+            Of the remaining propositions of this number, which have no analogues
+            in <xref ref="star-40" text="custom">*40</xref>, the most important are <xref ref="star-41-prop-41-43" text="custom">*41·43</xref><xref ref="star-41-prop-41-44" text="custom">·44</xref><xref ref="star-41-prop-41-45" text="custom">·45</xref>, namely
+            <md>
+                <mrow>\mathrm{D}\text{‘}\dot{s}\text{‘}\lambda = s\text{‘}\mathrm{D}\text{“}\lambda, \quad \convdom\text{‘}\dot{s}\text{‘}\lambda = s\text{‘}\convdom\text{“}\lambda, \quad C\text{‘}\dot{s}\text{‘}\lambda = s\text{‘}C\text{“}\lambda.</mrow>
+            </md>
+            These propositions are constantly required in the theory of selections (<xref ref="part-2-section-d" text="custom">Part II,
+            Section D</xref>) and in relation-arithmetic. Most of the other propositions of this
+            number are used only once or not at all.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+    <!-- Original: *41·01 (definition) -->
+    <paragraphs xml:id="star-41-prop-41-01">
+        <title>*41·01</title>
+        <p>
+            <md>
+                <mrow>\dot{p}\text{‘}\lambda = \hat{x}\hat{y} (R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} xRy) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·02 (definition) -->
+    <paragraphs xml:id="star-41-prop-41-02">
+        <title>*41·02</title>
+        <p>
+            <md>
+                <mrow>\dot{s}\text{‘}\lambda = \hat{x}\hat{y} \{(\exists R) \mathpunct{.} R \in \lambda \mathpunct{.} xRy\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·1 -->
+    <paragraphs xml:id="star-41-prop-41-1">
+        <title>*41·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x (\dot{p}\text{‘}\lambda) y \mathpunct{.} \equiv : R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} xRy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·11 -->
+    <paragraphs xml:id="star-41-prop-41-11">
+        <title>*41·11</title>
+        <p>
+            <md>
+                <mrow>\vdash : x (\dot{s}\text{‘}\lambda) y \mathpunct{.} \equiv \mathpunct{.} (\exists R) \mathpunct{.} R \in \lambda \mathpunct{.} xRy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·12 -->
+    <paragraphs xml:id="star-41-prop-41-12">
+        <title>*41·12</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \lambda \mathpunct{.} \supset \mathpunct{.} \dot{p}\text{‘}\lambda \mathrel{\dot\subset} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·13 -->
+    <paragraphs xml:id="star-41-prop-41-13">
+        <title>*41·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \lambda \mathpunct{.} \supset \mathpunct{.} R \mathrel{\dot\subset} \dot{s}\text{‘}\lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·14 -->
+    <paragraphs xml:id="star-41-prop-41-14">
+        <title>*41·14</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \lambda \mathpunct{.} x (\dot{p}\text{‘}\lambda) y \mathpunct{.} \supset \mathpunct{.} xRy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·141 -->
+    <paragraphs xml:id="star-41-prop-41-141">
+        <title>*41·141</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \lambda \mathpunct{.} xRy \mathpunct{.} \supset \mathpunct{.} x (\dot{s}\text{‘}\lambda) y</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·15 -->
+    <paragraphs xml:id="star-41-prop-41-15">
+        <title>*41·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :. S \mathrel{\dot\subset} \dot{p}\text{‘}\lambda \mathpunct{.} \equiv : R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} S \mathrel{\dot\subset} R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·151 -->
+    <paragraphs xml:id="star-41-prop-41-151">
+        <title>*41·151</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \dot{s}\text{‘}\lambda \mathrel{\dot\subset} S \mathpunct{.} \equiv : R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} R \mathrel{\dot\subset} S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·16 -->
+    <paragraphs xml:id="star-41-prop-41-16">
+        <title>*41·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : \lambda \subset \mu \mathpunct{.} \supset \mathpunct{.} \dot{p}\text{‘}\mu \mathrel{\dot\subset} \dot{p}\text{‘}\lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·161 -->
+    <paragraphs xml:id="star-41-prop-41-161">
+        <title>*41·161</title>
+        <p>
+            <md>
+                <mrow>\vdash : \lambda \subset \mu \mathpunct{.} \supset \mathpunct{.} \dot{s}\text{‘}\lambda \mathrel{\dot\subset} \dot{s}\text{‘}\mu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·17 -->
+    <paragraphs xml:id="star-41-prop-41-17">
+        <title>*41·17</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{p}\text{‘}\lambda \dot\cup \dot{p}\text{‘}\mu \mathrel{\dot\subset} \dot{p}\text{‘}(\lambda \cap \mu)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 316 (PDF 368) -->
+    <!-- Original: *41·171 -->
+    <paragraphs xml:id="star-41-prop-41-171">
+        <title>*41·171</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}\lambda \dot\cup \dot{s}\text{‘}\mu = \dot{s}\text{‘}(\lambda \cup \mu)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·18 -->
+    <paragraphs xml:id="star-41-prop-41-18">
+        <title>*41·18</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{p}\text{‘}(\lambda \cup \mu) = \dot{p}\text{‘}\lambda \dot\cap \dot{p}\text{‘}\mu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·181 -->
+    <paragraphs xml:id="star-41-prop-41-181">
+        <title>*41·181</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}(\lambda \cap \mu) \mathrel{\dot\subset} \dot{s}\text{‘}\lambda \dot\cap \dot{s}\text{‘}\mu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·19 -->
+    <paragraphs xml:id="star-41-prop-41-19">
+        <title>*41·19</title>
+        <p>
+            <md>
+                <mrow>\vdash :: x (\dot{s}\text{‘}\lambda) y \mathpunct{.} \equiv :. R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} R \mathrel{\dot\subset} S : \supset_{S} \mathpunct{.} xSy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·2 -->
+    <paragraphs xml:id="star-41-prop-41-2">
+        <title>*41·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : \lambda = \Lambda \mathpunct{.} \supset \mathpunct{.} \dot{p}\text{‘}\lambda = \dot{V}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·21 -->
+    <paragraphs xml:id="star-41-prop-41-21">
+        <title>*41·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : \lambda = \Lambda \mathpunct{.} \supset \mathpunct{.} \dot{s}\text{‘}\lambda = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·22 -->
+    <paragraphs xml:id="star-41-prop-41-22">
+        <title>*41·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\Lambda \in \lambda \mathpunct{.} \supset \mathpunct{.} \dot{p}\text{‘}\lambda = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·221 -->
+    <paragraphs xml:id="star-41-prop-41-221">
+        <title>*41·221</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot{V} \in \lambda \mathpunct{.} \supset \mathpunct{.} \dot{s}\text{‘}\lambda = \dot{V}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·23 -->
+    <paragraphs xml:id="star-41-prop-41-23">
+        <title>*41·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \lambda \mathpunct{.} \supset \mathpunct{.} \dot{p}\text{‘}\lambda \mathrel{\dot\subset} \dot{s}\text{‘}\lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·24 -->
+    <paragraphs xml:id="star-41-prop-41-24">
+        <title>*41·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \exists ! \lambda : R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} S \mathrel{\dot\subset} R : \supset \mathpunct{.} S \mathrel{\dot\subset} \dot{s}\text{‘}\lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·25 -->
+    <paragraphs xml:id="star-41-prop-41-25">
+        <title>*41·25</title>
+        <p>
+            <md>
+                <mrow>\vdash : x (\dot{s}\text{‘}\lambda) y \mathpunct{.} \equiv \mathpunct{.} \exists ! \lambda \cap \hat{R} (xRy)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·26 -->
+    <paragraphs xml:id="star-41-prop-41-26">
+        <title>*41·26</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! \dot{s}\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} (\exists R) \mathpunct{.} R \in \lambda \mathpunct{.} \dot\exists ! R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·27 -->
+    <paragraphs xml:id="star-41-prop-41-27">
+        <title>*41·27</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \dot\cap \dot{s}\text{‘}\lambda = \dot\Lambda \mathpunct{.} \equiv : R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} P \dot\cap R = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·3 -->
+    <paragraphs xml:id="star-41-prop-41-3">
+        <title>*41·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{‘}\dot{p}\text{‘}\lambda = \dot{p}\text{‘}\mathrm{Cnv}\text{“}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*31·131} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. y (\mathrm{Cnv}\text{‘}\dot{p}\text{‘}\lambda) x \mathpunct{.} \amp \equiv : x (\dot{p}\text{‘}\lambda) y :</mrow>
+                <mrow>\text{[*41·1]} \amp \equiv : R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*31·131]} \amp \equiv : R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} y (\mathrm{Cnv}\text{‘}R) x :</mrow>
+                <mrow>\text{[*37·63 . *31·13]} \amp \equiv : P \in \mathrm{Cnv}\text{“}\lambda \mathpunct{.} \supset_{P} \mathpunct{.} yPx :</mrow>
+                <mrow>\text{[*41·1]} \amp \equiv : y (\dot{p}\text{‘}\mathrm{Cnv}\text{“}\lambda) x :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·31 -->
+    <paragraphs xml:id="star-41-prop-41-31">
+        <title>*41·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{‘}\dot{s}\text{‘}\lambda = \dot{s}\text{‘}\mathrm{Cnv}\text{“}\lambda \qquad \text{[Proof as in *41·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·32 -->
+    <paragraphs xml:id="star-41-prop-41-32">
+        <title>*41·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{“}\dot{p}\text{“}\kappa = \dot{p}\text{“}\mathrm{Cnv}\text{‘‘‘}\kappa \qquad \text{[*41·3 . *37·354]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·33 -->
+    <paragraphs xml:id="star-41-prop-41-33">
+        <title>*41·33</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{“}\dot{s}\text{“}\kappa = \dot{s}\text{“}\mathrm{Cnv}\text{‘‘‘}\kappa \qquad \text{[*41·31 . *37·354]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·34 -->
+    <paragraphs xml:id="star-41-prop-41-34">
+        <title>*41·34</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}\alpha \upharpoonleft \text{“}\lambda = \alpha \upharpoonleft \dot{s}\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*41·11} \mathpunct{.} \text{*38·13} \mathpunct{.} \text{*13·195} \mathpunct{.} \supset \vdash :. x (\dot{s}\text{‘}\alpha \upharpoonleft \text{“}\lambda) y \mathpunct{.} \amp \equiv : (\exists P) \mathpunct{.} P \in \lambda \mathpunct{.} x (\alpha \upharpoonleft P) y :</mrow>
+                <mrow>\text{[*35·1]} \amp \equiv : (\exists P) \mathpunct{.} P \in \lambda \mathpunct{.} x \in \alpha \mathpunct{.} xPy :</mrow>
+                <mrow>\text{[*10·35]} \amp \equiv : x \in \alpha : (\exists P) \mathpunct{.} P \in \lambda \mathpunct{.} xPy :</mrow>
+                <mrow>\text{[*41·11 . *35·1]} \amp \equiv : x (\alpha \upharpoonleft \dot{s}\text{‘}\lambda) y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·341 -->
+    <paragraphs xml:id="star-41-prop-41-341">
+        <title>*41·341</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘} {\upharpoonright} \alpha\text{“}\lambda = (\dot{s}\text{‘}\lambda) \upharpoonright \alpha \qquad \text{[Proof as in *41·34]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·342 -->
+    <paragraphs xml:id="star-41-prop-41-342">
+        <title>*41·342</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘} {\fieldlim} \alpha\text{“}\lambda = (\dot{s}\text{‘}\lambda) \fieldlim \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*36·11} \mathpunct{.} \text{*35·21} \mathpunct{.} \supset \vdash \mathpunct{.} \dot{s}\text{‘} {\fieldlim} \alpha\text{“}\lambda \amp = \dot{s}\text{‘}\alpha \upharpoonleft \text{“} {\upharpoonright} \alpha\text{“}\lambda</mrow>
+                <mrow>\text{[*41·34]} \amp = \alpha \upharpoonleft (\dot{s}\text{‘} {\upharpoonright} \alpha\text{“}\lambda)</mrow>
+                <mrow>\text{[*41·341]} \amp = \alpha \upharpoonleft (\dot{s}\text{‘}\lambda) \upharpoonright \alpha</mrow>
+                <mrow>\text{[*36·11]} \amp = (\dot{s}\text{‘}\lambda) \fieldlim \alpha \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 317 (PDF 369) -->
     <p>
-        Not yet transcribed (printed pages 315-319).
+        The following proposition is used in *85·22.
+        <!-- XREF: *85·22, in entry star-85 -->
     </p>
+    <!-- Original: *41·35 -->
+    <paragraphs xml:id="star-41-prop-41-35">
+        <title>*41·35</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}M \upharpoonright \text{“}\kappa = M \upharpoonright s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*41·11} \mathpunct{.} \text{*38·13} \mathpunct{.} \supset \vdash : x (\dot{s}\text{‘}M \upharpoonright \text{“}\kappa) y \mathpunct{.} \amp \equiv \mathpunct{.} (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} x (M \upharpoonright \alpha) y \mathpunct{.}</mrow>
+                <mrow>\text{[*35·101]} \amp \equiv \mathpunct{.} (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} y \in \alpha \mathpunct{.} xMy \mathpunct{.}</mrow>
+                <mrow>\text{[*40·11 . *35·101]} \amp \equiv \mathpunct{.} x (M \upharpoonright s\text{‘}\kappa) y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·351 -->
+    <paragraphs xml:id="star-41-prop-41-351">
+        <title>*41·351</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘} {\upharpoonleft} M\text{“}\kappa = (s\text{‘}\kappa) \upharpoonleft M \qquad \text{[Proof as in *41·35]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·4 -->
+    <paragraphs xml:id="star-41-prop-41-4">
+        <title>*41·4</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}\dot{p}\text{‘}\lambda \subset p\text{‘}\mathrm{D}\text{“}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·13} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: x \in \mathrm{D}\text{‘}\dot{p}\text{‘}\lambda \mathpunct{.} \amp \equiv :. (\exists y) \mathpunct{.} x (\dot{p}\text{‘}\lambda) y :.</mrow>
+                <mrow>\text{[*41·1]} \amp \equiv :. (\exists y) : R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} xRy :.</mrow>
+                <mrow>\text{[*11·61]} \amp \supset :. R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} (\exists y) \mathpunct{.} xRy :.</mrow>
+                <mrow>\text{[*33·13]} \amp \supset :. R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} x \in \mathrm{D}\text{‘}R :.</mrow>
+                <mrow>\text{[*40·41 . *33·12]} \amp \supset :. x \in p\text{‘}\mathrm{D}\text{“}\lambda :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·41 -->
+    <paragraphs xml:id="star-41-prop-41-41">
+        <title>*41·41</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom\text{‘}\dot{p}\text{‘}\lambda \subset p\text{‘}\convdom\text{“}\lambda \qquad \text{[Proof as in *41·4]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·42 -->
+    <paragraphs xml:id="star-41-prop-41-42">
+        <title>*41·42</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}\dot{p}\text{‘}\lambda \subset p\text{‘}C\text{“}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·132} \mathpunct{.} \supset \vdash ::. x \in C\text{‘}\dot{p}\text{‘}\lambda \mathpunct{.} \amp \equiv :: (\exists y) : x (\dot{p}\text{‘}\lambda) y \mathpunct{.} \vee \mathpunct{.} y (\dot{p}\text{‘}\lambda) x ::</mrow>
+                <mrow>\text{[*41·1]} \amp \equiv :: (\exists y) :: R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} xRy : \vee : R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} yRx ::</mrow>
+                <mrow>\text{[*10·41·221]} \amp \supset :: (\exists y) :: (R) :. R \in \lambda \mathpunct{.} \supset \mathpunct{.} xRy : \vee : R \in \lambda \mathpunct{.} \supset \mathpunct{.} yRx ::</mrow>
+                <mrow>\text{[*4·78]} \amp \supset :: (\exists y) :: (R) :. R \in \lambda \mathpunct{.} \supset : xRy \mathpunct{.} \vee \mathpunct{.} yRx ::</mrow>
+                <mrow>\text{[*11·61]} \amp \supset :: (R) :: R \in \lambda \mathpunct{.} \supset : (\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} yRx :</mrow>
+                <mrow>\text{[*33·132]} \amp \hphantom{\supset :: (R) :: R \in \lambda \mathpunct{.} {}} \supset : x \in C\text{‘}R ::</mrow>
+                <mrow>\text{[*40·41 . *33·122]} \amp \supset :: x \in p\text{‘}C\text{“}\lambda ::. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·43 -->
+    <paragraphs xml:id="star-41-prop-41-43">
+        <title>*41·43</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}\dot{s}\text{‘}\lambda = s\text{‘}\mathrm{D}\text{“}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·13} \mathpunct{.} \supset \vdash :. x \in \mathrm{D}\text{‘}\dot{s}\text{‘}\lambda \mathpunct{.} \amp \equiv : (\exists y) \mathpunct{.} x (\dot{s}\text{‘}\lambda) y :</mrow>
+                <mrow>\text{[*41·11]} \amp \equiv : (\exists y) : (\exists R) \mathpunct{.} R \in \lambda \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*11·23·55]} \amp \equiv : (\exists R) : R \in \lambda : (\exists y) \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*33·13]} \amp \equiv : (\exists R) \mathpunct{.} R \in \lambda \mathpunct{.} x \in \mathrm{D}\text{‘}R :</mrow>
+                <mrow>\text{[*40·4 . *33·12]} \amp \equiv : x \in s\text{‘}\mathrm{D}\text{“}\lambda :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·44 -->
+    <paragraphs xml:id="star-41-prop-41-44">
+        <title>*41·44</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom\text{‘}\dot{s}\text{‘}\lambda = s\text{‘}\convdom\text{“}\lambda \qquad \text{[Proof as in *41·43]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·45 -->
+    <paragraphs xml:id="star-41-prop-41-45">
+        <title>*41·45</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}\dot{s}\text{‘}\lambda = s\text{‘}C\text{“}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·16} \mathpunct{.} \supset \vdash \mathpunct{.} C\text{‘}\dot{s}\text{‘}\lambda \amp = \mathrm{D}\text{‘}\dot{s}\text{‘}\lambda \cup \convdom\text{‘}\dot{s}\text{‘}\lambda</mrow>
+                <mrow>\text{[*41·43·44]} \amp = s\text{‘}\mathrm{D}\text{“}\lambda \cup s\text{‘}\convdom\text{“}\lambda</mrow>
+                <mrow>\text{[*40·57]} \amp = s\text{‘}C\text{“}\lambda \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 318 (PDF 370) -->
+    <!-- Original: *41·5 -->
+    <paragraphs xml:id="star-41-prop-41-5">
+        <title>*41·5</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{p}\text{‘}\lambda | \dot{p}\text{‘}\mu \mathrel{\dot\subset} \dot{p}\text{‘}s\text{‘}\lambda \underset{\text{„}}{|}\text{“}\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·1} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: x (\dot{p}\text{‘}\lambda | \dot{p}\text{‘}\mu) z \mathpunct{.} \amp \equiv :. (\exists y) \mathpunct{.} x (\dot{p}\text{‘}\lambda) y \mathpunct{.} y (\dot{p}\text{‘}\mu) z :.</mrow>
+                <mrow>\text{[*41·1]} \amp \equiv :. (\exists y) :. P \in \lambda \mathpunct{.} \supset_{P} \mathpunct{.} xPy : Q \in \mu \mathpunct{.} \supset_{Q} \mathpunct{.} yQz :.</mrow>
+                <mrow>\text{[*11·56]} \amp \equiv :. (\exists y) :. (P, Q) : P \in \lambda \mathpunct{.} \supset \mathpunct{.} xPy : Q \in \mu \mathpunct{.} \supset \mathpunct{.} yQz :.</mrow>
+                <mrow>\text{[*11·37·39]} \amp \supset :. (\exists y) :. (P, Q) : P \in \lambda \mathpunct{.} Q \in \mu \mathpunct{.} \supset \mathpunct{.} xPy \mathpunct{.} yQz :.</mrow>
+                <mrow>\text{[*11·61]} \amp \supset :. (P, Q) :. P \in \lambda \mathpunct{.} Q \in \mu \mathpunct{.} \supset \mathpunct{.} (\exists y) \mathpunct{.} xPy \mathpunct{.} yQz \mathpunct{.}</mrow>
+                <mrow>\text{[*34·1]} \amp \hphantom{\supset :. (P, Q) :. P \in \lambda \mathpunct{.} Q \in \mu \mathpunct{.} {}} \supset \mathpunct{.} x (P | Q) z :.</mrow>
+                <mrow>\text{[*13·191]} \amp \supset :. (P, Q, R) :. P \in \lambda \mathpunct{.} Q \in \mu \mathpunct{.} R = P | Q \mathpunct{.} \supset \mathpunct{.} xRz :.</mrow>
+                <mrow>\text{[*11·21·35]} \amp \supset :. (R) : (\exists P, Q) \mathpunct{.} P \in \lambda \mathpunct{.} Q \in \mu \mathpunct{.} R = P | Q \mathpunct{.} \supset \mathpunct{.} xRz :</mrow>
+                <mrow>\text{[*40·7]} \amp \supset :. (R) : R \in s\text{‘}\lambda \underset{\text{„}}{|}\text{“}\mu \mathpunct{.} \supset \mathpunct{.} xRz :.</mrow>
+                <mrow>\text{[*41·1]} \amp \supset :. x (\dot{p}\text{‘}s\text{‘}\lambda \underset{\text{„}}{|}\text{“}\mu) z :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *41·51 -->
+    <paragraphs xml:id="star-41-prop-41-51">
+        <title>*41·51</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}\lambda | \dot{s}\text{‘}\mu = \dot{s}\text{‘}s\text{‘}\lambda \underset{\text{„}}{|}\text{“}\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·1} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: x (\dot{s}\text{‘}\lambda | \dot{s}\text{‘}\mu) z \mathpunct{.} \amp \equiv :. (\exists y) \mathpunct{.} x (\dot{s}\text{‘}\lambda) y \mathpunct{.} y (\dot{s}\text{‘}\mu) z :.</mrow>
+                <mrow>\text{[*41·11]} \amp \equiv :. (\exists y) :. (\exists P) \mathpunct{.} P \in \lambda \mathpunct{.} xPy : (\exists Q) \mathpunct{.} Q \in \mu \mathpunct{.} yQz :.</mrow>
+                <mrow>\text{[*11·54]} \amp \equiv :. (\exists y) :. (\exists P, Q) : P \in \lambda \mathpunct{.} xPy \mathpunct{.} Q \in \mu \mathpunct{.} yQz :.</mrow>
+                <mrow>\text{[*11·24·27]} \amp \equiv :. (\exists P, Q) :. (\exists y) \mathpunct{.} P \in \lambda \mathpunct{.} xPy \mathpunct{.} Q \in \mu \mathpunct{.} yQz :.</mrow>
+                <mrow>\text{[*10·35]} \amp \equiv :. (\exists P, Q) :. P \in \lambda \mathpunct{.} Q \in \mu : (\exists y) \mathpunct{.} xPy \mathpunct{.} yQz :.</mrow>
+                <mrow>\text{[*34·1]} \amp \equiv :. (\exists P, Q) : P \in \lambda \mathpunct{.} Q \in \mu \mathpunct{.} x (P | Q) z :.</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv :. (\exists P, Q, R) \mathpunct{.} P \in \lambda \mathpunct{.} Q \in \mu \mathpunct{.} R = P | Q \mathpunct{.} xRz :.</mrow>
+                <mrow>\text{[*11·24 . *40·7]} \amp \equiv :. (\exists R) \mathpunct{.} R \in s\text{‘}\lambda \underset{\text{„}}{|}\text{“}\mu \mathpunct{.} xRz :.</mrow>
+                <mrow>\text{[*41·11]} \amp \equiv :. x (\dot{s}\text{‘}s\text{‘}\lambda \underset{\text{„}}{|}\text{“}\mu) z :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition, which is used in *92·31, states that, if <m>\lambda</m> and <m>\mu</m> are
+            <!-- XREF: *92·31, in entry star-92 -->
+            classes of relations, the relative product of the relational sum of <m>\lambda</m> and the
+            relational sum of <m>\mu</m> is the relational sum of all the relative products formed
+            of a member of <m>\lambda</m> and a member of <m>\mu</m>.
+        </p>
+    </paragraphs>
+    <p>
+        The following proposition is used in *96·111.
+        <!-- XREF: *96·111, in entry star-96 -->
+    </p>
+    <!-- Original: *41·52 -->
+    <paragraphs xml:id="star-41-prop-41-52">
+        <title>*41·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \upharpoonleft \dot{s}\text{‘}\lambda \mathrel{\dot\subset} Q \mathpunct{.} \equiv : P \in \lambda \mathpunct{.} \supset_{P} \mathpunct{.} \alpha \upharpoonleft P \mathrel{\dot\subset} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·1} \mathpunct{.} \text{*41·11} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \alpha \upharpoonleft \dot{s}\text{‘}\lambda \mathrel{\dot\subset} Q \mathpunct{.} \amp \equiv :. x \in \alpha : (\exists P) \mathpunct{.} P \in \lambda \mathpunct{.} xPy : \supset_{x, y} \mathpunct{.} xQy :.</mrow>
+                <mrow>\text{[*10·35·23]} \amp \equiv :. x \in \alpha \mathpunct{.} P \in \lambda \mathpunct{.} xPy \mathpunct{.} \supset_{P, x, y} \mathpunct{.} xQy :.</mrow>
+                <mrow>\text{[*35·1]} \amp \equiv :. P \in \lambda \mathpunct{.} x (\alpha \upharpoonleft P) y \mathpunct{.} \supset_{P, x, y} \mathpunct{.} xQy :.</mrow>
+                <mrow>\text{[*11·62]} \amp \equiv :. P \in \lambda \mathpunct{.} \supset_{P} \mathpunct{.} \alpha \upharpoonleft P \mathrel{\dot\subset} Q :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 319 (PDF 371) -->
+    <p>
+        The following proposition is used in *162·32 and in *166·461.
+        <!-- XREF: *162·32 and *166·461, in Volume II (not in this book) -->
+    </p>
+    <!-- Original: *41·6 -->
+    <paragraphs xml:id="star-41-prop-41-6">
+        <title>*41·6</title>
+        <p>
+            <md>
+                <mrow>\vdash :. y \in \beta \mathpunct{.} \supset_{y} \mathpunct{.} P\text{‘}y = Q\text{‘}y \dot\cup R\text{‘}y : \supset \mathpunct{.} \dot{s}\text{‘}P\text{“}\beta = \dot{s}\text{‘}Q\text{“}\beta \dot\cup \dot{s}\text{‘}R\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·6} \mathpunct{.} \text{*14·21} \mathpunct{.} \text{*41·11} \mathpunct{.} \text{*13·195} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \mathrm{Hp} \mathpunct{.} \supset :. u (\dot{s}\text{‘}P\text{“}\beta) v \mathpunct{.} \amp \equiv : (\exists y) \mathpunct{.} y \in \beta \mathpunct{.} u (P\text{‘}y) v :</mrow>
+                <mrow>\text{[Hp]} \amp \equiv : (\exists y) \mathpunct{.} y \in \beta \mathpunct{.} u (Q\text{‘}y \dot\cup R\text{‘}y) v :</mrow>
+                <mrow>\text{[*23·34 . *10·42]} \amp \equiv : (\exists y) \mathpunct{.} y \in \beta \mathpunct{.} u (Q\text{‘}y) v \mathpunct{.} \vee \mathpunct{.} (\exists y) \mathpunct{.} y \in \beta \mathpunct{.} u (R\text{‘}y) v :</mrow>
+                <mrow>\text{[*37·6 . *41·11]} \amp \equiv : u (\dot{s}\text{‘}Q\text{“}\beta) v \mathpunct{.} \vee \mathpunct{.} u (\dot{s}\text{‘}R\text{“}\beta) v :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
