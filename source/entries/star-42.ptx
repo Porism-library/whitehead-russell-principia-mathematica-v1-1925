@@ -1,8 +1,278 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *42. Miscellaneous Propositions -->
 <chapter xml:id="star-42" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*42. MISCELLANEOUS PROPOSITIONS"; the star number is the chapter's label. -->
     <title>Miscellaneous Propositions</title>
-    <p>
-        Not yet transcribed (printed pages 320-323).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *40 and *41: s, p of classes   -->
+    <!-- undotted, of relations dotted (\dot{s}, \dot{p}); the inverted commas \text{‘}, \text{“} and the   -->
+    <!-- triple \text{‘‘‘}; field C; \overrightarrow{F^2} as star-37 writes \overrightarrow{R^2}.  Each     -->
+    <!-- numbered proposition after the rule on page 320 is a titled paragraphs element with the printed    -->
+    <!-- star number as its title and an xml:id star-42-prop-42-NNN; PreTeXt numbers none.  The labels      -->
+    <!-- (1), (2), (3) of the demonstrations are hand tags.                                                 -->
+
+    <!-- page 320 (PDF 372) -->
+    <!-- Original: unnumbered italic heading "Summary of *42.", running to the rule on page 320 -->
+    <paragraphs xml:id="star-42-summary">
+        <title>Summary of *42</title>
+        <p>
+            The present number contains various propositions concerning products and
+            sums of classes. They are concerned chiefly with classes of classes of classes,
+            or with relations of relations of relations. These are required respectively in
+            cardinal and in ordinal arithmetic. Thus <xref ref="star-42-prop-42-1" text="custom">*42·1</xref> is used in *112<!-- XREF: *112, Volume II, not in this book --> and *113<!-- XREF: *113, Volume II, not in this book -->,
+            which are concerned with cardinal addition and multiplication, while <xref ref="star-42-prop-42-12" text="custom">*42·12</xref><xref ref="star-42-prop-42-2" text="custom">·2</xref>
+            are used in *160<!-- XREF: *160, Volume II, not in this book --> and *162<!-- XREF: *162, Volume II, not in this book -->, which are concerned with ordinal addition. <xref ref="star-42-prop-42-22" text="custom">*42·22</xref>,
+            though not explicitly referred to, is useful in facilitating the comprehension of
+            propositions on series of series of series, or rather on relations between relations
+            between relations, which are required in connection with the associative law
+            of multiplication in relation-arithmetic.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered propositions -->
+    <!-- Original: *42·1 -->
+    <paragraphs xml:id="star-42-prop-42-1">
+        <title>*42·1</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}s\text{“}\kappa = s\text{‘}s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            Here <m>\kappa</m> must, for significance, be a class of classes of classes. The proposition
+            states that if we take each member, <m>\alpha</m>, of <m>\kappa</m>, and form <m>s\text{‘}\alpha</m>, and then form
+            the sum of all the classes so obtained, the result is the same as if we form the
+            sum of the sum of <m>\kappa</m>. This is the associative law for <m>s</m>, and is (as will appear
+            later) the source of the associative law of addition in cardinal arithmetic. The
+            way in which this proposition comes to be the associative law for <m>s</m> may be
+            seen as follows: Suppose <m>\kappa</m> consists of two classes, <m>\alpha</m> and <m>\beta</m>; suppose <m>\alpha</m> in turn
+            consists of the two classes <m>\xi</m> and <m>\eta</m>, and <m>\beta</m> of the two classes <m>\xi'</m> and <m>\eta'</m>. Then
+            <m>s\text{‘}\alpha = \xi \cup \eta \mathpunct{.} s\text{‘}\beta = \xi' \cup \eta'</m>. (This will be proved later.) Thus <m>s\text{“}\kappa</m> has two
+            members, one of which is <m>\xi \cup \eta</m>, while the other is <m>\xi' \cup \eta'</m>. Thus
+            <md>
+                <mrow>s\text{‘}s\text{“}\kappa = (\xi \cup \eta) \cup (\xi' \cup \eta').</mrow>
+            </md>
+            <!-- After "ξ," the page shows a faint speck before η; read as noise. -->
+            But <m>s\text{‘}\kappa</m> has four members, namely <m>\xi, \eta, \xi', \eta'</m>. Thus <m>s\text{‘}s\text{‘}\kappa = \xi \cup \eta \cup \xi' \cup \eta'</m>.
+            Thus our proposition leads to
+            <md>
+                <mrow>(\xi \cup \eta) \cup (\xi' \cup \eta') = \xi \cup \eta \cup \xi' \cup \eta',</mrow>
+            </md>
+            which is obviously a case of the associative law.
+        </p>
+        <p>
+            Our proposition states the associative law generally, including the case
+            where the number of brackets, or of summands in any bracket, is infinite.
+            The proof is as follows.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·4} \mathpunct{.} \supset \vdash :: x \in s\text{‘}s\text{“}\kappa \mathpunct{.} \amp \equiv :. (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} x \in s\text{‘}\alpha :.</mrow>
+                <mrow>\text{[*40·11]} \amp \equiv :. (\exists \alpha) : \alpha \in \kappa : (\exists \xi) \mathpunct{.} \xi \in \alpha \mathpunct{.} x \in \xi :.</mrow>
+                <mrow>\text{[*11·6]} \amp \equiv :. (\exists \xi) :. (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} \xi \in \alpha : x \in \xi :.</mrow>
+                <mrow>\text{[*40·11]} \amp \equiv :. (\exists \xi) \mathpunct{.} \xi \in s\text{‘}\kappa \mathpunct{.} x \in \xi :.</mrow>
+                <mrow>\text{[*40·11]} \amp \equiv :. x \in s\text{‘}s\text{‘}\kappa :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 321 (PDF 373) -->
+    <!-- Original: *42·11 -->
+    <paragraphs xml:id="star-42-prop-42-11">
+        <title>*42·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}p\text{“}\kappa = p\text{‘}s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·41} \mathpunct{.} \supset \vdash :. x \in p\text{‘}p\text{“}\kappa \mathpunct{.} \amp \equiv : \beta \in \kappa \mathpunct{.} \supset_{\beta} \mathpunct{.} x \in p\text{‘}\beta :</mrow>
+                <mrow>\text{[*40·1 . *11·62]} \amp \equiv : \beta \in \kappa \mathpunct{.} \gamma \in \beta \mathpunct{.} \supset_{\beta, \gamma} \mathpunct{.} x \in \gamma :</mrow>
+                <mrow>\text{[*11·2 . *10·23]} \amp \equiv : (\exists \beta) \mathpunct{.} \beta \in \kappa \mathpunct{.} \gamma \in \beta \mathpunct{.} \supset_{\gamma} \mathpunct{.} x \in \gamma :</mrow>
+                <mrow>\text{[*40·11]} \amp \equiv : \gamma \in s\text{‘}\kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} x \in \gamma :</mrow>
+                <mrow>\text{[*40·1]} \amp \equiv : x \in p\text{‘}s\text{‘}\kappa :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This is the associative law for products. Supposing again, for illustration,
+            that <m>\kappa</m> consists of the two classes <m>\alpha, \beta</m>, while <m>\alpha</m> consists of the two classes <m>\xi, \eta</m>
+            and <m>\beta</m> of the two classes <m>\xi', \eta'</m>, then <m>p\text{“}\kappa</m> consists of the two classes <m>\xi \cap \eta</m> and
+            <m>\xi' \cap \eta'</m>, so that <m>p\text{‘}p\text{“}\kappa = (\xi \cap \eta) \cap (\xi' \cap \eta')</m>, while <m>p\text{‘}s\text{‘}\kappa = \xi \cap \eta \cap \xi' \cap \eta'</m>. Thus
+            our proposition becomes
+            <md>
+                <mrow>(\xi \cap \eta) \cap (\xi' \cap \eta') = \xi \cap \eta \cap \xi' \cap \eta'.</mrow>
+            </md>
+        </p>
+        <p>
+            A descriptive function <m>R\text{‘}\kappa</m> whose arguments are classes or classes of classes
+            may be said to obey the associative law provided
+            <md>
+                <mrow>R\text{‘}R\text{“}\kappa = R\text{‘}s\text{‘}\kappa.</mrow>
+            </md>
+        </p>
+        <p>
+            This equation may be interpreted as follows: Given a class <m>\alpha</m>, divide it
+            into any number of subordinate classes, so that no member is left out, though
+            one member may belong to two or more classes. Let the classes into which
+            <m>\alpha</m> is divided make up the class <m>\kappa</m>, so that <m>\kappa</m> is a class of classes, and <m>s\text{‘}\kappa = \alpha</m>.
+            Then the above equation asserts that if we first form the <m>R</m>'s of the various
+            sub-classes of <m>\alpha</m>, and then the <m>R</m> of the resulting class, the result is the same
+            as if we formed the <m>R</m> of <m>\alpha</m> directly.
+        </p>
+        <p>
+            In some cases<mdash/>for example, that of arithmetical addition of cardinals<mdash/>the
+            above equation holds only when no two members of <m>\kappa</m> have a common
+            term, <em>i.e.</em> when the parts into which <m>\alpha</m> is divided are mutually exclusive.
+        </p>
+        <p>
+            For a descriptive function whose arguments are relations of relations, we
+            shall find another form for the associative law; this form plays in ordinal
+            arithmetic a part analogous to that played by the above form in cardinal
+            arithmetic.
+        </p>
+    </paragraphs>
+    <!-- Original: *42·12 -->
+    <paragraphs xml:id="star-42-prop-42-12">
+        <title>*42·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}\dot{s}\text{“}\lambda = \dot{s}\text{‘}s\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- After "xPy ." in the second line the page shows a faint speck; read as noise, one dot kept. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*41·11} \mathpunct{.} \supset \vdash : x (\dot{s}\text{‘}\dot{s}\text{“}\lambda) y \mathpunct{.} \amp \equiv \mathpunct{.} (\exists \mu) \mathpunct{.} \mu \in \lambda \mathpunct{.} x (\dot{s}\text{‘}\mu) y \mathpunct{.}</mrow>
+                <mrow>\text{[*41·11]} \amp \equiv \mathpunct{.} (\exists \mu, P) \mathpunct{.} \mu \in \lambda \mathpunct{.} P \in \mu \mathpunct{.} xPy \mathpunct{.}</mrow>
+                <mrow>\text{[*40·11]} \amp \equiv \mathpunct{.} (\exists P) \mathpunct{.} P \in s\text{‘}\lambda \mathpunct{.} xPy \mathpunct{.}</mrow>
+                <mrow>\text{[*41·11]} \amp \equiv \mathpunct{.} x (\dot{s}\text{‘}s\text{‘}\lambda) y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *42·13 -->
+    <paragraphs xml:id="star-42-prop-42-13">
+        <title>*42·13</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{p}\text{‘}\dot{p}\text{“}\lambda = \dot{p}\text{‘}s\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The demonstration runs from page 321 (PDF 373) to page 322 (PDF 374) after its second line. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*41·1} \mathpunct{.} \supset \vdash :. x (\dot{p}\text{‘}\dot{p}\text{“}\lambda) y \mathpunct{.} \amp \equiv : \mu \in \lambda \mathpunct{.} \supset_{\mu} \mathpunct{.} x (\dot{p}\text{‘}\mu) y :</mrow>
+                <mrow>\text{[*41·1]} \amp \equiv : \mu \in \lambda \mathpunct{.} R \in \mu \mathpunct{.} \supset_{\mu, R} \mathpunct{.} xRy :</mrow>
+                <!-- page 322 (PDF 374) -->
+                <mrow>\text{[*11·2 . *10·23]} \amp \equiv : (\exists \mu) \mathpunct{.} \mu \in \lambda \mathpunct{.} R \in \mu \mathpunct{.} \supset_{R} \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*40·11]} \amp \equiv : R \in s\text{‘}\lambda \mathpunct{.} \supset_{R} \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*41·1]} \amp \equiv : x (\dot{p}\text{‘}s\text{‘}\lambda) y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *42·2 -->
+    <paragraphs xml:id="star-42-prop-42-2">
+        <title>*42·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}\dot{s}\text{‘}C\text{‘}P = s\text{‘}C\text{“}C\text{‘}P = F\text{“}C\text{‘}P = \overrightarrow{F^2}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition assumes that <m>P</m> is a relation between relations. For
+            example, suppose we have a series of series, whose generating relations are
+            ordered by the relation <m>P</m>. Then <m>C\text{‘}P</m> is the class of these generating relations;
+            <m>\dot{s}\text{‘}C\text{‘}P</m> is the relation <q>one or other of the generating relations which compose
+            <m>C\text{‘}P</m>,</q> and <m>C\text{‘}\dot{s}\text{‘}C\text{‘}P</m> is the class of all the terms occurring in any of the series.
+            <m>C\text{“}C\text{‘}P</m> is the fields of the various series, and <m>s\text{‘}C\text{“}C\text{‘}P</m> is again all the terms
+            occurring in any of the series. <m>F\text{“}C\text{‘}P</m> is all the terms belonging to fields of
+            series which are members of <m>C\text{‘}P</m>, and <m>\overrightarrow{F^2}\text{‘}P</m> is all members of fields of members
+            of the field of <m>P</m>; each of these again is all the terms occurring in any of the
+            series. The proof is as follows:
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*41·45} \mathpunct{.} \supset \vdash \mathpunct{.} C\text{‘}\dot{s}\text{‘}C\text{‘}P \amp = s\text{‘}C\text{“}C\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*40·56} \mathpunct{.} \supset \vdash \mathpunct{.} s\text{‘}C\text{“}C\text{‘}P \amp = F\text{“}C\text{‘}P \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*33·5} \mathpunct{.} \supset \vdash \mathpunct{.} F\text{“}C\text{‘}P \amp = F\text{“}\overrightarrow{F}\text{‘}P</mrow>
+                <mrow>\text{[*37·38]} \amp = \overrightarrow{F^2}\text{‘}P \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions apply to a relation of relations of relations.
+            These propositions are useful for proving associative laws in ordinal arithmetic,
+            since these laws deal with series of series of series, and series of series
+            of series are most simply constituted by supposing the generating relations of
+            the constituent series to be ordered by relations which are themselves ordered
+            by a relation <m>P</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *42·21 -->
+    <paragraphs xml:id="star-42-prop-42-21">
+        <title>*42·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}C\text{‘‘‘}C\text{“}C\text{‘}P = C\text{“}s\text{‘}C\text{“}C\text{‘}P = C\text{“}C\text{‘}\dot{s}\text{‘}C\text{‘}P = C\text{“}F\text{“}C\text{‘}P = C\text{“}\overrightarrow{F^2}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·38} \mathpunct{.} \quad \supset \vdash \mathpunct{.} s\text{‘}C\text{‘‘‘}C\text{“}C\text{‘}P = C\text{“}s\text{‘}C\text{“}C\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*42·2} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *42·22 -->
+    <paragraphs xml:id="star-42-prop-42-22">
+        <title>*42·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}s\text{‘}C\text{‘‘‘}C\text{“}C\text{‘}P \amp = s\text{‘}C\text{“}s\text{‘}C\text{“}C\text{‘}P = s\text{‘}C\text{“}C\text{‘}\dot{s}\text{‘}C\text{‘}P</mrow>
+                <mrow>\amp = C\text{‘}\dot{s}\text{‘}C\text{‘}\dot{s}\text{‘}C\text{‘}P = s\text{‘}C\text{“}F\text{“}C\text{‘}P</mrow>
+                <mrow>\amp = F\text{“}F\text{“}C\text{‘}P = F\text{“}\overrightarrow{F^2}\text{‘}P = \overrightarrow{F^3}\text{‘}P</mrow>
+                <mrow>\amp \qquad \text{[*42·21 . *41·45 . *40·56 . *42·2 . *37·3]}</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>P</m>, in the above proposition, is a relation which generates a series of
+            series of series, the above gives various forms for the class of ultimate terms
+            of these series. Thus suppose <m>Q \in C\text{‘}P</m>; then <m>Q</m> is a relation between generating
+            <!-- page 323 (PDF 375) -->
+            relations of series. If now <m>R \in C\text{‘}Q</m>, <m>R</m> is the generating relation of a series
+            which we may regard as composed of individuals. The class of individuals so
+            obtainable may be expressed in any of the above forms, as well as in others
+            which are not given above.
+        </p>
+    </paragraphs>
+    <!-- Original: *42·3 -->
+    <paragraphs xml:id="star-42-prop-42-3">
+        <title>*42·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}s\text{“}\overrightarrow{R}\text{“}\alpha = s\text{‘}R\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*42·1} \mathpunct{.} \supset \vdash \mathpunct{.} s\text{‘}s\text{“}\overrightarrow{R}\text{“}\alpha \amp = s\text{‘}s\text{‘}\overrightarrow{R}\text{“}\alpha</mrow>
+                <mrow>\text{[*40·5]} \amp = s\text{‘}R\text{“}\alpha \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *42·31 -->
+    <paragraphs xml:id="star-42-prop-42-31">
+        <title>*42·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}s\text{“}\overleftarrow{R}\text{“}\alpha = s\text{‘}\breve{R}\text{“}\alpha \qquad \text{[Proof as in *42·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
