@@ -1,0 +1,10 @@
+entry: star-72
+decisions:
+  - pdf_page: 495
+    where: "*72·1, Dem., first line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi: both Λ in ∼(xΛ̇z . yΛ̇z) carry the dot on the page, as in the following line; the transcription's \\dot\\Lambda matches the scan."
+summary: "The one finding (missing dots on Λ in the first line of the *72·1 demonstration) was a misread: the scan prints the dots, so the transcription stands unchanged."
