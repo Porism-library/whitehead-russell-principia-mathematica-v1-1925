@@ -1,8 +1,1968 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *71. One-Many, Many-One, and One-One Relations -->
 <chapter xml:id="star-71" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*71. ONE-MANY, MANY-ONE, AND ONE-ONE RELATIONS"; the star number is the chapter's label. -->
     <title>One-Many, Many-One, and One-One Relations</title>
-    <p>
-        Not yet transcribed (printed pages 426-440).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *37 and *70:            -->
+    <!-- membership \in; the inverted commas \text{‘}, \text{“}; the arrows of *32                   -->
+    <!-- \overrightarrow{R}, \overleftarrow{R}; the converse \breve{R}; the converse domain \convdom, -->
+    <!-- the domain \mathrm{D}, the field C; the classes 1 \rightarrow \mathrm{Cls},                  -->
+    <!-- \mathrm{Cls} \rightarrow 1, 1 \rightarrow 1 of *70; Cls, Cnv, Hp, Prop, Df and the universal -->
+    <!-- class V upright; E! and E!! (upright E, as in *37); limited domain \alpha \upharpoonleft R,  -->
+    <!-- limited converse domain R \upharpoonright \beta; dotted inclusion \mathrel{\dot\subset}.     -->
+    <!-- Each numbered definition or proposition after the rule on page 429 is a titled paragraphs   -->
+    <!-- element with the printed star number as its title and an xml:id star-71-prop-71-NNN;        -->
+    <!-- PreTeXt numbers none.  The propositions restated in the Summary are plain paragraphs.       -->
+    <!-- The labels (1), (2), ... of the demonstrations are hand tags.                              -->
+
+    <!-- page 426 (PDF 478) -->
+    <!-- Original: unnumbered italic heading "Summary of *71.", running to the rule on page 429 -->
+    <paragraphs xml:id="star-71-summary">
+        <title>Summary of *71</title>
+        <p>
+            In this number we shall be concerned with the more elementary properties
+            of one-many, many-one, and one-one relations. These properties are very
+            numerous and very important. The properties of many-one relations (<em>i.e.</em> of
+            relations belonging to the class <m>\mathrm{Cls} \rightarrow 1</m>) result from those of one-many relations
+            by means of <xref ref="star-70-prop-70-5" text="custom">*70·5</xref>, whence it follows that many-one relations are the
+            converses of one-many relations. It is thus only necessary to interchange
+            <m>R</m> and <m>\breve{R}</m>, <m>\mathrm{D}</m> and <m>\convdom</m>, <m>\overrightarrow{R}</m> and <m>\overleftarrow{R}</m> in order to obtain a property of a many-one
+            relation from a property of a one-many relation. Or we may repeat the
+            various steps of any proof, making the above interchanges at every step, and
+            the analogous proposition will result. For this reason, in what follows, we
+            shall omit all proofs of properties of many-one relations, confining ourselves to
+            proving the analogous properties of one-many relations.
+        </p>
+        <p>
+            In virtue of <xref ref="star-70-prop-70-42" text="custom">*70·42</xref>, one-one relations (<em>i.e.</em> relations belonging to the class
+            <m>1 \rightarrow 1</m>) are the relations which are both one-many and many-one; hence their
+            properties result from combining the properties of one-many and many-one
+            relations. We shall omit the proofs when they consist merely in such
+            combinations.
+        </p>
+        <p>
+            A one-many relation gives rise to a descriptive function which is existent
+            whenever its argument belongs to the converse domain of the relation. That
+            is, if <m>R \in 1 \rightarrow \mathrm{Cls}</m>, we have <m>E!\, R\text{‘}y</m> whenever <m>y \in \convdom\text{‘}R</m>. Conversely, if a descriptive
+            function <m>R\text{‘}y</m> exists for the argument <m>y</m>, then <m>R</m> is one-many so far as that
+            argument is concerned, <em>i.e.</em> <m>\overrightarrow{R}\text{‘}y \in 1</m>. Thus we find
+            <md>
+                <mrow>R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} E!!\, R\text{“}\convdom\text{‘}R.</mrow>
+            </md>
+        </p>
+        <p>
+            The descriptive function <m>R\text{‘}y</m> derived from a one-many relation <m>R</m> has thus
+            a definite value whenever <m>y \in \convdom\text{‘}R</m>, and not otherwise. Thus the class of
+            arguments for which such a function exists is the converse domain of the
+            relation which gives rise to the function, <em>i.e.</em>
+            <md>
+                <mrow>R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \hat{y} \{E!\, R\text{‘}y\} = \convdom\text{‘}R,</mrow>
+            </md>
+            and the converse implication also holds.
+        </p>
+        <p>
+            It often happens that a relation which is not in general one-many becomes
+            so when its domain, converse domain, or field is subjected to some limitation.
+            For example, let <m>R</m> be the relation of parent to child, <m>\alpha</m> the class of males, and
+            <m>\beta</m> the class of females. Then <m>R</m> is not one-many, but <m>\alpha \upharpoonleft R</m> and <m>\beta \upharpoonleft R</m> are one-many,
+            and in fact <m>(\alpha \upharpoonleft R)\text{‘}y =</m> the father of <m>y</m>, <m>(\beta \upharpoonleft R)\text{‘}y =</m> the mother of <m>y</m>. We
+            shall often have occasion to deal with relations obtained by limitations imposed
+            on <m>\mathrm{D}</m> or <m>\convdom</m>; thus <m>\alpha (\mathrm{D} \upharpoonright \lambda) R \mathpunct{.} \equiv \mathpunct{.} R</m> belongs to the class <m>\lambda</m>, and has <m>\alpha</m> for its
+            <!-- page 427 (PDF 479) -->
+            domain. The class <m>\lambda</m> may be so constituted that only one relation <m>R</m> fulfils
+            this condition; in that case, <m>\mathrm{D} \upharpoonright \lambda \in \mathrm{Cls} \rightarrow 1</m>. Since <m>\mathrm{D} \in 1 \rightarrow \mathrm{Cls}</m>, we find
+            <m>\mathrm{D} \upharpoonright \lambda \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \mathrm{D} \upharpoonright \lambda \in 1 \rightarrow 1</m>. This type of condition, <m>\mathrm{D} \upharpoonright \lambda \in 1 \rightarrow 1</m> or
+            <m>\convdom \upharpoonright \lambda \in 1 \rightarrow 1</m> or <m>C \upharpoonright \lambda \in 1 \rightarrow 1</m>, is one which frequently occurs in subsequent
+            work. Another condition which often occurs is <m>F \upharpoonright \lambda \in \mathrm{Cls} \rightarrow 1</m>. When this
+            condition is realized, a term <m>x</m> which belongs to the field of one relation of the
+            class <m>\lambda</m> does not belong to the field of any other relation of this class, <em>i.e.</em> the
+            fields of relations of this class are mutually exclusive.
+        </p>
+        <p>
+            For purposes of realizing imaginatively the properties of one-many
+            relations, it is often convenient to picture their structure as in the accompanying
+            figure. Here <m>x, y, z, \ldots</m> form the domain of <m>R</m>, and all the points
+        </p>
+        <!-- Original: unnumbered, uncaptioned figure, page 427 -->
+        <figure xml:id="star-71-figure-1">
+            <caption/>
+            <image source="star-71-figure-1" width="40%">
+                <description>
+                    <p>
+                        Three points <m>x</m>, <m>y</m>, <m>z</m>, one above another on the left. From each point two
+                        arrows labelled <m>R</m> run to the right, to two dots inside an oval. The ovals
+                        are labelled <m>\overleftarrow{R}\text{‘}x</m>, <m>\overleftarrow{R}\text{‘}y</m> and <m>\overleftarrow{R}\text{‘}z</m>.
+                        The three ovals do not overlap.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            in the oval marked <m>\overleftarrow{R}\text{‘}x</m> are such that <m>x</m> has the relation <m>R</m> to each of them,
+            with similar conditions for <m>y</m> and <m>z</m>. What characterizes <m>R</m> as a <m>1 \rightarrow \mathrm{Cls}</m>
+            is the absence of overlapping in the ovals. For if <m>\overleftarrow{R}\text{‘}x</m> and <m>\overleftarrow{R}\text{‘}y</m> had a point
+            in common, this would be a relatum both to <m>x</m> and <m>y</m>, and both <m>x</m> and <m>y</m>
+            would be referents to it; whereas in a <m>1 \rightarrow \mathrm{Cls}</m>, no term has more than one
+            referent.
+        </p>
+        <p>
+            The above figure illustrates a very important property of one-many relations,
+            namely
+            <md>
+                <mrow>R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} R \mathbin{|} \breve{R} = I \upharpoonright \mathrm{D}\text{‘}R.</mrow>
+            </md>
+        </p>
+        <!-- page 428 (PDF 480) -->
+        <p>
+            In the above figure, <m>I \upharpoonright \mathrm{D}\text{‘}R</m> is the relation of identity confined to <m>x, y, z, \ldots</m>.
+            If <m>R</m> were not a <m>1 \rightarrow \mathrm{Cls}</m>, we could sometimes go from <m>x</m> to some term of
+            <m>\overleftarrow{R}\text{‘}x \cap \overleftarrow{R}\text{‘}y</m> by the relation <m>R</m>, and thence back to <m>y</m> by the relation <m>\breve{R}</m>. But
+            when <m>R \in 1 \rightarrow \mathrm{Cls}</m>, <m>R \mathbin{|} \breve{R}</m> must bring us back to the point from which we
+            started.
+        </p>
+        <p>
+            When <m>R \in 1 \rightarrow 1</m>, each of the ovals <m>\overleftarrow{R}\text{‘}x</m>, <m>\overleftarrow{R}\text{‘}y</m>, <m>\overleftarrow{R}\text{‘}z</m>, <m>\ldots</m> in the above figure
+            shrinks to a single point, so that <m>\overleftarrow{R}\text{‘}x = \iota\text{‘}\breve{R}\text{‘}x</m>. Thus when <m>R</m> is given as a
+            <m>1 \rightarrow \mathrm{Cls}</m>, it will be a <m>1 \rightarrow 1</m>
+            <!-- The page prints a raised point after "1 → 1" here ("a 1 → 1· if"); read as a stray mark and left out. -->
+            if <m>R\text{‘}y = R\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z</m>. This proposition is
+            constantly used, and so is the consequence that <m>R \upharpoonright \beta</m> is a <m>1 \rightarrow 1</m> if
+            <m>y, z \in \beta \mathpunct{.} R\text{‘}y = R\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z</m>. (These propositions are <xref ref="star-71-prop-71-54" text="custom">*71·54</xref><xref ref="star-71-prop-71-55" text="custom">·55</xref> below.)
+        </p>
+        <p>
+            The hypothesis <m>R \in 1 \rightarrow \mathrm{Cls}</m> is equivalent to the hypothesis
+            <md>
+                <mrow>xRz \mathpunct{.} yRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} x = y</mrow>
+            </md>
+            (cf. <xref ref="star-71-prop-71-17" text="custom">*71·17</xref>, below), and the hypothesis <m>R \in \mathrm{Cls} \rightarrow 1</m> is equivalent to
+            <md>
+                <mrow>xRy \mathpunct{.} xRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} y = z.</mrow>
+            </md>
+        </p>
+        <p>
+            These are for many purposes the most convenient hypotheses to use.
+        </p>
+        <p>
+            The most useful propositions in the present number are the following.
+            (We omit here propositions concerning <m>\mathrm{Cls} \rightarrow 1</m> or <m>1 \rightarrow 1</m> which are mere
+            analogues of propositions concerning <m>1 \rightarrow \mathrm{Cls}</m>.)
+        </p>
+        <!-- Original: *71·16, stated in the summary -->
+        <p>
+            *71·16.
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} E!!\, R\text{“}\convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            This gives the connection of one-many relations with descriptive functions.
+            We have also
+        </p>
+        <!-- Original: *71·163, stated in the summary -->
+        <p>
+            *71·163.
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv : y \in \convdom\text{‘}R \mathpunct{.} \equiv_y \mathpunct{.} E!\, R\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            For many of the constant relations defined from time to time, such as Cnv
+            or <m>\mathrm{D}</m>, the following proposition is useful:
+        </p>
+        <!-- Original: *71·166, stated in the summary -->
+        <p>
+            *71·166.
+            <md>
+                <mrow>\vdash : (y) \mathpunct{.} E!\, R\text{‘}y \mathpunct{.} \supset \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <!-- Original: *71·17, stated in the summary -->
+        <p>
+            *71·17.
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv : xRz \mathpunct{.} yRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} x = y</mrow>
+            </md>
+        </p>
+        <p>
+            This might have been taken as the definition of one-many relations, if we
+            had not wished to derive them from the more general notion of <m>\alpha \rightarrow \beta</m>. In
+            proving that a relation is one-many, <xref ref="star-71-prop-71-17" text="custom">*71·17</xref> is more often employed than any
+            other proposition.
+        </p>
+        <!-- Original: *71·22, stated in the summary -->
+        <p>
+            *71·22.
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} S \mathrel{\dot\subset} R \mathpunct{.} \supset \mathpunct{.} S \in 1 \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <!-- Original: *71·25, stated in the summary -->
+        <p>
+            *71·25.
+            <md>
+                <mrow>\vdash \mathpunct{.} R, S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R \mathbin{|} S \in 1 \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <!-- Original: *71·36, stated in the summary -->
+        <p>
+            *71·36.
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : x = R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} xRy</mrow>
+            </md>
+        </p>
+        <!-- Original: *71·381, stated in the summary -->
+        <p>
+            *71·381.
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R\text{“}(\alpha - \beta) = R\text{“}\alpha - R\text{“}\beta</mrow>
+            </md>
+            (This proposition is more useful than the corresponding property of
+            <m>1 \rightarrow \mathrm{Cls}</m>.)
+        </p>
+        <!-- page 429 (PDF 481) -->
+        <!-- Original: *71·55, stated in the summary -->
+        <p>
+            *71·55.
+            <md>
+                <mrow>\vdash :: R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset :. R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \equiv : y, z \in \beta \mathpunct{.} R\text{‘}y = R\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is constantly used. For example, putting <m>\convdom</m> for <m>R</m>, it
+            gives
+            <md>
+                <mrow>\vdash :. \convdom \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \equiv : P, Q \in \beta \mathpunct{.} \convdom\text{‘}P = \convdom\text{‘}Q \mathpunct{.} \supset_{P,Q} \mathpunct{.} P = Q.</mrow>
+            </md>
+        </p>
+        <p>
+            Most of the relations used to establish correlations in arithmetic are
+            obtained from a one-many relation, such as <m>\convdom</m>, by imposing some limitation
+            on the converse domain which makes the relation one-one.
+        </p>
+        <!-- Original: *71·571, stated in the summary -->
+        <p>
+            *71·571.
+            <md>
+                <mrow>\vdash :. y \in \beta \mathpunct{.} \supset_y \mathpunct{.} E!\, R\text{‘}y : \equiv \mathpunct{.} R \upharpoonright \beta \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \beta \subset \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            Here <q><m>y \in \beta \mathpunct{.} \supset_y \mathpunct{.} E!\, R\text{‘}y</m></q> is <m>E!!\, R\text{“}\beta</m>, which has already played a large
+            part as a hypothesis, <em>e.g.</em> in <xref ref="star-37-prop-37-6" text="custom">*37·6</xref> ff.
+        </p>
+        <!-- Original: *71·7, stated in the summary -->
+        <p>
+            *71·7.
+            <md>
+                <mrow>\vdash :. Q \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : xP \mathbin{|} Qz \mathpunct{.} \equiv \mathpunct{.} xP (Q\text{‘}z)</mrow>
+            </md>
+        </p>
+        <p>
+            Thus for example we shall have <m>x (P \mathbin{|} \mathrm{Cnv}) R \mathpunct{.} \equiv \mathpunct{.} xP (\mathrm{Cnv}\text{‘}R)</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+
+    <!-- Original: *71·01 (definition) -->
+    <paragraphs xml:id="star-71-prop-71-01">
+        <title>*71·01</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} 1 \rightarrow \mathrm{Cls} = \hat{R}\,(\overrightarrow{R}\text{“}\convdom\text{‘}R \subset 1) \qquad \text{[*70·4]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·02 -->
+    <paragraphs xml:id="star-71-prop-71-02">
+        <title>*71·02</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cls} \rightarrow 1 = \hat{R}\,(\overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset 1) \qquad \text{[*70·41]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·03 -->
+    <paragraphs xml:id="star-71-prop-71-03">
+        <title>*71·03</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} 1 \rightarrow 1 = \hat{R}\,(\overrightarrow{R}\text{“}\convdom\text{‘}R \subset 1 \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset 1) \qquad \text{[*20·2} \mathpunct{.} (\text{*70·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·04 -->
+    <paragraphs xml:id="star-71-prop-71-04">
+        <title>*71·04</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} 1 \rightarrow 1 = (1 \rightarrow \mathrm{Cls}) \cap (\mathrm{Cls} \rightarrow 1) \qquad \text{[*70·42]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·1 -->
+    <paragraphs xml:id="star-71-prop-71-1">
+        <title>*71·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R \subset 1 \qquad \text{[*20·33} \mathpunct{.} \text{*71·01]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·101 -->
+    <paragraphs xml:id="star-71-prop-71-101">
+        <title>*71·101</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset 1 \qquad \text{[*20·33} \mathpunct{.} \text{*71·02]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·102 -->
+    <paragraphs xml:id="star-71-prop-71-102">
+        <title>*71·102</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R \subset 1 \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset 1 \qquad \text{[*20·33} \mathpunct{.} \text{*71·03]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·103 -->
+    <paragraphs xml:id="star-71-prop-71-103">
+        <title>*71·103</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R \in \mathrm{Cls} \rightarrow 1 \qquad \text{[*22·33} \mathpunct{.} \text{*71·04]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·11 -->
+    <paragraphs xml:id="star-71-prop-71-11">
+        <title>*71·11</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} \subset 1 \cup \iota\text{‘}\Lambda \qquad \text{[*70·44]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·111 -->
+    <paragraphs xml:id="star-71-prop-71-111">
+        <title>*71·111</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{V} \subset 1 \cup \iota\text{‘}\Lambda \qquad \text{[*70·441]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·112 -->
+    <paragraphs xml:id="star-71-prop-71-112">
+        <title>*71·112</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} \subset 1 \cup \iota\text{‘}\Lambda \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{V} \subset 1 \cup \iota\text{‘}\Lambda \qquad \text{[*70·12]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·12 -->
+    <paragraphs xml:id="star-71-prop-71-12">
+        <title>*71·12</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} (y) \mathpunct{.} \overrightarrow{R}\text{‘}y \in 1 \cup \iota\text{‘}\Lambda \qquad \text{[*70·45]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·121 -->
+    <paragraphs xml:id="star-71-prop-71-121">
+        <title>*71·121</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} (x) \mathpunct{.} \overleftarrow{R}\text{‘}x \in 1 \cup \iota\text{‘}\Lambda \qquad \text{[*70·451]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·122 -->
+    <paragraphs xml:id="star-71-prop-71-122">
+        <title>*71·122</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow 1 \mathpunct{.} \equiv : (y) \mathpunct{.} \overrightarrow{R}\text{‘}y \in 1 \cup \iota\text{‘}\Lambda : (x) \mathpunct{.} \overleftarrow{R}\text{‘}x \in 1 \cup \iota\text{‘}\Lambda \qquad \text{[*70·13]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·13 -->
+    <paragraphs xml:id="star-71-prop-71-13">
+        <title>*71·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv : (y) : \overrightarrow{R}\text{‘}y \in 1 \mathpunct{.} \vee \mathpunct{.} \overrightarrow{R}\text{‘}y = \Lambda \qquad \text{[*70·46]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·131 -->
+    <paragraphs xml:id="star-71-prop-71-131">
+        <title>*71·131</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv : (x) : \overleftarrow{R}\text{‘}x \in 1 \mathpunct{.} \vee \mathpunct{.} \overleftarrow{R}\text{‘}x = \Lambda \qquad \text{[*70·461]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·132 -->
+    <paragraphs xml:id="star-71-prop-71-132">
+        <title>*71·132</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in 1 \rightarrow 1 \mathpunct{.} \equiv :. (y) : \overrightarrow{R}\text{‘}y \in 1 \mathpunct{.} \vee \mathpunct{.} \overrightarrow{R}\text{‘}y = \Lambda :. (x) : \overleftarrow{R}\text{‘}x \in 1 \mathpunct{.} \vee \mathpunct{.} \overleftarrow{R}\text{‘}x = \Lambda</mrow>
+                <mrow>\text{[*70·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·14 -->
+    <paragraphs xml:id="star-71-prop-71-14">
+        <title>*71·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv : \exists ! \overrightarrow{R}\text{‘}y \mathpunct{.} \supset_y \mathpunct{.} \overrightarrow{R}\text{‘}y \in 1 \qquad \text{[*70·47]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·141 -->
+    <paragraphs xml:id="star-71-prop-71-141">
+        <title>*71·141</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv : \exists ! \overleftarrow{R}\text{‘}x \mathpunct{.} \supset_x \mathpunct{.} \overleftarrow{R}\text{‘}x \in 1 \qquad \text{[*70·471]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+
+    <!-- page 430 (PDF 482) -->
+    <!-- Original: *71·142 -->
+    <paragraphs xml:id="star-71-prop-71-142">
+        <title>*71·142</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow 1 \mathpunct{.} \equiv : \exists ! \overrightarrow{R}\text{‘}y \mathpunct{.} \supset_y \mathpunct{.} \overrightarrow{R}\text{‘}y \in 1 : \exists ! \overleftarrow{R}\text{‘}x \mathpunct{.} \supset_x \mathpunct{.} \overleftarrow{R}\text{‘}x \in 1 \qquad \text{[*70·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·15 -->
+    <paragraphs xml:id="star-71-prop-71-15">
+        <title>*71·15</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}\overrightarrow{R} \subset 1 \cup \iota\text{‘}\Lambda \qquad \text{[*70·48]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·151 -->
+    <paragraphs xml:id="star-71-prop-71-151">
+        <title>*71·151</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}\overleftarrow{R} \subset 1 \cup \iota\text{‘}\Lambda \qquad \text{[*70·481]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·152 -->
+    <paragraphs xml:id="star-71-prop-71-152">
+        <title>*71·152</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}\overrightarrow{R} \subset 1 \cup \iota\text{‘}\Lambda \mathpunct{.} \mathrm{D}\text{‘}\overleftarrow{R} \subset 1 \cup \iota\text{‘}\Lambda \qquad \text{[*70·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·16 -->
+    <paragraphs xml:id="star-71-prop-71-16">
+        <title>*71·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} E!!\, R\text{“}\convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·702} \mathpunct{.} \text{*71·1} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \amp \equiv : y \in \convdom\text{‘}R \mathpunct{.} \supset_y \mathpunct{.} \overrightarrow{R}\text{‘}y \in 1 :</mrow>
+                <mrow>\text{[*53·3]} \amp \equiv : y \in \convdom\text{‘}R \mathpunct{.} \supset_y \mathpunct{.} E!\, R\text{‘}y :</mrow>
+                <mrow>\text{[*37·104]} \amp \equiv : E!!\, R\text{“}\convdom\text{‘}R :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is very important; it exhibits the connection of descriptive
+            functions with one-many relations.
+        </p>
+    </paragraphs>
+    <!-- Original: *71·161 -->
+    <paragraphs xml:id="star-71-prop-71-161">
+        <title>*71·161</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} E!!\, \breve{R}\text{“}\mathrm{D}\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·162 -->
+    <paragraphs xml:id="star-71-prop-71-162">
+        <title>*71·162</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} E!!\, R\text{“}\convdom\text{‘}R \mathpunct{.} E!!\, \breve{R}\text{“}\mathrm{D}\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·163 -->
+    <paragraphs xml:id="star-71-prop-71-163">
+        <title>*71·163</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv : y \in \convdom\text{‘}R \mathpunct{.} \equiv_y \mathpunct{.} E!\, R\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·43} \mathpunct{.} \amp \supset \vdash : E!\, R\text{‘}y \mathpunct{.} \supset \mathpunct{.} y \in \convdom\text{‘}R :</mrow>
+                <mrow>\text{[*4·73]} \amp \supset \vdash :. y \in \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} E!\, R\text{‘}y : \equiv : y \in \convdom\text{‘}R \mathpunct{.} \equiv \mathpunct{.} E!\, R\text{‘}y :.</mrow>
+                <mrow>\text{[*10·11·271.*37·104]} \amp \supset \vdash :. E!!\, R\text{“}\convdom\text{‘}R \mathpunct{.} \equiv : y \in \convdom\text{‘}R \mathpunct{.} \equiv_y \mathpunct{.} E!\, R\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*71·16} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·164 -->
+    <paragraphs xml:id="star-71-prop-71-164">
+        <title>*71·164</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv : x \in \mathrm{D}\text{‘}R \mathpunct{.} \equiv_x \mathpunct{.} E!\, \breve{R}\text{‘}x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·165 -->
+    <paragraphs xml:id="star-71-prop-71-165">
+        <title>*71·165</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow 1 \mathpunct{.} \equiv : y \in \convdom\text{‘}R \mathpunct{.} \equiv_y \mathpunct{.} E!\, R\text{‘}y : x \in \mathrm{D}\text{‘}R \mathpunct{.} \equiv_x \mathpunct{.} E!\, \breve{R}\text{‘}x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·166 -->
+    <paragraphs xml:id="star-71-prop-71-166">
+        <title>*71·166</title>
+        <p>
+            <md>
+                <mrow>\vdash : (y) \mathpunct{.} E!\, R\text{‘}y \mathpunct{.} \supset \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*2·02} \mathpunct{.} \text{*10·1} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : y \in \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} E!\, R\text{‘}y :.</mrow>
+                <mrow>\text{[*10·11·21.*37·104]} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} E!!\, R\text{“}\convdom\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*71·16]} \amp \qquad \qquad \supset \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·167 -->
+    <paragraphs xml:id="star-71-prop-71-167">
+        <title>*71·167</title>
+        <p>
+            <md>
+                <mrow>\vdash : (x) \mathpunct{.} E!\, \breve{R}\text{‘}x \mathpunct{.} \supset \mathpunct{.} R \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·168 -->
+    <paragraphs xml:id="star-71-prop-71-168">
+        <title>*71·168</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (y) \mathpunct{.} E!\, R\text{‘}y : (x) \mathpunct{.} E!\, \breve{R}\text{‘}x : \supset \mathpunct{.} R \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·17 -->
+    <paragraphs xml:id="star-71-prop-71-17">
+        <title>*71·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv : xRz \mathpunct{.} yRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} x = y</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is constantly used in the sequel.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*52·4} \mathpunct{.} \supset \vdash :. \overrightarrow{R}\text{‘}z \in 1 \cup \iota\text{‘}\Lambda \mathpunct{.} \amp \equiv : x, y \in \overrightarrow{R}\text{‘}z \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*32·18]} \amp \equiv : xRz \mathpunct{.} yRz \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y :.</mrow>
+                <mrow>\text{[*10·11·271.*11·21]} \supset \vdash :. (z) \mathpunct{.} \overrightarrow{R}\text{‘}z \in 1 \cup \iota\text{‘}\Lambda \mathpunct{.} \amp \equiv : xRz \mathpunct{.} yRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} x = y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*71·12} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+
+    <!-- page 431 (PDF 483) -->
+    <!-- Original: *71·171 -->
+    <paragraphs xml:id="star-71-prop-71-171">
+        <title>*71·171</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv : xRy \mathpunct{.} xRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} y = z</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·172 -->
+    <paragraphs xml:id="star-71-prop-71-172">
+        <title>*71·172</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow 1 \mathpunct{.} \equiv : xRz \mathpunct{.} yRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} x = y : xRy \mathpunct{.} xRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} y = z</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·18 -->
+    <paragraphs xml:id="star-71-prop-71-18">
+        <title>*71·18</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv : \exists ! \overleftarrow{R}\text{‘}x \cap \overleftarrow{R}\text{‘}y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·181} \mathpunct{.} \text{*22·33} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \exists ! \overleftarrow{R}\text{‘}x \cap \overleftarrow{R}\text{‘}y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y : \amp \equiv : (\exists z) \mathpunct{.} xRz \mathpunct{.} yRz \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*10·23]} \amp \equiv : xRz \mathpunct{.} yRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*71·17]} \amp \equiv : R \in 1 \rightarrow \mathrm{Cls} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·181 -->
+    <paragraphs xml:id="star-71-prop-71-181">
+        <title>*71·181</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv : \exists ! \overrightarrow{R}\text{‘}y \cap \overrightarrow{R}\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·182 -->
+    <paragraphs xml:id="star-71-prop-71-182">
+        <title>*71·182</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in 1 \rightarrow 1 \mathpunct{.} \equiv :. \exists ! \overleftarrow{R}\text{‘}x \cap \overleftarrow{R}\text{‘}y \mathpunct{.} \vee \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}x \cap \overrightarrow{R}\text{‘}y : \supset_{x,y} \mathpunct{.} x = y</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·19 -->
+    <paragraphs xml:id="star-71-prop-71-19">
+        <title>*71·19</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} R \mathbin{|} \breve{R} = I \upharpoonright \mathrm{D}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·1} \mathpunct{.} \text{*31·11} \mathpunct{.} \amp \supset \vdash \mathpunct{.} x (R \mathbin{|} \breve{R}) y \mathpunct{.} \equiv \mathpunct{.} (\exists z) \mathpunct{.} xRz \mathpunct{.} yRz \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*50·1} \mathpunct{.} \text{*35·101} \mathpunct{.} \amp \supset \vdash \mathpunct{.} x (I \upharpoonright \mathrm{D}\text{‘}R) y \mathpunct{.} \equiv \mathpunct{.} x = y \mathpunct{.} y \in \mathrm{D}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*21·43} \mathpunct{.} \amp \supset</mrow>
+                <mrow>\vdash :: R \mathbin{|} \breve{R} = I \upharpoonright \mathrm{D}\text{‘}R \mathpunct{.} \amp \equiv :. (\exists z) \mathpunct{.} xRz \mathpunct{.} yRz \mathpunct{.} \equiv_{x,y} : x = y \mathpunct{.} y \in \mathrm{D}\text{‘}R :</mrow>
+                <mrow>\text{[*33·13.*10·35]} \amp \hphantom{\equiv :. (\exists z) \mathpunct{.} xRz \mathpunct{.} yRz \mathpunct{.} {}} \equiv_{x,y} : (\exists z) \mathpunct{.} x = y \mathpunct{.} yRz :</mrow>
+                <mrow>\text{[*13·194]} \amp \hphantom{\equiv :. (\exists z) \mathpunct{.} xRz \mathpunct{.} yRz \mathpunct{.} {}} \equiv_{x,y} : (\exists z) \mathpunct{.} x = y \mathpunct{.} xRz \mathpunct{.} yRz :</mrow>
+                <mrow>\text{[*10·35]} \amp \hphantom{\equiv :. (\exists z) \mathpunct{.} xRz \mathpunct{.} yRz \mathpunct{.} {}} \equiv_{x,y} : x = y : (\exists z) \mathpunct{.} xRz \mathpunct{.} yRz :.</mrow>
+                <mrow>\text{[*4·71]} \amp \equiv :. (\exists z) \mathpunct{.} xRz \mathpunct{.} yRz \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y :.</mrow>
+                <mrow>\text{[*10·23]} \amp \equiv :. xRz \mathpunct{.} yRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} x = y :.</mrow>
+                <mrow>\text{[*71·17]} \amp \equiv :. R \in 1 \rightarrow \mathrm{Cls} :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·191 -->
+    <paragraphs xml:id="star-71-prop-71-191">
+        <title>*71·191</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \breve{R} \mathbin{|} R = I \upharpoonright \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·192 -->
+    <paragraphs xml:id="star-71-prop-71-192">
+        <title>*71·192</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} R \mathbin{|} \breve{R} = I \upharpoonright \mathrm{D}\text{‘}R \mathpunct{.} \breve{R} \mathbin{|} R = I \upharpoonright \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·2 -->
+    <paragraphs xml:id="star-71-prop-71-2">
+        <title>*71·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cls} \rightarrow 1 = \mathrm{Cnv}\text{“}(1 \rightarrow \mathrm{Cls}) \mathpunct{.}</mrow>
+                <mrow>\qquad 1 \rightarrow \mathrm{Cls} = \mathrm{Cnv}\text{“}(\mathrm{Cls} \rightarrow 1) \mathpunct{.} 1 \rightarrow 1 = \mathrm{Cnv}\text{“}(1 \rightarrow 1) \qquad \text{[*70·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·21 -->
+    <paragraphs xml:id="star-71-prop-71-21">
+        <title>*71·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \equiv \mathpunct{.} \breve{R} \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·62} \mathpunct{.} \text{*31·13} \mathpunct{.} \supset \vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \amp \supset \mathpunct{.} \mathrm{Cnv}\text{‘}R \in \mathrm{Cnv}\text{“}(1 \rightarrow \mathrm{Cls}) \mathpunct{.}</mrow>
+                <mrow>\text{[*31·12.*71·2]} \amp \supset \mathpunct{.} \breve{R} \in \mathrm{Cls} \rightarrow 1 \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·62} \mathpunct{.} \text{*31·13} \mathpunct{.} \supset \vdash : \breve{R} \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \amp \supset \mathpunct{.} \mathrm{Cnv}\text{‘}\breve{R} \in \mathrm{Cnv}\text{“}(\mathrm{Cls} \rightarrow 1) \mathpunct{.}</mrow>
+                <mrow>\text{[*31·33.*71·2]} \amp \supset \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+
+    <!-- page 432 (PDF 484) -->
+    <!-- Original: *71·211 -->
+    <paragraphs xml:id="star-71-prop-71-211">
+        <title>*71·211</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \breve{R} \in 1 \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·212 -->
+    <paragraphs xml:id="star-71-prop-71-212">
+        <title>*71·212</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \breve{R} \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·22 -->
+    <paragraphs xml:id="star-71-prop-71-22">
+        <title>*71·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} S \mathrel{\dot\subset} R \mathpunct{.} \supset \mathpunct{.} S \in 1 \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*23·1} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. S \mathrel{\dot\subset} R \mathpunct{.} \supset : xSz \mathpunct{.} ySz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} xRz \mathpunct{.} yRz \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*71·17} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : xRz \mathpunct{.} yRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} x = y \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*11·37} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. \mathrm{Hp} \mathpunct{.} \supset : xSz \mathpunct{.} ySz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} x = y :</mrow>
+                <mrow>\amp \text{[*71·17]} \supset : S \in 1 \rightarrow \mathrm{Cls} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·221 -->
+    <paragraphs xml:id="star-71-prop-71-221">
+        <title>*71·221</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} S \mathrel{\dot\subset} R \mathpunct{.} \supset \mathpunct{.} S \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·222 -->
+    <paragraphs xml:id="star-71-prop-71-222">
+        <title>*71·222</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} S \mathrel{\dot\subset} R \mathpunct{.} \supset \mathpunct{.} S \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·223 -->
+    <paragraphs xml:id="star-71-prop-71-223">
+        <title>*71·223</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \mathrm{Rl}\text{‘}R \subset 1 \rightarrow \mathrm{Cls} \qquad \text{[*71·22} \mathpunct{.} \text{*61·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·224 -->
+    <paragraphs xml:id="star-71-prop-71-224">
+        <title>*71·224</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \mathrm{Rl}\text{‘}R \subset \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·225 -->
+    <paragraphs xml:id="star-71-prop-71-225">
+        <title>*71·225</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \mathrm{Rl}\text{‘}R \subset 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·23 -->
+    <paragraphs xml:id="star-71-prop-71-23">
+        <title>*71·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S \in 1 \rightarrow \mathrm{Cls} \qquad \text{[*71·22} \mathpunct{.} \text{*23·43]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·231 -->
+    <paragraphs xml:id="star-71-prop-71-231">
+        <title>*71·231</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·232 -->
+    <paragraphs xml:id="star-71-prop-71-232">
+        <title>*71·232</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·233 -->
+    <paragraphs xml:id="star-71-prop-71-233">
+        <title>*71·233</title>
+        <p>
+            <md>
+                <mrow>\vdash : R, S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} \breve{S} \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·23} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} R \mathbin{\dot\cap} \breve{S} \in 1 \rightarrow \mathrm{Cls} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*71·21} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \breve{S} \in \mathrm{Cls} \rightarrow 1 \mathpunct{.}</mrow>
+                <mrow>\text{[*71·231]} \amp \supset \mathpunct{.} R \mathbin{\dot\cap} \breve{S} \in \mathrm{Cls} \rightarrow 1 \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*71·103} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·234 -->
+    <paragraphs xml:id="star-71-prop-71-234">
+        <title>*71·234</title>
+        <p>
+            <md>
+                <mrow>\vdash : R, S \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} \breve{S} \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·235 -->
+    <paragraphs xml:id="star-71-prop-71-235">
+        <title>*71·235</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} S \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·24 -->
+    <paragraphs xml:id="star-71-prop-71-24">
+        <title>*71·24</title>
+        <p>
+            <md>
+                <mrow>\vdash : R, S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R \cap \convdom\text{‘}S = \Lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in 1 \rightarrow \mathrm{Cls} \qquad \text{[*70·54]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·241 -->
+    <paragraphs xml:id="star-71-prop-71-241">
+        <title>*71·241</title>
+        <p>
+            <md>
+                <mrow>\vdash : R, S \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S = \Lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in \mathrm{Cls} \rightarrow 1 \qquad \text{[*70·55]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·242 -->
+    <paragraphs xml:id="star-71-prop-71-242">
+        <title>*71·242</title>
+        <p>
+            <md>
+                <mrow>\vdash : R, S \in 1 \rightarrow 1 \mathpunct{.} \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S = \Lambda \mathpunct{.} \convdom\text{‘}R \cap \convdom\text{‘}S = \Lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in 1 \rightarrow 1</mrow>
+                <mrow>\text{[*70·56]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·243 -->
+    <paragraphs xml:id="star-71-prop-71-243">
+        <title>*71·243</title>
+        <p>
+            <md>
+                <mrow>\vdash : R, S \in 1 \rightarrow 1 \mathpunct{.} C\text{‘}R \cap C\text{‘}S = \Lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in 1 \rightarrow 1 \qquad \text{[*70·57]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·244 -->
+    <paragraphs xml:id="star-71-prop-71-244">
+        <title>*71·244</title>
+        <p>
+            <md>
+                <mrow>\vdash : R, S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R \upharpoonright \convdom\text{‘}S \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in 1 \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*23·34} \mathpunct{.} \text{*4·4} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. x (R \mathbin{\dot\cup} S) z \mathpunct{.} y (R \mathbin{\dot\cup} S) z \mathpunct{.} \equiv : xRz \mathpunct{.} yRz \mathpunct{.} \vee \mathpunct{.} xRz \mathpunct{.} ySz \mathpunct{.} \vee \mathpunct{.} xSz \mathpunct{.} yRz \mathpunct{.} \vee \mathpunct{.} xSz \mathpunct{.} ySz \tag{1}</mrow>
+                <!-- page 433 (PDF 485) -->
+                <mrow>\amp \vdash \mathpunct{.} \text{*71·17} \mathpunct{.} \supset \vdash :. R, S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : xRz \mathpunct{.} yRz \mathpunct{.} \supset \mathpunct{.} x = y : xSz \mathpunct{.} ySz \mathpunct{.} \supset \mathpunct{.} x = y \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*33·14} \mathpunct{.} \text{*4·7} \mathpunct{.} \supset \vdash : xRz \mathpunct{.} ySz \mathpunct{.} \supset \mathpunct{.} xRz \mathpunct{.} ySz \mathpunct{.} z \in \convdom\text{‘}S \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*35·101]} \hphantom{{} \mathpunct{.} \text{*4·7} \mathpunct{.} \supset \vdash : xRz \mathpunct{.} ySz \mathpunct{.} {}} \supset \mathpunct{.} x (R \upharpoonright \convdom\text{‘}S) z \mathpunct{.} ySz \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \qquad \qquad \supset \vdash :. R \upharpoonright \convdom\text{‘}S \mathrel{\dot\subset} S \mathpunct{.} \supset : xRz \mathpunct{.} ySz \mathpunct{.} \supset \mathpunct{.} xSz \mathpunct{.} ySz \tag{4}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (4) \frac{y, x}{x, y} \mathpunct{.} \qquad \supset \vdash :. R \upharpoonright \convdom\text{‘}S \mathrel{\dot\subset} S \mathpunct{.} \supset : xSz \mathpunct{.} yRz \mathpunct{.} \supset \mathpunct{.} xSz \mathpunct{.} ySz \tag{5}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : xRz \mathpunct{.} ySz \mathpunct{.} \supset \mathpunct{.} x = y : xSz \mathpunct{.} yRz \mathpunct{.} \supset \mathpunct{.} x = y \tag{6}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (6) \mathpunct{.} \text{*4·77} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : x (R \mathbin{\dot\cup} S) z \mathpunct{.} y (R \mathbin{\dot\cup} S) z \mathpunct{.} \supset \mathpunct{.} x = y \tag{7}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (7) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \text{*71·17} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·245 -->
+    <paragraphs xml:id="star-71-prop-71-245">
+        <title>*71·245</title>
+        <p>
+            <md>
+                <mrow>\vdash : R, S \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} (\mathrm{D}\text{‘}S) \upharpoonleft R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·25 -->
+    <paragraphs xml:id="star-71-prop-71-25">
+        <title>*71·25</title>
+        <p>
+            <md>
+                <mrow>\vdash : R, S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R \mathbin{|} S \in 1 \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*71·17} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : ySx \mathpunct{.} zSx \mathpunct{.} \supset \mathpunct{.} y = z :</mrow>
+                <mrow>\amp \text{[Fact]} \hphantom{\text{*71·17} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} {}} \supset : uRy \mathpunct{.} ySx \mathpunct{.} vRz \mathpunct{.} zSx \mathpunct{.} \supset \mathpunct{.} y = z \mathpunct{.} uRy \mathpunct{.} vRz \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*13·13]} \hphantom{\text{*71·17} \mathpunct{.} \supset \vdash :. \mathrm{Hp} {}\supset : uRy \mathpunct{.} ySx \mathpunct{.} vRz \mathpunct{.} zSx \mathpunct{.} {}} \supset \mathpunct{.} uRy \mathpunct{.} vRy \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*71·17]} \hphantom{\text{*71·17} \mathpunct{.} \supset \vdash :. \mathrm{Hp} {}\supset : uRy \mathpunct{.} ySx \mathpunct{.} vRz \mathpunct{.} zSx \mathpunct{.} {}} \supset \mathpunct{.} u = v \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·3·54} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. (\exists y) \mathpunct{.} uRy \mathpunct{.} ySx : (\exists z) \mathpunct{.} vRz \mathpunct{.} zSx : \supset \mathpunct{.} u = v :.</mrow>
+                <mrow>\amp \text{[*34·1]} \supset :. u (R \mathbin{|} S) x \mathpunct{.} v (R \mathbin{|} S) x \mathpunct{.} \supset \mathpunct{.} u = v \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{*71·17} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·251 -->
+    <paragraphs xml:id="star-71-prop-71-251">
+        <title>*71·251</title>
+        <p>
+            <md>
+                <mrow>\vdash : R, S \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R \mathbin{|} S \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·252 -->
+    <paragraphs xml:id="star-71-prop-71-252">
+        <title>*71·252</title>
+        <p>
+            <md>
+                <mrow>\vdash : R, S \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R \mathbin{|} S \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            <xref ref="star-71-prop-71-25" text="custom">*71·25</xref> may also be deduced from <xref ref="star-70-prop-70-6" text="custom">*70·6</xref>, as follows:
+        </p>
+        <p>
+            <em>Alternative Dem. of *71·25.</em>
+            <!-- The dot before "⊃ ⊢" in the last line has a speck under it; read as a single point. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*53·301} \mathpunct{.} \text{*71·12} \mathpunct{.} \amp \supset \vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R\text{“}\iota\text{‘}x \in 1 \cup \iota\text{‘}\Lambda :</mrow>
+                <mrow>\text{[*52·1]} \amp \supset \vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \alpha \in 1 \mathpunct{.} \supset \mathpunct{.} R\text{“}\alpha \in 1 \cup \iota\text{‘}\Lambda :</mrow>
+                <mrow>\text{[*37·61·11·103]} \amp \supset \vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R\text{‘‘‘}1 \subset 1 \cup \iota\text{‘}\Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*70·6} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+            Similarly <xref ref="star-71-prop-71-251" text="custom">*71·251</xref> may be deduced from <xref ref="star-70-prop-70-61" text="custom">*70·61</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *71·26 -->
+    <paragraphs xml:id="star-71-prop-71-26">
+        <title>*71·26</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \gamma \in 1 \rightarrow \mathrm{Cls} \qquad \text{[*70·62]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·261 -->
+    <paragraphs xml:id="star-71-prop-71-261">
+        <title>*71·261</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \beta \upharpoonleft R \in \mathrm{Cls} \rightarrow 1 \qquad \text{[*70·63]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·27 -->
+    <paragraphs xml:id="star-71-prop-71-27">
+        <title>*71·27</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \beta \upharpoonleft R \in 1 \rightarrow \mathrm{Cls} \qquad \text{[*35·44} \mathpunct{.} \text{*71·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·271 -->
+    <paragraphs xml:id="star-71-prop-71-271">
+        <title>*71·271</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \gamma \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·28 -->
+    <paragraphs xml:id="star-71-prop-71-28">
+        <title>*71·28</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \beta \upharpoonleft R \upharpoonright \gamma \in 1 \rightarrow \mathrm{Cls} \qquad \text{[*35·442} \mathpunct{.} \text{*71·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·281 -->
+    <paragraphs xml:id="star-71-prop-71-281">
+        <title>*71·281</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \beta \upharpoonleft R \upharpoonright \gamma \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·29 -->
+    <paragraphs xml:id="star-71-prop-71-29">
+        <title>*71·29</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \beta \upharpoonleft R, R \upharpoonright \gamma, \beta \upharpoonleft R \upharpoonright \gamma \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·31 -->
+    <paragraphs xml:id="star-71-prop-71-31">
+        <title>*71·31</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} (R\text{‘}y) Ry \qquad \text{[*30·32} \mathpunct{.} \text{*71·163]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+
+    <!-- page 434 (PDF 486) -->
+    <!-- Original: *71·311 -->
+    <paragraphs xml:id="star-71-prop-71-311">
+        <title>*71·311</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} xR (\breve{R}\text{‘}x)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·312 -->
+    <paragraphs xml:id="star-71-prop-71-312">
+        <title>*71·312</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} xR (\breve{R}\text{‘}x) \mathpunct{.} (R\text{‘}y) Ry</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·32 -->
+    <paragraphs xml:id="star-71-prop-71-32">
+        <title>*71·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} \supset :. \psi (R\text{‘}y) \mathpunct{.} \equiv : (\exists x) \mathpunct{.} xRy \mathpunct{.} \psi x : \equiv : xRy \mathpunct{.} \supset_x \mathpunct{.} \psi x</mrow>
+                <mrow>\text{[*30·33} \mathpunct{.} \text{*71·163]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·321 -->
+    <paragraphs xml:id="star-71-prop-71-321">
+        <title>*71·321</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \supset :. \psi (\breve{R}\text{‘}x) \mathpunct{.} \equiv : (\exists y) \mathpunct{.} xRy \mathpunct{.} \psi y : \equiv : xRy \mathpunct{.} \supset_y \mathpunct{.} \psi y</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·33 -->
+    <paragraphs xml:id="star-71-prop-71-33">
+        <title>*71·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset :. \psi (R\text{‘}y) : \equiv : (\exists x) \mathpunct{.} xRy \mathpunct{.} \psi x : \equiv : y \in \convdom\text{‘}R : xRy \mathpunct{.} \supset_x \mathpunct{.} \psi x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*71·32} \mathpunct{.} \text{*5·32} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. y \in \convdom\text{‘}R \mathpunct{.} \psi (R\text{‘}y) \mathpunct{.} \equiv : y \in \convdom\text{‘}R : (\exists x) \mathpunct{.} xRy \mathpunct{.} \psi x :</mrow>
+                <mrow>\amp \hphantom{\vdash :: \mathrm{Hp} \mathpunct{.} \supset :. y \in \convdom\text{‘}R \mathpunct{.} \psi (R\text{‘}y) \mathpunct{.} {}} \equiv : y \in \convdom\text{‘}R : xRy \mathpunct{.} \supset_x \mathpunct{.} \psi x \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \supset \vdash : \psi (R\text{‘}y) \mathpunct{.} \supset \mathpunct{.} E!\, R\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*33·43]} \hphantom{\mathpunct{.} \supset \vdash : \psi (R\text{‘}y) \mathpunct{.} {}} \supset \mathpunct{.} y \in \convdom\text{‘}R :</mrow>
+                <mrow>\amp \text{[*4·71]} \quad \supset \vdash :. y \in \convdom\text{‘}R \mathpunct{.} \psi (R\text{‘}y) \mathpunct{.} \equiv \mathpunct{.} \psi (R\text{‘}y) \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*10·5} \mathpunct{.} \quad \supset \vdash : (\exists x) \mathpunct{.} xRy \mathpunct{.} \psi x \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} xRy \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*33·131]} \hphantom{\quad \supset \vdash : (\exists x) \mathpunct{.} xRy \mathpunct{.} \psi x \mathpunct{.} {}} \supset \mathpunct{.} y \in \convdom\text{‘}R :</mrow>
+                <mrow>\amp \text{[*4·71]} \quad \supset \vdash :. y \in \convdom\text{‘}R : (\exists x) \mathpunct{.} xRy \mathpunct{.} \psi x : \equiv \mathpunct{.} (\exists x) \mathpunct{.} xRy \mathpunct{.} \psi x \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·331 -->
+    <paragraphs xml:id="star-71-prop-71-331">
+        <title>*71·331</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset :. \psi (\breve{R}\text{‘}x) \mathpunct{.} \equiv : (\exists y) \mathpunct{.} xRy \mathpunct{.} \psi y : \equiv :</mrow>
+                <mrow>\qquad \qquad x \in \mathrm{D}\text{‘}R : xRy \mathpunct{.} \supset_y \mathpunct{.} \psi y</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·332 -->
+    <paragraphs xml:id="star-71-prop-71-332">
+        <title>*71·332</title>
+        <p>
+            <!-- The point between "ꓷ‘R" and the second "R⃗‘y" is worn and set a little low; read as a single point. -->
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : R\text{‘}y \in \alpha \mathpunct{.} \equiv \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}y \cap \alpha \mathpunct{.} \equiv \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} \overrightarrow{R}\text{‘}y \subset \alpha</mrow>
+                <mrow>\left[\text{*71·33} \dfrac{x \in \alpha}{\psi x}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·333 -->
+    <paragraphs xml:id="star-71-prop-71-333">
+        <title>*71·333</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset : \breve{R}\text{‘}x \in \alpha \mathpunct{.} \equiv \mathpunct{.} \exists ! \overleftarrow{R}\text{‘}x \cap \alpha \mathpunct{.} \equiv \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \overleftarrow{R}\text{‘}x \subset \alpha</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·34 -->
+    <paragraphs xml:id="star-71-prop-71-34">
+        <title>*71·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R = S \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} R\text{‘}y = S\text{‘}y \qquad \text{[*30·36} \mathpunct{.} \text{*71·163]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·341 -->
+    <paragraphs xml:id="star-71-prop-71-341">
+        <title>*71·341</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} R = S \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{‘}x = \breve{S}\text{‘}x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·35 -->
+    <paragraphs xml:id="star-71-prop-71-35">
+        <title>*71·35</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset :. y \in \convdom\text{‘}R \cup \convdom\text{‘}S \mathpunct{.} \supset_y \mathpunct{.} R\text{‘}y = S\text{‘}y : \equiv \mathpunct{.} R = S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line 1 ends "y ε ꓷ‘R ∪ ꓷ‘R" as printed. -->
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*21·18} \mathpunct{.} \quad \supset \vdash :. R = S \mathpunct{.} \supset : y \in \convdom\text{‘}R \cup \convdom\text{‘}S \mathpunct{.} \equiv \mathpunct{.} y \in \convdom\text{‘}R \cup \convdom\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*22·56]} \hphantom{\mathpunct{.} \quad \supset \vdash :. R = S \mathpunct{.} \supset : y \in \convdom\text{‘}R \cup \convdom\text{‘}S \mathpunct{.} {}} \equiv \mathpunct{.} y \in \convdom\text{‘}R \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*71·34} \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} R = S \mathpunct{.} \supset : y \in \convdom\text{‘}R \cup \convdom\text{‘}S \mathpunct{.} \supset_y \mathpunct{.} R\text{‘}y = S\text{‘}y \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{*33·45} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·351 -->
+    <paragraphs xml:id="star-71-prop-71-351">
+        <title>*71·351</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset :. x \in \mathrm{D}\text{‘}R \cup \mathrm{D}\text{‘}S \mathpunct{.} \supset_x \mathpunct{.} \breve{R}\text{‘}x = \breve{S}\text{‘}x : \equiv \mathpunct{.} R = S</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·352 -->
+    <paragraphs xml:id="star-71-prop-71-352">
+        <title>*71·352</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in 1 \rightarrow 1 \mathpunct{.} \supset :. y \in \convdom\text{‘}R \cup \convdom\text{‘}S \mathpunct{.} \supset_y \mathpunct{.} R\text{‘}y = S\text{‘}y : \equiv : R = S :</mrow>
+                <mrow>\qquad \qquad \equiv : x \in \mathrm{D}\text{‘}R \cup \mathrm{D}\text{‘}S \mathpunct{.} \supset_x \mathpunct{.} \breve{R}\text{‘}x = \breve{S}\text{‘}x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+
+    <!-- page 435 (PDF 487) -->
+    <!-- Original: *71·36 -->
+    <paragraphs xml:id="star-71-prop-71-36">
+        <title>*71·36</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : x = R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} xRy</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*30·4} \mathpunct{.} \text{*71·163} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. \mathrm{Hp} \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} \supset : x = R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} xRy \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*71·163} \mathpunct{.} \text{Transp} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. \mathrm{Hp} \mathpunct{.} y \mathrel{\sim\in} \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} \sim E!\, R\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*14·21.Transp]} \quad \supset \mathpunct{.} \sim (x = R\text{‘}y) \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*33·14} \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash : y \mathrel{\sim\in} \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} \sim (xRy) \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*5·21} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. \mathrm{Hp} \mathpunct{.} y \mathrel{\sim\in} \convdom\text{‘}R \mathpunct{.} \supset : x = R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} xRy \tag{4}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \text{*4·83} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·361 -->
+    <paragraphs xml:id="star-71-prop-71-361">
+        <title>*71·361</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset : y = \breve{R}\text{‘}x \mathpunct{.} \equiv \mathpunct{.} xRy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·362 -->
+    <paragraphs xml:id="star-71-prop-71-362">
+        <title>*71·362</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow 1 \mathpunct{.} \supset : x = R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} xRy \mathpunct{.} \equiv \mathpunct{.} y = \breve{R}\text{‘}x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·37 -->
+    <paragraphs xml:id="star-71-prop-71-37">
+        <title>*71·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : y \in \breve{R}\text{“}\alpha \mathpunct{.} \equiv \mathpunct{.} R\text{‘}y \in \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·33} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : R\text{‘}y \in \alpha \mathpunct{.} \amp \equiv \mathpunct{.} (\exists x) \mathpunct{.} xRy \mathpunct{.} x \in \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*37·105]} \amp \equiv \mathpunct{.} y \in \breve{R}\text{“}\alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·371 -->
+    <paragraphs xml:id="star-71-prop-71-371">
+        <title>*71·371</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset : x \in R\text{“}\alpha \mathpunct{.} \equiv \mathpunct{.} \breve{R}\text{‘}x \in \alpha</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·38 -->
+    <paragraphs xml:id="star-71-prop-71-38">
+        <title>*71·38</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}(\alpha - \beta) = \breve{R}\text{“}\alpha - \breve{R}\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·37} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : y \in \breve{R}\text{“}(\alpha - \beta) \mathpunct{.} \amp \equiv \mathpunct{.} R\text{‘}y \in \alpha - \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*22·32.*14·21]} \amp \equiv \mathpunct{.} R\text{‘}y \in \alpha \mathpunct{.} \sim (R\text{‘}y \in \beta) \mathpunct{.}</mrow>
+                <mrow>\text{[*71·37]} \amp \equiv \mathpunct{.} y \in \breve{R}\text{“}\alpha \mathpunct{.} \sim (y \in \breve{R}\text{“}\beta) \mathpunct{.}</mrow>
+                <mrow>\text{[*22·32]} \amp \equiv \mathpunct{.} y \in \breve{R}\text{“}\alpha - \breve{R}\text{“}\beta :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·381 -->
+    <paragraphs xml:id="star-71-prop-71-381">
+        <title>*71·381</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R\text{“}(\alpha - \beta) = R\text{“}\alpha - R\text{“}\beta</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·4 -->
+    <paragraphs xml:id="star-71-prop-71-4">
+        <title>*71·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R\text{“}\beta = \hat{x} \{(\exists y) \mathpunct{.} y \in \beta \mathpunct{.} x = R\text{‘}y\} \qquad \text{[*37·1} \mathpunct{.} \text{*71·36]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·401 -->
+    <paragraphs xml:id="star-71-prop-71-401">
+        <title>*71·401</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}\beta = \hat{y} \{(\exists x) \mathpunct{.} x \in \beta \mathpunct{.} y = \breve{R}\text{‘}x\}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·41 -->
+    <paragraphs xml:id="star-71-prop-71-41">
+        <title>*71·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R = \hat{x} \{(\exists y) \mathpunct{.} x = R\text{‘}y\} \qquad \text{[*33·11} \mathpunct{.} \text{*71·36]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·411 -->
+    <paragraphs xml:id="star-71-prop-71-411">
+        <title>*71·411</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}R = \hat{y} \{(\exists x) \mathpunct{.} y = \breve{R}\text{‘}x\}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·42 -->
+    <paragraphs xml:id="star-71-prop-71-42">
+        <title>*71·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \beta \subset \convdom\text{‘}R \mathpunct{.} \supset :. R\text{“}\beta \subset \alpha \mathpunct{.} \equiv : y \in \beta \mathpunct{.} \supset_y \mathpunct{.} R\text{‘}y \in \alpha</mrow>
+                <mrow>\text{[*37·61} \mathpunct{.} \text{*71·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·421 -->
+    <paragraphs xml:id="star-71-prop-71-421">
+        <title>*71·421</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \alpha \subset \mathrm{D}\text{‘}R \mathpunct{.} \supset :. \breve{R}\text{“}\alpha \subset \beta \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} \supset_x \mathpunct{.} \breve{R}\text{‘}x \in \beta</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·43 -->
+    <paragraphs xml:id="star-71-prop-71-43">
+        <title>*71·43</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} y \in \alpha \cap \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} R\text{‘}y \in R\text{“}\alpha \qquad \text{[*37·62} \mathpunct{.} \text{*71·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·431 -->
+    <paragraphs xml:id="star-71-prop-71-431">
+        <title>*71·431</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} x \in \alpha \cap \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{‘}x \in \breve{R}\text{“}\alpha</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+
+    <!-- page 436 (PDF 488) -->
+    <!-- Original: *71·44 -->
+    <paragraphs xml:id="star-71-prop-71-44">
+        <title>*71·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \alpha \subset \convdom\text{‘}R \mathpunct{.} \supset :. x \in R\text{“}\alpha \mathpunct{.} \supset_x \mathpunct{.} \psi x : \equiv : y \in \alpha \mathpunct{.} \supset_y \mathpunct{.} \psi (R\text{‘}y)</mrow>
+                <mrow>\text{[*37·63} \mathpunct{.} \text{*71·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·441 -->
+    <paragraphs xml:id="star-71-prop-71-441">
+        <title>*71·441</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \alpha \subset \mathrm{D}\text{‘}R \mathpunct{.} \supset :. y \in \breve{R}\text{“}\alpha \mathpunct{.} \supset_y \mathpunct{.} \psi y : \equiv : x \in \alpha \mathpunct{.} \supset_x \mathpunct{.} \psi (\breve{R}\text{‘}x)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·45 -->
+    <paragraphs xml:id="star-71-prop-71-45">
+        <title>*71·45</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : (\exists x) \mathpunct{.} x \in R\text{“}\alpha \mathpunct{.} \psi x \mathpunct{.} \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} \psi (R\text{‘}y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*37·64} \mathpunct{.} \text{*71·16} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. \mathrm{Hp} \mathpunct{.} \supset : (\exists x) \mathpunct{.} x \in R\text{“}(\alpha \cap \convdom\text{‘}R) \mathpunct{.} \psi x \mathpunct{.} \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \cap \convdom\text{‘}R \mathpunct{.} \psi (R\text{‘}y) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*37·26} \mathpunct{.} \quad \supset \vdash \mathpunct{.} R\text{“}(\alpha \cap \convdom\text{‘}R) = R\text{“}\alpha \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \quad \supset \vdash : y \in \alpha \mathpunct{.} \psi (R\text{‘}y) \mathpunct{.} \supset \mathpunct{.} E!\, R\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*33·43]} \hphantom{\mathpunct{.} \text{*14·21} \mathpunct{.} \quad \supset \vdash : y \in \alpha \mathpunct{.} \psi (R\text{‘}y) \mathpunct{.} {}} \supset \mathpunct{.} y \in \convdom\text{‘}R :</mrow>
+                <mrow>\amp \text{[*4·71.*22·33]} \supset \vdash : y \in \alpha \mathpunct{.} \psi (R\text{‘}y) \mathpunct{.} \equiv \mathpunct{.} y \in \alpha \cap \convdom\text{‘}R \mathpunct{.} \psi (R\text{‘}y) :</mrow>
+                <mrow>\amp \text{[*10·11·281]} \quad \supset \vdash : (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} \psi (R\text{‘}y) \mathpunct{.} \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \cap \convdom\text{‘}R \mathpunct{.} \psi (R\text{‘}y) \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·451 -->
+    <paragraphs xml:id="star-71-prop-71-451">
+        <title>*71·451</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset : (\exists y) \mathpunct{.} y \in \breve{R}\text{“}\alpha \mathpunct{.} \psi y \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} \psi (\breve{R}\text{‘}x)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·46 -->
+    <paragraphs xml:id="star-71-prop-71-46">
+        <title>*71·46</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \alpha \subset R\text{“}\beta \mathpunct{.} \supset \mathpunct{.} \alpha = R\text{“}(\breve{R}\text{“}\alpha \cap \beta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*37·26} \mathpunct{.} \supset \vdash : R\text{“}\beta = R\text{“}(\beta \cap \convdom\text{‘}R) \mathpunct{.} R\text{“}(\breve{R}\text{“}\alpha \cap \beta) = R\text{“}(\breve{R}\text{“}\alpha \cap \beta \cap \convdom\text{‘}R) \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*37·65} \mathpunct{.} \text{*71·16} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \alpha \subset R\text{“}(\beta \cap \convdom\text{‘}R) \mathpunct{.} \supset \mathpunct{.} \alpha = R\text{“}(\breve{R}\text{“}\alpha \cap \beta \cap \convdom\text{‘}R) \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·461 -->
+    <paragraphs xml:id="star-71-prop-71-461">
+        <title>*71·461</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \beta \subset \breve{R}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \beta = \breve{R}\text{“}(R\text{“}\beta \cap \alpha)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·47 -->
+    <paragraphs xml:id="star-71-prop-71-47">
+        <title>*71·47</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : \alpha \subset R\text{“}\beta \mathpunct{.} \equiv \mathpunct{.} (\exists \gamma) \mathpunct{.} \gamma \subset \beta \mathpunct{.} \alpha = R\text{“}\gamma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*71·46} \mathpunct{.} \text{*10·24} \mathpunct{.} \text{*22·43} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \alpha \subset R\text{“}\beta \mathpunct{.} \supset \mathpunct{.} (\exists \gamma) \mathpunct{.} \gamma \subset \beta \mathpunct{.} \alpha = R\text{“}\gamma \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*37·2} \mathpunct{.} \text{*10·11·23} \mathpunct{.} \qquad \supset \vdash : (\exists \gamma) \mathpunct{.} \gamma \subset \beta \mathpunct{.} \alpha = R\text{“}\gamma \mathpunct{.} \supset \mathpunct{.} \alpha \subset R\text{“}\beta \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·471 -->
+    <paragraphs xml:id="star-71-prop-71-471">
+        <title>*71·471</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset : \beta \subset \breve{R}\text{“}\alpha \mathpunct{.} \equiv \mathpunct{.} (\exists \gamma) \mathpunct{.} \gamma \subset \alpha \mathpunct{.} \beta = \breve{R}\text{“}\gamma</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·48 -->
+    <paragraphs xml:id="star-71-prop-71-48">
+        <title>*71·48</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R_{\in} = \mathrm{Cl}\text{‘}\mathrm{D}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*37·24} \mathpunct{.} \text{*60·2} \mathpunct{.} \hphantom{\text{*71·47} \mathpunct{.} \text{*60·2} \mathpunct{.} {}} \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}R_{\in} \subset \mathrm{Cl}\text{‘}\mathrm{D}\text{‘}R \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*37·25} \mathpunct{.} \text{*71·47} \mathpunct{.} \text{*60·2} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \alpha \in \mathrm{Cl}\text{‘}\mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} (\exists \gamma) \mathpunct{.} \gamma \subset \convdom\text{‘}R \mathpunct{.} \alpha = R\text{“}\gamma \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*10·5.*37·23]} \hphantom{\text{*71·47} \mathpunct{.} \text{*60·2} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \alpha \in \mathrm{Cl}\text{‘}\mathrm{D}\text{‘}R \mathpunct{.} {}} \supset \mathpunct{.} \alpha \in \mathrm{D}\text{‘}R_{\in} :</mrow>
+                <mrow>\amp \text{[Exp.*10·11·21]} \hphantom{\text{*60·2} \mathpunct{.} {}} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \mathrm{Cl}\text{‘}\mathrm{D}\text{‘}R \subset \mathrm{D}\text{‘}R_{\in} \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·481 -->
+    <paragraphs xml:id="star-71-prop-71-481">
+        <title>*71·481</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}(\breve{R})_{\in} = \mathrm{Cl}\text{‘}\convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            The following proposition is used in the theory of derivatives of a series
+            (*216·411).<!-- XREF: *216·411, in Volume II, not in this book -->
+        </p>
+    </paragraphs>
+
+
+    <!-- page 437 (PDF 489) -->
+    <!-- Original: *71·49 -->
+    <paragraphs xml:id="star-71-prop-71-49">
+        <title>*71·49</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \alpha \subset \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} R\text{‘‘‘}\mathrm{Cl}\text{‘}\alpha = \mathrm{Cl}\text{‘}R\text{“}\alpha \mathpunct{.} R\text{‘‘‘}\mathrm{Cl\,ex}\text{‘}\alpha = \mathrm{Cl\,ex}\text{‘}R\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*71·47} \mathpunct{.} \text{*60·2} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \gamma \in \mathrm{Cl}\text{‘}R\text{“}\alpha \mathpunct{.} \equiv \mathpunct{.} (\exists \beta) \mathpunct{.} \beta \subset \alpha \mathpunct{.} \gamma = R\text{“}\beta \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*37·103]} \hphantom{\mathpunct{.} \text{*60·2} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \gamma \in \mathrm{Cl}\text{‘}R\text{“}\alpha \mathpunct{.} {}} \equiv \mathpunct{.} \gamma \in R\text{‘‘‘}\mathrm{Cl}\text{‘}\alpha \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*37·43} \mathpunct{.} \qquad \supset \vdash :. \mathrm{Hp} \mathpunct{.} \beta \in \mathrm{Cl}\text{‘}\alpha \mathpunct{.} \supset : \exists ! \beta \mathpunct{.} \equiv \mathpunct{.} \exists ! R\text{“}\beta \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·491 -->
+    <paragraphs xml:id="star-71-prop-71-491">
+        <title>*71·491</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \alpha \subset \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{‘‘‘}\mathrm{Cl}\text{‘}\alpha = \mathrm{Cl}\text{‘}\breve{R}\text{“}\alpha \mathpunct{.} \breve{R}\text{‘‘‘}\mathrm{Cl\,ex}\text{‘}\alpha = \mathrm{Cl\,ex}\text{‘}\breve{R}\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is used in the theory of derivatives of a series (*216·4)<!-- XREF: *216·4, in Volume II, not in this book -->
+            and in the theory of ordinal numbers (*251·11).<!-- XREF: *251·11, in Volume II, not in this book -->
+        </p>
+    </paragraphs>
+    <!-- Original: *71·5 -->
+    <paragraphs xml:id="star-71-prop-71-5">
+        <title>*71·5</title>
+        <p>
+            <!-- A speck before the iota of "x = ῐ‘R⃗‘y"; ignored. -->
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : xRy \mathpunct{.} \equiv \mathpunct{.} x = \breve{\iota}\text{‘}\overrightarrow{R}\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·36} \mathpunct{.} \text{*30·1} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : xRy \mathpunct{.} \amp \equiv \mathpunct{.} x = (\text{℩}x) (xRy) \mathpunct{.}</mrow>
+                <mrow>\text{[*51·56.*32·13]} \amp \equiv \mathpunct{.} x = \breve{\iota}\text{‘}\overrightarrow{R}\text{‘}y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·501 -->
+    <paragraphs xml:id="star-71-prop-71-501">
+        <title>*71·501</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset : xRy \mathpunct{.} \equiv \mathpunct{.} y = \breve{\iota}\text{‘}\overleftarrow{R}\text{‘}x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·51 -->
+    <paragraphs xml:id="star-71-prop-71-51">
+        <title>*71·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} R\text{‘}y = \breve{\iota}\text{‘}\overrightarrow{R}\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*53·31} \mathpunct{.} \text{*71·163} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \iota\text{‘}R\text{‘}y = \overrightarrow{R}\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*51·51]} \amp \supset \mathpunct{.} R\text{‘}y = \breve{\iota}\text{‘}\overrightarrow{R}\text{‘}y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·511 -->
+    <paragraphs xml:id="star-71-prop-71-511">
+        <title>*71·511</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{‘}x = \breve{\iota}\text{‘}\overleftarrow{R}\text{‘}x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·52 -->
+    <paragraphs xml:id="star-71-prop-71-52">
+        <title>*71·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R\text{“}\alpha = \breve{\iota}\text{“}\overrightarrow{R}\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·1} \mathpunct{.} \quad \supset \vdash \mathpunct{.} \breve{\iota}\text{“}\overrightarrow{R}\text{“}\alpha \amp = \hat{x} \{(\exists \beta) \mathpunct{.} \beta \in \overrightarrow{R}\text{“}\alpha \mathpunct{.} x \breve{\iota} \beta\}</mrow>
+                <mrow>\text{[*51·51]} \amp = \hat{x} \{(\exists \beta) \mathpunct{.} \beta \in \overrightarrow{R}\text{“}\alpha \mathpunct{.} x = \breve{\iota}\text{‘}\beta\}</mrow>
+                <mrow>\text{[*37·7]} \amp = \hat{x} \{(\exists \beta, y) \mathpunct{.} y \in \alpha \mathpunct{.} \beta = \overrightarrow{R}\text{‘}y \mathpunct{.} x = \breve{\iota}\text{‘}\beta\}</mrow>
+                <mrow>\text{[*11·23.*13·195]} \amp = \hat{x} \{(\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} x = \breve{\iota}\text{‘}\overrightarrow{R}\text{‘}y\} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*71·5} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \breve{\iota}\text{“}\overrightarrow{R}\text{“}\alpha \amp = \hat{x} \{(\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} xRy\}</mrow>
+                <mrow>\text{[*37·1]} \amp = R\text{“}\alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·521 -->
+    <paragraphs xml:id="star-71-prop-71-521">
+        <title>*71·521</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}\alpha = \breve{\iota}\text{“}\overleftarrow{R}\text{“}\alpha</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·53 -->
+    <paragraphs xml:id="star-71-prop-71-53">
+        <title>*71·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \breve{R}\text{‘}x = \breve{R}\text{‘}y \mathpunct{.} \supset \mathpunct{.} x = y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} E!\, \breve{R}\text{‘}x \mathpunct{.} E!\, \breve{R}\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*30·32]} \amp \supset \mathpunct{.} xR (\breve{R}\text{‘}x) \mathpunct{.} yR (\breve{R}\text{‘}y) \mathpunct{.}</mrow>
+                <mrow>\text{[*14·16]} \amp \supset \mathpunct{.} xR (\breve{R}\text{‘}y) \mathpunct{.} yR (\breve{R}\text{‘}y) \mathpunct{.}</mrow>
+                <mrow>\text{[*71·17]} \amp \supset \mathpunct{.} x = y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+
+    <!-- page 438 (PDF 490) -->
+    <!-- Original: *71·531 -->
+    <paragraphs xml:id="star-71-prop-71-531">
+        <title>*71·531</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} R\text{‘}y = R\text{‘}z \mathpunct{.} \supset \mathpunct{.} y = z</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·532 -->
+    <paragraphs xml:id="star-71-prop-71-532">
+        <title>*71·532</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow 1 \mathpunct{.} \supset : R\text{‘}y = R\text{‘}z \mathpunct{.} \supset \mathpunct{.} y = z : \breve{R}\text{‘}x = \breve{R}\text{‘}y \mathpunct{.} \supset \mathpunct{.} x = y</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·54 -->
+    <paragraphs xml:id="star-71-prop-71-54">
+        <title>*71·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset :. R \in 1 \rightarrow 1 \mathpunct{.} \equiv : R\text{‘}y = R\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition and the next (<xref ref="star-71-prop-71-55" text="custom">*71·55</xref>) are very often used.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*71·36} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : (\exists x) \mathpunct{.} xRy \mathpunct{.} xRz \mathpunct{.} \equiv_{y,z} \mathpunct{.} (\exists x) \mathpunct{.} x = R\text{‘}y \mathpunct{.} x = R\text{‘}z \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*14·205]} \hphantom{\mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : (\exists x) \mathpunct{.} xRy \mathpunct{.} xRz \mathpunct{.} {}} \equiv_{y,z} \mathpunct{.} R\text{‘}y = R\text{‘}z \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. R\text{‘}y = R\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z : \equiv : (\exists x) \mathpunct{.} xRy \mathpunct{.} xRz \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z :</mrow>
+                <mrow>\amp \text{[*10·23]} \hphantom{\mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. R\text{‘}y = R\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z : {}} \equiv : xRy \mathpunct{.} xRz \mathpunct{.} \supset_{x,y,z} \mathpunct{.} y = z :</mrow>
+                <mrow>\amp \text{[*71·171]} \hphantom{\supset \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. R\text{‘}y = R\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z : {}} \equiv : R \in \mathrm{Cls} \rightarrow 1 \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*71·103} \mathpunct{.} \text{*4·73} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} R \in 1 \rightarrow 1 \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·55 -->
+    <paragraphs xml:id="star-71-prop-71-55">
+        <title>*71·55</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset :. R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \equiv : y, z \in \beta \mathpunct{.} R\text{‘}y = R\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*71·26} \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. R \upharpoonright \beta \in 1 \rightarrow \mathrm{Cls} :.</mrow>
+                <mrow>\amp \text{[*71·54]} \quad \supset :. R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \equiv : (R \upharpoonright \beta)\text{‘}y = (R \upharpoonright \beta)\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z :</mrow>
+                <mrow>\amp \text{[*35·7]} \hphantom{\quad \supset :. R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} {}} \equiv : y, z \in \beta \mathpunct{.} R\text{‘}y = R\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·56 -->
+    <paragraphs xml:id="star-71-prop-71-56">
+        <title>*71·56</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow 1 \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} \supset : R\text{‘}y = R\text{‘}z \mathpunct{.} \equiv \mathpunct{.} y = z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·532} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} R\text{‘}y = R\text{‘}z \mathpunct{.} \supset \mathpunct{.} y = z \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*71·165} \mathpunct{.} \text{*30·37} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} y = z \mathpunct{.} \supset \mathpunct{.} R\text{‘}y = R\text{‘}z \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·561 -->
+    <paragraphs xml:id="star-71-prop-71-561">
+        <title>*71·561</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow 1 \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \supset : \breve{R}\text{‘}x = \breve{R}\text{‘}y \mathpunct{.} \equiv \mathpunct{.} x = y</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·57 -->
+    <paragraphs xml:id="star-71-prop-71-57">
+        <title>*71·57</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R\text{‘}y = R\text{‘}z \mathpunct{.} \equiv_{y,z} \mathpunct{.} y = z : \equiv : R \in 1 \rightarrow 1 : (y) \mathpunct{.} E!\, R\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The point in "⊢ .(1)" of the last line has a speck beside it; read as a single point. -->
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \supset \vdash :. R\text{‘}y = R\text{‘}z \mathpunct{.} \equiv_{y,z} \mathpunct{.} y = z : \supset : R\text{‘}y = R\text{‘}y \mathpunct{.} \equiv_y \mathpunct{.} y = y :</mrow>
+                <mrow>\amp \text{[*13·15]} \hphantom{\mathpunct{.} \supset \vdash :. R\text{‘}y = R\text{‘}z \mathpunct{.} \equiv_{y,z} \mathpunct{.} y = z : {}} \supset : (y) \mathpunct{.} R\text{‘}y = R\text{‘}y :</mrow>
+                <mrow>\amp \text{[*14·28]} \hphantom{\mathpunct{.} \supset \vdash :. R\text{‘}y = R\text{‘}z \mathpunct{.} \equiv_{y,z} \mathpunct{.} y = z : {}} \supset : (y) \mathpunct{.} E!\, R\text{‘}y \tag{1}</mrow>
+                <mrow>\amp \text{[*71·166]} \hphantom{\supset \vdash :. R\text{‘}y = R\text{‘}z \mathpunct{.} \equiv_{y,z} \mathpunct{.} y = z : {}} \supset : R \in 1 \rightarrow \mathrm{Cls} \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \supset \vdash :. \mathrm{Hp} (2) \mathpunct{.} \supset : R \in 1 \rightarrow \mathrm{Cls} : R\text{‘}y = R\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z :</mrow>
+                <mrow>\amp \text{[*71·54]} \hphantom{\mathpunct{.} \supset \vdash :. \mathrm{Hp} (2) \mathpunct{.} {}} \supset : R \in 1 \rightarrow 1 \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \text{*71·56} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·571 -->
+    <paragraphs xml:id="star-71-prop-71-571">
+        <title>*71·571</title>
+        <p>
+            <md>
+                <mrow>\vdash :. y \in \beta \mathpunct{.} \supset_y \mathpunct{.} E!\, R\text{‘}y : \equiv \mathpunct{.} R \upharpoonright \beta \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \beta \subset \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The label (1) at the end of line 3 has a speck inside the bracket; read as (1). -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·16} \mathpunct{.} \supset \vdash :. R \upharpoonright \beta \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \amp \equiv : y \in \convdom\text{‘}(R \upharpoonright \beta) \mathpunct{.} \supset_y \mathpunct{.} E!\, (R \upharpoonright \beta)\text{‘}y :</mrow>
+                <mrow>\text{[*35·64·7]} \amp \equiv : y \in \beta \cap \convdom\text{‘}R \mathpunct{.} \supset_y \mathpunct{.} y \in \beta \mathpunct{.} E!\, R\text{‘}y :</mrow>
+                <mrow>\text{[*22·33.*5·3]} \amp \equiv : y \in \beta \cap \convdom\text{‘}R \mathpunct{.} \supset_y \mathpunct{.} E!\, R\text{‘}y \tag{1}</mrow>
+                <!-- page 439 (PDF 491) -->
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*22·621} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. R \upharpoonright \beta \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \beta \subset \convdom\text{‘}R \mathpunct{.} \amp \equiv : y \in \beta \cap \convdom\text{‘}R \mathpunct{.} \supset_y \mathpunct{.} E!\, R\text{‘}y : \beta \cap \convdom\text{‘}R = \beta :</mrow>
+                <mrow>\text{[*13·193]} \amp \equiv : y \in \beta \mathpunct{.} \supset_y \mathpunct{.} E!\, R\text{‘}y : \beta \cap \convdom\text{‘}R = \beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*33·43} \mathpunct{.} \supset \vdash :. y \in \beta \mathpunct{.} \supset_y \mathpunct{.} E!\, R\text{‘}y : \amp \supset \mathpunct{.} \beta \subset \convdom\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*22·621]} \amp \supset \mathpunct{.} \beta \cap \convdom\text{‘}R = \beta \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*4·71} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·572 -->
+    <paragraphs xml:id="star-71-prop-71-572">
+        <title>*71·572</title>
+        <p>
+            <md>
+                <mrow>\vdash :. y \in \beta \cap \convdom\text{‘}R \mathpunct{.} \supset_y \mathpunct{.} E!\, R\text{‘}y : \equiv \mathpunct{.} R \upharpoonright \beta \in 1 \rightarrow \mathrm{Cls}</mrow>
+                <mrow>\text{[*71·571} \mathpunct{.} \text{*35·351} \mathpunct{.} \text{*22·43]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·58 -->
+    <paragraphs xml:id="star-71-prop-71-58">
+        <title>*71·58</title>
+        <p>
+            <md>
+                <mrow>\vdash :: y, z \in \beta \mathpunct{.} \supset_{y,z} : R\text{‘}y = R\text{‘}z \mathpunct{.} \equiv \mathpunct{.} y = z :. \supset \mathpunct{.} R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \beta \subset \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \amp \supset :. y \in \beta \mathpunct{.} \supset_y : R\text{‘}y = R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} y = y :</mrow>
+                <mrow>\text{[*13·15.*14·28]} \amp \hphantom{\supset :. y \in \beta \mathpunct{.} {}} \supset_y : E!\, R\text{‘}y :.</mrow>
+                <mrow>\text{[*71·571]} \amp \supset :. R \upharpoonright \beta \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \beta \subset \convdom\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*3·26} \mathpunct{.} \text{Imp} \mathpunct{.} \text{*11·11·32} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : y, z \in \beta \mathpunct{.} R\text{‘}y = R\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z :</mrow>
+                <mrow>\text{[*35·7]} \amp \supset : (R \upharpoonright \beta)\text{‘}y = (R \upharpoonright \beta)\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z :</mrow>
+                <mrow>\text{[*71·54.(1)]} \amp \supset : R \upharpoonright \beta \in 1 \rightarrow 1 \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·59 -->
+    <paragraphs xml:id="star-71-prop-71-59">
+        <title>*71·59</title>
+        <p>
+            <md>
+                <mrow>\vdash :: y, z \in \beta \mathpunct{.} \supset_{y,z} : R\text{‘}y = R\text{‘}z \mathpunct{.} \equiv \mathpunct{.} y = z :. \equiv \mathpunct{.} R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \beta \subset \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*71·56} \mathpunct{.} \supset \vdash :: R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \supset :. y \in \convdom\text{‘}(R \upharpoonright \beta) \mathpunct{.} \supset : (R \upharpoonright \beta)\text{‘}y = (R \upharpoonright \beta)\text{‘}z \mathpunct{.} \equiv \mathpunct{.} y = z :.</mrow>
+                <mrow>\amp \text{[*35·64·7]} \hphantom{\mathpunct{.} \supset \vdash :: R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} {}} \supset :. y \in \beta \cap \convdom\text{‘}R \mathpunct{.} \supset : y, z \in \beta \mathpunct{.} R\text{‘}y = R\text{‘}z \mathpunct{.} \equiv \mathpunct{.} y = z \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*22·621} \mathpunct{.} \supset \vdash :: R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \beta \subset \convdom\text{‘}R \mathpunct{.} \supset :.</mrow>
+                <mrow>\amp \qquad \qquad \qquad \qquad \qquad \qquad y \in \beta \mathpunct{.} \supset : y, z \in \beta \mathpunct{.} R\text{‘}y = R\text{‘}z \mathpunct{.} \equiv \mathpunct{.} y = z :.</mrow>
+                <mrow>\amp \text{[*4·73]} \hphantom{\mathpunct{.} \text{*22·621} \mathpunct{.} \supset \vdash :: R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} {}} \supset :. y, z \in \beta \mathpunct{.} \supset : R\text{‘}y = R\text{‘}z \mathpunct{.} \equiv \mathpunct{.} y = z \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{*11·11·3} \mathpunct{.} \supset \vdash :: R \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \beta \subset \convdom\text{‘}R \mathpunct{.} \supset :.</mrow>
+                <mrow>\amp \qquad \qquad \qquad \qquad \qquad \qquad y, z \in \beta \mathpunct{.} \supset_{y,z} : R\text{‘}y = R\text{‘}z \mathpunct{.} \equiv \mathpunct{.} y = z \tag{3}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \text{*71·58} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The following proposition is used in the theory of selections (*80·91<!-- XREF: *80·91 in star-80, not yet transcribed; its id will be star-80-prop-80-91 -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *71·6 -->
+    <paragraphs xml:id="star-71-prop-71-6">
+        <title>*71·6</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R = \dot{s}\text{‘}\hat{P} \{(\exists y) \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} P = (R\text{‘}y) \downarrow y\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*41·11} \mathpunct{.} \text{*13·195} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash : x [\dot{s}\text{‘}\hat{P} \{(\exists y) \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} P = (R\text{‘}y) \downarrow y\}] z \mathpunct{.} \equiv \mathpunct{.}</mrow>
+                <mrow>\amp \qquad \qquad (\exists y) \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} x \{(R\text{‘}y) \downarrow y\} z \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*55·13]} \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} x = R\text{‘}y \mathpunct{.} z = y \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*13·195]} \equiv \mathpunct{.} z \in \convdom\text{‘}R \mathpunct{.} x = R\text{‘}z \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*71·36} \mathpunct{.} \text{*33·43} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : z \in \convdom\text{‘}R \mathpunct{.} x = R\text{‘}z \mathpunct{.} \equiv \mathpunct{.} xRz \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 440 (PDF 492) -->
+    <!-- Original: *71·61 -->
+    <paragraphs xml:id="star-71-prop-71-61">
+        <title>*71·61</title>
+        <p>
+            <md>
+                <mrow>\vdash : T \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} Q\text{‘‘‘}\overrightarrow{T}\text{“}(\convdom\text{‘}T \cap \alpha) = \overrightarrow{Q}\text{“}T\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*37·103·67·111} \mathpunct{.} \text{*32·12} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash : \beta \in Q\text{‘‘‘}\overrightarrow{T}\text{“}(\convdom\text{‘}T \cap \alpha) \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} x \in \convdom\text{‘}T \cap \alpha \mathpunct{.} \beta = Q\text{“}\overrightarrow{T}\text{‘}x \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} \text{*53·31} \mathpunct{.} \text{*71·16} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} x \in \convdom\text{‘}T \cap \alpha \mathpunct{.} \supset \mathpunct{.} Q\text{“}\overrightarrow{T}\text{‘}x = \overrightarrow{Q}\text{‘}T\text{‘}x \tag{2}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \beta \in Q\text{‘‘‘}\overrightarrow{T}\text{“}(\convdom\text{‘}T \cap \alpha) \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} x \in \convdom\text{‘}T \cap \alpha \mathpunct{.} \beta = \overrightarrow{Q}\text{‘}T\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*37·67.*71·16]} \hphantom{(2) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \beta \in Q\text{‘‘‘}\overrightarrow{T}\text{“}(\convdom\text{‘}T \cap \alpha) \mathpunct{.} {}} \equiv \mathpunct{.} \beta \in \overrightarrow{Q}\text{“}T\text{“}(\convdom\text{‘}T \cap \alpha) \mathpunct{.}</mrow>
+                <mrow>\amp \text{[*37·26]} \hphantom{\mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \beta \in Q\text{‘‘‘}\overrightarrow{T}\text{“}(\convdom\text{‘}T \cap \alpha) \mathpunct{.} {}} \equiv \mathpunct{.} \beta \in \overrightarrow{Q}\text{“}T\text{“}\alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·611 -->
+    <paragraphs xml:id="star-71-prop-71-611">
+        <title>*71·611</title>
+        <p>
+            <md>
+                <mrow>\vdash : T \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} Q\text{‘‘‘}\overleftarrow{T}\text{“}(\mathrm{D}\text{‘}T \cap \alpha) = \overrightarrow{Q}\text{“}\breve{T}\text{“}\alpha</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·612 -->
+    <paragraphs xml:id="star-71-prop-71-612">
+        <title>*71·612</title>
+        <p>
+            <md>
+                <mrow>\vdash : T \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \breve{Q}\text{‘‘‘}\overrightarrow{T}\text{“}(\convdom\text{‘}T \cap \alpha) = \overleftarrow{Q}\text{“}T\text{“}\alpha</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·613 -->
+    <paragraphs xml:id="star-71-prop-71-613">
+        <title>*71·613</title>
+        <p>
+            <md>
+                <mrow>\vdash : T \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \breve{Q}\text{‘‘‘}\overleftarrow{T}\text{“}(\mathrm{D}\text{‘}T \cap \alpha) = \overleftarrow{Q}\text{“}\breve{T}\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <xref ref="star-71-prop-71-613" text="custom">*71·613</xref> is used in the theory of series (*206·6),<!-- XREF: *206·6, in Volume II, not in this book --> and in the theory of
+            <q>similarity of position</q> (*272·131).<!-- XREF: *272·131, in Volume II, not in this book -->
+        </p>
+    </paragraphs>
+    <!-- Original: *71·7 -->
+    <paragraphs xml:id="star-71-prop-71-7">
+        <title>*71·7</title>
+        <p>
+            <md>
+                <mrow>\vdash :. Q \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : xP \mathbin{|} Qz \mathpunct{.} \equiv \mathpunct{.} xP (Q\text{‘}z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck over the x of "(∃y) . xPy" in the line [*10·281]; read as x. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·36} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : yQz \mathpunct{.} \equiv \mathpunct{.} y = Q\text{‘}z :</mrow>
+                <mrow>\text{[Fact]} \amp \supset : xPy \mathpunct{.} yQz \mathpunct{.} \equiv \mathpunct{.} xPy \mathpunct{.} y = Q\text{‘}z :</mrow>
+                <mrow>\text{[*10·281]} \amp \supset : (\exists y) \mathpunct{.} xPy \mathpunct{.} yQz \mathpunct{.} \equiv \mathpunct{.} (\exists y) \mathpunct{.} xPy \mathpunct{.} y = Q\text{‘}z :</mrow>
+                <mrow>\text{[*34·1.*13·195]} \amp \supset : xP \mathbin{|} Qz \mathpunct{.} \equiv \mathpunct{.} xP (Q\text{‘}z) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *71·701 -->
+    <paragraphs xml:id="star-71-prop-71-701">
+        <title>*71·701</title>
+        <p>
+            <md>
+                <mrow>\vdash :. Q \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset : xQ \mathbin{|} Pz \mathpunct{.} \equiv \mathpunct{.} (\breve{Q}\text{‘}x) Pz</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
