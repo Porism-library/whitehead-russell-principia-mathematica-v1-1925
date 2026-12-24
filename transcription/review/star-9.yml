@@ -1,0 +1,11 @@
+entry: star-9
+decisions:
+  - pdf_page: 181
+    pdf_pages: [181, 184]
+    where: "Summary, the two displays of the law of excluded middle (p. 129); p. 132, the display before 'that means'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page prints these displayed formulas inside double quotation marks, and the file keeps them as \\text{“}...\\text{”} inside the md. A q element cannot wrap or sit inside an md, and setting the formulas inline to use q would go against the page's layout, so the literal marks are the only faithful markup. Nothing changed."
+summary: "The single finding (literal quotation marks inside three displays on PDF 181 and 184) is rejected: the page prints the marks, and PreTeXt allows no q around or inside a display. The entry is unchanged."
