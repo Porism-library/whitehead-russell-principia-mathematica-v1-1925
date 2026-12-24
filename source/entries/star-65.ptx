@@ -1,8 +1,317 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *65. On the Typical Definition of Ambiguous Symbols -->
 <chapter xml:id="star-65" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*65. ON THE TYPICAL DEFINITION OF AMBIGUOUS SYMBOLS"; the star number is the chapter's label. -->
     <title>On the Typical Definition of Ambiguous Symbols</title>
-    <p>
-        Not yet transcribed (printed pages 415-417).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *64: membership \in;   -->
+    <!-- the inverted commas \text{‘}, \text{“}; the limitation signs \upharpoonleft (before R) and  -->
+    <!-- \upharpoonright (after R); the arrow of *32 \overrightarrow{R}; sg upright; \hat{z} for the -->
+    <!-- circumflexed variable.  Each numbered item after the rule on page 416 is a titled           -->
+    <!-- paragraphs element with the printed star number as its title and an xml:id                  -->
+    <!-- star-65-prop-65-NNN; PreTeXt numbers none.  The propositions restated in the Summary are    -->
+    <!-- plain paragraphs.  The labels (1) to (5) of the demonstrations are hand tags.               -->
+
+    <!-- page 415 (PDF 467) -->
+    <!-- Original: unnumbered italic heading "Summary of *65.", running to the rule on page 416 -->
+    <paragraphs xml:id="star-65-summary">
+        <title>Summary of *65</title>
+        <p>
+            In this number we are concerned with definitions and propositions in
+            which an ambiguous symbol is determined as belonging to some assigned
+            type. If <q><m>\alpha</m></q> is an ambiguous symbol representing a class (such as <m>\Lambda</m> or <m>V</m>
+            for example), <q><m>\alpha_x</m></q> is to denote what <m>\alpha</m> becomes when its members are determined
+            as belonging to the type of <m>x</m>, while <q><m>\alpha(x)</m></q> denotes what <m>\alpha</m> becomes
+            when its members are determined as belonging to the type of <m>t\text{‘}x</m>. Thus
+            <em>e.g.</em> <q><m>V_x</m></q> will be everything of the same type as <m>x</m>, <em>i.e.</em> <m>t\text{‘}x</m>; <m>V(x)</m> will be <m>t\text{‘}t\text{‘}x</m>.
+            Similarly if <q><m>R</m></q> stands for a relation of ambiguous type, such as <m>\dot\Lambda</m> or <m>\dot{V}</m>,
+            <m>R_x</m> will denote what <m>R</m> becomes when its domain is confined within the type
+            of <m>x</m>; <m>R_{(x,y)}</m> will denote what <m>R</m> becomes when its domain and converse domain
+            are confined respectively within the types of <m>x</m> and <m>y</m>; <m>R(x,y)</m> will have the
+            domain and converse domain confined respectively to the types of <m>t\text{‘}x</m> and <m>t\text{‘}y</m>;
+            with analogous meanings for <m>R(x)</m> and <m>R(x_y)</m>. Throughout this number,
+            <m>R</m> and <m>\alpha</m> do not stand for proper variables, but for typically ambiguous symbols.
+        </p>
+        <p>
+            The notations of the present number are used in the elementary parts of
+            the theory of cardinals and ordinals, <em>i.e.</em> in Part III, Section A,<!-- XREF: Part III, Section A (Volume II, not in this book) --> and in Part IV,
+            Section A.<!-- XREF: Part IV, Section A (Volume II, not in this book) --> The only <em>proposition</em>, however, which is much used, is
+        </p>
+        <!-- Original: *65·13, stated in the summary -->
+        <p>
+            *65·13.
+            <md>
+                <mrow>\vdash : \alpha = \beta_x \mathpunct{.} \equiv \mathpunct{.} \alpha = t\text{‘}x \cap \beta \mathpunct{.} \equiv \mathpunct{.} \alpha \subset t\text{‘}x \mathpunct{.} \alpha = \beta</mrow>
+            </md>
+        </p>
+        <p>
+            Here <m>\beta</m> is supposed to be a typically ambiguous symbol. The first
+            equivalence, <q><m>\alpha = \beta_x \mathpunct{.} \equiv \mathpunct{.} \alpha = t\text{‘}x \cap \beta</m>,</q> merely embodies the definition of <m>\beta_x</m>
+            (<xref ref="star-65-prop-65-01" text="custom">*65·01</xref>). It is the second equivalence that is important. Let us, for the
+            sake of illustration, put 1 in place of <m>\beta</m>. Then we are to have
+            <md>
+                <mrow>\alpha = t\text{‘}x \cap 1 \mathpunct{.} \equiv \mathpunct{.} \alpha \subset t\text{‘}x \mathpunct{.} \alpha = 1.</mrow>
+            </md>
+            (Since 1 is a class of classes, we shall have to suppose that <m>x</m> is a class.)
+            Consider <m>y \in \alpha</m>. If <m>\alpha = t\text{‘}x \cap 1</m>, <m>y \in \alpha \mathpunct{.} \equiv \mathpunct{.} y \in t\text{‘}x \mathpunct{.} y \in 1</m>. But we have <m>(y) \mathpunct{.} y \in t\text{‘}x</m>.
+            Hence <m>y \in \alpha \mathpunct{.} \equiv \mathpunct{.} y \in 1</m>, whence <m>\alpha = 1</m>. Also if <m>\alpha = t\text{‘}x \cap 1</m>, of course <m>\alpha \subset t\text{‘}x</m>.
+            Thus <m>\alpha = t\text{‘}x \cap 1 \mathpunct{.} \supset \mathpunct{.} \alpha \subset t\text{‘}x \mathpunct{.} \alpha = 1</m>. The converse implication follows from
+            *22·621.<!-- XREF: *22·621, in star-22 --> The reason for the proposition is that a symbol such as <q>1,</q> if it
+            occurs in such a proposition as <m>\alpha = t\text{‘}x \cap 1</m>, must, for significance, be determined
+            as meaning that 1 which is of the same type as <m>\alpha</m>, <em>i.e.</em> the class of all
+            unit classes which are of the same type as members of <m>\alpha</m>. And similarly,
+            when we put <m>\alpha = 1</m>, that does not mean that <m>\alpha</m> is the class of all unit classes,
+            but only that it is the class of all unit classes of the appropriate type, which,
+            <!-- page 416 (PDF 468) -->
+            if <m>\alpha \subset t\text{‘}x</m>, will be <m>t\text{‘}x \cap 1</m>. The proposition <q><m>t\text{‘}x \cap 1 = 1</m></q> is true whenever it
+            is significant, but <m>t\text{‘}x \cap 1</m> is typically definite when <m>x</m> is given, whereas 1 is
+            typically ambiguous. The use of the above proposition lies in its enabling us
+            to substitute typically definite symbols for such as are typically ambiguous.
+        </p>
+        <p>
+            Another useful proposition is
+        </p>
+        <!-- Original: *65·2, stated in the summary -->
+        <p>
+            *65·2.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{sg}\text{‘}\{R_{(x,y)}\} = \overrightarrow{R}(x_y)</mrow>
+            </md>
+        </p>
+        <p>
+            Here <m>R</m> is supposed to be a typically ambiguous symbol; the proposition
+            states that if <m>R</m> is typically defined as going from objects of type <m>x</m> to objects
+            of type <m>y</m>, then <m>\overrightarrow{R}</m> must go from objects of type <m>t\text{‘}x</m> to objects of type <m>y</m>. This
+            proposition is only used twice (*102·3<!-- XREF: *102·3, in *102 (Volume II, not in this book) --> and *154·2<!-- XREF: *154·2, in *154 (Volume II, not in this book) -->), but both uses are of great
+            importance, the one in cardinal and the other in ordinal arithmetic.
+        </p>
+        <p>
+            The only other proposition of this number which is subsequently used is
+        </p>
+        <!-- Original: *65·3, stated in the summary -->
+        <p>
+            *65·3.
+            <md>
+                <mrow>\vdash \mathpunct{.} R_\beta\text{“}\mu = (R\text{“}\mu)_\beta = R\text{“}\mu \cap t\text{‘}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is used in *102·84.<!-- XREF: *102·84, in *102 (Volume II, not in this book) -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+
+    <!-- Original: *65·01 (definition) -->
+    <paragraphs xml:id="star-65-prop-65-01">
+        <title>*65·01</title>
+        <p>
+            <md>
+                <mrow>\alpha_x = \alpha \cap t\text{‘}x \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·02 (definition) -->
+    <paragraphs xml:id="star-65-prop-65-02">
+        <title>*65·02</title>
+        <p>
+            <md>
+                <mrow>\alpha(x) = \alpha \cap t\text{‘}t\text{‘}x \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·03 (definition) -->
+    <paragraphs xml:id="star-65-prop-65-03">
+        <title>*65·03</title>
+        <p>
+            <md>
+                <mrow>R_x = (t\text{‘}x) \upharpoonleft R \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·04 (definition) -->
+    <paragraphs xml:id="star-65-prop-65-04">
+        <title>*65·04</title>
+        <p>
+            <md>
+                <mrow>R(x) = (t^{2}\text{‘}x) \upharpoonleft R \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·1 (definition) -->
+    <paragraphs xml:id="star-65-prop-65-1">
+        <title>*65·1</title>
+        <p>
+            <md>
+                <mrow>R_{(x,y)} = (t\text{‘}x) \upharpoonleft R \upharpoonright (t\text{‘}y) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·11 (definition) -->
+    <paragraphs xml:id="star-65-prop-65-11">
+        <title>*65·11</title>
+        <p>
+            <md>
+                <mrow>R(x_y) = (t^{2}\text{‘}x) \upharpoonleft R \upharpoonright (t\text{‘}y) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·12 (definition) -->
+    <paragraphs xml:id="star-65-prop-65-12">
+        <title>*65·12</title>
+        <p>
+            <md>
+                <mrow>R(x,y) = (t^{2}\text{‘}x) \upharpoonleft R \upharpoonright (t^{2}\text{‘}y) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·13 -->
+    <paragraphs xml:id="star-65-prop-65-13">
+        <title>*65·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha = \beta_x \mathpunct{.} \equiv \mathpunct{.} \alpha = t\text{‘}x \cap \beta \mathpunct{.} \equiv \mathpunct{.} \alpha \subset t\text{‘}x \mathpunct{.} \alpha = \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·2} \mathpunct{.} (\text{*65·01}) \mathpunct{.} \amp \supset \vdash : \alpha = \beta_x \mathpunct{.} \equiv \mathpunct{.} \alpha = t\text{‘}x \cap \beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*22·621} \mathpunct{.} \text{*13·13} \mathpunct{.} \amp \supset \vdash : \alpha \subset t\text{‘}x \mathpunct{.} \alpha = \beta \mathpunct{.} \supset \mathpunct{.} \alpha = t\text{‘}x \cap \beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*22·43} \mathpunct{.} \amp \supset \vdash : \alpha = t\text{‘}x \cap \beta \mathpunct{.} \supset \mathpunct{.} \alpha \subset t\text{‘}x \mathpunct{.} \alpha \subset \beta \mathpunct{.} \tag{3}</mrow>
+                <mrow>\text{[*63·13]} \amp \qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \beta \in t\text{‘}t\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*63·371·15]} \amp \qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \beta \subset t\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*22·621]} \amp \qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \beta = t\text{‘}x \cap \beta \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash : \alpha = t\text{‘}x \cap \beta \mathpunct{.} \supset \mathpunct{.} \alpha \subset t\text{‘}x \mathpunct{.} \alpha = \beta \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (5) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·14 -->
+    <paragraphs xml:id="star-65-prop-65-14">
+        <title>*65·14</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} \gamma(x) = \gamma_\alpha \qquad \text{[*63·53} \mathpunct{.} (\text{*65·01·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·15 -->
+    <!-- The y of the subscript (α, y) is broken in the print; the remains are those of an italic y. -->
+    <paragraphs xml:id="star-65-prop-65-15">
+        <title>*65·15</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} R(x) = R_\alpha \mathpunct{.} R(x_y) = R_{(\alpha,y)} \qquad \text{[*63·53} \mathpunct{.} (\text{*65·03·04·1·11})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·16 -->
+    <paragraphs xml:id="star-65-prop-65-16">
+        <title>*65·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} y \in t_0\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} R(x,y) = R(x_\beta) = R_{(\alpha,\beta)} \qquad \text{[*63·53} \mathpunct{.} (\text{*65·1·11·12})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 417 (PDF 469) -->
+    <!-- Original: *65·2 -->
+    <paragraphs xml:id="star-65-prop-65-2">
+        <title>*65·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{sg}\text{‘}\{R_{(x,y)}\} = \overrightarrow{R}(x_y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·1·23} \mathpunct{.} (\text{*65·1}) \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : \alpha\,[\mathrm{sg}\text{‘}\{R_{(x,y)}\}]\,w \mathpunct{.} \amp \equiv \mathpunct{.} \alpha = \hat{z}\{z \in t\text{‘}x \mathpunct{.} w \in t\text{‘}y \mathpunct{.} zRw\} \mathpunct{.}</mrow>
+                <mrow>\text{[*22·39.*20·42]} \amp \equiv \mathpunct{.} \alpha = t\text{‘}x \cap \hat{z}(w \in t\text{‘}y \mathpunct{.} zRw) \mathpunct{.}</mrow>
+                <mrow>\text{[*65·13]} \amp \equiv \mathpunct{.} \alpha \subset t\text{‘}x \mathpunct{.} \alpha = \hat{z}(w \in t\text{‘}y \mathpunct{.} zRw) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*20·33} \mathpunct{.} \supset \vdash :: \alpha = \hat{z}(w \in t\text{‘}y \mathpunct{.} zRw) \mathpunct{.} \amp \equiv :. z \in \alpha \mathpunct{.} \equiv_z \mathpunct{.} w \in t\text{‘}y \mathpunct{.} zRw :.</mrow>
+                <mrow>\text{[*63·108]} \amp \equiv :. w \in t\text{‘}y : z \in \alpha \mathpunct{.} \equiv_z \mathpunct{.} w \in t\text{‘}y \mathpunct{.} zRw :.</mrow>
+                <mrow>\text{[*4·73]} \amp \equiv :. w \in t\text{‘}y : z \in \alpha \mathpunct{.} \equiv_z \mathpunct{.} zRw :.</mrow>
+                <mrow>\text{[*20·33.*32·1]} \amp \equiv :. w \in t\text{‘}y \mathpunct{.} \alpha \overrightarrow{R} w \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*63·5} \mathpunct{.} \supset \vdash : \alpha\,[\mathrm{sg}\text{‘}\{R_{(x,y)}\}]\,w \mathpunct{.} \amp \equiv \mathpunct{.} \alpha \in t^{2}\text{‘}x \mathpunct{.} w \in t\text{‘}y \mathpunct{.} \alpha \overrightarrow{R} w \mathpunct{.}</mrow>
+                <mrow>\text{[*35·102.(*65·11)]} \amp \qquad\qquad\qquad\qquad\qquad \equiv \mathpunct{.} \alpha\,\{\overrightarrow{R}(x_y)\}\,w : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·21 -->
+    <paragraphs xml:id="star-65-prop-65-21">
+        <title>*65·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{(x,y)} = \{R_{(x,y)}\}_{(x,y)}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*21·2} \mathpunct{.} (\text{*65·1}) \mathpunct{.} \supset \vdash \mathpunct{.} \{R_{(x,y)}\}_{(x,y)} \amp = t\text{‘}x \upharpoonleft \{t\text{‘}x \upharpoonleft R \upharpoonright t\text{‘}y\} \upharpoonright t\text{‘}y</mrow>
+                <mrow>\text{[*35·33·34]} \amp = t\text{‘}x \upharpoonleft R \upharpoonright t\text{‘}y</mrow>
+                <mrow>\text{[(*65·1)]} \amp = R_{(x,y)} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·22 -->
+    <paragraphs xml:id="star-65-prop-65-22">
+        <title>*65·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R(x,y) = \{R(x,y)\}(x,y)</mrow>
+            </md>
+        </p>
+        <p>
+            This and the following three propositions are proved as <xref ref="star-65-prop-65-21" text="custom">*65·21</xref> is proved.
+        </p>
+    </paragraphs>
+    <!-- Original: *65·23 -->
+    <paragraphs xml:id="star-65-prop-65-23">
+        <title>*65·23</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R(x_y) = \{R(x_y)\}(x_y)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·24 -->
+    <paragraphs xml:id="star-65-prop-65-24">
+        <title>*65·24</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_x = (R_x)_x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·25 -->
+    <paragraphs xml:id="star-65-prop-65-25">
+        <title>*65·25</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R(x) = \{R(x)\}(x)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *65·3 -->
+    <paragraphs xml:id="star-65-prop-65-3">
+        <title>*65·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_\beta\text{“}\mu = (R\text{“}\mu)_\beta = R\text{“}\mu \cap t\text{‘}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·1} \mathpunct{.} (\text{*65·03}) \mathpunct{.} \supset \vdash \mathpunct{.} R_\beta\text{“}\mu \amp = \hat{x}\{(\exists y) \mathpunct{.} y \in \mu \mathpunct{.} xRy \mathpunct{.} x \in t\text{‘}\beta\}</mrow>
+                <mrow>\text{[*22·39.(*37·01)]} \amp = R\text{“}\mu \cap t\text{‘}\beta \tag{1}</mrow>
+                <mrow>\text{[(*65·01)]} \amp = (R\text{“}\mu)_\beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
