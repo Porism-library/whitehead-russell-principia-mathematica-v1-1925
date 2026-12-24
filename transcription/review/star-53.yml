@@ -1,0 +1,10 @@
+entry: star-53
+decisions:
+  - pdf_page: 405
+    where: "note after *53·17, last line of page 353"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The words and the final period match the scan. *91 and *97 are still placeholders, so XREF comments were added after *91·55 and *97·46, as for the other placeholder references in this entry."
+summary: "One finding, fixed: XREF comments added to the references *91·55 and *97·46, which point into entries that are still placeholders. The reviewer found the rest of the entry accurate."
