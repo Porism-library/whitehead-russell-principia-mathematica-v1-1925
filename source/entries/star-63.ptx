@@ -91,7 +91,7 @@
             and the types <m>t^{2}\text{‘}x, t^{3}\text{‘}x, \ldots\ t_2\text{‘}x, t_3\text{‘}x, \ldots</m> defined below.
         </p>
         <p>
-            In virtue of *20·8<!-- XREF: *20·8, in star-20 -->, we have
+            In virtue of <xref ref="star-20-prop-20-8" text="custom">*20·8</xref>, we have
             <md>
                 <mrow>\vdash : \phi a \vee \sim \phi a \mathpunct{.} \supset \mathpunct{.} \hat{x} (\phi x \vee \sim \phi x) = t\text{‘}a,</mrow>
             </md>
@@ -172,7 +172,7 @@
         </p>
         <p>
             <em>I.e.</em> if <m>x</m> either is or is not a member of <m>\alpha</m>, then the type of <m>x</m> is the type
-            which contains <m>\alpha</m>. This proposition uses *20·8<!-- XREF: *20·8, in star-20 -->.
+            which contains <m>\alpha</m>. This proposition uses <xref ref="star-20-prop-20-8" text="custom">*20·8</xref>.
         </p>
         <!-- Original: *63·13, stated in the summary -->
         <p>
@@ -214,8 +214,8 @@
             </md>
         </p>
         <p>
-            This proposition, which depends upon <xref ref="star-63-prop-63-11" text="custom">*63·11</xref>, and thence upon *20·8<!-- XREF: *20·8, in star-20 --> and
-            *13·3<!-- XREF: *13·3, in star-13 -->, and thence upon *9·14·15<!-- XREF: *9·14 and *9·15, in star-9 -->, is vital to the whole theory of types.
+            This proposition, which depends upon <xref ref="star-63-prop-63-11" text="custom">*63·11</xref>, and thence upon <xref ref="star-20-prop-20-8" text="custom">*20·8</xref> and
+            <xref ref="star-13-prop-13-3" text="custom">*13·3</xref>, and thence upon <xref ref="star-9-prop-9-14" text="custom">*9·14</xref><xref ref="star-9-prop-9-15" text="custom">·15</xref>, is vital to the whole theory of types.
         </p>
         <!-- Original: *63·32, stated in the summary -->
         <p>
@@ -766,7 +766,7 @@
             </md>
         </p>
         <p>
-            Note that the use of *10·221<!-- XREF: *10·221, in star-10 --> in the above proof depends upon the fact
+            Note that the use of <xref ref="star-10-prop-10-221" text="custom">*10·221</xref> in the above proof depends upon the fact
             that <m>x \in s\text{‘}\kappa</m> occurs both in (2) and in (3), so that these are both of the form
             <m>f(x \in s\text{‘}\kappa)</m>.
         </p>

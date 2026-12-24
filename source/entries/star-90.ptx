@@ -413,7 +413,7 @@
         </p>
         <p>
             Note that <m>I \upharpoonright C\text{‘}R</m> may be conveniently regarded as the 0th power of <m>R</m>.
-            By *50·64·65<!-- XREF: *50·64 and *50·65, in star-50 -->, when multiplied by <m>R</m> it gives <m>R</m>; also it is contained in <m>R | \breve{R}</m>,
+            By <xref ref="star-50-prop-50-64" text="custom">*50·64</xref><xref ref="star-50-prop-50-65" text="custom">·65</xref>, when multiplied by <m>R</m> it gives <m>R</m>; also it is contained in <m>R | \breve{R}</m>,
             <m>R^2 | \breve{R}^2</m>, etc. <m>I</m> has properties, as regards relational multiplication, analogous
             to those of 1 in ordinary multiplication; thus to regard <m>I \upharpoonright C\text{‘}R</m> as the 0th
             power of <m>R</m> is analogous to regarding 1 as the 0th power of <m>n</m>, where <m>n</m> is a

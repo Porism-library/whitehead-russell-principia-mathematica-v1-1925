@@ -726,7 +726,7 @@
             </md>
         </p>
         <p>
-            <xref ref="star-72-prop-72-27" text="custom">*72·27</xref> is used in *74·63·631<!-- XREF: *74·63 and *74·631, in star-74 --> and again in *163·15<!-- XREF: *163·15, in Volume II, not in this book -->.
+            <xref ref="star-72-prop-72-27" text="custom">*72·27</xref> is used in <xref ref="star-74-prop-74-63" text="custom">*74·63</xref><xref ref="star-74-prop-74-631" text="custom">·631</xref> and again in *163·15<!-- XREF: *163·15, in Volume II, not in this book -->.
         </p>
     </paragraphs>
     <!-- Original: *72·3 -->
@@ -1602,7 +1602,7 @@
             </md>
         </p>
         <p>
-            The above proposition is used in *73·62<!-- XREF: *73·62, in star-73 -->.
+            The above proposition is used in <xref ref="star-73-prop-73-62" text="custom">*73·62</xref>.
         </p>
     </paragraphs>
     <!-- Original: *72·81 -->

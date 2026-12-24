@@ -216,8 +216,8 @@
         </p>
     </paragraphs>
     <p>
-        In the above use of *10·3,<!-- XREF: *10·3, in star-10 --> <m>\phi ! x</m>, <m>\phi ! y</m>, <m>\phi ! z</m> are regarded as three different
-        functions of <m>\phi</m>, and <m>\phi</m> replaces the <m>x</m> of *10·3.<!-- XREF: *10·3, in star-10 -->
+        In the above use of <xref ref="star-10-prop-10-3" text="custom">*10·3</xref>, <m>\phi ! x</m>, <m>\phi ! y</m>, <m>\phi ! z</m> are regarded as three different
+        functions of <m>\phi</m>, and <m>\phi</m> replaces the <m>x</m> of <xref ref="star-10-prop-10-3" text="custom">*10·3</xref>.
     </p>
     <p>
         The above three propositions show that identity is reflexive (<xref ref="star-13-prop-13-15" text="custom">*13·15</xref>),
@@ -326,7 +326,7 @@
         </p>
     </paragraphs>
     <p>
-        This proposition is useful in the theory of descriptions (*14<!-- XREF: *14, in star-14 -->).
+        This proposition is useful in the theory of descriptions (<xref ref="star-14" text="custom">*14</xref>).
     </p>
 
     <!-- page 171 (PDF 223) -->
@@ -361,7 +361,7 @@
         </p>
     </paragraphs>
     <p>
-        This proposition is used in *37·65<!-- XREF: *37·65, in star-37 --> and *101·14.<!-- XREF: *101·14, in Volume II (not in this book) -->
+        This proposition is used in <xref ref="star-37-prop-37-65" text="custom">*37·65</xref> and *101·14.<!-- XREF: *101·14, in Volume II (not in this book) -->
     </p>
     <!-- Original: *13·195 -->
     <paragraphs xml:id="star-13-prop-13-195">
@@ -427,27 +427,27 @@
     </paragraphs>
     <p>
         This proposition is the analogue, for two variables, of <xref ref="star-13-prop-13-195" text="custom">*13·195</xref>. It is frequently
-        used, especially in the theory of couples (*54,<!-- XREF: *54, in star-54 --> *55,<!-- XREF: *55, in star-55 --> *56<!-- XREF: *56, in star-56 -->).
+        used, especially in the theory of couples (<xref ref="star-54" text="custom">*54</xref>, <xref ref="star-55" text="custom">*55</xref>, <xref ref="star-56" text="custom">*56</xref>).
     </p>
     <p>
         The following proposition is useful in the theory of types. Its purpose is
         to show that, if <m>a</m> is any argument for which <q><m>\phi a</m></q> is significant, <em>i.e.</em> for which
         we have <m>\phi a \vee \sim \phi a</m>, then <q><m>\phi x</m></q> is significant when, and only when, <m>x</m> is either
         <!-- page 172 (PDF 224) -->
-        identical with <m>a</m> or not identical with <m>a</m>. It follows (as will be proved in *20·81<!-- XREF: *20·81, in star-20 -->)
+        identical with <m>a</m> or not identical with <m>a</m>. It follows (as will be proved in <xref ref="star-20-prop-20-81" text="custom">*20·81</xref>)
         that, if <q><m>\phi a</m></q> and <q><m>\psi a</m></q> are both significant, the class of values of <m>x</m> for which
         <q><m>\phi x</m></q> is significant is the same as the class of those for which <q><m>\psi x</m></q> is
         significant, <em>i.e.</em> two types which have a common member are identical.
     </p>
     <p>
-        In the following proof, the chief point to observe is the use of *10·221.<!-- XREF: *10·221, in star-10 -->
+        In the following proof, the chief point to observe is the use of <xref ref="star-10-prop-10-221" text="custom">*10·221</xref>.
         There are two variables, <m>a</m> and <m>x</m>, to be identified. In the first use, we depend
         upon the fact that <m>\phi a</m> and <m>x = a</m> both occur in both (4) and (5): the occurrence
         of <m>\phi a</m> in both justifies the identification of the two <m>a</m>'s, and when these have
         been identified, the occurrence of <m>x = a</m> in both justifies the identification of
         the two <m>x</m>'s. (Unless the <m>a</m>'s had been already identified, this would not be
         legitimate, because <q><m>x = a</m></q> is typically ambiguous if neither <m>x</m> nor <m>a</m> is of
-        given type.) The second use of *10·221<!-- XREF: *10·221, in star-10 --> is justified by the fact that both <m>\phi a</m>
+        given type.) The second use of <xref ref="star-10-prop-10-221" text="custom">*10·221</xref> is justified by the fact that both <m>\phi a</m>
         and <m>\phi x</m> occur in both (2) and (6).
     </p>
     <!-- Original: *13·3 -->

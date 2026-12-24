@@ -41,7 +41,7 @@
         <md>
             <mrow>p \equiv q \mathpunct{.} \supset \mathpunct{.} fp \equiv fq.</mrow>
         </md>
-        Consequently, according to the definition *13·01<!-- XREF: *13·01 in star-13 -->,
+        Consequently, according to the definition <xref ref="star-13-prop-13-01" text="custom">*13·01</xref>,
         <md>
             <mrow>p \equiv q \mathpunct{.} \supset \mathpunct{.} p = q.</mrow>
         </md>

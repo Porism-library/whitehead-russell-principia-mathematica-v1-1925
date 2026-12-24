@@ -387,7 +387,7 @@
             <md>
                 <mrow>\text{“}\vdash :: p \vee q \mathpunct{.} \supset :. p \mathpunct{.} \vee \mathpunct{.} q \supset r : \supset \mathpunct{.} p \vee r.\text{”}</mrow>
             </md>
-            (This proposition is proved in the body of the work; it is *2·75.<!-- XREF: *2·75 in star-2 -->)  If we wish
+            (This proposition is proved in the body of the work; it is <xref ref="star-2-prop-2-75" text="custom">*2·75</xref>.)  If we wish
             to assert (what is equivalent to the above) the proposition: <q>if either <m>p</m> or <m>q</m>
             is true, and either <m>p</m> or <sq><m>q</m> implies <m>r</m></sq> is true, then either <m>p</m> or <m>r</m> is true,</q> we
             write
@@ -581,7 +581,7 @@
             function <m>\phi</m> may be), or, more generally, if <m>\phi (x, y, z, \ldots)</m> is a constituent in one
             assertion, and <m>\phi (x, u, v, \ldots)</m> is a constituent in the other.  This axiom introduces
             notions which have not yet been explained; for a fuller account, see the remarks
-            accompanying *3·03, *1·7, *1·71, and *1·72<!-- XREF: *3·03 in star-3; *1·7, *1·71, *1·72 in star-1 --> (which is the statement of this
+            accompanying <xref ref="star-3-prop-3-03" text="custom">*3·03</xref>, <xref ref="star-1-prop-1-7" text="custom">*1·7</xref>, <xref ref="star-1-prop-1-71" text="custom">*1·71</xref>, and <xref ref="star-1-prop-1-72" text="custom">*1·72</xref> (which is the statement of this
             axiom) in the body of the work, as well as the explanation of propositional
             functions and ambiguous assertion to be given shortly.
         </p>
@@ -599,11 +599,11 @@
             <md>
                 <mrow>\vdash \mathpunct{.} p \vee {\sim}p.</mrow>
             </md>
-            This is *2·11<!-- XREF: *2·11 in star-2 --> below.  We shall indicate in brackets the numbers given to the
+            This is <xref ref="star-2-prop-2-11" text="custom">*2·11</xref> below.  We shall indicate in brackets the numbers given to the
             following propositions in the body of the work.
         </p>
         <p>
-            The law of contradiction (*3·24<!-- XREF: *3·24 in star-3 -->).
+            The law of contradiction (<xref ref="star-3-prop-3-24" text="custom">*3·24</xref>).
             <md>
                 <mrow>\vdash \mathpunct{.} {\sim}(p \mathpunct{.} {\sim}p).</mrow>
             </md>
@@ -613,7 +613,7 @@
         <!-- propositions of *4 (star-4); a display cannot hold a link, so they are written -->
         <!-- as printed.                                                                     -->
         <p>
-            The law of double negation (*4·13<!-- XREF: *4·13 in star-4 -->):
+            The law of double negation (<xref ref="star-4-prop-4-13" text="custom">*4·13</xref>):
             <md>
                 <mrow>\vdash \mathpunct{.} p \equiv {\sim}({\sim}p).</mrow>
             </md>
@@ -1044,7 +1044,7 @@
                 <mrow>\text{(2)} \amp \qquad \vdash : \phi x \vee \phi y \mathpunct{.} \supset \mathpunct{.} (\exists z) \mathpunct{.} \phi z,</mrow>
             </md>
             <em>i.e.</em> if either <m>\phi x</m> is true, or <m>\phi y</m> is true, then <m>(\exists z) \mathpunct{.} \phi z</m> is true.  (On the necessity
-            for this primitive proposition, see remarks on *9·11<!-- XREF: *9·11 in star-9 --> in the body of the work.)
+            for this primitive proposition, see remarks on <xref ref="star-9-prop-9-11" text="custom">*9·11</xref> in the body of the work.)
         </p>
         <p>
             (3) If we can assert <m>\phi y</m>, where <m>y</m> is a real variable, then we can assert
@@ -1179,7 +1179,7 @@
             <md>
                 <mrow>x = y.</mrow>
             </md>
-            This will be defined (cf. *13·01<!-- XREF: *13·01 in star-13 -->), but, owing to certain difficult points involved
+            This will be defined (cf. <xref ref="star-13-prop-13-01" text="custom">*13·01</xref>), but, owing to certain difficult points involved
             in the definition, we shall here omit it (cf. <xref ref="intro-ch2" text="custom">Chapter II</xref>).  We have, of course,
             <md>
                 <mrow>\amp \vdash \mathpunct{.} x = x \quad \text{(the law of identity),}</mrow>

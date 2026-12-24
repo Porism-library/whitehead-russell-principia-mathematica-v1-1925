@@ -26,7 +26,7 @@
         one indefinable <q><m>p</m> and <m>q</m> are incompatible</q> (or, alternatively, <q><m>p</m> and <m>q</m> are
         both false</q>) for the two indefinables <q>not-<m>p</m></q> and <q><m>p</m> or <m>q</m>.</q>  This is due to
         Dr H. M. Sheffer<fn><pubtitle>Trans. Amer. Math. Soc.</pubtitle> Vol. xiv. pp. 481<mdash/>488.</fn>.  Consequentially, M. Jean Nicod<fn><articletitle>A reduction in the number of the primitive propositions of logic,</articletitle> <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> Vol. xix.</fn> showed that one
-        primitive proposition could replace the five primitive propositions *1·2·3·4·5·6.<!-- XREF: *1·2, *1·3, *1·4, *1·5, *1·6 in star-1 -->
+        primitive proposition could replace the five primitive propositions <xref ref="star-1-prop-1-2" text="custom">*1·2</xref><xref ref="star-1-prop-1-3" text="custom">·3</xref><xref ref="star-1-prop-1-4" text="custom">·4</xref><xref ref="star-1-prop-1-5" text="custom">·5</xref><xref ref="star-1-prop-1-6" text="custom">·6</xref>.
     </p>
     <p>
         From this there follows a great simplification in the building up of
@@ -39,7 +39,7 @@
         idea <q>assertion of a propositional function.</q>  On all occasions where, in
         <pubtitle>Principia Mathematica</pubtitle>, we have an asserted proposition of the form <q><m>\vdash \mathpunct{.} fx</m></q>
         or <q><m>\vdash \mathpunct{.} fp</m>,</q> this is to be taken as meaning <q><m>\vdash \mathpunct{.} (x) \mathpunct{.} fx</m></q> or <q><m>\vdash \mathpunct{.} (p) \mathpunct{.} fp</m>.</q>  Consequently
-        the primitive proposition *1·11<!-- XREF: *1·11 in star-1 --> is no longer required.  All that is
+        the primitive proposition <xref ref="star-1-prop-1-11" text="custom">*1·11</xref> is no longer required.  All that is
         necessary, in order to adapt the propositions as printed to this change, is the
         convention that, when the scope of an apparent variable is the whole of the
         asserted proposition in which it occurs, this fact will not be explicitly indicated
@@ -77,7 +77,7 @@
     </p>
     <p>
         One point in regard to which improvement is obviously desirable is the
-        axiom of reducibility (*12·1·11).<!-- XREF: *12·1 and *12·11 in star-12 -->  This axiom has a purely pragmatic justification:
+        axiom of reducibility (<xref ref="star-12-prop-12-1" text="custom">*12·1</xref><xref ref="star-12-prop-12-11" text="custom">·11</xref>).  This axiom has a purely pragmatic justification:
         it leads to the desired results, and to no others.  But clearly it is not
         the sort of axiom with which we can rest content.  On this subject, however,
         it cannot be said that a satisfactory solution is as yet obtainable.  Dr Leon
@@ -661,8 +661,8 @@
                 <mrow>\amp (\exists x) \mathpunct{.} {\sim}\phi x \mathpunct{.} \vee \mathpunct{.} \phi a \mathpunct{.} \phi b</mrow>
                 <mrow>\text{or} \qquad \amp {\sim}\phi a \vee {\sim}\phi b \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} {\sim}\phi x,</mrow>
             </md>
-            in which form it is identical with *9·11,<!-- XREF: *9·11 in star-9 --> writing <m>\phi</m> for <m>{\sim}\phi</m>.  Thus our two
-            primitive propositions are the same as *9·1<!-- XREF: *9·1 in star-9 --> and *9·11.<!-- XREF: *9·11 in star-9 -->
+            in which form it is identical with <xref ref="star-9-prop-9-11" text="custom">*9·11</xref>, writing <m>\phi</m> for <m>{\sim}\phi</m>.  Thus our two
+            primitive propositions are the same as <xref ref="star-9-prop-9-1" text="custom">*9·1</xref> and <xref ref="star-9-prop-9-11" text="custom">*9·11</xref>.
         </p>
         <p>
             For purposes of inference, we still assume that from <m>(x) \mathpunct{.} \phi x</m> and
@@ -1498,7 +1498,7 @@
             <md>
                 <mrow>g ! (\phi ! \hat{z}, x) \mathpunct{.} = \mathpunct{.} \phi ! a \supset \phi ! x.</mrow>
             </md>
-            Then <m>(\phi) \mathpunct{.} g ! (\phi ! \hat{z}, x) \mathpunct{.} = \mathpunct{.} x = a</m>, according to *13·1.<!-- XREF: *13·1 in star-13 -->
+            Then <m>(\phi) \mathpunct{.} g ! (\phi ! \hat{z}, x) \mathpunct{.} = \mathpunct{.} x = a</m>, according to <xref ref="star-13-prop-13-1" text="custom">*13·1</xref>.
             <!-- page xxxviii (PDF 44) -->
             We want to prove
             <md>
@@ -1709,16 +1709,16 @@
         </p>
         <p>
             Let us apply these considerations to Zermelo's proof of the Schröder-Bernstein
-            theorem, given in *73·8 ff.<!-- XREF: *73·8 in star-73 -->  We have a class of classes
+            theorem, given in <xref ref="star-73-prop-73-8" text="custom">*73·8</xref> ff.  We have a class of classes
             <md>
                 <mrow>\kappa = \hat{\alpha}(\alpha \subset \mathrm{D}\text{‘}R \mathpunct{.} \beta - \convdom\text{‘}R \subset \alpha \mathpunct{.} \breve{R}\text{“}\alpha \subset \alpha)</mrow>
             </md>
-            and we prove <m>p\text{‘}\kappa \in \kappa</m> (*73·81),<!-- XREF: *73·81 in star-73 --> which is admissible in the limited sense explained
+            and we prove <m>p\text{‘}\kappa \in \kappa</m> (<xref ref="star-73-prop-73-81" text="custom">*73·81</xref>), which is admissible in the limited sense explained
             above.  We then add the hypothesis
             <md>
                 <mrow>x \mathrel{{\sim}\in} (\beta - \convdom\text{‘}R) \cup \breve{R}\text{“}p\text{‘}\kappa</mrow>
             </md>
-            and proceed to prove <m>p\text{‘}\kappa - \iota\text{‘}x \in \kappa</m> (in the fourth line of the proof of *73·82).<!-- XREF: *73·82 in star-73 -->
+            and proceed to prove <m>p\text{‘}\kappa - \iota\text{‘}x \in \kappa</m> (in the fourth line of the proof of <xref ref="star-73-prop-73-82" text="custom">*73·82</xref>).
             This also is admissible in the limited sense.  But in the next line of the same
             proof we make a use of it which is not admissible, arguing from <m>p\text{‘}\kappa - \iota\text{‘}x \in \kappa</m>
             to <m>p\text{‘}\kappa \subset p\text{‘}\kappa - \iota\text{‘}x</m>, because
@@ -1760,7 +1760,7 @@
                 <mrow>\amp \qquad \qquad \qquad \supset_\alpha : x \in \beta - \convdom\text{‘}R \mathpunct{.} \vee \mathpunct{.} x \in \breve{R}\text{“}(\alpha - \iota\text{‘}x)</mrow>
                 <mrow>\amp \qquad \quad \supset :. x \in \beta - \convdom\text{‘}R : \vee : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} x \in \breve{R}\text{“}\alpha.</mrow>
             </md>
-            Hence, by *72·341,<!-- XREF: *72·341 in star-72 -->
+            Hence, by <xref ref="star-72-prop-72-341" text="custom">*72·341</xref>,
             <md>
                 <mrow>x \in p\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} x \in (\beta - \convdom\text{‘}R) \cup \breve{R}\text{“}p\text{‘}\kappa</mrow>
             </md>

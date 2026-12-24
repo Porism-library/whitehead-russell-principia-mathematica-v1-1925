@@ -858,8 +858,8 @@
     <paragraphs xml:id="star-40-prop-40-451">
         <title>*40·451</title>
         <p>
-            The following proposition is used in the proof of *94·402.
-            <!-- XREF: *94·402, in entry star-94 -->
+            The following proposition is used in the proof of <xref ref="star-94-prop-94-402" text="custom">*94·402</xref>.
+            
             <md>
                 <mrow>\vdash :. y \in \beta \mathpunct{.} \supset_y \mathpunct{.} R\text{‘}y \subset S\text{‘}y : \supset \mathpunct{.} p\text{‘}R\text{“}\beta \subset p\text{‘}S\text{“}\beta</mrow>
             </md>

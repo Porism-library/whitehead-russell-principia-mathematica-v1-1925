@@ -399,7 +399,7 @@
     <p>
         The two following propositions (<xref ref="star-14-prop-14-123" text="custom">*14·123</xref><xref ref="star-14-prop-14-124" text="custom">·124</xref>) are placed here because of
         the analogy with <xref ref="star-14-prop-14-122" text="custom">*14·122</xref>, but they are not used until we come to the theory
-        of couples (*55<!-- XREF: *55, in star-55 --> and *56<!-- XREF: *56, in star-56 -->).
+        of couples (<xref ref="star-55" text="custom">*55</xref> and <xref ref="star-56" text="custom">*56</xref>).
     </p>
     <!-- Original: *14·123 -->
     <paragraphs xml:id="star-14-prop-14-123">
@@ -872,14 +872,14 @@
         </p>
     </paragraphs>
     <p>
-        Note that in the second line of the above proof <xref ref="star-10-prop-10-5" text="custom">*10·5</xref>, not only *3·26,<!-- XREF: *3·26, in star-3 --> is
+        Note that in the second line of the above proof <xref ref="star-10-prop-10-5" text="custom">*10·5</xref>, not only <xref ref="star-3-prop-3-26" text="custom">*3·26</xref>, is
         required. For the scope of the descriptive symbol <m>(\text{℩}x) (\phi x \mathpunct{.} \psi x)</m> is the whole
         product <m>\phi \{(\text{℩}x) (\phi x \mathpunct{.} \psi x)\} \mathpunct{.} \psi \{(\text{℩}x) (\phi x \mathpunct{.} \psi x)\}</m>, so that, applying <xref ref="star-14-prop-14-1" text="custom">*14·1</xref>, the
         proposition on the right in the first line becomes
         <md>
             <mrow>(\exists b) : \phi x \mathpunct{.} \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \phi b \mathpunct{.} \psi b</mrow>
         </md>
-        which, by <xref ref="star-10-prop-10-5" text="custom">*10·5</xref> and *3·26,<!-- XREF: *3·26, in star-3 --> implies
+        which, by <xref ref="star-10-prop-10-5" text="custom">*10·5</xref> and <xref ref="star-3-prop-3-26" text="custom">*3·26</xref>, implies
         <md>
             <mrow>\amp (\exists b) : \phi x \mathpunct{.} \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \phi b,</mrow>
             <mrow>\textit{i.e.} \qquad \amp \phi \{(\text{℩}x) (\phi x \mathpunct{.} \psi x)\}.</mrow>

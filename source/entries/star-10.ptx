@@ -21,7 +21,7 @@
             The chief purpose of the propositions of this number is to extend to
             formal implications (<em>i.e.</em> to propositions of the form <m>(x) \mathpunct{.} \phi x \supset \psi x</m>) as many as
             possible of the propositions proved previously for material implications, <em>i.e.</em>
-            for propositions of the form <m>p \supset q</m>. Thus <em>e.g.</em> we have proved in *3·33<!-- XREF: *3·33 in star-3 --> that
+            for propositions of the form <m>p \supset q</m>. Thus <em>e.g.</em> we have proved in <xref ref="star-3-prop-3-33" text="custom">*3·33</xref> that
             <md>
                 <mrow>p \supset q \mathpunct{.} q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r.</mrow>
             </md>
@@ -102,9 +102,9 @@
         </p>
         <p>
             The following propositions (<xref ref="star-10-prop-10-1" text="custom">*10·1</xref>·<xref ref="star-10-prop-10-11" text="custom">11</xref>·<xref ref="star-10-prop-10-12" text="custom">12</xref>·<xref ref="star-10-prop-10-121" text="custom">121</xref>·<xref ref="star-10-prop-10-122" text="custom">122</xref>) have already been given
-            in <xref ref="star-9" text="custom">*9</xref>. <xref ref="star-10-prop-10-1" text="custom">*10·1</xref> is *9·2<!-- XREF: *9·2 in star-9 -->, <xref ref="star-10-prop-10-11" text="custom">*10·11</xref> is *9·13<!-- XREF: *9·13 in star-9 -->, <xref ref="star-10-prop-10-12" text="custom">*10·12</xref> is *9·25<!-- XREF: *9·25 in star-9 -->, <xref ref="star-10-prop-10-121" text="custom">*10·121</xref> is *9·14<!-- XREF: *9·14 in star-9 -->, and
-            <xref ref="star-10-prop-10-122" text="custom">*10·122</xref> is *9·15<!-- XREF: *9·15 in star-9 -->. These five propositions must all be taken as primitive
-            propositions in the alternative method; on the other hand, *9·1<!-- XREF: *9·1 in star-9 --> and *9·11<!-- XREF: *9·11 in star-9 --> are
+            in <xref ref="star-9" text="custom">*9</xref>. <xref ref="star-10-prop-10-1" text="custom">*10·1</xref> is <xref ref="star-9-prop-9-2" text="custom">*9·2</xref>, <xref ref="star-10-prop-10-11" text="custom">*10·11</xref> is <xref ref="star-9-prop-9-13" text="custom">*9·13</xref>, <xref ref="star-10-prop-10-12" text="custom">*10·12</xref> is <xref ref="star-9-prop-9-25" text="custom">*9·25</xref>, <xref ref="star-10-prop-10-121" text="custom">*10·121</xref> is <xref ref="star-9-prop-9-14" text="custom">*9·14</xref>, and
+            <xref ref="star-10-prop-10-122" text="custom">*10·122</xref> is <xref ref="star-9-prop-9-15" text="custom">*9·15</xref>. These five propositions must all be taken as primitive
+            propositions in the alternative method; on the other hand, <xref ref="star-9-prop-9-1" text="custom">*9·1</xref> and <xref ref="star-9-prop-9-11" text="custom">*9·11</xref> are
             not required as primitive propositions in the alternative method.
         </p>
         <p>
@@ -211,7 +211,7 @@
             <md>
                 <mrow>\vdash : {\sim}(p \mathpunct{.} q) \mathpunct{.} \equiv \mathpunct{.} p \supset {\sim}q</mrow>
             </md>
-            which results from *4·63<!-- XREF: *4·63 in star-4 --> by transposition.
+            which results from <xref ref="star-4-prop-4-63" text="custom">*4·63</xref> by transposition.
         </p>
         <p>
             Of the remaining propositions of this number, some are employed fairly
@@ -256,7 +256,7 @@
     <!-- Original: *10·11 (stated in words) -->
     <p xml:id="star-10-prop-10-11">
         *10·11. If <m>\phi y</m> is true whatever possible argument <m>y</m> may be, then <m>(x) \mathpunct{.} \phi x</m> is
-        true. [*9·13]<!-- XREF: *9·13 in star-9 -->
+        true. [<xref ref="star-9-prop-9-13" text="custom">*9·13</xref>]
     </p>
     <p>
         This proposition is, in a sense, the converse of <xref ref="star-10-prop-10-1" text="custom">*10·1</xref>. <xref ref="star-10-prop-10-1" text="custom">*10·1</xref> may be stated:
@@ -278,19 +278,19 @@
     <!-- Original: *10·121 (stated in words) -->
     <p xml:id="star-10-prop-10-121">
         *10·121. If <q><m>\phi x</m></q> is significant, then if <m>a</m> is of the same type as <m>x</m>, <q><m>\phi a</m></q> is
-        significant, and vice versa. [*9·14]<!-- XREF: *9·14 in star-9 -->
+        significant, and vice versa. [<xref ref="star-9-prop-9-14" text="custom">*9·14</xref>]
     </p>
     <p>
         It follows from this proposition that two arguments to the same function
         must be of the same type; for if <m>x</m> and <m>a</m> are arguments to <m>\phi \hat{x}</m>, <q><m>\phi x</m></q> and <q><m>\phi a</m></q>
         are significant, and therefore <m>x</m> and <m>a</m> are of the same type. Thus the above
         primitive proposition embodies the outcome of our discussion of the vicious-circle
-        paradoxes in Chapter II of the Introduction.<!-- XREF: Introduction, Chapter II (intro-ch2) -->
+        paradoxes in <xref ref="intro-ch2" text="custom">Chapter II</xref> of the Introduction.
     </p>
     <!-- Original: *10·122 (stated in words) -->
     <p xml:id="star-10-prop-10-122">
         *10·122. If, for some <m>a</m>, there is a proposition <m>\phi a</m>, then there is a function <m>\phi \hat{x}</m>,
-        and vice versa. [*9·15]<!-- XREF: *9·15 in star-9 -->
+        and vice versa. [<xref ref="star-9-prop-9-15" text="custom">*9·15</xref>]
     </p>
     <!-- Original: *10·13 (stated in words) -->
     <p xml:id="star-10-prop-10-13">
@@ -302,8 +302,8 @@
         <em>Dem.</em>
     </p>
     <p>
-        By repeated use of *9·61·62·63·131 (3)<!-- XREF: *9·61, *9·62, *9·63, *9·131 in star-9 -->, there is a function <m>{\sim}\phi \hat{x} \vee {\sim}\psi \hat{x}</m>.
-        Hence by *2·11<!-- XREF: *2·11 in star-2 --> and *3·01<!-- XREF: *3·01 in star-3 -->,
+        By repeated use of <xref ref="star-9-prop-9-61" text="custom">*9·61</xref><xref ref="star-9-prop-9-62" text="custom">·62</xref><xref ref="star-9-prop-9-63" text="custom">·63</xref><xref ref="star-9-prop-9-131" text="custom">·131</xref> (3), there is a function <m>{\sim}\phi \hat{x} \vee {\sim}\psi \hat{x}</m>.
+        Hence by <xref ref="star-2-prop-2-11" text="custom">*2·11</xref> and <xref ref="star-3-prop-3-01" text="custom">*3·01</xref>,
         <md>
             <mrow>\amp \vdash : {\sim}\phi x \vee {\sim}\psi x \mathpunct{.} \vee \mathpunct{.} \phi x \mathpunct{.} \psi x \tag{1}</mrow>
             <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*2·32} \mathpunct{.} (\text{*1·01}) \mathpunct{.} \supset \vdash :. \phi x \mathpunct{.} \supset : \psi x \mathpunct{.} \supset \mathpunct{.} \phi x \mathpunct{.} \psi x \tag{2}</mrow>
@@ -402,8 +402,8 @@
         <m>{\sim}\chi (a, b) \vee \theta a</m>. Hence, since <q><m>p \vee q</m></q> and <q><m>{\sim}p</m></q> are only significant
         when <m>p</m> and <m>q</m> are propositions, there is a proposition <m>\chi (a, b)</m>. Similarly, for
         some <m>u</m> and <m>v</m>, there are propositions <m>{\sim}fu \vee \chi (u, v)</m> and <m>\chi (u, v)</m>. Hence by
-        *9·14<!-- XREF: *9·14 in star-9 -->, <m>u</m> and <m>a</m>, <m>v</m> and <m>b</m> are respectively of the same type, and (again by *9·14<!-- XREF: *9·14 in star-9 -->)
-        there is a proposition <m>{\sim}fa \vee \chi (a, b)</m>. Hence (*9·15<!-- XREF: *9·15 in star-9 -->) there are functions
+        <xref ref="star-9-prop-9-14" text="custom">*9·14</xref>, <m>u</m> and <m>a</m>, <m>v</m> and <m>b</m> are respectively of the same type, and (again by <xref ref="star-9-prop-9-14" text="custom">*9·14</xref>)
+        there is a proposition <m>{\sim}fa \vee \chi (a, b)</m>. Hence (<xref ref="star-9-prop-9-15" text="custom">*9·15</xref>) there are functions
         <m>{\sim}\chi (a, \hat{y}) \vee \theta a</m>, <m>{\sim}fa \vee \chi (a, \hat{y})</m>, and therefore there are propositions
         <md>
             <mrow>(\exists y) \mathpunct{.} {\sim}\chi (a, y) \vee \theta a, \quad (y) \mathpunct{.} {\sim}fa \vee \chi (a, y),</mrow>
@@ -467,7 +467,7 @@
         </md>
     </p>
     <p>
-        This is *9·1<!-- XREF: *9·1 in star-9 -->. In the alternative method, the proof is as follows.
+        This is <xref ref="star-9-prop-9-1" text="custom">*9·1</xref>. In the alternative method, the proof is as follows.
     </p>
     <p>
         <em>Dem.</em>
@@ -559,7 +559,7 @@
         </md>
     </p>
     <p>
-        This is *9·21<!-- XREF: *9·21 in star-9 -->. In the alternative method, the proof is as follows.
+        This is <xref ref="star-9-prop-9-21" text="custom">*9·21</xref>. In the alternative method, the proof is as follows.
     </p>
     <p>
         <em>Dem.</em>
@@ -594,7 +594,7 @@
         </md>
     </p>
     <p>
-        This is *9·22<!-- XREF: *9·22 in star-9 -->. In the alternative method, the proof is as follows.
+        This is <xref ref="star-9-prop-9-22" text="custom">*9·22</xref>. In the alternative method, the proof is as follows.
     </p>
     <p>
         <em>Dem.</em>
@@ -778,7 +778,7 @@
         </md>
     </p>
     <p>
-        This follows immediately from *9·05·01<!-- XREF: *9·05 and *9·01 in star-9 --> and *1·01<!-- XREF: *1·01 in star-1 (star-1-prop-1-01) -->. In the alternative
+        This follows immediately from <xref ref="star-9-prop-9-05" text="custom">*9·05</xref><xref ref="star-9-prop-9-01" text="custom">·01</xref> and <xref ref="star-1-prop-1-01" text="custom">*1·01</xref>. In the alternative
         method, the proof is as follows.
     </p>
     <p>
@@ -820,7 +820,7 @@
         </md>
     </p>
     <p>
-        This follows immediately from *9·05<!-- XREF: *9·05 in star-9 -->. In the alternative method, the
+        This follows immediately from <xref ref="star-9-prop-9-05" text="custom">*9·05</xref>. In the alternative method, the
         proof is as follows.
     </p>
     <p>
@@ -908,7 +908,7 @@
         </md>
     </p>
     <p>
-        Observe that in the above proof the uses of *2·2<!-- XREF: *2·2 in star-2 --> and *1·3<!-- XREF: *1·3 in star-1 (star-1-prop-1-3) --> are only legitimate
+        Observe that in the above proof the uses of <xref ref="star-2-prop-2-2" text="custom">*2·2</xref> and <xref ref="star-1-prop-1-3" text="custom">*1·3</xref> are only legitimate
         if <m>\phi y</m> and <m>\psi y</m> have overlapping ranges of significance, for otherwise, if <m>y</m> is such
         that there is a proposition <m>\phi y</m>, it is such that there is no proposition <m>\psi y</m>, and
         conversely.
@@ -963,7 +963,7 @@
     <p>
         The propositions <xref ref="star-10-prop-10-413" text="custom">*10·413</xref>·<xref ref="star-10-prop-10-414" text="custom">414</xref> are chiefly used in cases where either <m>\chi</m> is
         replaced by <m>\phi</m> or <m>\theta</m> is replaced by <m>\psi</m>, in which case half the hypothesis becomes
-        superfluous, being true by *4·2<!-- XREF: *4·2 in star-4 -->.
+        superfluous, being true by <xref ref="star-4-prop-4-2" text="custom">*4·2</xref>.
     </p>
     <!-- Original: *10·42 -->
     <p xml:id="star-10-prop-10-42">
@@ -1090,7 +1090,7 @@
         </md>
     </p>
     <p>
-        This proposition is a lemma for *84·43<!-- XREF: *84·43 in star-84 -->.
+        This proposition is a lemma for <xref ref="star-84-prop-84-43" text="custom">*84·43</xref>.
     </p>
     <!-- Original: *10·55 -->
     <p xml:id="star-10-prop-10-55">

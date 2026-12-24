@@ -28,7 +28,7 @@
         <p>
             Like <m>\Lambda</m> and <m>\mathrm{V}</m>, 1 is ambiguous as to type: it means <q>all unit classes of
             the type in question.</q> The symbol <q><m>1 (\alpha)</m>,</q> where <m>\alpha</m> is a type, will mean <q>all
-            unit classes whose sole members belong to the type <m>\alpha</m></q> (cf. *65<!-- XREF: *65, star-65 (placeholder, printed pages 415-417) -->). Thus <em>e.g.</em>
+            unit classes whose sole members belong to the type <m>\alpha</m></q> (cf. <xref ref="star-65" text="custom">*65</xref>). Thus <em>e.g.</em>
             <q><m>\xi \in 1\ (\text{Indiv})</m></q> will mean <q><m>\xi</m> is a class consisting of one individual,</q> if <q>Indiv</q>
             stands for the class of individuals.
         </p>

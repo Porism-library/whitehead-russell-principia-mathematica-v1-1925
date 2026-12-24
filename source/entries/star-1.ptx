@@ -289,26 +289,26 @@
             The above proposition <xref ref="star-1-prop-1-11" text="custom">*1·11</xref> is used in every inference from one asserted
             propositional function to another. We will illustrate the use of this proposition
             by setting forth at length the way in which it is first used, in the proof of
-            *2·06.<!-- XREF: *2·06, in star-2 --> That proposition is
+            <xref ref="star-2-prop-2-06" text="custom">*2·06</xref>. That proposition is
             <!-- The display is printed inside quotation marks, which MathJax and LaTeX set here as text. -->
             <md>
                 <mrow>\text{“}\vdash :. p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r\text{.”}</mrow>
             </md>
-            We have already proved, in *2·05,<!-- XREF: *2·05, in star-2 --> the proposition
+            We have already proved, in <xref ref="star-2-prop-2-05" text="custom">*2·05</xref>, the proposition
             <md>
                 <mrow>\vdash :. q \supset r \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r.</mrow>
             </md>
-            It is obvious that *2·06<!-- XREF: *2·06, in star-2 --> results from *2·05<!-- XREF: *2·05, in star-2 --> by means of *2·04,<!-- XREF: *2·04, in star-2 --> which is
+            It is obvious that <xref ref="star-2-prop-2-06" text="custom">*2·06</xref> results from <xref ref="star-2-prop-2-05" text="custom">*2·05</xref> by means of <xref ref="star-2-prop-2-04" text="custom">*2·04</xref>, which is
             <md>
                 <mrow>\vdash :. p \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset : q \mathpunct{.} \supset \mathpunct{.} p \supset r.</mrow>
             </md>
             For if, in this proposition, we replace <m>p</m> by <m>q \supset r</m>, <m>q</m> by <m>p \supset q</m>, and <m>r</m> by <m>p \supset r</m>,
-            we obtain, as an instance of *2·04,<!-- XREF: *2·04, in star-2 --> the proposition
+            we obtain, as an instance of <xref ref="star-2-prop-2-04" text="custom">*2·04</xref>, the proposition
             <!-- Original: (1), printed with a comma after it -->
             <md>
                 <mrow xml:id="star-1-equation-instance">\vdash :: q \supset r \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r :. \supset :. p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r \tag*{(1),}</mrow>
             </md>
-            and here the hypothesis is asserted by *2·05.<!-- XREF: *2·05, in star-2 --> Thus our primitive proposition
+            and here the hypothesis is asserted by <xref ref="star-2-prop-2-05" text="custom">*2·05</xref>. Thus our primitive proposition
             <xref ref="star-1-prop-1-11" text="custom">*1·11</xref> enables us to assert the conclusion.
         </p>
         <!-- Original: *1·2 (primitive proposition, "Taut") -->

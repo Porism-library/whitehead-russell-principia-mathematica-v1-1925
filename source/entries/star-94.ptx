@@ -103,7 +103,7 @@
         <p>
             The only proposition of this number which is ever subsequently referred
             to is the last, <xref ref="star-94-prop-94-64" text="custom">*94·64</xref>, which, owing to the fact that the Schröder-Bernstein
-            theorem has been already proved (<xref ref="star-73-prop-73-88" text="custom">*73·88</xref>), is only used in *95·23<!-- XREF: *95·23, in star-95, not yet transcribed -->. But *95·23<!-- XREF: *95·23, in star-95, not yet transcribed -->
+            theorem has been already proved (<xref ref="star-73-prop-73-88" text="custom">*73·88</xref>), is only used in <xref ref="star-95-prop-95-23" text="custom">*95·23</xref>. But <xref ref="star-95-prop-95-23" text="custom">*95·23</xref>
             itself is never referred to again. The reader may therefore omit the reading
             of the propositions of this number (as also of <xref ref="star-95" text="custom">*95</xref>) without detriment to the
             understanding of what follows; he should, however, read the summaries.
@@ -196,7 +196,7 @@
             the figure, may be applied to <m>\mathrm{D}\text{‘}S</m>, which is thus divided into <m>s\text{‘}\mathrm{gen}\text{‘}(S | R)</m>
             and <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R)</m>. We prove in this number (<xref ref="star-94-prop-94-53" text="custom">*94·53</xref>) that, with a
             hypothesis which is part of the hypothesis of the Schröder-Bernstein
-            theorem, <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) \sm p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R)</m>; in the next number (*95·71<!-- XREF: *95·71, in star-95, not yet transcribed -->)
+            theorem, <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) \sm p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R)</m>; in the next number (<xref ref="star-95-prop-95-71" text="custom">*95·71</xref>)
             we prove that with the hypothesis of the Schröder-Bernstein theorem,
             <m>s\text{‘}\mathrm{gen}\text{‘}(R | S) \sm s\text{‘}\mathrm{gen}\text{‘}(S | R)</m>. Hence by addition, <m>\mathrm{D}\text{‘}R \sm \mathrm{D}\text{‘}S</m>.
         </p>

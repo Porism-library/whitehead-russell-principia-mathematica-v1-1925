@@ -281,7 +281,7 @@
         </p>
         <p>
             The above proposition and the next are both used in connection with
-            mathematical induction (*91·55<!-- XREF: *91·55, in star-91 (placeholder, printed pages 558-572) --> and *97·46<!-- XREF: *97·46, in star-97 (placeholder, printed pages 623-634) --> respectively).
+            mathematical induction (<xref ref="star-91-prop-91-55" text="custom">*91·55</xref> and <xref ref="star-97-prop-97-46" text="custom">*97·46</xref> respectively).
         </p>
     </paragraphs>
 
@@ -325,7 +325,7 @@
         </p>
         <p>
             This proposition requires, for significance, that <m>\kappa</m> should be a class of
-            classes. It is used in *88·47<!-- XREF: *88·47, in star-88 (placeholder, printed pages 536-542) -->, in the number on the existence of selections
+            classes. It is used in <xref ref="star-88-prop-88-47" text="custom">*88·47</xref>, in the number on the existence of selections
             and the multiplicative axiom.
         </p>
         <p>
@@ -468,7 +468,7 @@
             next above that of the <m>\Lambda</m> in <q><m>\kappa = \iota\text{‘}\Lambda</m>.</q>
         </p>
         <p>
-            The following proposition is used in the theory of selections (*83·731<!-- XREF: *83·731, in star-83 (placeholder, printed pages 508-516) -->).
+            The following proposition is used in the theory of selections (<xref ref="star-83-prop-83-731" text="custom">*83·731</xref>).
         </p>
     </paragraphs>
     <!-- Original: *53·25 -->
@@ -844,7 +844,7 @@
             </md>
         </p>
         <p>
-            The two following propositions are used in *70·12<!-- XREF: *70·12, in star-70 (placeholder, printed pages 420-425) -->.
+            The two following propositions are used in <xref ref="star-70-prop-70-12" text="custom">*70·12</xref>.
         </p>
     </paragraphs>
     <!-- Original: *53·62 -->

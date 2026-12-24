@@ -37,9 +37,9 @@
         </p>
         <p>
             Again, when two different sets of symbols express the same proposition in
-            virtue of a definition, say *1·01<!-- XREF: *1·01 in star-1 -->, and one of these, which we will call (1), has
+            virtue of a definition, say <xref ref="star-1-prop-1-01" text="custom">*1·01</xref>, and one of these, which we will call (1), has
             been asserted, the assertion of the other is made by writing <q><m>[(1) \mathpunct{.} (\text{*1·01})]</m></q>
-            before it, meaning that, in virtue of *1·01<!-- XREF: *1·01 in star-1 -->, the new set of symbols asserts the
+            before it, meaning that, in virtue of <xref ref="star-1-prop-1-01" text="custom">*1·01</xref>, the new set of symbols asserts the
             same proposition as was asserted in (1). A reference to a definition is distinguished
             from a reference to a previous proposition by being enclosed in
             round brackets.
@@ -137,7 +137,7 @@
         <p>
             <em>I.e.</em> any proposition implies itself. This is called the <q>principle of identity</q>
             and referred to as <q>Id.</q> It is not the same as the <q>law of identity</q> (<q><m>x</m> is
-            identical with <m>x</m></q>), but the law of identity is inferred from it (cf. *13·15<!-- XREF: *13·15 in star-13 -->).
+            identical with <m>x</m></q>), but the law of identity is inferred from it (cf. <xref ref="star-13-prop-13-15" text="custom">*13·15</xref>).
         </p>
         <p>
             <md>
@@ -247,10 +247,10 @@
     </p>
     <p>
         In the last line of this proof, <q><m>(1) \mathpunct{.} (2) \mathpunct{.} \text{*1·11}</m></q> means that we are
-        inferring in accordance with *1·11<!-- XREF: *1·11 in star-1 -->, having before us a proposition, namely
+        inferring in accordance with <xref ref="star-1-prop-1-11" text="custom">*1·11</xref>, having before us a proposition, namely
         <m>p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r</m>, which, by (1), is implied by <m>q \supset r \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r</m>,
         which, by (2), is true. In general, in such cases, we shall omit the reference
-        to *1·11<!-- XREF: *1·11 in star-1 -->.
+        to <xref ref="star-1-prop-1-11" text="custom">*1·11</xref>.
     </p>
     <!-- page 101 (PDF 153) -->
     <p>
@@ -266,7 +266,7 @@
     </p>
     <p>
         Here we put nothing beyond <q><m>\text{*1·3}\,\frac{p}{q}</m>,</q> because the proposition to be
-        proved is what *1·3<!-- XREF: *1·3 in star-1 --> becomes when <m>p</m> is written in place of <m>q</m>.
+        proved is what <xref ref="star-1-prop-1-3" text="custom">*1·3</xref> becomes when <m>p</m> is written in place of <m>q</m>.
     </p>
     <!-- Original: *2·08 -->
     <p xml:id="star-2-prop-2-08">
@@ -408,7 +408,7 @@
             <mrow>\amp [\text{etc.}] \amp\amp \phantom{\text{“}}\vdash \mathpunct{.} p_2\text{,”}</mrow>
         </md>
         where <q>etc.</q> will be a reference to the previous propositions in virtue of which
-        the implication <q><m>p_1 \supset p_2</m></q> holds. This form embodies the use of *1·11<!-- XREF: *1·11 in star-1 --> or *1·1<!-- XREF: *1·1 in star-1 -->,
+        the implication <q><m>p_1 \supset p_2</m></q> holds. This form embodies the use of <xref ref="star-1-prop-1-11" text="custom">*1·11</xref> or <xref ref="star-1-prop-1-1" text="custom">*1·1</xref>,
         and makes many proofs at once shorter and easier to follow. It is used in the
         first two lines of the following proof.
     </p>

@@ -81,9 +81,9 @@
             to elementary propositions, and the <m>p</m>, <m>q</m>, <m>r</m> of <xref ref="star-1" text="custom">*1</xref><mdash/><xref ref="star-5" text="custom">*5</xref> are therefore necessarily
             elementary propositions, it is possible to obtain definitions of the negation and
             disjunction of first-order propositions, and proofs of the analogues, for
-            first-order propositions, of the primitive propositions *1·2<mdash/>·6<!-- XREF: *1·2 to *1·6 in star-1 -->. (*1·1 and *1·11<!-- XREF: *1·1, *1·11 in star-1 -->
+            first-order propositions, of the primitive propositions *1·2<mdash/>·6<!-- XREF: *1·2 to *1·6 in star-1 -->. (<xref ref="star-1-prop-1-1" text="custom">*1·1</xref> and <xref ref="star-1-prop-1-11" text="custom">*1·11</xref>
             have to be assumed afresh for first-order propositions, and the analogues of
-            *1·7·71·72<!-- XREF: *1·7, *1·71, *1·72 in star-1 --> require a fresh treatment.) It follows that the analogues of the
+            <xref ref="star-1-prop-1-7" text="custom">*1·7</xref><xref ref="star-1-prop-1-71" text="custom">·71</xref><xref ref="star-1-prop-1-72" text="custom">·72</xref> require a fresh treatment.) It follows that the analogues of the
             propositions of <xref ref="star-2" text="custom">*2</xref><mdash/><xref ref="star-5" text="custom">*5</xref> follow by merely repeating previous proofs. It follows
             also that the theory of deduction can be extended from first-order propositions
             to such as contain two apparent variables, by merely repeating the process
@@ -327,7 +327,7 @@
         </p>
         <p>
             The second of the above primitive propositions is only used once, in
-            proving <m>(\exists z) \mathpunct{.} \phi z \mathpunct{.} \vee \mathpunct{.} (\exists z) \mathpunct{.} \phi z : \supset \mathpunct{.} (\exists z) \mathpunct{.} \phi z</m>, which is the analogue of *1·2<!-- XREF: *1·2 in star-1 -->
+            proving <m>(\exists z) \mathpunct{.} \phi z \mathpunct{.} \vee \mathpunct{.} (\exists z) \mathpunct{.} \phi z : \supset \mathpunct{.} (\exists z) \mathpunct{.} \phi z</m>, which is the analogue of <xref ref="star-1-prop-1-2" text="custom">*1·2</xref>
             (namely <m>p \vee p \mathpunct{.} \supset \mathpunct{.} p</m>) when <m>p</m> is replaced by <m>(\exists z) \mathpunct{.} \phi z</m>. The effect of this
             primitive proposition is to emphasize the ambiguity of the <m>z</m> required in order
             to secure <m>(\exists z) \mathpunct{.} \phi z</m>. We have, of course, in virtue of <xref ref="star-9-prop-9-1" text="custom">*9·1</xref>,
@@ -336,8 +336,8 @@
             </md>
             But if we try to infer from these that <m>\phi x \vee \phi y \mathpunct{.} \supset \mathpunct{.} (\exists z) \mathpunct{.} \phi z</m>, we must use the
             proposition <m>q \supset p \mathpunct{.} r \supset p \mathpunct{.} \supset \mathpunct{.} q \vee r \supset p</m>, where <m>p</m> is <m>(\exists z) \mathpunct{.} \phi z</m>. Now it will be
-            found, on referring to *4·77<!-- XREF: *4·77 in star-4 --> and the propositions used in its proof, that this
-            proposition depends upon *1·2<!-- XREF: *1·2 in star-1 -->, <em>i.e.</em> <m>p \vee p \mathpunct{.} \supset \mathpunct{.} p</m>. Hence it cannot be used by
+            found, on referring to <xref ref="star-4-prop-4-77" text="custom">*4·77</xref> and the propositions used in its proof, that this
+            proposition depends upon <xref ref="star-1-prop-1-2" text="custom">*1·2</xref>, <em>i.e.</em> <m>p \vee p \mathpunct{.} \supset \mathpunct{.} p</m>. Hence it cannot be used by
             us to prove <m>(\exists x) \mathpunct{.} \phi x \mathpunct{.} \vee \mathpunct{.} (\exists x) \mathpunct{.} \phi x : \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</m>, and thus we are compelled
             to assume the primitive proposition <xref ref="star-9-prop-9-11" text="custom">*9·11</xref>.
         </p>
@@ -346,7 +346,7 @@
             propositions containing apparent variables, as opposed to implication. First, we have,
             <!-- page 132 (PDF 184) -->
             for the new meaning of implication resulting from the above definitions of
-            negation and disjunction, the analogue of *1·1<!-- XREF: *1·1 in star-1 -->, namely
+            negation and disjunction, the analogue of <xref ref="star-1-prop-1-1" text="custom">*1·1</xref>, namely
         </p>
         <!-- Original: *9·12 (primitive proposition, stated in words) -->
         <p xml:id="star-9-prop-9-12">
@@ -354,7 +354,7 @@
         </p>
         <p>
             That is to say, given <q><m>\vdash \mathpunct{.} p</m></q> and <q><m>\vdash \mathpunct{.} p \supset q</m>,</q> we may proceed to <q><m>\vdash \mathpunct{.} q</m>,</q>
-            even when the propositions <m>p</m> and <m>q</m> are not elementary. Also, as in *1·11<!-- XREF: *1·11 in star-1 -->, we
+            even when the propositions <m>p</m> and <m>q</m> are not elementary. Also, as in <xref ref="star-1-prop-1-11" text="custom">*1·11</xref>, we
             may proceed from <q><m>\vdash \mathpunct{.} \phi x</m></q> and <q><m>\vdash \mathpunct{.} \phi x \supset \psi x</m></q> to <q><m>\vdash \mathpunct{.} \psi x</m>,</q> where <m>x</m> is a real
             variable, and <m>\phi</m> and <m>\psi</m> are not necessarily elementary functions. It is in this
             latter form that the axiom is usually needed. It is to be assumed for functions
@@ -431,7 +431,7 @@
     <!-- Original: *9·14 (primitive proposition, stated in words) -->
     <p xml:id="star-9-prop-9-14">
         *9·14. If <q><m>\phi x</m></q> is significant, then if <m>x</m> is of the same type as <m>a</m>, <q><m>\phi a</m></q> is
-        significant, and vice versa. Pp. (Cf. note on *10·121, p. 140.)<!-- XREF: *10·121 in star-10 (xml:id star-10-prop-10-121); page 140 (PDF 192), the note after it -->
+        significant, and vice versa. Pp. (Cf. note on <xref ref="star-10-prop-10-121" text="custom">*10·121</xref>, p. 140.)<!-- XREF: page 140 (PDF 192), the note after it -->
     </p>
     <!-- Original: *9·15 (primitive proposition, stated in words) -->
     <p xml:id="star-9-prop-9-15">
@@ -479,7 +479,7 @@
         A similar method of using <xref ref="star-9-prop-9-1" text="custom">*9·1</xref> is employed in most of the following proofs.
     </p>
     <p>
-        *1·11<!-- XREF: *1·11 in star-1 --> is used, as in the third line of the above proof, in almost all steps
+        <xref ref="star-1-prop-1-11" text="custom">*1·11</xref> is used, as in the third line of the above proof, in almost all steps
         except such as are mere applications of definitions. Hence it will not be
         <!-- page 134 (PDF 186) -->
         further referred to, unless in cases where its employment is obscure or specially

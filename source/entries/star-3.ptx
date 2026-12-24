@@ -42,7 +42,7 @@
         <p>
             When we are given two asserted propositional functions <q><m>\vdash \mathpunct{.} \phi x</m></q> and
             <q><m>\vdash \mathpunct{.} \psi x</m>,</q> we shall have <q><m>\vdash \mathpunct{.} \phi x \mathpunct{.} \psi x</m></q> whenever <m>\phi</m> and <m>\psi</m> take arguments of
-            the same type. This will be proved for any functions in *9<!-- XREF: *9 in star-9 -->; for the present,
+            the same type. This will be proved for any functions in <xref ref="star-9" text="custom">*9</xref>; for the present,
             we are confined to <em>elementary</em> propositional functions of elementary
             propositions. In this case, the result is proved as follows:
         </p>
@@ -273,7 +273,7 @@
     </p>
     <p>
         This is one form of the commutative law for logical multiplication. A
-        more complete form is given in *4·3<!-- XREF: *4·3 in star-4 -->.
+        more complete form is given in <xref ref="star-4-prop-4-3" text="custom">*4·3</xref>.
     </p>
     <p>
         <em>Dem.</em>

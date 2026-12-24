@@ -30,7 +30,7 @@
             number of ways of choosing one member out of each class belonging to <m>\overrightarrow{P}\text{“}\kappa</m>.
             It should be remembered that when <m>P \upharpoonright \kappa</m> is many-one, <m>\overrightarrow{P}\text{“}\kappa</m> is a class of
             mutually exclusive classes, <em>i.e.</em> no two different members of <m>\overrightarrow{P}\text{“}\kappa</m> have any
-            common member. This follows immediately from *71·181<!-- XREF: *71·181, in star-71 -->.
+            common member. This follows immediately from <xref ref="star-71-prop-71-181" text="custom">*71·181</xref>.
         </p>
         <p>
             As explained in the <xref ref="part-2-section-d" text="custom">introduction to this section</xref>, the propositions of this
