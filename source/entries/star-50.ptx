@@ -1,8 +1,910 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *50. Identity and Diversity as Relations -->
 <chapter xml:id="star-50" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*50. IDENTITY AND DIVERSITY AS RELATIONS"; -->
+    <!-- the star number is the chapter's label. -->
     <title>Identity and Diversity as Relations</title>
+    <!-- Notation, after transcription/conventions.md and the house style of *41 and *43: identity I and   -->
+    <!-- diversity J (italic capitals); \dot{-} for the dotted minus of 50·02; the relation signs           -->
+    <!-- \mathrel{\dot\subset}, \mathbin{\dot\cap}, \dot\Lambda, \dot\exists; converse \breve{R};           -->
+    <!-- \alpha \upharpoonleft R and R \upharpoonright \alpha; the Cartesian product \alpha \uparrow \beta;    -->
+    <!-- J \fieldlim \mathrm{Cls}; the relative product R | S and the double bar R \Vert S; the relations of -->
+    <!-- *38 written R | and | R; domain \mathrm{D}, converse domain \convdom, field C; upright V for the   -->
+    <!-- universal class; x \neq y for the old not-equal sign (= with a vertical stroke).  Each numbered    -->
+    <!-- definition or proposition after the rule on page 334 is a titled paragraphs element with the       -->
+    <!-- printed star number as its title and an xml:id star-50-prop-50-NNN; PreTeXt numbers none.  The      -->
+    <!-- propositions restated in the Summary are plain paragraphs.  The labels (1), (2) of the             -->
+    <!-- demonstrations are hand tags.                                                                       -->
+
+    <!-- page 333 (PDF 385) -->
+    <!-- Original: unnumbered italic heading "Summary of *50.", running to the rule on page 334 -->
+    <paragraphs xml:id="star-50-summary">
+        <title>Summary of *50</title>
+        <p>
+            The purpose of the present number is primarily notational. For notational
+            reasons, we must be able to express identity and diversity as relations, and not
+            merely as propositional functions, <em>i.e.</em> we require a notation for <m>\hat{x}\hat{y}\,(x = y)</m> and
+            <m>\hat{x}\hat{y}\,(x \neq y)</m>. We therefore put
+            <md>
+                <mrow>I \amp = \hat{x}\hat{y}\,(x = y) \qquad \text{Df,}</mrow>
+                <mrow>J \amp = \dot{-} I \qquad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            In spite of the fact that diversity is merely the negation of identity, the
+            kinds of propositions that employ diversity are quite different from the kinds
+            that employ identity. Identity as a relation is required, to begin with, in the
+            theory of unit classes, which is our reason for treating of it at this stage. It
+            is next required, constantly, in the theory of mathematical induction (<xref ref="part-2-section-e" text="custom">Part II,
+            Section E</xref>). It is required also in showing that cardinal and ordinal similarity
+            are reflexive. These are its principal uses.
+        </p>
+        <p>
+            Diversity, on the other hand, is required almost exclusively in the theory
+            of series (Part V<!-- XREF: Part V, Volume II, not in this book -->), and the first number in that theory will be devoted to
+            diversity. Until that stage, diversity will seldom be referred to, with one
+            important exception, namely in proving the associative law of multiplication
+            in relation-arithmetic (*174<!-- XREF: *174, Volume II, not in this book -->).
+        </p>
+        <p>
+            The most important propositions on identity in the present number are the
+            following:
+        </p>
+        <!-- Original: *50·16, stated in the summary -->
+        <p>
+            *50·16.
+            <md>
+                <mrow>\vdash \mathpunct{.} I\text{“}\alpha = \alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *50·4, stated in the summary -->
+        <p>
+            *50·4.
+            <md>
+                <mrow>\vdash \mathpunct{.} R | I = I | R = R</mrow>
+            </md>
+        </p>
+        <!-- Original: *50·5, stated in the summary -->
+        <p>
+            *50·5.
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \upharpoonleft I = I \upharpoonright \alpha = \alpha \upharpoonleft I \upharpoonright \alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *50·51, stated in the summary -->
+        <p>
+            *50·51.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{‘}(\alpha \upharpoonleft I) = \alpha \upharpoonleft I</mrow>
+            </md>
+        </p>
+        <!-- Original: *50·52, stated in the summary -->
+        <p>
+            *50·52.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}(\alpha \upharpoonleft I) = \convdom\text{‘}(\alpha \upharpoonleft I) = C\text{‘}(\alpha \upharpoonleft I) = \alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *50·62, stated in the summary -->
+        <p>
+            *50·62.
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \subset \alpha \mathpunct{.} \supset \mathpunct{.} R | (I \upharpoonright \alpha) = R</mrow>
+            </md>
+        </p>
+        <!-- Original: *50·63, stated in the summary -->
+        <p>
+            *50·63.
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \subset \alpha \mathpunct{.} \supset \mathpunct{.} I \upharpoonright \alpha | R = R</mrow>
+            </md>
+        </p>
+        <p>
+            The most important propositions on diversity in the present number are
+            the following:
+        </p>
+        <!-- Original: *50·23, stated in the summary -->
+        <p>
+            *50·23.
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} \breve{R} \mathrel{\dot\subset} J</mrow>
+            </md>
+        </p>
+        <!-- Original: *50·24, stated in the summary -->
+        <p>
+            *50·24.
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} (x) \mathpunct{.} \sim (xRx)</mrow>
+            </md>
+        </p>
+        <!-- Original: *50·43, stated in the summary -->
+        <p>
+            *50·43.
+            <md>
+                <mrow>\vdash : R^2 \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda</mrow>
+            </md>
+        </p>
+        <!-- Original: *50·45, stated in the summary -->
+        <p>
+            *50·45.
+            <md>
+                <mrow>\vdash : R^2 \mathrel{\dot\subset} J \mathpunct{.} \supset \mathpunct{.} R \mathrel{\dot\subset} J</mrow>
+            </md>
+        </p>
+        <!-- Original: *50·47, stated in the summary -->
+        <p>
+            *50·47.
+            <md>
+                <mrow>\vdash :. R^2 \mathrel{\dot\subset} R \mathpunct{.} \supset : R \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} R^2 \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda</mrow>
+            </md>
+        </p>
+        <!-- page 334 (PDF 386) -->
+        <p>
+            It will be observed that all these propositions are concerned with <m>R \mathrel{\dot\subset} J</m> or
+            <m>R^2 \mathrel{\dot\subset} J</m>, both of which are satisfied if <m>R</m> is a <em>serial</em> relation. The hypothesis
+            <m>R^2 \mathrel{\dot\subset} J</m> or <m>R \mathbin{\dot\cap} \breve{R} = \dot\Lambda</m> characterizes an <em>asymmetrical</em> relation, <em>i.e.</em> one which, if
+            it holds between <m>x</m> and <m>y</m>, cannot hold between <m>y</m> and <m>x</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+    <!-- Original: *50·01 (definition) -->
+    <paragraphs xml:id="star-50-prop-50-01">
+        <title>*50·01</title>
+        <p>
+            <md>
+                <mrow>I = \hat{x}\hat{y}\,(x = y) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·02 (definition) -->
+    <paragraphs xml:id="star-50-prop-50-02">
+        <title>*50·02</title>
+        <p>
+            <md>
+                <mrow>J = \dot{-} I \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 333-339).
+        Most of the propositions of this number are obvious, and call for no
+        comment.
     </p>
+    <!-- Original: *50·1 -->
+    <paragraphs xml:id="star-50-prop-50-1">
+        <title>*50·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : xIy \mathpunct{.} \equiv \mathpunct{.} x = y \qquad \text{[*21·3 . (*50·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·11 -->
+    <paragraphs xml:id="star-50-prop-50-11">
+        <title>*50·11</title>
+        <p>
+            <md>
+                <mrow>\vdash : xJy \mathpunct{.} \equiv \mathpunct{.} x \neq y \qquad \text{[*23·35 . *50·1 . (*50·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·12 -->
+    <paragraphs xml:id="star-50-prop-50-12">
+        <title>*50·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} J = \hat{x}\hat{y}\,(x \neq y) \qquad \text{[*50·11 . *21·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·13 -->
+    <paragraphs xml:id="star-50-prop-50-13">
+        <title>*50·13</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot\exists ! I \qquad \text{[*13·19 . *10·24·281 . *50·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·14 -->
+    <paragraphs xml:id="star-50-prop-50-14">
+        <title>*50·14</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} I\text{‘}y = y \qquad \text{[*30·3 . *50·1 . *10·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·15 -->
+    <paragraphs xml:id="star-50-prop-50-15">
+        <title>*50·15</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (y) \mathpunct{.} E ! I\text{‘}y \qquad \text{[*50·14 . *14·21 . *10·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·16 -->
+    <paragraphs xml:id="star-50-prop-50-16">
+        <title>*50·16</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} I\text{“}\alpha = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·1} \mathpunct{.} \supset \vdash : x \in I\text{“}\alpha \mathpunct{.} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} xIy \mathpunct{.}</mrow>
+                <mrow>\text{[*50·1]} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} x = y \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv \mathpunct{.} x \in \alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·17 -->
+    <paragraphs xml:id="star-50-prop-50-17">
+        <title>*50·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x \in \alpha \mathpunct{.} \supset_{x} \mathpunct{.} R\text{‘}x = x : \supset \mathpunct{.} R\text{“}\alpha = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} E !! R\text{“}\alpha \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*50·14} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : x \in \alpha \mathpunct{.} \supset_{x} \mathpunct{.} R\text{‘}x = I\text{‘}x : \amp</mrow>
+                <mrow>\text{[*37·69.(1)]} \amp \supset : R\text{“}\alpha = I\text{“}\alpha :</mrow>
+                <mrow>\text{[*50·16]} \amp \supset : R\text{“}\alpha = \alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·2 -->
+    <paragraphs xml:id="star-50-prop-50-2">
+        <title>*50·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} I = \breve{I}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·1} \mathpunct{.} \supset \vdash : xIy \mathpunct{.} \amp \equiv \mathpunct{.} x = y \mathpunct{.}</mrow>
+                <mrow>\text{[*13·16]} \amp \equiv \mathpunct{.} y = x \mathpunct{.}</mrow>
+                <mrow>\text{[*50·1]} \amp \equiv \mathpunct{.} yIx \mathpunct{.}</mrow>
+                <mrow>\text{[*31·11]} \amp \equiv \mathpunct{.} x\breve{I}y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·21 -->
+    <paragraphs xml:id="star-50-prop-50-21">
+        <title>*50·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} J = \breve{J}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*21·2} \mathpunct{.} \text{(*50·02)} \mathpunct{.} \supset \vdash \mathpunct{.} J \amp = \dot{-} I \tag{1}</mrow>
+                <mrow>\text{[*50·2.*23·83]} \amp = \dot{-} \breve{I}</mrow>
+                <mrow>\text{[*31·16]} \amp = \mathrm{Cnv}\text{‘} \dot{-} I</mrow>
+                <mrow>\text{[(1).*31·32]} \amp = \breve{J} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 335 (PDF 387) -->
+    <!-- Original: *50·22 -->
+    <paragraphs xml:id="star-50-prop-50-22">
+        <title>*50·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} I \mathpunct{.} \equiv \mathpunct{.} \breve{R} \mathrel{\dot\subset} I \qquad \text{[*31·4 . *50·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·23 -->
+    <paragraphs xml:id="star-50-prop-50-23">
+        <title>*50·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} \breve{R} \mathrel{\dot\subset} J \qquad \text{[*31·4 . *50·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·24 -->
+    <paragraphs xml:id="star-50-prop-50-24">
+        <title>*50·24</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} (x) \mathpunct{.} \sim (xRx)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·11} \mathpunct{.} \supset \vdash :. R \mathrel{\dot\subset} J \mathpunct{.} \amp \equiv : xRy \mathpunct{.} \supset_{x,y} \mathpunct{.} x \neq y :</mrow>
+                <mrow>\text{[Transp]} \amp \equiv : x = y \mathpunct{.} \supset_{x,y} \mathpunct{.} \sim (xRy) :</mrow>
+                <mrow>\text{[*13·191]} \amp \equiv : (x) \mathpunct{.} \sim (xRx) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·3 -->
+    <paragraphs xml:id="star-50-prop-50-3">
+        <title>*50·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (x) \mathpunct{.} xIx \qquad \text{[*50·1 . *13·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·31 -->
+    <paragraphs xml:id="star-50-prop-50-31">
+        <title>*50·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}I = \mathrm{V} \mathpunct{.} \convdom\text{‘}I = \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·3} \mathpunct{.} \text{*10·24} \mathpunct{.} \supset \vdash :. (x) : (\exists y) \mathpunct{.} xIy :. (x) : (\exists y) \mathpunct{.} yIx :. \amp</mrow>
+                <mrow>\text{[*33·13·131]} \amp \supset \vdash : (x) \mathpunct{.} x \in \mathrm{D}\text{‘}I : (x) \mathpunct{.} x \in \convdom\text{‘}I :</mrow>
+                <mrow>\text{[*24·14]} \amp \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}I = \mathrm{V} \mathpunct{.} \convdom\text{‘}I = \mathrm{V} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·32 -->
+    <paragraphs xml:id="star-50-prop-50-32">
+        <title>*50·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}I = \mathrm{V} \qquad \text{[*50·31 . *33·16 . *24·27]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·33 -->
+    <paragraphs xml:id="star-50-prop-50-33">
+        <title>*50·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! J \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}J = \mathrm{V} \mathpunct{.} \convdom\text{‘}J = \mathrm{V} \mathpunct{.} C\text{‘}J = \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- PDF 387, second line: a small speck before the "v" of "xJy . v . xJz" looks like a second dot; -->
+            <!-- at 600 dpi it is much smaller than the printed dots, so read as a single dot. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*13·171} \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash :. y \neq z \mathpunct{.} \supset : x \neq y \mathpunct{.} \vee \mathpunct{.} x \neq z :. \amp</mrow>
+                <mrow>\text{[*50·11]} \amp \supset \vdash :. yJz \mathpunct{.} \supset : xJy \mathpunct{.} \vee \mathpunct{.} xJz :</mrow>
+                <mrow>\text{[*33·14]} \amp \supset : x \in \mathrm{D}\text{‘}J \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·35} \mathpunct{.} \amp \supset \vdash : \dot\exists ! J \mathpunct{.} \supset \mathpunct{.} x \in \mathrm{D}\text{‘}J :</mrow>
+                <mrow>\text{[*10·11·21]} \amp \supset \vdash : \dot\exists ! J \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} x \in \mathrm{D}\text{‘}J \mathpunct{.}</mrow>
+                <mrow>\text{[*24·14]} \amp \supset \mathpunct{.} \mathrm{D}\text{‘}J = \mathrm{V} \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*50·21} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        In the above proposition (<xref ref="star-50-prop-50-33" text="custom">*50·33</xref>), the hypothesis <m>\dot\exists ! J</m> is equivalent to
+        the hypothesis that more than one object exists of the type in question. This
+        can be proved for all except the lowest type. For the lowest type, we can
+        only prove the existence of at least one object: this is proved in *24·52<!-- XREF: *24·52, proposition in star-24 -->. For
+        the next type, we can prove the existence of at least two objects, namely <m>\Lambda</m>
+        and <m>\mathrm{V}</m>; these are distinct, by *24·1<!-- XREF: *24·1, proposition in star-24 -->. For the next type, we can prove the
+        existence of <m>2^2</m> objects; for the next, <m>2^4</m>, etc. But for the class of individuals
+        we cannot prove, from our primitive propositions, that there is more than
+        one object in the universe, and therefore we cannot prove <m>\dot\exists ! J</m>. We might,
+        of course, have included among our primitive propositions the assumption
+        that more than one individual exists, or some assumption from which this
+        would follow, such as
+        <md>
+            <mrow>(\exists \phi, x, y) \mathpunct{.} \phi ! x \mathpunct{.} \sim \phi ! y.</mrow>
+        </md>
+        But very few of the propositions which we might wish to prove depend upon
+        this assumption, and we have therefore excluded it. It should be observed
+        that many philosophers, being monists, deny this assumption.
+    </p>
+    <!-- page 336 (PDF 388) -->
+    <!-- Original: *50·34 -->
+    <paragraphs xml:id="star-50-prop-50-34">
+        <title>*50·34</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot\exists ! J \fieldlim \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*20·41} \mathpunct{.} \text{*22·38} \mathpunct{.} \text{(*24·01·02)} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \Lambda, \mathrm{V} \in \mathrm{Cls} \mathpunct{.}</mrow>
+                <mrow>\text{[*24·1]} \amp \supset \vdash \mathpunct{.} \Lambda \neq \mathrm{V} \mathpunct{.} \Lambda, \mathrm{V} \in \mathrm{Cls} \mathpunct{.}</mrow>
+                <mrow>\text{[*36·13.*50·11]} \amp \supset \vdash \mathpunct{.} \Lambda \{J \fieldlim \mathrm{Cls}\} \mathrm{V} \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·35 -->
+    <paragraphs xml:id="star-50-prop-50-35">
+        <title>*50·35</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot\exists ! J \fieldlim \mathrm{Rel} \qquad \text{[Proof as in *50·34]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·4 -->
+    <paragraphs xml:id="star-50-prop-50-4">
+        <title>*50·4</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R | I = I | R = R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·1} \mathpunct{.} \supset \vdash : x (R | I) z \mathpunct{.} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} xRy \mathpunct{.} yIz \mathpunct{.}</mrow>
+                <mrow>\text{[*50·1]} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} xRy \mathpunct{.} y = z \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv \mathpunct{.} xRz \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*34·1} \mathpunct{.} \supset \vdash : x (I | R) z \mathpunct{.} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} xIy \mathpunct{.} yRz \mathpunct{.}</mrow>
+                <mrow>\text{[*50·1]} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} x = y \mathpunct{.} yRz \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv \mathpunct{.} xRz \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·41 -->
+    <paragraphs xml:id="star-50-prop-50-41">
+        <title>*50·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : R | \breve{P} \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} \breve{R} | P \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} P = \dot\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·1} \mathpunct{.} \text{*50·11} \mathpunct{.} \supset \vdash :. R | \breve{P} \mathrel{\dot\subset} J \mathpunct{.} \amp \equiv : (\exists y) \mathpunct{.} xRy \mathpunct{.} y\breve{P}z \mathpunct{.} \supset_{x,z} \mathpunct{.} x \neq z :</mrow>
+                <mrow>\text{[*13·196]} \amp \equiv : (x) : \sim (\exists y) \mathpunct{.} xRy \mathpunct{.} y\breve{P}x :</mrow>
+                <mrow>\text{[*10·252]} \amp \equiv : \sim (\exists x, y) \mathpunct{.} xRy \mathpunct{.} y\breve{P}x :</mrow>
+                <mrow>\text{[*31·11]} \amp \equiv : \sim (\exists x, y) \mathpunct{.} xRy \mathpunct{.} xPy :</mrow>
+                <mrow>\text{[*23·33.*25·51]} \amp \equiv : R \mathbin{\dot\cap} P = \dot\Lambda : \tag{1}</mrow>
+                <mrow>\text{[*31·14·24]} \amp \equiv : \breve{R} \mathbin{\dot\cap} \breve{P} = \dot\Lambda :</mrow>
+                <mrow>\left[(1) \dfrac{\breve{R}, \breve{P}}{R, P}\right] \amp \equiv : \breve{R} | \mathrm{Cnv}\text{‘}\breve{P} \mathrel{\dot\subset} J :</mrow>
+                <mrow>\text{[*34·203]} \amp \equiv : \breve{R} | P \mathrel{\dot\subset} J \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·42 -->
+    <paragraphs xml:id="star-50-prop-50-42">
+        <title>*50·42</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} I^2 = I</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·5} \mathpunct{.} \supset \vdash : xI^2z \mathpunct{.} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} xIy \mathpunct{.} yIz \mathpunct{.}</mrow>
+                <mrow>\text{[*50·1]} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} xIy \mathpunct{.} y = z \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv \mathpunct{.} xIz : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·43 -->
+    <paragraphs xml:id="star-50-prop-50-43">
+        <title>*50·43</title>
+        <p>
+            <md>
+                <mrow>\vdash : R^2 \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \qquad \left[\text{*50·41}\,\dfrac{\breve{R}}{P}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition is useful in the theory of series. <q><m>R \mathbin{\dot\cap} \breve{R} = \dot\Lambda</m></q> is the
+        characteristic of an <em>asymmetrical</em> relation.
+    </p>
+    <!-- page 337 (PDF 389) -->
+    <!-- Original: *50·44 -->
+    <paragraphs xml:id="star-50-prop-50-44">
+        <title>*50·44</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! (R \mathbin{\dot\cap} I) \mathpunct{.} \supset \mathpunct{.} \dot\exists ! (R^2 \mathbin{\dot\cap} I)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*23·33} \mathpunct{.} \text{*50·1} \mathpunct{.} \supset \vdash : \dot\exists ! (R \mathbin{\dot\cap} I) \mathpunct{.} \amp \equiv \mathpunct{.} (\exists x, y) \mathpunct{.} xRy \mathpunct{.} x = y \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv \mathpunct{.} (\exists x) \mathpunct{.} xRx \mathpunct{.}</mrow>
+                <mrow>\text{[*34·54]} \amp \supset \mathpunct{.} (\exists x) \mathpunct{.} xR^2x \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \amp \supset \mathpunct{.} (\exists x, y) \mathpunct{.} xR^2y \mathpunct{.} x = y \mathpunct{.}</mrow>
+                <mrow>\text{[*23·33.*50·1]} \amp \supset \mathpunct{.} \dot\exists ! (R^2 \mathbin{\dot\cap} I) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·45 -->
+    <paragraphs xml:id="star-50-prop-50-45">
+        <title>*50·45</title>
+        <p>
+            <md>
+                <mrow>\vdash : R^2 \mathrel{\dot\subset} J \mathpunct{.} \supset \mathpunct{.} R \mathrel{\dot\subset} J \qquad \text{[*50·44 . Transp . *25·311]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·46 -->
+    <paragraphs xml:id="star-50-prop-50-46">
+        <title>*50·46</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \mathpunct{.} \supset \mathpunct{.} R \mathrel{\dot\subset} J \qquad \text{[*50·43·45]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·47 -->
+    <paragraphs xml:id="star-50-prop-50-47">
+        <title>*50·47</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R^2 \mathrel{\dot\subset} R \mathpunct{.} \supset : R \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} R^2 \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*23·44} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : R \mathrel{\dot\subset} J \mathpunct{.} \supset \mathpunct{.} R^2 \mathrel{\dot\subset} J \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*50·45·43} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        This proposition is used in the theory of series. If <m>R</m> is a serial relation,
+        we shall have <m>R^2 \mathrel{\dot\subset} R</m> and <m>R \mathrel{\dot\subset} J</m>.
+    </p>
+    <!-- Original: *50·5 -->
+    <paragraphs xml:id="star-50-prop-50-5">
+        <title>*50·5</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \upharpoonleft I = I \upharpoonright \alpha = \alpha \upharpoonleft I \upharpoonright \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·1} \mathpunct{.} \supset \vdash : x (\alpha \upharpoonleft I) y \mathpunct{.} \amp \equiv \mathpunct{.} x \in \alpha \mathpunct{.} xIy \mathpunct{.}</mrow>
+                <mrow>\text{[*50·1]} \amp \equiv \mathpunct{.} x \in \alpha \mathpunct{.} x = y \mathpunct{.}</mrow>
+                <mrow>\text{[*13·193]} \amp \equiv \mathpunct{.} y \in \alpha \mathpunct{.} x = y \mathpunct{.}</mrow>
+                <mrow>\text{[*50·1]} \amp \equiv \mathpunct{.} xIy \mathpunct{.} y \in \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*35·101]} \amp \equiv \mathpunct{.} x (I \upharpoonright \alpha) y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*23·5} \mathpunct{.} \supset \vdash \mathpunct{.} \alpha \upharpoonleft I \amp = \alpha \upharpoonleft I \mathbin{\dot\cap} I \upharpoonright \alpha</mrow>
+                <mrow>\text{[*35·11]} \amp = \alpha \upharpoonleft I \upharpoonright \alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·51 -->
+    <paragraphs xml:id="star-50-prop-50-51">
+        <title>*50·51</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cnv}\text{‘}(\alpha \upharpoonleft I) = \alpha \upharpoonleft I \qquad \text{[*35·51 . *50·2·5]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·52 -->
+    <paragraphs xml:id="star-50-prop-50-52">
+        <title>*50·52</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}(\alpha \upharpoonleft I) = \convdom\text{‘}(\alpha \upharpoonleft I) = C\text{‘}(\alpha \upharpoonleft I) = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·61} \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}(\alpha \upharpoonleft I) \amp = \alpha \cap \mathrm{D}\text{‘}I</mrow>
+                <mrow>\text{[*50·31]} \amp = \alpha \cap \mathrm{V}</mrow>
+                <mrow>\text{[*24·26]} \amp = \alpha \tag{1}</mrow>
+                <mrow>\text{Similarly} \quad \vdash \mathpunct{.} \convdom\text{‘}(\alpha \upharpoonleft I) \amp = \alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*33·18} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·53 -->
+    <paragraphs xml:id="star-50-prop-50-53">
+        <title>*50·53</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \upharpoonleft I \upharpoonright \beta = (\alpha \cap \beta) \upharpoonleft I = I \upharpoonright (\alpha \cap \beta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·21} \mathpunct{.} \text{*50·5} \mathpunct{.} \supset \vdash \mathpunct{.} \alpha \upharpoonleft I \upharpoonright \beta \amp = \alpha \upharpoonleft (\beta \upharpoonleft I)</mrow>
+                <mrow>\text{[*35·32]} \amp = (\alpha \cap \beta) \upharpoonleft I \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*50·5} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 338 (PDF 390) -->
+    <!-- Original: *50·54 -->
+    <paragraphs xml:id="star-50-prop-50-54">
+        <title>*50·54</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (\alpha \upharpoonleft I)^2 = \alpha \upharpoonleft I</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·5} \mathpunct{.} \supset \vdash \mathpunct{.} (\alpha \upharpoonleft I)^2 \amp = (\alpha \upharpoonleft I) | (I \upharpoonright \alpha)</mrow>
+                <mrow>\text{[*35·12]} \amp = \alpha \upharpoonleft I^2 \upharpoonright \alpha</mrow>
+                <mrow>\text{[*50·42]} \amp = \alpha \upharpoonleft I \upharpoonright \alpha</mrow>
+                <mrow>\text{[*50·5]} \amp = \alpha \upharpoonleft I \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·55 -->
+    <paragraphs xml:id="star-50-prop-50-55">
+        <title>*50·55</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \cap \beta = \Lambda \mathpunct{.} \equiv \mathpunct{.} \alpha \uparrow \beta \mathrel{\dot\subset} J</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·37} \mathpunct{.} \text{*50·11} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \alpha \cap \beta = \Lambda \mathpunct{.} \amp \equiv : x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} \supset_{x,y} \mathpunct{.} xJy :</mrow>
+                <mrow>\text{[*35·103]} \amp \equiv : \alpha \uparrow \beta \mathrel{\dot\subset} J :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·56 -->
+    <paragraphs xml:id="star-50-prop-50-56">
+        <title>*50·56</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! (\alpha \cap \beta) \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! \{(\alpha \uparrow \beta) \mathbin{\dot\cap} I\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- PDF 390, third line: the page prints the dotted existence sign with no "!" after it, -->
+            <!-- "\dot\exists (\alpha \uparrow \beta) \dot{-} J" (checked at 900 dpi); kept as printed. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·55} \mathpunct{.} \text{Transp} \mathpunct{.} \text{*24·54} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : \exists ! (\alpha \cap \beta) \mathpunct{.} \amp \equiv \mathpunct{.} \sim \{\alpha \uparrow \beta \mathrel{\dot\subset} J\} \mathpunct{.}</mrow>
+                <mrow>\text{[*25·55]} \amp \equiv \mathpunct{.} \dot\exists (\alpha \uparrow \beta) \dot{-} J \mathpunct{.}</mrow>
+                <mrow>\text{[*23·831.(*50·02)]} \amp \equiv \mathpunct{.} \dot\exists ! \{(\alpha \uparrow \beta) \mathbin{\dot\cap} I\} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·57 -->
+    <paragraphs xml:id="star-50-prop-50-57">
+        <title>*50·57</title>
+        <!-- PDF 390: the second I of the enunciation has a heavier top serif than the others, but it is -->
+        <!-- slanted like the italic I, not upright like the numeral 1; read as I. -->
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} I \mathbin{\dot\cap} \alpha \upharpoonleft R = I \mathbin{\dot\cap} R \upharpoonright \alpha = I \mathbin{\dot\cap} \alpha \upharpoonleft R \upharpoonright \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·16} \mathpunct{.} \supset \vdash \mathpunct{.} I \mathbin{\dot\cap} \alpha \upharpoonleft R \amp = \alpha \upharpoonleft I \mathbin{\dot\cap} R</mrow>
+                <mrow>\text{[*50·5]} \amp = I \upharpoonright \alpha \mathbin{\dot\cap} R</mrow>
+                <mrow>\text{[*35·17]} \amp = I \mathbin{\dot\cap} R \upharpoonright \alpha \tag{1}</mrow>
+                <mrow>\text{[*50·5]} \amp = \alpha \upharpoonleft I \upharpoonright \alpha \mathbin{\dot\cap} R</mrow>
+                <mrow>\text{[*35·16·17·21]} \amp = I \mathbin{\dot\cap} \alpha \upharpoonleft R \upharpoonright \alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·58 -->
+    <paragraphs xml:id="star-50-prop-50-58">
+        <title>*50·58</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \upharpoonleft R \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} R \upharpoonright \alpha \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} \alpha \upharpoonleft R \upharpoonright \alpha \mathrel{\dot\subset} J</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The first line of this demonstration is one line on the page; it is broken after the -->
+            <!-- second "\dot\Lambda ." so that it fits the text block. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·57} \mathpunct{.} \supset \vdash : I \mathbin{\dot\cap} \alpha \upharpoonleft R = \dot\Lambda \mathpunct{.} \amp \equiv \mathpunct{.} I \mathbin{\dot\cap} R \upharpoonright \alpha = \dot\Lambda \mathpunct{.}</mrow>
+                <mrow>\amp \equiv \mathpunct{.} I \mathbin{\dot\cap} \alpha \upharpoonleft R \upharpoonright \alpha = \dot\Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*50·41} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·59 -->
+    <paragraphs xml:id="star-50-prop-50-59">
+        <title>*50·59</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (I \upharpoonright \alpha)\text{“}\beta = \alpha \cap \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·412} \mathpunct{.} \supset \vdash \mathpunct{.} (I \upharpoonright \alpha)\text{“}\beta \amp = I\text{“}(\alpha \cap \beta)</mrow>
+                <mrow>\text{[*50·16]} \amp = \alpha \cap \beta \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·6 -->
+    <paragraphs xml:id="star-50-prop-50-6">
+        <title>*50·6</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R | (I \upharpoonright \alpha) = R \upharpoonright \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·23} \mathpunct{.} \supset \vdash \mathpunct{.} R | (I \upharpoonright \alpha) \amp = (R | I) \upharpoonright \alpha</mrow>
+                <mrow>\text{[*50·4]} \amp = R \upharpoonright \alpha \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·61 -->
+    <paragraphs xml:id="star-50-prop-50-61">
+        <title>*50·61</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} I \upharpoonright \alpha | R = \alpha \upharpoonleft R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·354} \mathpunct{.} \supset \vdash \mathpunct{.} I \upharpoonright \alpha | R \amp = I | (\alpha \upharpoonleft R)</mrow>
+                <mrow>\text{[*50·4]} \amp = \alpha \upharpoonleft R \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 339 (PDF 391) -->
+    <!-- Original: *50·62 -->
+    <paragraphs xml:id="star-50-prop-50-62">
+        <title>*50·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \subset \alpha \mathpunct{.} \supset \mathpunct{.} R | (I \upharpoonright \alpha) = R \qquad \text{[*50·6 . *35·452]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·63 -->
+    <paragraphs xml:id="star-50-prop-50-63">
+        <title>*50·63</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \subset \alpha \mathpunct{.} \supset \mathpunct{.} I \upharpoonright \alpha | R = R \qquad \text{[*50·61 . *35·451]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·64 -->
+    <paragraphs xml:id="star-50-prop-50-64">
+        <title>*50·64</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R | (I \upharpoonright \convdom\text{‘}R) = R | (I \upharpoonright C\text{‘}R) = R \qquad \text{[*50·62 . *22·42 . *33·161]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·65 -->
+    <paragraphs xml:id="star-50-prop-50-65">
+        <title>*50·65</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} I \upharpoonright (\mathrm{D}\text{‘}R) | R = I \upharpoonright (C\text{‘}R) | R = R \qquad \text{[*50·63 . *22·42 . *33·161]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·7 -->
+    <paragraphs xml:id="star-50-prop-50-7">
+        <title>*50·7</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \subset \alpha \mathpunct{.} \supset \mathpunct{.} R |\text{‘}I \upharpoonright \alpha = R \qquad \text{[*50·62 . *43·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·71 -->
+    <paragraphs xml:id="star-50-prop-50-71">
+        <title>*50·71</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \subset \alpha \mathpunct{.} \supset \mathpunct{.} | R\text{‘}I \upharpoonright \alpha = R \qquad \text{[*50·63 . *43·111]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·72 -->
+    <paragraphs xml:id="star-50-prop-50-72">
+        <title>*50·72</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R |\text{‘}(I \upharpoonright C\text{‘}R) = | R\text{‘}(I \upharpoonright C\text{‘}R) = R \qquad \text{[*50·7·71]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·73 -->
+    <paragraphs xml:id="star-50-prop-50-73">
+        <title>*50·73</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R |\text{‘}I = | R\text{‘}I = R \qquad \text{[*50·4 . *43·11·111]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·74 -->
+    <paragraphs xml:id="star-50-prop-50-74">
+        <title>*50·74</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \Vert I = R |</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*43·112} \mathpunct{.} \supset \vdash \mathpunct{.} (R \Vert I)\text{‘}Q \amp = R | Q | I</mrow>
+                <mrow>\text{[*50·4]} \amp = R | Q</mrow>
+                <mrow>\text{[*43·11]} \amp = R |\text{‘}Q \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*30·41} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·75 -->
+    <paragraphs xml:id="star-50-prop-50-75">
+        <title>*50·75</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} I \Vert R = | R \qquad \text{[Proof as in *50·74]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·76 -->
+    <paragraphs xml:id="star-50-prop-50-76">
+        <title>*50·76</title>
+        <p>
+            <md>
+                <mrow>\vdash : P | = R | \mathpunct{.} \equiv \mathpunct{.} P = R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·27} \mathpunct{.} \text{*30·41} \mathpunct{.} \supset \vdash : P = R \mathpunct{.} \supset \mathpunct{.} P | = R | \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*50·73} \mathpunct{.} \text{*30·36} \mathpunct{.} \supset \vdash : P | = R | \mathpunct{.} \supset \mathpunct{.} P = R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *50·761 -->
+    <paragraphs xml:id="star-50-prop-50-761">
+        <title>*50·761</title>
+        <p>
+            <md>
+                <mrow>\vdash : | P = | R \mathpunct{.} \equiv \mathpunct{.} P = R \qquad \text{[Proof as in *50·76]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
