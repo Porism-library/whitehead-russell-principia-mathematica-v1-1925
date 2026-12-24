@@ -1723,7 +1723,7 @@
             </md>
         </p>
         <p>
-            This formula should be compared with *90·1<!-- XREF: *90·1, in star-90 (star-90-prop-90-1) -->, in which an analogous
+            This formula should be compared with <xref ref="star-90-prop-90-1" text="custom">*90·1</xref>, in which an analogous
             formula is given for <m>R_*</m>. It will be observed that here we do not require to
             add <m>x \in C\text{‘}R</m>, for if <m>\overleftarrow{R}\text{‘}x = \Lambda</m>, the above formula leads to <m>xR_{\mathrm{po}}y \mathpunct{.} \supset \mathpunct{.} y \in \Lambda</m>, <em>i.e.</em> to
             <m>\sim(xR_{\mathrm{po}}y)</m>. Hence <m>xR_{\mathrm{po}}y \mathpunct{.} \supset \mathpunct{.} \exists ! \overleftarrow{R}\text{‘}x</m>, <em>i.e.</em> <m>xR_{\mathrm{po}}y \mathpunct{.} \supset \mathpunct{.} x \in \mathrm{D}\text{‘}R</m>. It will be observed
