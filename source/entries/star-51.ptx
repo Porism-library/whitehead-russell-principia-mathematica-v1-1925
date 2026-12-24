@@ -1,8 +1,890 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *51. Unit Classes -->
 <chapter xml:id="star-51" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*51. UNIT CLASSES"; the star number is the chapter's label. -->
     <title>Unit Classes</title>
-    <p>
-        Not yet transcribed (printed pages 340-346).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *50: the unit class         -->
+    <!-- \iota\text{‘}x; its converse with a breve, \breve{\iota}\text{‘}\alpha; the description sign     -->
+    <!-- \text{℩}; referents \overrightarrow{I}; converse domain \convdom; universal class \mathrm{V};   -->
+    <!-- x \sim\in \alpha for "x is not a member of α"; x \neq y for the old not-equal sign (= with a    -->
+    <!-- vertical stroke); E! (upright E) for "exists".  Each numbered definition or proposition after    -->
+    <!-- the rule on page 341 is a titled paragraphs element with the printed star number as its title   -->
+    <!-- and an xml:id star-51-prop-51-NNN; PreTeXt numbers none.  The propositions restated in the       -->
+    <!-- Summary are plain paragraphs.  The labels (1), (2), (3) of the demonstrations are hand tags.     -->
+
+    <!-- page 340 (PDF 392) -->
+    <!-- Original: unnumbered italic heading "Summary of *51.", running to the rule on page 341 -->
+    <paragraphs xml:id="star-51-summary">
+        <title>Summary of *51</title>
+        <p>
+            In this number we introduce a new descriptive function <m>\iota\text{‘}x</m>, meaning
+            <q>the class of terms which are identical with <m>x</m>,</q> which is the same thing as
+            <q>the class whose only member is <m>x</m>.</q> We are thus to have
+            <md>
+                <mrow>\iota\text{‘}x = \hat{y}\,(y = x).</mrow>
+            </md>
+            But <m>\hat{y}\,(y = x) = \overrightarrow{I}\text{‘}x</m>. Hence we secure what we require by the following
+            definition:
+        </p>
+        <!-- Original: *51·01, stated in the summary -->
+        <p>
+            *51·01.
+            <md>
+                <mrow>\iota = \overrightarrow{I} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            As a matter of notation, it might be thought that <m>\overrightarrow{I}</m> would do as well as <m>\iota</m>, and
+            that this definition is superfluous. But we need also the converse of this
+            relation, and <q><m>\mathrm{Cnv}\text{‘}\overrightarrow{I}</m></q> is not a sufficiently convenient symbol.
+        </p>
+        <p>
+            The propositions of this number are constantly used in what follows. It
+            should be observed that the class whose members are <m>x</m> and <m>y</m> is <m>\iota\text{‘}x \cup \iota\text{‘}y</m>, the
+            class whose members are <m>x</m>, <m>y</m>, <m>z</m> is <m>\iota\text{‘}x \cup \iota\text{‘}y \cup \iota\text{‘}z</m>, the class formed by adding
+            <m>x</m> to <m>\alpha</m> is <m>\alpha \cup \iota\text{‘}x</m>, and the class formed by taking <m>x</m> away from <m>\alpha</m> is <m>\alpha - \iota\text{‘}x</m>. (If
+            <m>x</m> is not a member of <m>\alpha</m>, this is equal to <m>\alpha</m>.)
+        </p>
+        <p>
+            The distinction between <m>x</m> and <m>\iota\text{‘}x</m> is one of the merits of Peano's symbolic
+            logic, as well as of Frege's. On the basis of our theory of classes, the necessity
+            for the distinction is of course obvious. But apart from this, the following
+            consideration makes the necessity apparent. Let <m>\alpha</m> be a class; then the class
+            whose only member is <m>\alpha</m> has only one member, namely <m>\alpha</m>, while <m>\alpha</m> may have
+            many members. Hence the class whose only member is <m>\alpha</m> cannot be identical
+            with <m>\alpha</m><!-- Original: footnote * --><fn xml:id="star-51-fn-1">This argument is due to Frege. See his article <articletitle>Kritische Beleuchtung einiger Punkte in
+            E. Schröder's Vorlesungen über die Algebra der Logik,</articletitle> <pubtitle>Archiv für Syst. Phil.</pubtitle>, vol. i. p. 444
+            (1895).</fn>.
+        </p>
+        <p>
+            The propositions of the present number which are most used are the
+            following:
+        </p>
+        <!-- Original: *51·15, stated in the summary -->
+        <p>
+            *51·15.
+            <md>
+                <mrow>\vdash : y \in \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} y = x</mrow>
+            </md>
+        </p>
+        <!-- Original: *51·16, stated in the summary -->
+        <p>
+            *51·16.
+            <md>
+                <mrow>\vdash \mathpunct{.} x \in \iota\text{‘}x</mrow>
+            </md>
+        </p>
+        <!-- Original: *51·2, stated in the summary -->
+        <p>
+            *51·2.
+            <md>
+                <mrow>\vdash : x \in \alpha \mathpunct{.} \equiv \mathpunct{.} \iota\text{‘}x \subset \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is useful because it enables us to replace membership of
+            a class (<m>x \in \alpha</m>) by inclusion in the class (<m>\iota\text{‘}x \subset \alpha</m>).
+        </p>
+        <!-- Original: *51·211, stated in the summary -->
+        <p>
+            *51·211.
+            <md>
+                <mrow>\vdash : x \sim\in \alpha \mathpunct{.} \equiv \mathpunct{.} \iota\text{‘}x \cap \alpha = \Lambda</mrow>
+            </md>
+        </p>
+        <!-- Original: *51·221, stated in the summary -->
+        <p>
+            *51·221.
+            <md>
+                <mrow>\vdash : x \in \alpha \mathpunct{.} \equiv \mathpunct{.} (\alpha - \iota\text{‘}x) \cup \iota\text{‘}x = \alpha</mrow>
+            </md>
+        </p>
+        <!-- page 341 (PDF 393) -->
+        <!-- Original: *51·222, stated in the summary -->
+        <p>
+            *51·222.
+            <md>
+                <mrow>\vdash : x \sim\in \alpha \mathpunct{.} \equiv \mathpunct{.} \alpha - \iota\text{‘}x = \alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *51·23, stated in the summary -->
+        <p>
+            *51·23.
+            <md>
+                <mrow>\vdash : \iota\text{‘}x = \iota\text{‘}y \mathpunct{.} \equiv \mathpunct{.} y \in \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} x \in \iota\text{‘}y \mathpunct{.} \equiv \mathpunct{.} x = y</mrow>
+            </md>
+        </p>
+        <!-- Original: *51·4, stated in the summary -->
+        <p>
+            *51·4.
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \alpha \subset \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \alpha = \iota\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> an existent class contained in a unit class must be identical with the
+            unit class. From this proposition it will follow that 0 is the only cardinal
+            which is less than 1.
+        </p>
+        <!-- Original: *51·51, stated in the summary -->
+        <p>
+            *51·51.
+            <md>
+                <mrow>\vdash : \alpha = \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} x = \breve{\iota}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} x \breve{\iota} \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            For classes, <m>\breve{\iota}\text{‘}\alpha</m> has the same uses that <m>(\text{℩}x) (\phi x)</m> has for functions; <q><m>\breve{\iota}\text{‘}\alpha</m></q>
+            means <q>the only member of <m>\alpha</m>.</q> We have
+        </p>
+        <!-- Original: *51·59, stated in the summary -->
+        <p>
+            *51·59.
+            <md>
+                <mrow>\vdash : \psi \{\breve{\iota}\text{‘}\hat{z} (\phi z)\} \mathpunct{.} \equiv \mathpunct{.} \psi (\text{℩}x) (\phi x)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+    <!-- Original: *51·01 (definition) -->
+    <paragraphs xml:id="star-51-prop-51-01">
+        <title>*51·01</title>
+        <p>
+            <md>
+                <mrow>\iota = \overrightarrow{I} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·1 -->
+    <paragraphs xml:id="star-51-prop-51-1">
+        <title>*51·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \iota x \mathpunct{.} \equiv \mathpunct{.} \alpha = \hat{y}\,(y = x)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·2} \mathpunct{.} \text{(*51·01)} \mathpunct{.} \supset \vdash : \alpha \iota x \mathpunct{.} \amp \equiv \mathpunct{.} \alpha \overrightarrow{I} x \mathpunct{.}</mrow>
+                <mrow>\text{[*32·1]} \amp \equiv \mathpunct{.} \alpha = \hat{y}\,(yIx) \mathpunct{.}</mrow>
+                <mrow>\text{[*50·1]} \amp \equiv \mathpunct{.} \alpha = \hat{y}\,(y = x) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·11 -->
+    <paragraphs xml:id="star-51-prop-51-11">
+        <title>*51·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \iota\text{‘}x = \hat{y}\,(y = x) \qquad \text{[*30·3 . *51·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·12 -->
+    <paragraphs xml:id="star-51-prop-51-12">
+        <title>*51·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E!\, \iota\text{‘}x \qquad \text{[*51·11 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·13 -->
+    <paragraphs xml:id="star-51-prop-51-13">
+        <title>*51·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha = \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \alpha = \hat{y}\,(y = x) \qquad \text{[*20·57·2 . *51·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·131 -->
+    <paragraphs xml:id="star-51-prop-51-131">
+        <title>*51·131</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \iota x \mathpunct{.} \equiv \mathpunct{.} \alpha = \iota\text{‘}x \qquad \text{[*51·1·13]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·14 -->
+    <paragraphs xml:id="star-51-prop-51-14">
+        <title>*51·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha = \iota\text{‘}x \mathpunct{.} \equiv : y \in \alpha \mathpunct{.} \equiv_{y} \mathpunct{.} y = x \qquad \text{[*51·13 . *20·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·141 -->
+    <paragraphs xml:id="star-51-prop-51-141">
+        <title>*51·141</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha = \iota\text{‘}x \mathpunct{.} \equiv : \exists ! \alpha : y \in \alpha \mathpunct{.} \supset_{y} \mathpunct{.} y = x : \equiv : x \in \alpha : y \in \alpha \mathpunct{.} \supset_{y} \mathpunct{.} y = x</mrow>
+                <mrow>\text{[*51·14 . *14·122]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·15 -->
+    <paragraphs xml:id="star-51-prop-51-15">
+        <title>*51·15</title>
+        <p>
+            <md>
+                <mrow>\vdash : y \in \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} y = x \qquad \text{[*51·11 . *20·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·16 -->
+    <paragraphs xml:id="star-51-prop-51-16">
+        <title>*51·16</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x \in \iota\text{‘}x \qquad \text{[*51·15 . *13·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·161 -->
+    <paragraphs xml:id="star-51-prop-51-161">
+        <title>*51·161</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \exists ! \iota\text{‘}x \qquad \text{[*51·16 . *10·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·17 -->
+    <paragraphs xml:id="star-51-prop-51-17">
+        <title>*51·17</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom\text{‘}\iota = \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·1} \mathpunct{.} \text{*20·2} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \{\hat{y}\,(y = x)\}\, \iota\, x \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \amp \supset \vdash \mathpunct{.} (\exists \alpha) \mathpunct{.} \alpha \iota x \mathpunct{.}</mrow>
+                <mrow>\text{[*33·131]} \amp \supset \vdash \mathpunct{.} x \in \convdom\text{‘}\iota \mathpunct{.}</mrow>
+                <mrow>\text{[*10·11]} \amp \supset \vdash \mathpunct{.} (x) \mathpunct{.} x \in \convdom\text{‘}\iota \mathpunct{.}</mrow>
+                <mrow>\text{[*24·14]} \amp \supset \vdash \mathpunct{.} \convdom\text{‘}\iota = \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is used in the theory of selections (*83·71<!-- XREF: *83·71, proposition in star-83 (Selections from Classes of Classes) -->).
+        </p>
+    </paragraphs>
+
+    <!-- page 342 (PDF 394) -->
+    <!-- Original: *51·2 -->
+    <paragraphs xml:id="star-51-prop-51-2">
+        <title>*51·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in \alpha \mathpunct{.} \equiv \mathpunct{.} \iota\text{‘}x \subset \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*13·191} \mathpunct{.} \supset \vdash :. x \in \alpha \mathpunct{.} \amp \equiv : y = x \mathpunct{.} \supset_{y} \mathpunct{.} y \in \alpha :</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv : y \in \iota\text{‘}x \mathpunct{.} \supset_{y} \mathpunct{.} y \in \alpha :</mrow>
+                <mrow>\text{[*22·1]} \amp \equiv : \iota\text{‘}x \subset \alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition shows how to replace membership of a class by
+            inclusion in a class; thus for example it gives:
+            <md>
+                <mrow>\text{Socrates is a man} \mathpunct{.} \equiv \mathpunct{.} \text{the class of terms identical with Socrates is included}</mrow>
+                <mrow>\text{in the class of men.}</mrow>
+            </md>
+        </p>
+        <p>
+            Before Peano and Frege, the relation of membership (<m>\in</m>) was regarded as
+            merely a particular case of the relation of inclusion (<m>\subset</m>). For this reason, the
+            traditional formal logic treated such propositions as <q>Socrates is a man</q> as
+            instances of the universal affirmative <m>A</m>, <q>All <m>S</m> is <m>P</m>,</q> which is what we
+            express by <q><m>\alpha \subset \beta</m>.</q> This involved a confusion of fundamentally different
+            kinds of propositions, which greatly hindered the development and usefulness
+            of symbolic logic. But by means of the above proposition (<xref ref="star-51-prop-51-2" text="custom">*51·2</xref>), we can
+            always obtain a proposition stating an inclusion (namely <q><m>\iota\text{‘}x \subset \alpha</m></q>) which is
+            equivalent to a given proposition stating membership of a class (namely
+            <q><m>x \in \alpha</m></q>).
+        </p>
+    </paragraphs>
+    <!-- Original: *51·21 -->
+    <paragraphs xml:id="star-51-prop-51-21">
+        <title>*51·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x \sim\in \alpha - \iota\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·33·35} \mathpunct{.} \supset \vdash : x \in \alpha - \iota\text{‘}x \mathpunct{.} \amp \equiv \mathpunct{.} x \in \alpha \mathpunct{.} x \sim\in \iota\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*3·27]} \amp \supset \mathpunct{.} x \sim\in \iota\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{Transp} \mathpunct{.} \text{*51·16} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·211 -->
+    <paragraphs xml:id="star-51-prop-51-211">
+        <title>*51·211</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \sim\in \alpha \mathpunct{.} \equiv \mathpunct{.} \iota\text{‘}x \cap \alpha = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·39} \mathpunct{.} \supset \vdash :. \iota\text{‘}x \cap \alpha = \Lambda \mathpunct{.} \amp \equiv : y \in \iota\text{‘}x \mathpunct{.} \supset_{y} \mathpunct{.} y \sim\in \alpha :</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv : y = x \mathpunct{.} \supset_{y} \mathpunct{.} y \sim\in \alpha :</mrow>
+                <mrow>\text{[*13·191]} \amp \equiv : x \sim\in \alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·22 -->
+    <paragraphs xml:id="star-51-prop-51-22">
+        <title>*51·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \cap \iota\text{‘}x = \Lambda \mathpunct{.} \alpha \cup \iota\text{‘}x = \beta \mathpunct{.} \equiv \mathpunct{.} x \in \beta \mathpunct{.} \alpha = \beta - \iota\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·47} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : \alpha \cap \iota\text{‘}x = \Lambda \mathpunct{.} \alpha \cup \iota\text{‘}x = \beta \mathpunct{.} \amp \equiv \mathpunct{.} \iota\text{‘}x \subset \beta \mathpunct{.} \alpha = \beta - \iota\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*51·2]} \amp \equiv \mathpunct{.} x \in \beta \mathpunct{.} \alpha = \beta - \iota\text{‘}x : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·221 -->
+    <paragraphs xml:id="star-51-prop-51-221">
+        <title>*51·221</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in \alpha \mathpunct{.} \equiv \mathpunct{.} (\alpha - \iota\text{‘}x) \cup \iota\text{‘}x = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·2} \mathpunct{.} \supset \vdash : x \in \alpha \mathpunct{.} \amp \equiv \mathpunct{.} \iota\text{‘}x \subset \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*22·62]} \amp \equiv \mathpunct{.} \iota\text{‘}x \cup \alpha = \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*22·91]} \amp \equiv \mathpunct{.} (\alpha - \iota\text{‘}x) \cup \iota\text{‘}x = \alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 343 (PDF 395) -->
+    <!-- Original: *51·222 -->
+    <paragraphs xml:id="star-51-prop-51-222">
+        <title>*51·222</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \sim\in \alpha \mathpunct{.} \equiv \mathpunct{.} \alpha - \iota\text{‘}x = \alpha \qquad \text{[*51·211 . *24·313]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·23 -->
+    <paragraphs xml:id="star-51-prop-51-23">
+        <title>*51·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : \iota\text{‘}x = \iota\text{‘}y \mathpunct{.} \equiv \mathpunct{.} y \in \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} x \in \iota\text{‘}y \mathpunct{.} \equiv \mathpunct{.} x = y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*20·31} \mathpunct{.} \text{*51·15} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \iota\text{‘}x = \iota\text{‘}y \mathpunct{.} \amp \equiv : z = x \mathpunct{.} \equiv_{z} \mathpunct{.} z = y :</mrow>
+                <mrow>\text{[*13·183]} \amp \equiv : x = y : \tag{1}</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv : x \in \iota\text{‘}y : \tag{2}</mrow>
+                <mrow>\text{[(1).*13·16]} \amp \equiv : y \in \iota\text{‘}x \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·231 -->
+    <paragraphs xml:id="star-51-prop-51-231">
+        <title>*51·231</title>
+        <p>
+            <md>
+                <mrow>\vdash : \iota\text{‘}x \cap \iota\text{‘}y = \Lambda \mathpunct{.} \equiv \mathpunct{.} x \neq y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·311} \mathpunct{.} \supset \vdash :. \iota\text{‘}x \cap \iota\text{‘}y = \Lambda \mathpunct{.} \amp \equiv : \iota\text{‘}x \subset - \iota\text{‘}y :</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv : z = x \mathpunct{.} \supset_{z} \mathpunct{.} z \neq y :</mrow>
+                <mrow>\text{[*13·191]} \amp \equiv : x \neq y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·232 -->
+    <paragraphs xml:id="star-51-prop-51-232">
+        <title>*51·232</title>
+        <p>
+            <md>
+                <mrow>\vdash :. z \in (\iota\text{‘}x \cup \iota\text{‘}y) \mathpunct{.} \equiv : z = x \mathpunct{.} \vee \mathpunct{.} z = y \qquad \text{[*22·34 . *51·15]}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition states that a member of <m>\iota\text{‘}x \cup \iota\text{‘}y</m> must be either <m>x</m> or <m>y</m>,
+            and vice versa, <em>i.e.</em> that <m>\iota\text{‘}x \cup \iota\text{‘}y</m> is the class whose only members are <m>x</m> and
+            <!-- The page shows a small stray mark (broken type or a speck) just before this y. -->
+            <m>y</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *51·233 -->
+    <paragraphs xml:id="star-51-prop-51-233">
+        <title>*51·233</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset :. (z) :. z \in \alpha \mathpunct{.} \equiv : z = x \mathpunct{.} \vee \mathpunct{.} z = y</mrow>
+                <mrow>\text{[*51·232 . *10·11 . *20·18]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·234 -->
+    <paragraphs xml:id="star-51-prop-51-234">
+        <title>*51·234</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset :. z \in \alpha \mathpunct{.} \supset_{z} \mathpunct{.} \phi z : \equiv \mathpunct{.} \phi x \mathpunct{.} \phi y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·233} \mathpunct{.} \supset \vdash ::. \mathrm{Hp} \mathpunct{.} \supset :: z \in \alpha \mathpunct{.} \supset_{z} \mathpunct{.} \phi z : \amp \equiv :. z = x \mathpunct{.} \vee \mathpunct{.} z = y : \supset_{z} \mathpunct{.} \phi z :.</mrow>
+                <mrow>\text{[*4·77]} \amp \equiv :. (z) :. z = x \mathpunct{.} \supset \mathpunct{.} \phi z : z = y \mathpunct{.} \supset \mathpunct{.} \phi z :.</mrow>
+                <mrow>\text{[*10·22]} \amp \equiv :. z = x \mathpunct{.} \supset_{z} \mathpunct{.} \phi z : z = y \mathpunct{.} \supset_{z} \mathpunct{.} \phi z :.</mrow>
+                <mrow>\text{[*13·191]} \amp \equiv :. \phi x \mathpunct{.} \phi y ::. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·235 -->
+    <paragraphs xml:id="star-51-prop-51-235">
+        <title>*51·235</title>
+        <p>
+            <!-- The dot after the first α has a faint speck above it; read as a single dot, as in the Dem. -->
+            <md>
+                <mrow>\vdash :: \alpha = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset :. (\exists z) \mathpunct{.} z \in \alpha \mathpunct{.} \phi z \mathpunct{.} \equiv : \phi x \mathpunct{.} \vee \mathpunct{.} \phi y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·233} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \mathrm{Hp} \mathpunct{.} \supset :. (\exists z) \mathpunct{.} z \in \alpha \mathpunct{.} \phi z \mathpunct{.} \amp \equiv : (\exists z) : z = x \mathpunct{.} \vee \mathpunct{.} z = y : \phi z :</mrow>
+                <mrow>\text{[*4·4]} \amp \equiv : (\exists z) : z = x \mathpunct{.} \phi z \mathpunct{.} \vee \mathpunct{.} z = y \mathpunct{.} \phi z :</mrow>
+                <mrow>\text{[*10·42]} \amp \equiv : (\exists z) \mathpunct{.} z = x \mathpunct{.} \phi z \mathpunct{.} \vee \mathpunct{.} (\exists z) \mathpunct{.} z = y \mathpunct{.} \phi z :</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv : \phi x \mathpunct{.} \vee \mathpunct{.} \phi y :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·236 -->
+    <paragraphs xml:id="star-51-prop-51-236">
+        <title>*51·236</title>
+        <p>
+            <md>
+                <mrow>\vdash :. z \in \iota\text{‘}x \cup \beta \mathpunct{.} \equiv : z = x \mathpunct{.} \vee \mathpunct{.} z \in \beta \qquad \text{[*22·34 . *51·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·237 -->
+    <paragraphs xml:id="star-51-prop-51-237">
+        <title>*51·237</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \alpha = \iota\text{‘}x \cup \beta \mathpunct{.} \supset :. (z) :. z \in \alpha \mathpunct{.} \equiv : z = x \mathpunct{.} \vee \mathpunct{.} z \in \beta</mrow>
+                <mrow>\text{[*51·236 . *10·11 . *20·18]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·238 -->
+    <paragraphs xml:id="star-51-prop-51-238">
+        <title>*51·238</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \alpha = \iota\text{‘}x \cup \beta \mathpunct{.} \supset :. z \in \alpha \mathpunct{.} \supset_{z} \mathpunct{.} \phi z : \equiv : \phi x : z \in \beta \mathpunct{.} \supset_{z} \mathpunct{.} \phi z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·237} \mathpunct{.} \supset \vdash ::. \mathrm{Hp} \mathpunct{.} \supset :: z \in \alpha \mathpunct{.} \supset_{z} \mathpunct{.} \phi z : \amp \equiv :. z = x \mathpunct{.} \vee \mathpunct{.} z \in \beta : \supset_{z} \mathpunct{.} \phi z :.</mrow>
+                <mrow>\text{[*4·77]} \amp \equiv :. (z) :. z = x \mathpunct{.} \supset \mathpunct{.} \phi z : z \in \beta \mathpunct{.} \supset \mathpunct{.} \phi z :.</mrow>
+                <mrow>\text{[*10·22]} \amp \equiv :. z = x \mathpunct{.} \supset_{z} \mathpunct{.} \phi z : z \in \beta \mathpunct{.} \supset_{z} \mathpunct{.} \phi z :.</mrow>
+                <mrow>\text{[*13·191]} \amp \equiv :. \phi x : z \in \beta \mathpunct{.} \supset_{z} \mathpunct{.} \phi z ::. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 344 (PDF 396) -->
+    <!-- Original: *51·239 -->
+    <paragraphs xml:id="star-51-prop-51-239">
+        <title>*51·239</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \alpha = \iota\text{‘}x \cup \beta \mathpunct{.} \supset :. (\exists z) \mathpunct{.} z \in \alpha \mathpunct{.} \phi z \mathpunct{.} \equiv : \phi x \mathpunct{.} \vee \mathpunct{.} (\exists z) \mathpunct{.} z \in \beta \mathpunct{.} \phi z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·237} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \mathrm{Hp} \mathpunct{.} \supset :. (\exists z) \mathpunct{.} z \in \alpha \mathpunct{.} \phi z \mathpunct{.} \amp \equiv : (\exists z) : z = x \mathpunct{.} \vee \mathpunct{.} z \in \beta : \phi z :</mrow>
+                <mrow>\text{[*4·4]} \amp \equiv : (\exists z) : z = x \mathpunct{.} \phi z \mathpunct{.} \vee \mathpunct{.} z \in \beta \mathpunct{.} \phi z :</mrow>
+                <mrow>\text{[*10·42]} \amp \equiv : (\exists z) \mathpunct{.} z = x \mathpunct{.} \phi z \mathpunct{.} \vee \mathpunct{.} (\exists z) \mathpunct{.} z \in \beta \mathpunct{.} \phi z :</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv : \phi x \mathpunct{.} \vee \mathpunct{.} (\exists z) \mathpunct{.} z \in \beta \mathpunct{.} \phi z :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·24 -->
+    <paragraphs xml:id="star-51-prop-51-24">
+        <title>*51·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \iota\text{‘}y \subset \iota\text{‘}x \cup \beta \mathpunct{.} \equiv : y = x \mathpunct{.} \vee \mathpunct{.} y \in \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·236} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \iota\text{‘}y \subset \iota\text{‘}x \cup \beta \mathpunct{.} \amp \equiv :. z \in \iota\text{‘}y \mathpunct{.} \supset_{z} : z = x \mathpunct{.} \vee \mathpunct{.} z \in \beta :.</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv :. z = y \mathpunct{.} \supset_{z} : z = x \mathpunct{.} \vee \mathpunct{.} z \in \beta :.</mrow>
+                <mrow>\text{[*13·191]} \amp \equiv :. y = x \mathpunct{.} \vee \mathpunct{.} y \in \beta :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·25 -->
+    <paragraphs xml:id="star-51-prop-51-25">
+        <title>*51·25</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset \iota\text{‘}x \cup \beta \mathpunct{.} x \sim\in \alpha \mathpunct{.} \supset \mathpunct{.} \alpha \subset \beta \qquad \text{[*51·211 . *24·49]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·3 -->
+    <paragraphs xml:id="star-51-prop-51-3">
+        <title>*51·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : y \in \alpha \mathpunct{.} y \neq x \mathpunct{.} \equiv \mathpunct{.} y \in \alpha - \iota\text{‘}x \qquad \text{[*51·15 . *22·33·35]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·31 -->
+    <paragraphs xml:id="star-51-prop-51-31">
+        <title>*51·31</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \cap \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \iota\text{‘}x \subset \alpha \mathpunct{.} \equiv \mathpunct{.} \alpha \cap \iota\text{‘}x = \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} x \in \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·33} \mathpunct{.} \text{*51·15} \mathpunct{.} \supset \vdash : \exists ! \alpha \cap \iota\text{‘}x \mathpunct{.} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} y = x \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv \mathpunct{.} x \in \alpha \mathpunct{.} \tag{1}</mrow>
+                <mrow>\text{[*51·2]} \amp \equiv \mathpunct{.} \iota\text{‘}x \subset \alpha \mathpunct{.} \tag{2}</mrow>
+                <mrow>\text{[*22·621]} \amp \equiv \mathpunct{.} \iota\text{‘}x = \iota\text{‘}x \cap \alpha \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·34 -->
+    <paragraphs xml:id="star-51-prop-51-34">
+        <title>*51·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in \alpha \mathpunct{.} \equiv \mathpunct{.} - \alpha \subset - \iota\text{‘}x \qquad \text{[*51·2 . *22·81]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·35 -->
+    <paragraphs xml:id="star-51-prop-51-35">
+        <title>*51·35</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \sim\in \alpha \mathpunct{.} \equiv \mathpunct{.} \iota\text{‘}x \subset - \alpha \qquad \text{[*51·2 . *22·35]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·36 -->
+    <paragraphs xml:id="star-51-prop-51-36">
+        <title>*51·36</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \sim\in \alpha \mathpunct{.} \equiv \mathpunct{.} \alpha \subset - \iota\text{‘}x \qquad \text{[*51·35 . *22·811]}</mrow>
+            </md>
+        </p>
+        <p>
+            <xref ref="star-51-prop-51-36" text="custom">*51·36</xref> is frequently used.
+        </p>
+    </paragraphs>
+    <!-- Original: *51·37 -->
+    <paragraphs xml:id="star-51-prop-51-37">
+        <title>*51·37</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha = \hat{x}\,(\iota\text{‘}x \subset \alpha) \qquad \text{[*51·2 . *20·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·4 -->
+    <paragraphs xml:id="star-51-prop-51-4">
+        <title>*51·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \alpha \subset \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \alpha = \iota\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line 3: the citation's last figure in "*51·11" is a damaged 1 in the print; read as *51·11. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·5} \mathpunct{.} \text{*51·15} \mathpunct{.} \supset \vdash :. \exists ! \alpha \mathpunct{.} \alpha \subset \iota\text{‘}x \mathpunct{.} \amp \equiv : (\exists y) \mathpunct{.} y \in \alpha : y \in \alpha \mathpunct{.} \supset_{y} \mathpunct{.} y = x :</mrow>
+                <mrow>\text{[*14·122]} \amp \equiv : y \in \alpha \mathpunct{.} \equiv_{y} \mathpunct{.} y = x :</mrow>
+                <mrow>\text{[*51·11.*20·33]} \amp \equiv : \alpha = \iota\text{‘}x :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·401 -->
+    <paragraphs xml:id="star-51-prop-51-401">
+        <title>*51·401</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \subset \iota\text{‘}x \mathpunct{.} \equiv : \alpha = \Lambda \mathpunct{.} \vee \mathpunct{.} \alpha = \iota\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·4} \mathpunct{.} \text{*5·6} \mathpunct{.} \quad \supset \vdash :. \alpha \subset \iota\text{‘}x \mathpunct{.} \supset : \alpha = \Lambda \mathpunct{.} \vee \mathpunct{.} \alpha = \iota\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*24·12} \mathpunct{.} \text{*22·42} \mathpunct{.} \supset \vdash :. \alpha = \Lambda \mathpunct{.} \vee \mathpunct{.} \alpha = \iota\text{‘}x : \supset \mathpunct{.} \alpha \subset \iota\text{‘}x \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition shows that unit classes are the smallest existent classes.
+        </p>
+    </paragraphs>
+
+    <!-- page 345 (PDF 397) -->
+    <!-- Original: *51·41 -->
+    <paragraphs xml:id="star-51-prop-51-41">
+        <title>*51·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}x \cup \iota\text{‘}z \mathpunct{.} \equiv \mathpunct{.} y = z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*20·2} \mathpunct{.} \text{*13·13} \mathpunct{.} \supset \vdash : y = z \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}x \cup \iota\text{‘}z \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*22·58} \mathpunct{.} \supset \vdash :. \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}x \cup \iota\text{‘}z \mathpunct{.} \amp \supset : \iota\text{‘}y \subset \iota\text{‘}x \cup \iota\text{‘}z \mathpunct{.} \iota\text{‘}z \subset \iota\text{‘}x \cup \iota\text{‘}y :</mrow>
+                <mrow>\text{[*51·16·232]} \amp \supset : y = x \mathpunct{.} \vee \mathpunct{.} y = z : z = x \mathpunct{.} \vee \mathpunct{.} z = y :</mrow>
+                <mrow>\text{[*13·16.*4·41]} \amp \supset : y = x \mathpunct{.} z = x \mathpunct{.} \vee \mathpunct{.} y = z :</mrow>
+                <mrow>\text{[*13·172.*2·621]} \amp \supset : y = z \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+        <p>
+            The two following propositions are lemmas for <xref ref="star-51-prop-51-43" text="custom">*51·43</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *51·42 -->
+    <paragraphs xml:id="star-51-prop-51-42">
+        <title>*51·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}z \cup \iota\text{‘}w \mathpunct{.} \supset : x = z \mathpunct{.} y = w \mathpunct{.} \vee \mathpunct{.} x = w \mathpunct{.} y = z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·232} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}z \cup \iota\text{‘}w \mathpunct{.} \amp \equiv :. a = x \mathpunct{.} \vee \mathpunct{.} a = y : \equiv_{a} : a = z \mathpunct{.} \vee \mathpunct{.} a = w :.</mrow>
+                <mrow>\text{[*10·1]} \amp \supset :. x = x \mathpunct{.} \vee \mathpunct{.} x = y : \equiv : x = z \mathpunct{.} \vee \mathpunct{.} x = w :.</mrow>
+                <mrow>\text{[*13·15]} \amp \supset :. x = z \mathpunct{.} \vee \mathpunct{.} x = w \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*20·2} \mathpunct{.} \text{*13·13} \mathpunct{.} \supset \vdash : \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}z \cup \iota\text{‘}w \mathpunct{.} x = z \mathpunct{.} \amp \supset \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}x \cup \iota\text{‘}w \mathpunct{.}</mrow>
+                <mrow>\text{[*51·41]} \amp \supset \mathpunct{.} y = w \tag{2}</mrow>
+                <mrow>\text{Similarly} \quad \vdash : \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}z \cup \iota\text{‘}w \mathpunct{.} x = w \mathpunct{.} \amp \supset \mathpunct{.} y = z \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·421 -->
+    <paragraphs xml:id="star-51-prop-51-421">
+        <title>*51·421</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x = z \mathpunct{.} y = w \mathpunct{.} \vee \mathpunct{.} x = w \mathpunct{.} y = z : \supset \mathpunct{.} \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}z \cup \iota\text{‘}w \qquad \text{[*51·41]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·43 -->
+    <paragraphs xml:id="star-51-prop-51-43">
+        <title>*51·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \iota\text{‘}x \cup \iota\text{‘}y = \iota\text{‘}z \cup \iota\text{‘}w \mathpunct{.} \equiv : x = z \mathpunct{.} y = w \mathpunct{.} \vee \mathpunct{.} x = w \mathpunct{.} y = z</mrow>
+                <mrow>\text{[*51·42·421]}</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions are concerned with <m>\breve{\iota}</m>, <em>i.e.</em> with the relation of
+            the only member of a unit class to that class. If <m>\alpha</m> is a unit class, <m>\breve{\iota}\text{‘}\alpha</m> is its
+            only member. <m>(\text{℩}x) (\phi x)</m> and <m>\breve{\iota}\text{‘}\hat{z} (\phi z)</m> are equal whenever either exists, and
+            any proposition about the one is equivalent to the same proposition about the
+            other.
+        </p>
+    </paragraphs>
+    <!-- Original: *51·51 -->
+    <paragraphs xml:id="star-51-prop-51-51">
+        <title>*51·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha = \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} x = \breve{\iota}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} x \breve{\iota} \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·131} \mathpunct{.} \text{*31·11} \mathpunct{.} \supset \vdash : \alpha = \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} x \breve{\iota} \alpha \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \supset \vdash : x \breve{\iota} \alpha \mathpunct{.} y \breve{\iota} \alpha \mathpunct{.} \amp \supset \mathpunct{.} \alpha = \iota\text{‘}x \mathpunct{.} \alpha = \iota\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*51·23.*20·57·2]} \amp \supset \mathpunct{.} x = y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{Exp} \mathpunct{.} \text{*10·11} \mathpunct{.} \text{*4·71} \mathpunct{.} \supset \vdash :. x \breve{\iota} \alpha \mathpunct{.} \amp \equiv : x \breve{\iota} \alpha : y \breve{\iota} \alpha \mathpunct{.} \supset_{y} \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*30·31]} \amp \equiv : x = \breve{\iota}\text{‘}\alpha \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 346 (PDF 398) -->
+    <!-- Original: *51·511 -->
+    <paragraphs xml:id="star-51-prop-51-511">
+        <title>*51·511</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{\iota}\text{‘}\iota\text{‘}x = x \qquad \left[\text{*51·51} \dfrac{\iota\text{‘}x}{\alpha} \mathpunct{.} \text{*20·2}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·52 -->
+    <paragraphs xml:id="star-51-prop-51-52">
+        <title>*51·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!\, \breve{\iota}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \alpha = \iota\text{‘}\breve{\iota}\text{‘}\alpha \qquad \left[\text{*51·51} \dfrac{\breve{\iota}\text{‘}\alpha}{x} \mathpunct{.} \text{*14·21·18}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·53 -->
+    <paragraphs xml:id="star-51-prop-51-53">
+        <title>*51·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!\, \breve{\iota}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \breve{\iota}\text{‘}\alpha \in \alpha \qquad \text{[*51·52·16 . *14·21·18]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·54 -->
+    <paragraphs xml:id="star-51-prop-51-54">
+        <title>*51·54</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!\, \breve{\iota}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} \alpha = \iota\text{‘}x \qquad \text{[*51·51 . *14·204]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·55 -->
+    <paragraphs xml:id="star-51-prop-51-55">
+        <title>*51·55</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!\, \breve{\iota}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} E!\, (\text{℩}x) (x \in \alpha)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·54·14} \mathpunct{.} \supset \vdash :. E!\, \breve{\iota}\text{‘}\alpha \mathpunct{.} \amp \equiv : (\exists x) : y \in \alpha \mathpunct{.} \equiv_{y} \mathpunct{.} y = x :</mrow>
+                <mrow>\text{[*14·11]} \amp \equiv : E!\, (\text{℩}x) (x \in \alpha) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·56 -->
+    <paragraphs xml:id="star-51-prop-51-56">
+        <title>*51·56</title>
+        <p>
+            <md>
+                <mrow>\vdash : b = \breve{\iota}\text{‘}\hat{y}\,(\phi y) \mathpunct{.} \equiv \mathpunct{.} \hat{y}\,(\phi y) = \iota\text{‘}b \mathpunct{.} \equiv \mathpunct{.} b = (\text{℩}x) (\phi x)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·51} \mathpunct{.} \supset \vdash :. b = \breve{\iota}\text{‘}\hat{y}\,(\phi y) \mathpunct{.} \amp \equiv : \hat{y}\,(\phi y) = \iota\text{‘}b : \tag{1}</mrow>
+                <mrow>\text{[*20·15.*51·11]} \amp \equiv : \phi y \mathpunct{.} \equiv_{y} \mathpunct{.} y = b :</mrow>
+                <mrow>\text{[*14·202]} \amp \equiv : b = (\text{℩}x) (\phi x) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·57 -->
+    <paragraphs xml:id="star-51-prop-51-57">
+        <title>*51·57</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!\, \breve{\iota}\text{‘}\hat{y}\,(\phi y) \mathpunct{.} \equiv \mathpunct{.} \breve{\iota}\text{‘}\hat{y}\,(\phi y) = (\text{℩}x) (\phi x) \mathpunct{.} \equiv \mathpunct{.} E!\, (\text{℩}x) (\phi x)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·204} \mathpunct{.} \text{*51·56} \mathpunct{.} \supset \vdash : E!\, \breve{\iota}\text{‘}\hat{y}\,(\phi y) \mathpunct{.} \equiv \mathpunct{.} E!\, (\text{℩}x) (\phi x) \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*14·205} \mathpunct{.} \supset \vdash : (\text{℩}x) (\phi x) = \breve{\iota}\text{‘}\hat{y}\,(\phi y) \mathpunct{.} \amp \equiv \mathpunct{.} (\exists b) \mathpunct{.} b = (\text{℩}x) (\phi x) \mathpunct{.} b = \breve{\iota}\text{‘}\hat{y}\,(\phi y) \mathpunct{.}</mrow>
+                <mrow>\text{[*51·56.*4·71]} \amp \equiv \mathpunct{.} (\exists b) \mathpunct{.} b = (\text{℩}x) (\phi x) \mathpunct{.}</mrow>
+                <mrow>\text{[*14·204·13]} \amp \equiv \mathpunct{.} E!\, (\text{℩}x) (\phi x) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·58 -->
+    <paragraphs xml:id="star-51-prop-51-58">
+        <title>*51·58</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!\, \breve{\iota}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \breve{\iota}\text{‘}\alpha = (\text{℩}x) (x \in \alpha) \qquad \text{[*51·57 . *20·3 . *14·272]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *51·59 -->
+    <paragraphs xml:id="star-51-prop-51-59">
+        <title>*51·59</title>
+        <p>
+            <md>
+                <mrow>\vdash : \psi \{\breve{\iota}\text{‘}\hat{z} (\phi z)\} \mathpunct{.} \equiv \mathpunct{.} \psi (\text{℩}x) (\phi x) \qquad \text{[*51·56 . *14·205]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
