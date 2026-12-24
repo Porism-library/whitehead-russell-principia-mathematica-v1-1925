@@ -718,7 +718,7 @@
         </p>
         <p>
             <em>Dem.</em>
-            <!-- Last line: the page prints "*95:14", a colon in place of the point; read *95·14. -->
+            <!-- Last line: the page prints "*95:14", a colon in place of the point (a misprint for *95·14); kept as printed. -->
             <md>
                 <mrow>\vdash \mathpunct{.} \text{Id} \mathpunct{.} \supset \vdash :: \phi M \mathpunct{.} \equiv_M : S | M | T \in (P \ast Q)\text{‘}R \mathpunct{.} \supset \mathpunct{.} S | R | T \in (P \ast Q)\text{‘}R :. \supset \mathpunct{.} \phi R \tag{1}</mrow>
                 <mrow>\vdash \mathpunct{.} \text{*95·431} \mathpunct{.} \text{*91·3} \mathpunct{.} \supset</mrow>
@@ -729,7 +729,7 @@
                 <mrow>\vdash :: \mathrm{Hp} \mathpunct{.} \supset :. S | M | T \in (P \ast Q)\text{‘}R \mathpunct{.} \supset \mathpunct{.} S | R | T \in (P \ast Q)\text{‘}R : \supset :</mrow>
                 <mrow>\qquad\qquad\qquad S | (P | M | Q) | T \in (P \ast Q)\text{‘}R \mathpunct{.} \supset \mathpunct{.} S | R | T \in (P \ast Q)\text{‘}R \tag{3}</mrow>
                 <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \mathrm{Hp}\, (1) \mathpunct{.} \supset : \phi M \mathpunct{.} \supset \mathpunct{.} \phi (P | M | Q) \tag{4}</mrow>
-                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \text{*95·14} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \mathrm{Hp}\, (1) \mathpunct{.} M \in (P \ast Q)\text{‘}R \mathpunct{.} \supset \mathpunct{.} \phi M : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \text{*95:14} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \mathrm{Hp}\, (1) \mathpunct{.} M \in (P \ast Q)\text{‘}R \mathpunct{.} \supset \mathpunct{.} \phi M : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
             </md>
         </p>
     </paragraphs>
