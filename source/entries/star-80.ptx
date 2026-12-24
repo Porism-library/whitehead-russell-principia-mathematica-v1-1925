@@ -1,8 +1,1504 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *80. Elementary Properties of Selections -->
 <chapter xml:id="star-80" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*80. ELEMENTARY PROPERTIES OF SELECTIONS"; the star number -->
+    <!-- is the chapter's label. -->
     <title>Elementary Properties of Selections</title>
-    <p>
-        Not yet transcribed (printed pages 483-495).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *55 and *74: the class   -->
+    <!-- of selections P_\Delta (the subscript is a small triangle); membership \in; the inverted      -->
+    <!-- commas \text{‘}, \text{“}; \overrightarrow{P} and \overleftarrow{\convdom} for the arrows     -->
+    <!-- over letters; domain \mathrm{D}, converse domain \convdom; the dotted signs for relations      -->
+    <!-- \mathrel{\dot\subset}, \mathbin{\dot\cup}, \mathbin{\dot{-}}, \dot\Lambda; limited converse      -->
+    <!-- domain R \upharpoonright \lambda, limited domain \alpha \upharpoonleft R; the ordinal couple     -->
+    <!-- x \downarrow y; 1 \rightarrow \mathrm{Cls}; Cls, Rl, Hp upright; \neq for the old not-equal     -->
+    <!-- sign (= with a vertical stroke).  Each numbered proposition after the rule on page 484 is a     -->
+    <!-- titled paragraphs element with the printed star number as its title and an xml:id             -->
+    <!-- star-80-prop-80-NNN; PreTeXt numbers none.  The propositions restated in the Summary are       -->
+    <!-- plain paragraphs.  The labels (1), (2), ... of the demonstrations are hand tags.               -->
+
+    <!-- page 483 (PDF 535) -->
+    <!-- Original: unnumbered italic heading "Summary of *80.", running to the rule on page 484 -->
+    <paragraphs xml:id="star-80-summary">
+        <title>Summary of *80</title>
+        <p>
+            In this number, we shall give such properties of <m>P_\Delta</m> as follow most directly
+            from the definition, without any restrictive hypothesis as to <m>P</m>.
+        </p>
+        <p>
+            If <m>R \in P_\Delta\text{‘}\kappa</m>, <m>R</m> selects one member of <m>\overrightarrow{P}\text{‘}y</m>, whenever <m>y \in \kappa</m>, as the selected
+            referent of <m>y</m>. For, since <m>R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R = \kappa</m>, we have <m>y \in \kappa \mathpunct{.} \supset \mathpunct{.} E!\, R\text{‘}y</m>; and
+            since <m>R \mathrel{\dot\subset} P</m>, we have <m>y \in \kappa \mathpunct{.} \supset \mathpunct{.} (R\text{‘}y) P y</m>, <em>i.e.</em> <m>y \in \kappa \mathpunct{.} \supset \mathpunct{.} R\text{‘}y \in \overrightarrow{P}\text{‘}y</m>. Calling <m>R\text{‘}y</m>
+            the <em>selected referent</em> of <m>y</m>, it is evident that we may replace <m>R\text{‘}y</m> by any other
+            member of <m>\overrightarrow{P}\text{‘}y</m>, and still have a member of <m>P_\Delta\text{‘}\kappa</m>. (This is proved in <xref ref="star-80-prop-80-4" text="custom">*80·4</xref>.)
+            Thus if <m>P_\Delta\text{‘}\kappa</m> has any members at all, we can get as many members as there
+            are members of <m>\overrightarrow{P}\text{‘}y</m> by merely altering the selected referent of <m>y</m>, leaving the
+            other selected referents unchanged.
+        </p>
+        <p>
+            In the present section, we first prove various simple properties of <m>P_\Delta\text{‘}\kappa</m>.
+            Most of these are almost immediate consequences of
+        </p>
+        <!-- Original: *80·14, stated in the summary -->
+        <p>
+            *80·14.
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R \mathrel{\dot\subset} P \mathpunct{.} \convdom\text{‘}R = \kappa</mrow>
+            </md>
+        </p>
+        <p>
+            The most useful of them are
+        </p>
+        <!-- Original: *80·2, stated in the summary -->
+        <p>
+            *80·2.
+            <md>
+                <mrow>\vdash : \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} \kappa \subset \convdom\text{‘}P</mrow>
+            </md>
+        </p>
+        <!-- Original: *80·291, stated in the summary -->
+        <p>
+            *80·291.
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} R \mathrel{\dot\subset} P \upharpoonright \kappa</mrow>
+            </md>
+        </p>
+        <!-- Original: *80·3, stated in the summary -->
+        <p>
+            *80·3.
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} y \in \kappa \mathpunct{.} \supset \mathpunct{.} E!\, R\text{‘}y</mrow>
+            </md>
+        </p>
+        <!-- Original: *80·33, stated in the summary -->
+        <p>
+            *80·33.
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R \subset P\text{“}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            We then have various propositions (<xref ref="star-80-prop-80-4" text="custom">*80·4</xref><mdash/><xref ref="star-80-prop-80-46" text="custom">·46</xref>) concerned with <m>x \downarrow y</m> when
+            <m>xPy</m>. Of these the most important are the following:
+        </p>
+        <!-- Original: *80·41, stated in the summary -->
+        <p>
+            *80·41.
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} y \in \kappa \mathpunct{.} x'Py \mathpunct{.} \supset \mathpunct{.} [\{R \mathbin{\dot{-}} (R\text{‘}y) \downarrow y\} \mathbin{\dot\cup} x' \downarrow y] \in P_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <!-- The page shows a dot above the reversed D of "y \in \convdom'P" below, most likely a speck -->
+        <!-- (no dotted converse domain is defined); read as the plain sign. -->
+        <p>
+            <em>I.e.</em> given a selective relation <m>R</m>, the selected referent of <m>y</m> (where <m>y \in \convdom\text{‘}P</m>)
+            may be replaced by any other term having the relation <m>P</m> to <m>y</m>, and we shall
+            still have a selective relation.
+        </p>
+        <!-- Original: *80·45, stated in the summary -->
+        <p>
+            *80·45.
+            <md>
+                <mrow>\vdash \mathpunct{.} P_\Delta\text{‘}\iota\text{‘}y = \downarrow y\text{“}\overrightarrow{P}\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            We then have a set of propositions (<xref ref="star-80-prop-80-5" text="custom">*80·5</xref><mdash/><xref ref="star-80-prop-80-54" text="custom">·54</xref>) connecting <m>(P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda)</m>
+            with <m>P_\Delta\text{‘}\kappa</m> and <m>Q_\Delta\text{‘}\lambda</m>. These are chiefly useful as leading to the next set
+            (<xref ref="star-80-prop-80-6" text="custom">*80·6</xref><mdash/><xref ref="star-80-prop-80-69" text="custom">·69</xref>), connecting <m>P_\Delta\text{‘}(\kappa \cup \lambda)</m> with <m>P_\Delta\text{‘}\kappa</m> and <m>P_\Delta\text{‘}\lambda</m>. The most useful of
+            these are the following:
+        </p>
+        <!-- Original: *80·6, stated in the summary -->
+        <p>
+            *80·6.
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \lambda \subset \kappa \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \lambda \in P_\Delta\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <!-- Original: *80·65, stated in the summary -->
+        <p>
+            *80·65.
+            <md>
+                <mrow>\vdash : \kappa \cap \lambda = \Lambda \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in P_\Delta\text{‘}(\kappa \cup \lambda)</mrow>
+            </md>
+        </p>
+        <!-- Original: *80·66, stated in the summary -->
+        <p>
+            *80·66.
+            <md>
+                <mrow>\vdash :. \kappa \cap \lambda = \Lambda \mathpunct{.} \supset : M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \equiv \mathpunct{.} (\exists R, S) \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}\lambda \mathpunct{.} M = R \mathbin{\dot\cup} S</mrow>
+            </md>
+        </p>
+        <!-- page 484 (PDF 536) -->
+        <p>
+            We have next a set of propositions (<xref ref="star-80-prop-80-7" text="custom">*80·7</xref><mdash/><xref ref="star-80-prop-80-78" text="custom">·78</xref>) dealing with the relations
+            of <m>M</m> and <m>M \mathbin{\dot{-}} R</m> when (<em>e.g.</em>) <m>M \in P_\Delta\text{‘}(\kappa \cup \lambda)</m> and <m>R \in P_\Delta\text{‘}\kappa</m>. These propositions
+            are seldom used, but they would be useful in considering division.
+        </p>
+        <p>
+            We next have a set of propositions (<xref ref="star-80-prop-80-8" text="custom">*80·8</xref><mdash/><xref ref="star-80-prop-80-84" text="custom">·84</xref>) dealing with the relations
+            of <m>P_\Delta\text{‘}\alpha</m> and <m>P_\Delta\text{‘}\beta</m>. The most useful are
+        </p>
+        <!-- Original: *80·81, stated in the summary -->
+        <p>
+            *80·81.
+            <md>
+                <mrow>\vdash : \exists ! P_\Delta\text{‘}\alpha \mathpunct{.} P_\Delta\text{‘}\alpha = P_\Delta\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} \alpha = \beta</mrow>
+            </md>
+        </p>
+        <!-- Original: *80·82, stated in the summary -->
+        <p>
+            *80·82.
+            <md>
+                <mrow>\vdash : \alpha \neq \beta \mathpunct{.} \supset \mathpunct{.} P_\Delta\text{‘}\alpha \cap P_\Delta\text{‘}\beta = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            Finally, we have four propositions (<xref ref="star-80-prop-80-9" text="custom">*80·9</xref><mdash/><xref ref="star-80-prop-80-93" text="custom">·93</xref>) on <m>P_\Delta\text{‘}(\iota\text{‘}y \cup \iota\text{‘}z)</m> and one
+            on <m>P_\Delta\text{‘}(\beta \cup \iota\text{‘}z)</m>. The most useful of these is
+        </p>
+        <!-- Original: *80·9, stated in the summary -->
+        <p>
+            *80·9.
+            <md>
+                <mrow>\vdash :. y \neq z \mathpunct{.} \supset : M \in P_\Delta\text{‘}(\iota\text{‘}y \cup \iota\text{‘}z) \mathpunct{.} \equiv \mathpunct{.} (\exists u, v) \mathpunct{.} uPy \mathpunct{.} vPz \mathpunct{.} M = u \downarrow y \mathbin{\dot\cup} v \downarrow z</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definition and propositions -->
+    <!-- Original: *80·01 (definition) -->
+    <paragraphs xml:id="star-80-prop-80-01">
+        <title>*80·01</title>
+        <p>
+            <md>
+                <mrow>P_\Delta = \hat{\lambda} \hat{\kappa} \{\lambda = (1 \rightarrow \mathrm{Cls}) \cap \mathrm{Rl}\text{‘}P \cap \overleftarrow{\convdom}\text{‘}\kappa\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·1 -->
+    <paragraphs xml:id="star-80-prop-80-1">
+        <title>*80·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : \lambda P_\Delta \kappa \mathpunct{.} \equiv \mathpunct{.} \lambda = (1 \rightarrow \mathrm{Cls}) \cap \mathrm{Rl}\text{‘}P \cap \overleftarrow{\convdom}\text{‘}\kappa \qquad \text{[*21·3 . (*80·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·11 -->
+    <paragraphs xml:id="star-80-prop-80-11">
+        <title>*80·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P_\Delta\text{‘}\kappa = (1 \rightarrow \mathrm{Cls}) \cap \mathrm{Rl}\text{‘}P \cap \overleftarrow{\convdom}\text{‘}\kappa \qquad \text{[*80·1 . *30·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·12 -->
+    <paragraphs xml:id="star-80-prop-80-12">
+        <title>*80·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E!\, P_\Delta\text{‘}\kappa \qquad \text{[*80·11 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·13 -->
+    <paragraphs xml:id="star-80-prop-80-13">
+        <title>*80·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : \lambda P_\Delta \kappa \mathpunct{.} \equiv \mathpunct{.} \lambda = P_\Delta\text{‘}\kappa \qquad \text{[*80·12 . *30·4]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·14 -->
+    <paragraphs xml:id="star-80-prop-80-14">
+        <title>*80·14</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R \mathrel{\dot\subset} P \mathpunct{.} \convdom\text{‘}R = \kappa</mrow>
+                <mrow>\text{[*80·11 . *20·43 . *22·33 . *61·2 . *33·61]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·15 -->
+    <paragraphs xml:id="star-80-prop-80-15">
+        <title>*80·15</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathrel{\dot\subset} Q \mathpunct{.} \supset \mathpunct{.} P_\Delta\text{‘}\kappa \subset Q_\Delta\text{‘}\kappa \qquad \text{[*80·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·16 -->
+    <paragraphs xml:id="star-80-prop-80-16">
+        <title>*80·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} R \mathrel{\dot\subset} Q \mathpunct{.} \supset \mathpunct{.} R \in Q_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R = \kappa :</mrow>
+                <mrow>\text{[Fact]} \amp \supset \vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} R \mathrel{\dot\subset} Q \mathpunct{.} \supset \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R = \kappa \mathpunct{.} R \mathrel{\dot\subset} Q \mathpunct{.}</mrow>
+                <mrow>\text{[*80·14]} \amp \qquad \supset \mathpunct{.} R \in Q_\Delta\text{‘}\kappa : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·17 -->
+    <paragraphs xml:id="star-80-prop-80-17">
+        <title>*80·17</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \mathrel{\dot\subset} P \mathpunct{.} \supset \mathpunct{.} Q_\Delta\text{‘}\kappa = P_\Delta\text{‘}\kappa \cap \mathrm{Rl}\text{‘}Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·15} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} Q_\Delta\text{‘}\kappa \subset P_\Delta\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·11} \mathpunct{.} \amp \supset \vdash \mathpunct{.} Q_\Delta\text{‘}\kappa \subset \mathrm{Rl}\text{‘}Q \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} Q_\Delta\text{‘}\kappa \subset P_\Delta\text{‘}\kappa \cap \mathrm{Rl}\text{‘}Q \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·16} \mathpunct{.} \amp \supset \vdash \mathpunct{.} P_\Delta\text{‘}\kappa \cap \mathrm{Rl}\text{‘}Q \subset Q_\Delta\text{‘}\kappa \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is used in the theory of ordinal multiplication (*172·162<!-- XREF: *172·162, Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *80·2 -->
+    <paragraphs xml:id="star-80-prop-80-2">
+        <title>*80·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} \kappa \subset \convdom\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} R \mathrel{\dot\subset} P \mathpunct{.} \convdom\text{‘}R = \kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*33·264]} \amp \qquad \supset \mathpunct{.} \convdom\text{‘}R \subset \convdom\text{‘}P \mathpunct{.} \convdom\text{‘}R = \kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*13·13]} \amp \qquad \supset \mathpunct{.} \kappa \subset \convdom\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 485 (PDF 537) -->
+    <!-- Original: *80·21 -->
+    <paragraphs xml:id="star-80-prop-80-21">
+        <title>*80·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : \sim(\kappa \subset \convdom\text{‘}P) \mathpunct{.} \supset \mathpunct{.} P_\Delta\text{‘}\kappa = \Lambda \qquad \text{[*80·2 . Transp]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·22 -->
+    <paragraphs xml:id="star-80-prop-80-22">
+        <title>*80·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \upharpoonright \kappa = Q \upharpoonright \kappa \mathpunct{.} \supset \mathpunct{.} P_\Delta\text{‘}\kappa = Q_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·14} \mathpunct{.} \amp \supset \vdash :: \convdom\text{‘}R = \kappa \mathpunct{.} \supset :. xRy \mathpunct{.} \supset \mathpunct{.} y \in \kappa :.</mrow>
+                <mrow>\text{[*5·44]} \amp \qquad \supset :. xRy \mathpunct{.} \supset \mathpunct{.} xPy : \equiv : xRy \mathpunct{.} \supset \mathpunct{.} xPy \mathpunct{.} y \in \kappa :</mrow>
+                <mrow>\text{[*35·101]} \amp \qquad \qquad \equiv : xRy \mathpunct{.} \supset \mathpunct{.} x (P \upharpoonright \kappa) y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·3·33} \mathpunct{.} \amp \supset</mrow>
+                <mrow>\amp \qquad \vdash :. \convdom\text{‘}R = \kappa \mathpunct{.} \supset : R \mathrel{\dot\subset} P \mathpunct{.} \equiv \mathpunct{.} R \mathrel{\dot\subset} P \upharpoonright \kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \dfrac{Q}{P} \mathpunct{.} \amp \supset \vdash :. \convdom\text{‘}R = \kappa \mathpunct{.} \supset : R \mathrel{\dot\subset} Q \mathpunct{.} \equiv \mathpunct{.} R \mathrel{\dot\subset} Q \upharpoonright \kappa \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*13·12} \mathpunct{.} \amp \supset \vdash :. \convdom\text{‘}R = \kappa \mathpunct{.} P \upharpoonright \kappa = Q \upharpoonright \kappa \mathpunct{.} \supset : R \mathrel{\dot\subset} P \mathpunct{.} \equiv \mathpunct{.} R \mathrel{\dot\subset} Q \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} \text{Comm} \mathpunct{.} \text{*5·32} \mathpunct{.} \amp \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : R \mathrel{\dot\subset} P \mathpunct{.} \convdom\text{‘}R = \kappa \mathpunct{.} \equiv \mathpunct{.} R \mathrel{\dot\subset} Q \mathpunct{.} \convdom\text{‘}R = \kappa :</mrow>
+                <mrow>\text{[*80·14]} \amp \supset : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} R \in Q_\Delta\text{‘}\kappa :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·23 -->
+    <paragraphs xml:id="star-80-prop-80-23">
+        <title>*80·23</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P_\Delta\text{‘}\kappa = (P \upharpoonright \kappa)_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·31} \mathpunct{.} \text{*22·5} \mathpunct{.} \amp \supset \vdash \mathpunct{.} P \upharpoonright \kappa = (P \upharpoonright \kappa) \upharpoonright \kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*80·22} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·24 -->
+    <paragraphs xml:id="star-80-prop-80-24">
+        <title>*80·24</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \subset \convdom\text{‘}P \mathpunct{.} Q = P \upharpoonright \kappa \mathpunct{.} \supset \mathpunct{.} P_\Delta\text{‘}\kappa = Q_\Delta\text{‘}\convdom\text{‘}Q \qquad \text{[*35·65 . *80·23]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·25 -->
+    <paragraphs xml:id="star-80-prop-80-25">
+        <title>*80·25</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} Q = P \upharpoonright \kappa \mathpunct{.} \supset \mathpunct{.} P_\Delta\text{‘}\kappa = Q_\Delta\text{‘}\convdom\text{‘}Q \qquad \text{[*80·2·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·26 -->
+    <paragraphs xml:id="star-80-prop-80-26">
+        <title>*80·26</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P_\Delta\text{‘}\Lambda = \iota\text{‘}\dot\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash : R \in P_\Delta\text{‘}\Lambda \mathpunct{.} \amp \equiv \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R \mathrel{\dot\subset} P \mathpunct{.} \convdom\text{‘}R = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*33·241]} \qquad \amp \equiv \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R \mathrel{\dot\subset} P \mathpunct{.} R = \dot\Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*13·193]} \qquad \amp \equiv \mathpunct{.} \dot\Lambda \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \dot\Lambda \mathrel{\dot\subset} P \mathpunct{.} R = \dot\Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*72·1 . *25·12]} \qquad \amp \equiv \mathpunct{.} R = \dot\Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*51·15]} \qquad \amp \equiv \mathpunct{.} R \in \iota\text{‘}\dot\Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            Note that <m>P_\Delta\text{‘}\Lambda</m> is a unit class, not the null-class. It is owing to this fact
+            (as will appear later) that, if <m>\mu</m> is any cardinal, <m>\mu^0 = 1</m>. See the note to *83·15<!-- XREF: the note to *83·15, in star-83 -->.
+        </p>
+    </paragraphs>
+    <!-- Original: *80·27 -->
+    <paragraphs xml:id="star-80-prop-80-27">
+        <title>*80·27</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \kappa \mathpunct{.} \supset \mathpunct{.} \dot\Lambda_\Delta\text{‘}\kappa = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash : R \in \dot\Lambda_\Delta\text{‘}\kappa \mathpunct{.} \amp \supset \mathpunct{.} R \mathrel{\dot\subset} \dot\Lambda \mathpunct{.} \convdom\text{‘}R = \kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*25·13]} \qquad \amp \supset \mathpunct{.} R = \dot\Lambda \mathpunct{.} \convdom\text{‘}R = \kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*33·241]} \qquad \amp \supset \mathpunct{.} \kappa = \Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{Transp} \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : \exists ! \kappa \mathpunct{.} \amp \supset \mathpunct{.} (R) \mathpunct{.} R \sim \in \dot\Lambda_\Delta\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*24·15]} \qquad \amp \supset \mathpunct{.} \dot\Lambda_\Delta\text{‘}\kappa = \Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 486 (PDF 538) -->
+    <!-- Original: *80·28 -->
+    <paragraphs xml:id="star-80-prop-80-28">
+        <title>*80·28</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \kappa \mathpunct{.} \supset \mathpunct{.} \dot\Lambda \sim \in P_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash :. \exists ! \kappa \mathpunct{.} \amp \supset : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset_R \mathpunct{.} \exists ! \convdom\text{‘}R :</mrow>
+                <mrow>\text{[*33·241]} \qquad \amp \supset : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset_R \mathpunct{.} \dot\exists ! R :</mrow>
+                <mrow>\text{[*25·63]} \qquad \amp \supset : \dot\Lambda \sim \in P_\Delta\text{‘}\kappa :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·29 -->
+    <paragraphs xml:id="star-80-prop-80-29">
+        <title>*80·29</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} R = R \upharpoonright \kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \convdom\text{‘}R = \kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*35·452]} \qquad \amp \supset \mathpunct{.} R = R \upharpoonright \kappa : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·291 -->
+    <paragraphs xml:id="star-80-prop-80-291">
+        <title>*80·291</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} R \mathrel{\dot\subset} P \upharpoonright \kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \text{*33·14} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \supset : xRy \mathpunct{.} \amp \supset_{x,y} \mathpunct{.} xPy \mathpunct{.} y \in \kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*35·101]} \qquad \amp \supset_{x,y} \mathpunct{.} x (P \upharpoonright \kappa) y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·3 -->
+    <paragraphs xml:id="star-80-prop-80-3">
+        <title>*80·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} y \in \kappa \mathpunct{.} \supset \mathpunct{.} E!\, R\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*71·163]} \qquad \amp \supset \mathpunct{.} E!\, R\text{‘}y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·31 -->
+    <paragraphs xml:id="star-80-prop-80-31">
+        <title>*80·31</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} y \in \kappa \mathpunct{.} \supset \mathpunct{.} R\text{‘}y \in \overrightarrow{P}\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R \mathrel{\dot\subset} P \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*71·31]} \qquad \amp \supset \mathpunct{.} R \mathrel{\dot\subset} P \mathpunct{.} (R\text{‘}y) R y \mathpunct{.}</mrow>
+                <mrow>\text{[*23·441]} \qquad \amp \supset \mathpunct{.} (R\text{‘}y) P y \mathpunct{.}</mrow>
+                <mrow>\text{[*32·18]} \qquad \amp \supset \mathpunct{.} R\text{‘}y \in \overrightarrow{P}\text{‘}y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·32 -->
+    <paragraphs xml:id="star-80-prop-80-32">
+        <title>*80·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset : y \in \kappa \mathpunct{.} \equiv \mathpunct{.} E!\, R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} R\text{‘}y \in \overrightarrow{P}\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : \convdom\text{‘}R = \kappa :</mrow>
+                <mrow>\text{[*33·43]} \qquad \amp \supset : E!\, R\text{‘}y \mathpunct{.} \supset \mathpunct{.} y \in \kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \amp \supset \vdash : R\text{‘}y \in \overrightarrow{P}\text{‘}y \mathpunct{.} \supset \mathpunct{.} E!\, R\text{‘}y :</mrow>
+                <mrow>\text{[(1)]} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : R\text{‘}y \in \overrightarrow{P}\text{‘}y \mathpunct{.} \supset \mathpunct{.} y \in \kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*80·3·31} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·33 -->
+    <paragraphs xml:id="star-80-prop-80-33">
+        <title>*80·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R \subset P\text{“}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \text{*37·25} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \mathrm{D}\text{‘}R = R\text{“}\kappa \mathpunct{.} R \mathrel{\dot\subset} P \mathpunct{.}</mrow>
+                <mrow>\text{[*37·201]} \qquad \amp \supset \mathpunct{.} \mathrm{D}\text{‘}R \subset P\text{“}\kappa : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·34 -->
+    <paragraphs xml:id="star-80-prop-80-34">
+        <title>*80·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} E!!\, R\text{“}\kappa \mathpunct{.} R\text{“}\kappa = \mathrm{D}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R = \kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*71·16 . *37·25]} \qquad \amp \supset \mathpunct{.} E!!\, R\text{“}\kappa \mathpunct{.} R\text{“}\kappa = \mathrm{D}\text{‘}R : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 487 (PDF 539) -->
+    <!-- Original: *80·35 -->
+    <paragraphs xml:id="star-80-prop-80-35">
+        <title>*80·35</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R = \hat{x} \{(\exists y) \mathpunct{.} y \in \kappa \mathpunct{.} x = R\text{‘}y\} \qquad \text{[*37·6 . *80·34]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·36 -->
+    <paragraphs xml:id="star-80-prop-80-36">
+        <title>*80·36</title>
+        <p>
+            <md>
+                <mrow>\vdash : R, S \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \alpha \mathbin{\dot\cup} S \upharpoonright - \alpha \in P_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·26} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \alpha, S \upharpoonright - \alpha \in 1 \rightarrow \mathrm{Cls} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·64} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \convdom\text{‘}(R \upharpoonright \alpha) \cap \convdom\text{‘}(S \upharpoonright - \alpha) = \Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*71·24} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \alpha \mathbin{\dot\cup} S \upharpoonright - \alpha \in 1 \rightarrow \mathrm{Cls} \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·64} \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}(R \upharpoonright \alpha) = \kappa \cap \alpha \mathpunct{.} \convdom\text{‘}(S \upharpoonright - \alpha) = \kappa - \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*24·41]} \amp \qquad \qquad \supset \mathpunct{.} \convdom\text{‘}(R \upharpoonright \alpha \mathbin{\dot\cup} S \upharpoonright - \alpha) = \kappa \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·441} \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \alpha \mathrel{\dot\subset} P \mathpunct{.} S \upharpoonright - \alpha \mathrel{\dot\subset} P \mathpunct{.}</mrow>
+                <mrow>\text{[*23·59]} \amp \qquad \qquad \supset \mathpunct{.} R \upharpoonright \alpha \mathbin{\dot\cup} S \upharpoonright - \alpha \mathrel{\dot\subset} P \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <!-- A stray mark (a short vertical stroke) stands before the label (1) on the page; not transcribed. -->
+        <p>
+            This proposition is used in dealing with greater and less among cardinals
+            (*117·68<!-- XREF: *117·68, Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *80·4 -->
+    <paragraphs xml:id="star-80-prop-80-4">
+        <title>*80·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} y \in \kappa \mathpunct{.} xRy \mathpunct{.} x'Py \mathpunct{.} \supset \mathpunct{.} \{(R \mathbin{\dot{-}} x \downarrow y) \mathbin{\dot\cup} x' \downarrow y\} \in P_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is important. It shows that, if <m>R \in P_\Delta\text{‘}\kappa</m> and <m>x</m> is the
+            selected referent of <m>y</m> (<em>i.e.</em> is <m>R\text{‘}y</m>), then <m>x</m> may be replaced by any other
+            member of <m>\overrightarrow{P}\text{‘}y</m> without our ceasing to have a member of <m>P_\Delta\text{‘}\kappa</m>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·3} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : x \downarrow y \mathrel{\dot\subset} R :</mrow>
+                <mrow>\text{[*72·91]} \amp \qquad \qquad \supset : \convdom\text{‘}(R \mathbin{\dot{-}} x \downarrow y) = \convdom\text{‘}R - \convdom\text{‘}(x \downarrow y)</mrow>
+                <mrow>\text{[*80·14 . *55·15]} \amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad = \kappa - \iota\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*33·261} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}\{(R \mathbin{\dot{-}} x \downarrow y) \mathbin{\dot\cup} x' \downarrow y\} = (\kappa - \iota\text{‘}y) \cup \convdom\text{‘}x' \downarrow y</mrow>
+                <mrow>\text{[*55·15]} \amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad = (\kappa - \iota\text{‘}y) \cup \iota\text{‘}y</mrow>
+                <mrow>\text{[*51·221]} \amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad = \kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*55·15} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}(R \mathbin{\dot{-}} x \downarrow y) \cap \convdom\text{‘}(x' \downarrow y) = (\kappa - \iota\text{‘}y) \cap \iota\text{‘}y</mrow>
+                <mrow>\text{[*24·21]} \amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*71·24 . *80·14]} \amp \qquad \qquad \supset \mathpunct{.} (R \mathbin{\dot{-}} x \downarrow y) \mathbin{\dot\cup} x' \downarrow y \in 1 \rightarrow \mathrm{Cls} \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \text{*55·3} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot{-}} x \downarrow y \mathrel{\dot\subset} P \mathpunct{.} x' \downarrow y \mathrel{\dot\subset} P \mathpunct{.}</mrow>
+                <mrow>\text{[*23·59]} \amp \qquad \qquad \supset \mathpunct{.} (R \mathbin{\dot{-}} x \downarrow y) \mathbin{\dot\cup} x' \downarrow y \mathrel{\dot\subset} P \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·41 -->
+    <paragraphs xml:id="star-80-prop-80-41">
+        <title>*80·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} y \in \kappa \mathpunct{.} x'Py \mathpunct{.} \supset \mathpunct{.} [\{R \mathbin{\dot{-}} (R\text{‘}y) \downarrow y\} \mathbin{\dot\cup} x' \downarrow y] \in P_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·3} \mathpunct{.} \text{*30·32} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (R\text{‘}y) R y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*80·4} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·42 -->
+    <paragraphs xml:id="star-80-prop-80-42">
+        <title>*80·42</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} \dot{s}\text{‘}P_\Delta\text{‘}\kappa = P \upharpoonright \kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*41·11} \mathpunct{.} \amp \supset \vdash : x (\dot{s}\text{‘}P_\Delta\text{‘}\kappa) y \mathpunct{.} \equiv \mathpunct{.} (\exists R) \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} xRy \mathpunct{.}</mrow>
+                <mrow>\text{[*80·14]} \amp \qquad \qquad \qquad \qquad \supset \mathpunct{.} xPy \mathpunct{.} y \in \kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*35·101]} \amp \qquad \qquad \qquad \qquad \supset \mathpunct{.} x (P \upharpoonright \kappa) y \tag{1}</mrow>
+                <!-- page 488 (PDF 540) -->
+                <mrow>\vdash \mathpunct{.} \text{*80·41} \mathpunct{.} \text{*35·101} \mathpunct{.} \amp \supset</mrow>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} x (P \upharpoonright \kappa) y \mathpunct{.} \amp \supset \mathpunct{.} [\{R \mathbin{\dot{-}} (R\text{‘}y) \downarrow y\} \mathbin{\dot\cup} x \downarrow y] \in P_\Delta\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*55·132]} \amp \supset \mathpunct{.} [\{R \mathbin{\dot{-}} (R\text{‘}y) \downarrow y\} \mathbin{\dot\cup} x \downarrow y] \in P_\Delta\text{‘}\kappa \mathpunct{.} x [\{R \mathbin{\dot{-}} (R\text{‘}y) \downarrow y\} \mathbin{\dot\cup} x \downarrow y] y \mathpunct{.}</mrow>
+                <mrow>\text{[*41·141]} \amp \supset \mathpunct{.} x (\dot{s}\text{‘}P_\Delta\text{‘}\kappa) y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{Exp} \mathpunct{.} \text{*11·11·3} \mathpunct{.} \amp \supset \vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} P \upharpoonright \kappa \mathrel{\dot\subset} \dot{s}\text{‘}P_\Delta\text{‘}\kappa \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \amp \supset \vdash : \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} P \upharpoonright \kappa \mathrel{\dot\subset} \dot{s}\text{‘}P_\Delta\text{‘}\kappa \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·43 -->
+    <paragraphs xml:id="star-80-prop-80-43">
+        <title>*80·43</title>
+        <p>
+            <md>
+                <mrow>\vdash : xPy \mathpunct{.} \equiv \mathpunct{.} x \downarrow y \in P_\Delta\text{‘}\iota\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*72·182} \mathpunct{.} \text{*55·15} \mathpunct{.} \amp \supset \vdash \mathpunct{.} x \downarrow y \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}x \downarrow y = \iota\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*55·3} \mathpunct{.} \amp \supset \vdash : xPy \mathpunct{.} \equiv \mathpunct{.} x \downarrow y \mathrel{\dot\subset} P \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*4·73} \mathpunct{.} \amp \supset \vdash : xPy \mathpunct{.} \equiv \mathpunct{.} x \downarrow y \mathrel{\dot\subset} P \mathpunct{.} x \downarrow y \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}(x \downarrow y) = \iota\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*80·14]} \amp \qquad \qquad \quad \equiv \mathpunct{.} x \downarrow y \in P_\Delta\text{‘}\iota\text{‘}y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·44 -->
+    <paragraphs xml:id="star-80-prop-80-44">
+        <title>*80·44</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\iota\text{‘}y \mathpunct{.} \supset \mathpunct{.} R = (R\text{‘}y) \downarrow y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*37·25]} \qquad \amp \supset \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.} \mathrm{D}\text{‘}R = R\text{“}\iota\text{‘}y</mrow>
+                <mrow>\text{[*53·31 . *71·163]} \qquad \amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \quad = \iota\text{‘}R\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*55·16]} \qquad \amp \supset \mathpunct{.} R = (R\text{‘}y) \downarrow y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·45 -->
+    <paragraphs xml:id="star-80-prop-80-45">
+        <title>*80·45</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P_\Delta\text{‘}\iota\text{‘}y = \downarrow y\text{“}\overrightarrow{P}\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*38·131} \mathpunct{.} \supset \vdash : R \in \downarrow y\text{“}\overrightarrow{P}\text{‘}y \mathpunct{.} \amp \equiv \mathpunct{.} (\exists x) \mathpunct{.} x \in \overrightarrow{P}\text{‘}y \mathpunct{.} R = x \downarrow y \mathpunct{.}</mrow>
+                <mrow>\text{[*32·18]} \qquad \amp \equiv \mathpunct{.} (\exists x) \mathpunct{.} xPy \mathpunct{.} R = x \downarrow y \mathpunct{.}</mrow>
+                <mrow>\text{[*80·43]} \qquad \amp \supset \mathpunct{.} R \in P_\Delta\text{‘}\iota\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·44·31} \mathpunct{.} \supset \vdash : R \in P_\Delta\text{‘}\iota\text{‘}y \mathpunct{.} \amp \supset \mathpunct{.} R = (R\text{‘}y) \downarrow y \mathpunct{.} R\text{‘}y \in \overrightarrow{P}\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*14·205]} \qquad \amp \supset \mathpunct{.} (\exists x) \mathpunct{.} R = x \downarrow y \mathpunct{.} x \in \overrightarrow{P}\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*38·131]} \qquad \amp \supset \mathpunct{.} R \in \downarrow y\text{“}\overrightarrow{P}\text{‘}y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·46 -->
+    <paragraphs xml:id="star-80-prop-80-46">
+        <title>*80·46</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! P_\Delta\text{‘}\iota\text{‘}y \mathpunct{.} \equiv \mathpunct{.} \exists ! \overrightarrow{P}\text{‘}y \mathpunct{.} \equiv \mathpunct{.} y \in \convdom\text{‘}P \qquad \text{[*80·45 . *37·45 . *33·41]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·5 -->
+    <paragraphs xml:id="star-80-prop-80-5">
+        <title>*80·5</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \cap \lambda = \Lambda \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in Q_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} R, S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R = \kappa \mathpunct{.} \convdom\text{‘}S = \lambda \mathpunct{.} R \mathrel{\dot\subset} P \mathpunct{.} S \mathrel{\dot\subset} Q \mathpunct{.}</mrow>
+                <mrow>\text{[Hp . *33·261 . *23·72]} \amp \supset \mathpunct{.} R, S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R \cap \convdom\text{‘}S = \Lambda \mathpunct{.} \convdom\text{‘}(R \mathbin{\dot\cup} S) = \kappa \cup \lambda \mathpunct{.}</mrow>
+                <mrow>\amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad R \mathbin{\dot\cup} S \mathrel{\dot\subset} P \mathbin{\dot\cup} Q \mathpunct{.}</mrow>
+                <mrow>\text{[*71·24]} \amp \supset \mathpunct{.} R \mathbin{\dot\cup} S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}(R \mathbin{\dot\cup} S) = \kappa \cup \lambda \mathpunct{.} R \mathbin{\dot\cup} S \mathrel{\dot\subset} P \mathbin{\dot\cup} Q \mathpunct{.}</mrow>
+                <mrow>\text{[*80·14]} \amp \supset \mathpunct{.} R \mathbin{\dot\cup} S \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 489 (PDF 541) -->
+    <!-- Original: *80·51 -->
+    <paragraphs xml:id="star-80-prop-80-51">
+        <title>*80·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : \lambda \cap \convdom\text{‘}P = \Lambda \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in Q_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·24} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \exists ! P_\Delta\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*80·2]} \qquad \amp \supset \mathpunct{.} \kappa \subset \convdom\text{‘}P \mathpunct{.}</mrow>
+                <mrow>\text{[*22·48]} \qquad \amp \supset \mathpunct{.} \kappa \cap \lambda \subset \convdom\text{‘}P \cap \lambda \mathpunct{.}</mrow>
+                <mrow>\text{[Hp . *24·13]} \qquad \amp \supset \mathpunct{.} \kappa \cap \lambda = \Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*80·5} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·511 -->
+    <paragraphs xml:id="star-80-prop-80-511">
+        <title>*80·511</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \cap \convdom\text{‘}Q = \Lambda \mathpunct{.} \lambda \cap \convdom\text{‘}P = \Lambda \mathpunct{.} M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad \qquad M \upharpoonright \kappa = M \mathbin{\dot\cap} P \mathpunct{.} M \upharpoonright \lambda = M \mathbin{\dot\cap} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \text{*23·621} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} M = M \mathbin{\dot\cap} (P \mathbin{\dot\cup} Q) \mathpunct{.}</mrow>
+                <mrow>\text{[*35·17]} \qquad \amp \supset \mathpunct{.} M \upharpoonright \kappa = M \mathbin{\dot\cap} (P \mathbin{\dot\cup} Q) \upharpoonright \kappa</mrow>
+                <mrow>\text{[*35·644]} \qquad \amp \qquad \qquad \quad = M \mathbin{\dot\cap} P \upharpoonright \kappa</mrow>
+                <mrow>\text{[*35·642 . *25·24]} \qquad \amp \qquad \qquad \quad = M \mathbin{\dot\cap} (P \upharpoonright \kappa \mathbin{\dot\cup} P \upharpoonright \lambda)</mrow>
+                <mrow>\text{[*35·412·17]} \qquad \amp \qquad \qquad \quad = M \upharpoonright (\kappa \cup \lambda) \mathbin{\dot\cap} P</mrow>
+                <mrow>\text{[*80·29]} \qquad \amp \qquad \qquad \quad = M \mathbin{\dot\cap} P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \dfrac{Q, P, \lambda, \kappa}{P, Q, \kappa, \lambda} \mathpunct{.} \qquad \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} M \upharpoonright \lambda = M \mathbin{\dot\cap} Q \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·52 -->
+    <paragraphs xml:id="star-80-prop-80-52">
+        <title>*80·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \cap \convdom\text{‘}Q = \Lambda \mathpunct{.} \lambda \cap \convdom\text{‘}P = \Lambda \mathpunct{.} M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad \qquad M \upharpoonright \kappa \in P_\Delta\text{‘}\kappa \mathpunct{.} M \upharpoonright \lambda \in Q_\Delta\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \text{*71·26} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \upharpoonright \kappa, M \upharpoonright \lambda \in 1 \rightarrow \mathrm{Cls} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·511} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \upharpoonright \kappa = M \mathbin{\dot\cap} P \mathpunct{.} M \upharpoonright \lambda = M \mathbin{\dot\cap} Q \mathpunct{.}</mrow>
+                <mrow>\text{[*23·43]} \amp \qquad \qquad \quad \supset \mathpunct{.} M \upharpoonright \kappa \mathrel{\dot\subset} P \mathpunct{.} M \upharpoonright \lambda \mathrel{\dot\subset} Q \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \text{*22·58} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \kappa \subset \convdom\text{‘}M \mathpunct{.} \lambda \subset \convdom\text{‘}M \mathpunct{.}</mrow>
+                <mrow>\text{[*35·65]} \amp \qquad \qquad \quad \supset \mathpunct{.} \convdom\text{‘}M \upharpoonright \kappa = \kappa \mathpunct{.} \convdom\text{‘}M \upharpoonright \lambda = \lambda \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·53 -->
+    <paragraphs xml:id="star-80-prop-80-53">
+        <title>*80·53</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \cap \convdom\text{‘}Q = \Lambda \mathpunct{.} \lambda \cap \convdom\text{‘}P = \Lambda \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \equiv \mathpunct{.} (\exists R, S) \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in Q_\Delta\text{‘}\lambda \mathpunct{.} M = R \mathbin{\dot\cup} S</mrow>
+            </md>
+        </p>
+        <!-- The first two lines of the demonstration begin "*80·52 ." and "*80·29 ." with no "⊢ ." before -->
+        <!-- them, as printed. -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\text{*80·52} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \mathpunct{.} M \upharpoonright \kappa \in P_\Delta\text{‘}\kappa \mathpunct{.} M \upharpoonright \lambda \in Q_\Delta\text{‘}\lambda \tag{1}</mrow>
+                <mrow>\text{*80·29} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp}\, (1) \mathpunct{.} \supset \mathpunct{.} M = M \upharpoonright (\kappa \cup \lambda)</mrow>
+                <mrow>\text{[*35·412]} \amp \qquad \qquad \qquad \qquad \quad = M \upharpoonright \kappa \mathbin{\dot\cup} M \upharpoonright \lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\amp \qquad \qquad \qquad (\exists R, S) \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in Q_\Delta\text{‘}\lambda \mathpunct{.} M = R \mathbin{\dot\cup} S \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·51} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in Q_\Delta\text{‘}\lambda \mathpunct{.} M = R \mathbin{\dot\cup} S \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) :</mrow>
+                <mrow>\text{[*11·11·3·35]} \amp \qquad \supset : (\exists R, S) \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in Q_\Delta\text{‘}\lambda \mathpunct{.} M = R \mathbin{\dot\cup} S \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 490 (PDF 542) -->
+    <!-- Original: *80·54 -->
+    <paragraphs xml:id="star-80-prop-80-54">
+        <title>*80·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \cap \convdom\text{‘}Q = \Lambda \mathpunct{.} \lambda \cap \convdom\text{‘}P = \Lambda \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in Q_\Delta\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} (\exists M) \mathpunct{.} M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} R = M \upharpoonright \kappa \mathpunct{.} S = M \upharpoonright \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·51} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in Q_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp}\, (1) \mathpunct{.} \supset \mathpunct{.} \kappa \cap \convdom\text{‘}S = \Lambda \mathpunct{.} \lambda \cap \convdom\text{‘}R = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*35·644]} \amp \qquad \qquad \quad \supset \mathpunct{.} (R \mathbin{\dot\cup} S) \upharpoonright \kappa = R \upharpoonright \kappa \mathpunct{.} (R \mathbin{\dot\cup} S) \upharpoonright \lambda = S \upharpoonright \lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*80·29]} \amp \qquad \qquad \quad \supset \mathpunct{.} (R \mathbin{\dot\cup} S) \upharpoonright \kappa = R \mathpunct{.} (R \mathbin{\dot\cup} S) \upharpoonright \lambda = S \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in Q_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\amp \qquad \qquad R \mathbin{\dot\cup} S \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} (R \mathbin{\dot\cup} S) \upharpoonright \kappa = R \mathpunct{.} (R \mathbin{\dot\cup} S) \upharpoonright \lambda = S \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \amp \qquad \supset \mathpunct{.} (\exists M) \mathpunct{.} M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} M \upharpoonright \kappa = R \mathpunct{.} M \upharpoonright \lambda = S \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·52} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} R = M \upharpoonright \kappa \mathpunct{.} S = M \upharpoonright \lambda \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in Q_\Delta\text{‘}\lambda :</mrow>
+                <mrow>\text{[*10·11·21·23]} \amp \qquad \supset : (\exists M) \mathpunct{.} M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} R = M \upharpoonright \kappa \mathpunct{.} S = M \upharpoonright \lambda \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in Q_\Delta\text{‘}\lambda \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·6 -->
+    <paragraphs xml:id="star-80-prop-80-6">
+        <title>*80·6</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \lambda \subset \kappa \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \lambda \in P_\Delta\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \text{*71·26} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \lambda \in 1 \rightarrow \mathrm{Cls} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \text{*35·441} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \lambda \mathrel{\dot\subset} P \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \text{*35·65} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}R \upharpoonright \lambda = \lambda \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·61 -->
+    <paragraphs xml:id="star-80-prop-80-61">
+        <title>*80·61</title>
+        <p>
+            <md>
+                <mrow>\vdash : M \upharpoonright \kappa \in P_\Delta\text{‘}\kappa \mathpunct{.} M \upharpoonright \lambda \in P_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} M \upharpoonright (\kappa \cup \lambda) \in P_\Delta\text{‘}(\kappa \cup \lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·6} \mathpunct{.} \amp \supset \vdash : M \upharpoonright \lambda \in P_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} M \upharpoonright (\lambda - \kappa) \in P_\Delta\text{‘}(\lambda - \kappa) :</mrow>
+                <mrow>\text{[Fact]} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \upharpoonright \kappa \in P_\Delta\text{‘}\kappa \mathpunct{.} M \upharpoonright (\lambda - \kappa) \in P_\Delta\text{‘}(\lambda - \kappa) \mathpunct{.}</mrow>
+                <mrow>\text{[*80·5 . *24·21]} \amp \qquad \qquad \supset \mathpunct{.} M \upharpoonright \kappa \mathbin{\dot\cup} M \upharpoonright (\lambda - \kappa) \in P_\Delta\text{‘}\{\kappa \cup (\lambda - \kappa)\} \mathpunct{.}</mrow>
+                <mrow>\text{[*35·412 . *22·91]} \amp \qquad \qquad \supset \mathpunct{.} M \upharpoonright (\kappa \cup \lambda) \in P_\Delta\text{‘}(\kappa \cup \lambda) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·62 -->
+    <paragraphs xml:id="star-80-prop-80-62">
+        <title>*80·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \mathpunct{.} M \upharpoonright \kappa \in P_\Delta\text{‘}\kappa \mathpunct{.} M \upharpoonright \lambda \in P_\Delta\text{‘}\lambda \qquad \text{[*80·6 . *22·58]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·621 -->
+    <paragraphs xml:id="star-80-prop-80-621">
+        <title>*80·621</title>
+        <p>
+            <md>
+                <mrow>\vdash : M \upharpoonright (\kappa \cup \lambda) \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \mathpunct{.} M \upharpoonright \kappa \in P_\Delta\text{‘}\kappa \mathpunct{.} M \upharpoonright \lambda \in P_\Delta\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·31} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \{M \upharpoonright (\kappa \cup \lambda)\} \upharpoonright \kappa = M \upharpoonright \{(\kappa \cup \lambda) \cap \kappa\}</mrow>
+                <mrow>\text{[*22·631]} \amp \qquad \qquad \qquad \qquad \qquad \qquad = M \upharpoonright \kappa \tag{1}</mrow>
+                <mrow>\text{Similarly} \amp \quad \vdash \mathpunct{.} \{M \upharpoonright (\kappa \cup \lambda)\} \upharpoonright \lambda = M \upharpoonright \lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*80·62} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·63 -->
+    <paragraphs xml:id="star-80-prop-80-63">
+        <title>*80·63</title>
+        <p>
+            <md>
+                <mrow>\vdash : M \upharpoonright \kappa \in P_\Delta\text{‘}\kappa \mathpunct{.} M \upharpoonright \lambda \in P_\Delta\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} M \upharpoonright (\kappa \cup \lambda) \in P_\Delta\text{‘}(\kappa \cup \lambda) \qquad \text{[*80·61·621]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·64 -->
+    <paragraphs xml:id="star-80-prop-80-64">
+        <title>*80·64</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \convdom\text{‘}M = \kappa \cup \lambda \mathpunct{.} \supset : M \upharpoonright \kappa \in P_\Delta\text{‘}\kappa \mathpunct{.} M \upharpoonright \lambda \in P_\Delta\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} M \in P_\Delta\text{‘}(\kappa \cup \lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·452} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M = M \upharpoonright (\kappa \cup \lambda) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*80·63} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 491 (PDF 543) -->
+    <!-- Original: *80·65 -->
+    <paragraphs xml:id="star-80-prop-80-65">
+        <title>*80·65</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \cap \lambda = \Lambda \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in P_\Delta\text{‘}(\kappa \cup \lambda)</mrow>
+                <mrow>\left[\text{*80·5} \dfrac{P}{Q} \mathpunct{.} \text{*23·56}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·651 -->
+    <paragraphs xml:id="star-80-prop-80-651">
+        <title>*80·651</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \upharpoonright (\lambda - \kappa) \in P_\Delta\text{‘}(\kappa \cup \lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·6} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} S \upharpoonright (\lambda - \kappa) \in P_\Delta\text{‘}(\lambda - \kappa) \mathpunct{.}</mrow>
+                <mrow>\text{[*80·65]} \qquad \amp \supset \mathpunct{.} R \mathbin{\dot\cup} S \upharpoonright (\lambda - \kappa) \in P_\Delta\text{‘}\{\kappa \cup (\lambda - \kappa)\} \mathpunct{.}</mrow>
+                <mrow>\text{[*22·91]} \qquad \amp \supset \mathpunct{.} R \mathbin{\dot\cup} S \upharpoonright (\lambda - \kappa) \in P_\Delta\text{‘}(\kappa \cup \lambda) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·66 -->
+    <paragraphs xml:id="star-80-prop-80-66">
+        <title>*80·66</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \cap \lambda = \Lambda \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \equiv \mathpunct{.} (\exists R, S) \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}\lambda \mathpunct{.} M = R \mathbin{\dot\cup} S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·62} \mathpunct{.} \amp \supset \vdash : M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \mathpunct{.} M \upharpoonright \kappa \in P_\Delta\text{‘}\kappa \mathpunct{.} M \upharpoonright \lambda \in P_\Delta\text{‘}\lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·452} \mathpunct{.} \amp \supset \vdash : M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \mathpunct{.} M = M \upharpoonright (\kappa \cup \lambda)</mrow>
+                <mrow>\text{[*35·412]} \amp \qquad \qquad \qquad \qquad \qquad \qquad \quad = M \upharpoonright \kappa \mathbin{\dot\cup} M \upharpoonright \lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash : M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \mathpunct{.} M \upharpoonright \kappa \in P_\Delta\text{‘}\kappa \mathpunct{.} M \upharpoonright \lambda \in P_\Delta\text{‘}\lambda \mathpunct{.} M = M \upharpoonright \kappa \mathbin{\dot\cup} M \upharpoonright \lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*11·36]} \amp \qquad \qquad \qquad \qquad \qquad \qquad \supset \mathpunct{.} (\exists R, S) \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}\lambda \mathpunct{.} M = R \mathbin{\dot\cup} S \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·65} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}\lambda \mathpunct{.} M = R \mathbin{\dot\cup} S \mathpunct{.} \supset \mathpunct{.} M \in P_\Delta\text{‘}(\kappa \cup \lambda) :</mrow>
+                <mrow>\text{[*11·11·3·35]} \amp \qquad \qquad \supset : (\exists R, S) \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}\lambda \mathpunct{.} M = R \mathbin{\dot\cup} S \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad M \in P_\Delta\text{‘}(\kappa \cup \lambda) \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·661 -->
+    <paragraphs xml:id="star-80-prop-80-661">
+        <title>*80·661</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \cap \lambda = \Lambda \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} R = (R \mathbin{\dot\cup} S) \upharpoonright \kappa \mathpunct{.} S = (R \mathbin{\dot\cup} S) \upharpoonright \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}R = \kappa \mathpunct{.} \convdom\text{‘}S \cap \kappa = \Lambda \mathpunct{.} \tag{1}</mrow>
+                <mrow>\text{[*35·452]} \amp \qquad \qquad \quad \supset \mathpunct{.} R \upharpoonright \kappa = R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*35·644} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (R \mathbin{\dot\cup} S) \upharpoonright \kappa = R \tag{3}</mrow>
+                <mrow>\text{Similarly} \amp \quad \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (R \mathbin{\dot\cup} S) \upharpoonright \lambda = S \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·67 -->
+    <paragraphs xml:id="star-80-prop-80-67">
+        <title>*80·67</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \cap \lambda = \Lambda \mathpunct{.} \supset : R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.}</mrow>
+                <mrow>\qquad \qquad (\exists M) \mathpunct{.} M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} R = M \upharpoonright \kappa \mathpunct{.} S = M \upharpoonright \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·65·661} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\amp \qquad \qquad R \mathbin{\dot\cup} S \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} R = (R \mathbin{\dot\cup} S) \upharpoonright \kappa \mathpunct{.} S = (R \mathbin{\dot\cup} S) \upharpoonright \lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \amp \qquad \supset \mathpunct{.} (\exists M) \mathpunct{.} M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} R = M \upharpoonright \kappa \mathpunct{.} S = M \upharpoonright \lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·62} \mathpunct{.} \amp \supset \vdash : M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} R = M \upharpoonright \kappa \mathpunct{.} S = M \upharpoonright \lambda \mathpunct{.} \supset \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}\lambda :</mrow>
+                <mrow>\text{[*10·11·23]} \amp \supset \vdash : (\exists M) \mathpunct{.} M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} R = M \upharpoonright \kappa \mathpunct{.} S = M \upharpoonright \lambda \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}\lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 492 (PDF 544) -->
+    <!-- Original: *80·68 -->
+    <paragraphs xml:id="star-80-prop-80-68">
+        <title>*80·68</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}(\kappa - \iota\text{‘}y) \mathpunct{.} y \in \kappa \mathpunct{.} xPy \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} x \downarrow y \in P_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·43} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} x \downarrow y \in P_\Delta\text{‘}\iota\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*24·21} \mathpunct{.} \amp \supset \vdash \mathpunct{.} (\kappa - \iota\text{‘}y) \cap \iota\text{‘}y = \Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*80·65} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} x \downarrow y \in P_\Delta\text{‘}\{(\kappa - \iota\text{‘}y) \cup \iota\text{‘}y\} \mathpunct{.}</mrow>
+                <mrow>\text{[*51·221]} \amp \qquad \qquad \quad \supset \mathpunct{.} R \mathbin{\dot\cup} x \downarrow y \in P_\Delta\text{‘}\kappa : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·69 -->
+    <paragraphs xml:id="star-80-prop-80-69">
+        <title>*80·69</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \equiv \mathpunct{.} \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \exists ! P_\Delta\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·62} \mathpunct{.} \amp \supset \vdash : \exists ! P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \mathpunct{.} \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \exists ! P_\Delta\text{‘}\lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·6} \mathpunct{.} \amp \supset \vdash : \exists ! P_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} \exists ! P_\Delta\text{‘}(\lambda - \kappa) :</mrow>
+                <mrow>\text{[Fact]} \amp \supset \vdash : \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \exists ! P_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \exists ! P_\Delta\text{‘}(\lambda - \kappa) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·65} \mathpunct{.} \amp \supset \vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} S \in P_\Delta\text{‘}(\lambda - \kappa) \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cup} S \in P_\Delta\text{‘}(\kappa \cup \lambda) :</mrow>
+                <mrow>\text{[*10·11·23]} \amp \supset \vdash : \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \exists ! P_\Delta\text{‘}(\lambda - \kappa) \mathpunct{.} \supset \mathpunct{.} \exists ! P_\Delta\text{‘}(\kappa \cup \lambda) \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash : \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \exists ! P_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} \exists ! P_\Delta\text{‘}(\kappa \cup \lambda) \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·7 -->
+    <paragraphs xml:id="star-80-prop-80-7">
+        <title>*80·7</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}P \cap \convdom\text{‘}Q = \Lambda \mathpunct{.} \kappa \subset \convdom\text{‘}P \mathpunct{.} \lambda \subset \convdom\text{‘}Q \mathpunct{.} M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad \qquad M \mathbin{\dot{-}} Q \in P_\Delta\text{‘}\kappa \mathpunct{.} M \mathbin{\dot{-}} P \in Q_\Delta\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·33} \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} P \mathbin{\dot\cap} Q = \dot\Lambda \mathpunct{.} M \mathrel{\dot\subset} P \mathbin{\dot\cup} Q \mathpunct{.}</mrow>
+                <mrow>\text{[*25·491]} \amp \qquad \qquad \quad \supset \mathpunct{.} M \mathbin{\dot{-}} Q = M \mathbin{\dot\cap} P \mathpunct{.} M \mathbin{\dot{-}} P = M \mathbin{\dot\cap} Q \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*22·48} \mathpunct{.} \text{*24·13} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \kappa \cap \convdom\text{‘}Q = \Lambda \mathpunct{.} \lambda \cap \convdom\text{‘}P = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*80·511·52]} \amp \qquad \qquad \quad \supset \mathpunct{.} M \mathbin{\dot\cap} P \in P_\Delta\text{‘}\kappa \mathpunct{.} M \mathbin{\dot\cap} Q \in Q_\Delta\text{‘}\lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·71 -->
+    <paragraphs xml:id="star-80-prop-80-71">
+        <title>*80·71</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}P \cap \convdom\text{‘}Q = \Lambda \mathpunct{.} M \mathbin{\dot{-}} Q \in P_\Delta\text{‘}\kappa \mathpunct{.} M \mathbin{\dot{-}} P \in Q_\Delta\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·33} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} P \mathbin{\dot\cap} Q = \dot\Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*25·493]} \qquad \amp \supset \mathpunct{.} M = (M \mathbin{\dot{-}} P) \mathbin{\dot\cup} (M \mathbin{\dot{-}} Q) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·2} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \lambda \subset \convdom\text{‘}Q \mathpunct{.}</mrow>
+                <mrow>\text{[*22·48 . *24·13]} \qquad \amp \supset \mathpunct{.} \lambda \cap \convdom\text{‘}P = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*80·51]} \qquad \amp \supset \mathpunct{.} (M \mathbin{\dot{-}} Q) \mathbin{\dot\cup} (M \mathbin{\dot{-}} P) \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·72 -->
+    <paragraphs xml:id="star-80-prop-80-72">
+        <title>*80·72</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \convdom\text{‘}P \cap \convdom\text{‘}Q = \Lambda \mathpunct{.} \kappa \subset \convdom\text{‘}P \mathpunct{.} \lambda \subset \convdom\text{‘}Q \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad M \in (P \mathbin{\dot\cup} Q)_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \equiv \mathpunct{.} M \mathbin{\dot{-}} Q \in P_\Delta\text{‘}\kappa \mathpunct{.} M \mathbin{\dot{-}} P \in Q_\Delta\text{‘}\lambda \qquad \text{[*80·7·71]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·73 -->
+    <paragraphs xml:id="star-80-prop-80-73">
+        <title>*80·73</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q = P \upharpoonright \kappa \mathpunct{.} R = P \upharpoonright \lambda \mathpunct{.} \supset \mathpunct{.} P_\Delta\text{‘}(\kappa \cup \lambda) = (Q \mathbin{\dot\cup} R)_\Delta\text{‘}(\kappa \cup \lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·412} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} Q \mathbin{\dot\cup} R = P \upharpoonright (\kappa \cup \lambda) \mathpunct{.}</mrow>
+                <mrow>\text{[*80·23]} \qquad \amp \supset \mathpunct{.} (Q \mathbin{\dot\cup} R)_\Delta\text{‘}(\kappa \cup \lambda) = P_\Delta\text{‘}(\kappa \cup \lambda) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·731 -->
+    <paragraphs xml:id="star-80-prop-80-731">
+        <title>*80·731</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q = P \upharpoonright \kappa \mathpunct{.} R = P \upharpoonright \lambda \mathpunct{.} \kappa \cup \lambda \subset \convdom\text{‘}P \mathpunct{.} \supset \mathpunct{.} \kappa = \convdom\text{‘}Q \mathpunct{.} \lambda = \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·59} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \kappa \subset \convdom\text{‘}P \mathpunct{.} \lambda \subset \convdom\text{‘}P \mathpunct{.}</mrow>
+                <mrow>\text{[*35·65]} \qquad \amp \supset \mathpunct{.} \kappa = \convdom\text{‘}Q \mathpunct{.} \lambda = \convdom\text{‘}R : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 493 (PDF 545) -->
+    <!-- Original: *80·732 -->
+    <paragraphs xml:id="star-80-prop-80-732">
+        <title>*80·732</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q = P \upharpoonright \kappa \mathpunct{.} R = P \upharpoonright \lambda \mathpunct{.} \kappa \cap \lambda = \Lambda \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}Q \cap \convdom\text{‘}R = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·64} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \convdom\text{‘}Q \subset \kappa \mathpunct{.} \convdom\text{‘}R \subset \lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*22·49]} \qquad \amp \supset \mathpunct{.} \convdom\text{‘}Q \cap \convdom\text{‘}R \subset \kappa \cap \lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*24·13]} \qquad \amp \supset \mathpunct{.} \convdom\text{‘}Q \cap \convdom\text{‘}R = \Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·74 -->
+    <paragraphs xml:id="star-80-prop-80-74">
+        <title>*80·74</title>
+        <!-- A speck stands over the kappa of "(\kappa \cup \lambda)" in the hypothesis; not transcribed. -->
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \cap \lambda = \Lambda \mathpunct{.} M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad \qquad M \upharpoonright \kappa = M \upharpoonright - \lambda = M \mathbin{\dot{-}} P \upharpoonright \lambda \mathpunct{.} M \upharpoonright \lambda = M \upharpoonright - \kappa = M \mathbin{\dot{-}} P \upharpoonright \kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·4} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \upharpoonright \kappa = M \upharpoonright \{(\kappa \cup \lambda) - \lambda\}</mrow>
+                <mrow>\text{[*35·31]} \amp \qquad \qquad \qquad \qquad \qquad \quad = \{M \upharpoonright (\kappa \cup \lambda)\} \upharpoonright - \lambda</mrow>
+                <mrow>\text{[*80·29]} \amp \qquad \qquad \qquad \qquad \qquad \quad = M \upharpoonright - \lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·732} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}(P \upharpoonright \kappa) \cap \convdom\text{‘}(P \upharpoonright \lambda) = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*33·33]} \amp \qquad \qquad \quad \supset \mathpunct{.} P \upharpoonright \kappa \mathbin{\dot\cap} P \upharpoonright \lambda = \dot\Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·291} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \mathrel{\dot\subset} P \upharpoonright (\kappa \cup \lambda) \mathpunct{.}</mrow>
+                <mrow>\text{[*35·412]} \amp \qquad \qquad \quad \supset \mathpunct{.} M \mathrel{\dot\subset} P \upharpoonright \kappa \mathbin{\dot\cup} P \upharpoonright \lambda \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*25·491} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \mathbin{\dot{-}} P \upharpoonright \lambda = M \mathbin{\dot\cap} P \upharpoonright \kappa</mrow>
+                <mrow>\text{[*35·17]} \amp \qquad \qquad \qquad \qquad \qquad \qquad \quad = (M \mathbin{\dot\cap} P) \upharpoonright \kappa</mrow>
+                <mrow>\text{[*80·14 . *23·621]} \amp \qquad \qquad \qquad \qquad \qquad \qquad \quad = M \upharpoonright \kappa \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \upharpoonright \kappa = M \upharpoonright - \lambda = M \mathbin{\dot{-}} P \upharpoonright \lambda \tag{5}</mrow>
+                <mrow>\text{Similarly} \amp \quad \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \upharpoonright \lambda = M \upharpoonright - \kappa = M \mathbin{\dot{-}} P \upharpoonright \kappa \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (5) \mathpunct{.} (6) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·75 -->
+    <paragraphs xml:id="star-80-prop-80-75">
+        <title>*80·75</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \cap \lambda = \Lambda \mathpunct{.} M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \mathpunct{.} M \mathbin{\dot{-}} P \upharpoonright \lambda \in P_\Delta\text{‘}\kappa \mathpunct{.} M \mathbin{\dot{-}} P \upharpoonright \kappa \in P_\Delta\text{‘}\lambda</mrow>
+                <mrow>\text{[*80·62·74]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·76 -->
+    <paragraphs xml:id="star-80-prop-80-76">
+        <title>*80·76</title>
+        <p>
+            <md>
+                <mrow>\vdash : M \in P_\Delta\text{‘}\mu \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} R \mathrel{\dot\subset} M \mathpunct{.} \supset \mathpunct{.} M \mathbin{\dot{-}} R \in P_\Delta\text{‘}(\mu - \kappa)</mrow>
+            </md>
+        </p>
+        <!-- A speck stands over the "=" of the line labelled (2); not transcribed. -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}R = \kappa \mathpunct{.} \convdom\text{‘}M = \mu \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \text{*72·91} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}(M \mathbin{\dot{-}} R) = \convdom\text{‘}M - \convdom\text{‘}R</mrow>
+                <mrow>\text{[(1)]} \amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \quad = \mu - \kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \text{*71·22} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \mathbin{\dot{-}} R \in 1 \rightarrow \mathrm{Cls} \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \text{*23·47} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \mathbin{\dot{-}} R \mathrel{\dot\subset} P \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·761 -->
+    <paragraphs xml:id="star-80-prop-80-761">
+        <title>*80·761</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \cap \lambda = \Lambda \mathpunct{.} M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} R \in P_\Delta\text{‘}\kappa \mathpunct{.} R \mathrel{\dot\subset} M \mathpunct{.} \supset \mathpunct{.} M \mathbin{\dot{-}} R \in P_\Delta\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·76} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \mathbin{\dot{-}} R \in P_\Delta\text{‘}\{(\kappa \cup \lambda) - \kappa\} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*24·4} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (\kappa \cup \lambda) - \kappa = \lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·77 -->
+    <paragraphs xml:id="star-80-prop-80-77">
+        <title>*80·77</title>
+        <p>
+            <md>
+                <mrow>\vdash : M \in P_\Delta\text{‘}\mu \mathpunct{.} M \mathbin{\dot{-}} R \in P_\Delta\text{‘}(\mu - \kappa) \mathpunct{.} R \mathrel{\dot\subset} M \mathpunct{.} \kappa \subset \mu \mathpunct{.} \supset \mathpunct{.} R \in P_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·76} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \mathbin{\dot{-}} (M \mathbin{\dot{-}} R) \in P_\Delta\text{‘}\{\mu - (\mu - \kappa)\} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*25·411} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M = R \mathbin{\dot\cup} (M \mathbin{\dot{-}} R) \tag{2}</mrow>
+                <!-- page 494 (PDF 546) -->
+                <mrow>\vdash \mathpunct{.} \text{*25·21} \mathpunct{.} \amp \supset \vdash \mathpunct{.} R \mathbin{\dot\cap} (M \mathbin{\dot{-}} R) = \dot\Lambda \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*25·4} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \mathbin{\dot{-}} (M \mathbin{\dot{-}} R) = R \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*24·411·21·4} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \mu - (\mu - \kappa) = \kappa \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·771 -->
+    <paragraphs xml:id="star-80-prop-80-771">
+        <title>*80·771</title>
+        <!-- A coloured speck stands under the R of "M \dot{-} R"; not transcribed. -->
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \cap \lambda = \Lambda \mathpunct{.} M \in P_\Delta\text{‘}(\kappa \cup \lambda) \mathpunct{.} M \mathbin{\dot{-}} R \in P_\Delta\text{‘}\lambda \mathpunct{.} R \mathrel{\dot\subset} M \mathpunct{.} \supset \mathpunct{.} R \in P_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·4} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \lambda = (\kappa \cup \lambda) - \kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*80·77} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·78 -->
+    <paragraphs xml:id="star-80-prop-80-78">
+        <title>*80·78</title>
+        <p>
+            <md>
+                <mrow>\vdash : M \in P_\Delta\text{‘}\mu \mathpunct{.} xMy \mathpunct{.} \supset \mathpunct{.} M \mathbin{\dot{-}} x \downarrow y \in P_\Delta\text{‘}(\mu - \iota\text{‘}y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·3} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} x \downarrow y \mathrel{\dot\subset} M \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} xPy \mathpunct{.}</mrow>
+                <mrow>\text{[*80·43]} \amp \qquad \qquad \quad \supset \mathpunct{.} x \downarrow y \in P_\Delta\text{‘}\iota\text{‘}y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*80·76} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·8 -->
+    <paragraphs xml:id="star-80-prop-80-8">
+        <title>*80·8</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}\dot{s}\text{‘}P_\Delta\text{‘}\kappa = \kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·42} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \dot{s}\text{‘}P_\Delta\text{‘}\kappa = P \upharpoonright \kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*80·2} \mathpunct{.} \text{*35·65} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·81 -->
+    <paragraphs xml:id="star-80-prop-80-81">
+        <title>*80·81</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! P_\Delta\text{‘}\alpha \mathpunct{.} P_\Delta\text{‘}\alpha = P_\Delta\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} \alpha = \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \convdom\text{‘}\dot{s}\text{‘}P_\Delta\text{‘}\alpha = \convdom\text{‘}\dot{s}\text{‘}P_\Delta\text{‘}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*80·8]} \qquad \amp \supset \mathpunct{.} \alpha = \beta : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·82 -->
+    <paragraphs xml:id="star-80-prop-80-82">
+        <title>*80·82</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \neq \beta \mathpunct{.} \supset \mathpunct{.} P_\Delta\text{‘}\alpha \cap P_\Delta\text{‘}\beta = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset \vdash : R \in P_\Delta\text{‘}\alpha \mathpunct{.} S \in P_\Delta\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}R = \alpha \mathpunct{.} \convdom\text{‘}S = \beta :</mrow>
+                <mrow>\text{[*13·13]} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : R \in P_\Delta\text{‘}\alpha \mathpunct{.} S \in P_\Delta\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}R \neq \convdom\text{‘}S \mathpunct{.}</mrow>
+                <mrow>\text{[*30·37 . *33·121 . Transp]} \amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \supset \mathpunct{.} R \neq S \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*24·37} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The following proposition is used in <xref ref="star-80-prop-80-84" text="custom">*80·84</xref> and in the theory of double
+            similarity (*111·3<!-- XREF: *111·3, Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *80·83 -->
+    <paragraphs xml:id="star-80-prop-80-83">
+        <title>*80·83</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (- \iota\text{‘}\Lambda) \upharpoonleft P_\Delta \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·12} \mathpunct{.} \text{*71·166} \mathpunct{.} \amp \supset \vdash \mathpunct{.} P_\Delta \in 1 \rightarrow \mathrm{Cls} \mathpunct{.}</mrow>
+                <mrow>\text{[*71·27]} \amp \supset \vdash \mathpunct{.} (- \iota\text{‘}\Lambda) \upharpoonleft P_\Delta \in 1 \rightarrow \mathrm{Cls} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·1} \mathpunct{.} \text{*51·15} \mathpunct{.} \amp \supset</mrow>
+                <mrow>\vdash : \lambda \{(- \iota\text{‘}\Lambda) \upharpoonleft P_\Delta\} \alpha \mathpunct{.} \lambda \{(- \iota\text{‘}\Lambda) \upharpoonleft P_\Delta\} \beta \mathpunct{.} \amp</mrow>
+                <mrow>\amp \equiv \mathpunct{.} \lambda \neq \Lambda \mathpunct{.} \lambda P_\Delta \alpha \mathpunct{.} \lambda P_\Delta \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*24·54 . *80·13]} \amp \equiv \mathpunct{.} \exists ! \lambda \mathpunct{.} \lambda = P_\Delta\text{‘}\alpha \mathpunct{.} \lambda = P_\Delta\text{‘}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*80·81]} \amp \supset \mathpunct{.} \alpha = \beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*71·171} \mathpunct{.} \amp \supset \vdash \mathpunct{.} (- \iota\text{‘}\Lambda) \upharpoonleft P_\Delta \in \mathrm{Cls} \rightarrow 1 \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 495 (PDF 547) -->
+    <!-- Original: *80·84 -->
+    <paragraphs xml:id="star-80-prop-80-84">
+        <title>*80·84</title>
+        <p>
+            <md>
+                <mrow>\vdash : \Lambda \sim \in P_\Delta\text{“}\kappa \mathpunct{.} \supset \mathpunct{.} P_\Delta\text{“}\kappa \sm \kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·36} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} P_\Delta\text{“}\kappa \subset - \iota\text{‘}\Lambda \mathpunct{.} \tag{1}</mrow>
+                <mrow>\text{[*37·42]} \amp \qquad \qquad \quad \supset \mathpunct{.} P_\Delta\text{“}\kappa = \{(- \iota\text{‘}\Lambda) \upharpoonleft P_\Delta\}\text{“}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*80·12} \mathpunct{.} \text{*33·431} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \kappa \subset \convdom\text{‘}P_\Delta \mathpunct{.}</mrow>
+                <mrow>\text{[*37·51]} \amp \supset \vdash \mathpunct{.} \kappa \subset \breve{P}_\Delta\text{“}P_\Delta\text{“}\kappa \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*37·2} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \breve{P}_\Delta\text{“}P_\Delta\text{“}\kappa \subset \breve{P}_\Delta\text{“}(- \iota\text{‘}\Lambda)</mrow>
+                <mrow>\text{[*37·4]} \amp \qquad \qquad \qquad \qquad \qquad \qquad \qquad \subset \convdom\text{‘}\{(- \iota\text{‘}\Lambda) \upharpoonleft P_\Delta\} \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \kappa \subset \convdom\text{‘}\{(- \iota\text{‘}\Lambda) \upharpoonleft P_\Delta\} \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (5) \mathpunct{.} \text{*80·83} \mathpunct{.} \text{*73·22} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \{(- \iota\text{‘}\Lambda) \upharpoonleft P_\Delta\}\text{“}\kappa \sm \kappa \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (6) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The three following propositions are useful both in cardinal and in ordinal
+            multiplication (*113<!-- XREF: *113, Volume II, not in this book --> and *172<!-- XREF: *172, Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *80·9 -->
+    <paragraphs xml:id="star-80-prop-80-9">
+        <title>*80·9</title>
+        <p>
+            <md>
+                <mrow>\vdash :. y \neq z \mathpunct{.} \supset : M \in P_\Delta\text{‘}(\iota\text{‘}y \cup \iota\text{‘}z) \mathpunct{.} \equiv \mathpunct{.} (\exists u, v) \mathpunct{.} uPy \mathpunct{.} vPz \mathpunct{.} M = u \downarrow y \mathbin{\dot\cup} v \downarrow z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·45·66} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : M \in P_\Delta\text{‘}(\iota\text{‘}y \cup \iota\text{‘}z) \mathpunct{.} \equiv \mathpunct{.}</mrow>
+                <mrow>\amp \qquad \qquad \qquad (\exists R, S) \mathpunct{.} R \in \downarrow y\text{“}\overrightarrow{P}\text{‘}y \mathpunct{.} S \in \downarrow z\text{“}\overrightarrow{P}\text{‘}z \mathpunct{.} M = R \mathbin{\dot\cup} S \mathpunct{.}</mrow>
+                <mrow>\text{[*38·131 . *32·18]} \amp \qquad \quad \equiv \mathpunct{.} (\exists u, v) \mathpunct{.} uPy \mathpunct{.} vPz \mathpunct{.} M = u \downarrow y \mathbin{\dot\cup} v \downarrow z :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·91 -->
+    <paragraphs xml:id="star-80-prop-80-91">
+        <title>*80·91</title>
+        <p>
+            <md>
+                <mrow>\vdash : M \in P_\Delta\text{‘}(\iota\text{‘}y \cup \iota\text{‘}z) \mathpunct{.} \supset \mathpunct{.} M = (M\text{‘}y) \downarrow y \mathbin{\dot\cup} (M\text{‘}z) \downarrow z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·6} \mathpunct{.} \text{*80·14} \mathpunct{.} \amp \supset</mrow>
+                <mrow>\vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} M \amp = \dot{s}\text{‘}\hat{Q} \{(\exists w) \mathpunct{.} w \in \iota\text{‘}y \cup \iota\text{‘}z \mathpunct{.} Q = (M\text{‘}w) \downarrow w\}</mrow>
+                <mrow>\text{[*51·235]} \qquad \amp = \dot{s}\text{‘}\hat{Q} \{Q = (M\text{‘}y) \downarrow y \mathpunct{.} \vee \mathpunct{.} Q = (M\text{‘}z) \downarrow z\}</mrow>
+                <mrow>\text{[*51·232]} \qquad \amp = \dot{s}\text{‘}\{\iota\text{‘}(M\text{‘}y) \downarrow y \cup \iota\text{‘}(M\text{‘}z) \downarrow z\}</mrow>
+                <mrow>\text{[*53·13]} \qquad \amp = (M\text{‘}y) \downarrow y \mathbin{\dot\cup} (M\text{‘}z) \downarrow z : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            <xref ref="star-80-prop-80-9" text="custom">*80·9</xref><xref ref="star-80-prop-80-91" text="custom">·91</xref> can be extended, by precisely similar proofs, to any finite number
+            of variables <m>y, z, \ldots</m>. They will, on occasion, be assumed for three or four
+            variables, without fresh proofs.
+        </p>
+    </paragraphs>
+    <!-- Original: *80·92 -->
+    <paragraphs xml:id="star-80-prop-80-92">
+        <title>*80·92</title>
+        <!-- The page prints "vPz·." in the statement: a small raised dot before the full point, most -->
+        <!-- likely a stray mark; read as a single dot. -->
+        <p>
+            <md>
+                <mrow>\vdash : y \neq z \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{“}P_\Delta\text{‘}(\iota\text{‘}y \cup \iota\text{‘}z) = \hat{\xi} \{(\exists u, v) \mathpunct{.} uPy \mathpunct{.} vPz \mathpunct{.} \xi = \iota\text{‘}u \cup \iota\text{‘}v\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·15} \mathpunct{.} \text{*33·26} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}(u \downarrow y \mathbin{\dot\cup} v \downarrow z) = \iota\text{‘}u \cup \iota\text{‘}v \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*80·9} \mathpunct{.} \text{*37·6} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \xi \in \mathrm{D}\text{“}P_\Delta\text{‘}(\iota\text{‘}y \cup \iota\text{‘}z) \mathpunct{.} \equiv \mathpunct{.}</mrow>
+                <mrow>\amp \qquad \qquad (\exists u, v, M) \mathpunct{.} uPy \mathpunct{.} vPz \mathpunct{.} M = u \downarrow y \mathbin{\dot\cup} v \downarrow z \mathpunct{.} \xi = \iota\text{‘}u \cup \iota\text{‘}v \mathpunct{.}</mrow>
+                <mrow>\text{[*13·19]} \amp \qquad \equiv \mathpunct{.} (\exists u, v) \mathpunct{.} uPy \mathpunct{.} vPz \mathpunct{.} \xi = \iota\text{‘}u \cup \iota\text{‘}v :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·93 -->
+    <paragraphs xml:id="star-80-prop-80-93">
+        <title>*80·93</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! P_\Delta\text{‘}(\iota\text{‘}y \cup \iota\text{‘}z) \mathpunct{.} \equiv \mathpunct{.} y, z \in \convdom\text{‘}P \qquad \text{[*80·46·69]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *80·94 -->
+    <paragraphs xml:id="star-80-prop-80-94">
+        <title>*80·94</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! P_\Delta\text{‘}(\beta \cup \iota\text{‘}z) \mathpunct{.} \equiv \mathpunct{.} \exists ! P_\Delta\text{‘}\beta \mathpunct{.} z \in \convdom\text{‘}P \qquad \text{[*80·46·69]}</mrow>
+            </md>
+        </p>
+        <!-- A coloured speck stands between "proof" and "that" below; not transcribed. -->
+        <p>
+            From this proposition, together with <xref ref="star-80-prop-80-26" text="custom">*80·26</xref> (which gives <m>\exists ! P_\Delta\text{‘}\Lambda</m>), we
+            shall obtain an inductive proof that <m>P_\Delta\text{‘}\beta</m> exists whenever <m>\beta</m> is a finite class
+            contained in <m>\convdom\text{‘}P</m> (cf. *120·611<!-- XREF: *120·611, Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+
 </chapter>
