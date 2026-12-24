@@ -1,8 +1,1338 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *63. Relative Types of Classes -->
 <chapter xml:id="star-63" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*63. RELATIVE TYPES OF CLASSES"; the star number is the chapter's label. -->
     <title>Relative Types of Classes</title>
-    <p>
-        Not yet transcribed (printed pages 400-409).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *62: membership \in; -->
+    <!-- the inverted comma \text{‘} (double \text{“}); the type signs t, t_0, t_1, t^2 ... are      -->
+    <!-- italic t with the suffix or index as printed (t_0\text{‘}\alpha, t^{2}\text{‘}x); the unit -->
+    <!-- class \iota; complement -\alpha; Cl, Hp upright.  Each numbered definition or proposition  -->
+    <!-- after the rule on page 402 is a titled paragraphs element with the printed star number as   -->
+    <!-- its title and an xml:id star-63-prop-63-NNN; PreTeXt numbers none.  The propositions        -->
+    <!-- restated in the Summary are plain paragraphs.  The labels (1), (2) of the demonstrations    -->
+    <!-- are hand tags.  Continuation lines of a demonstration are aligned on the sign under which   -->
+    <!-- the page sets them as nearly as one alignment column allows; the indents are typographic.   -->
+
+    <!-- page 400 (PDF 452) -->
+    <!-- Original: unnumbered italic heading "Summary of *63.", running to the rule on page 402 -->
+    <paragraphs xml:id="star-63-summary">
+        <title>Summary of *63</title>
+        <p>
+            The notations introduced in this and the two following numbers serve to
+            express the type of one variable in terms of the type of another. They are
+            very useful in arithmetic, where it is necessary to take account of types in
+            order to avoid contradictions. The two chief notations are <q><m>t_0\text{‘}\alpha</m>,</q> for the
+            type in which <m>\alpha</m> is contained, and <q><m>t\text{‘}x</m>,</q> for the type of which <m>x</m> is a member.
+            We put
+        </p>
+        <!-- Original: *63·02, stated in the summary -->
+        <p>
+            *63·02.
+            <md>
+                <mrow>t_0\text{‘}\alpha = \alpha \cup - \alpha \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            This defines <q>the type of members of <m>\alpha</m>,</q> or <q>the type which is of the
+            same type as <m>\alpha</m>.</q> The characteristic of a type is that if <m>\tau</m> is a type, we have
+            <md>
+                <mrow>(x) \mathpunct{.} x \in \tau,</mrow>
+            </md>
+            and conversely, if <m>(x) \mathpunct{.} x \in \tau</m>, then <m>\tau</m> is a type. For in that case, <q><m>x \in \tau</m></q> is true
+            whenever it is significant, <em>i.e.</em> whenever <m>x</m> belongs to the type which is the
+            range of significance of <m>x</m> in <q><m>x \in \tau</m>.</q> Consequently <m>\tau</m> is this range of significance,
+            <em>i.e.</em> is a type.
+        </p>
+        <p>
+            Since we have <m>(x) \mathpunct{.} x \in (\alpha \cup - \alpha)</m>, it follows that <m>\alpha \cup - \alpha</m> is a type. It is
+            not <q>the type of <m>\alpha</m></q> but <q>the type of the members of <m>\alpha</m>.</q> (In case <m>\alpha</m> is null,
+            <q>the type of the members of <m>\alpha</m></q> may be interpreted as meaning <q>the type to
+            which <m>x</m> belongs when <sq><m>x \in \alpha</m></sq> is significant.</q>) <q>The type of <m>x</m>,</q> <em>i.e.</em> the type of
+            which <m>x</m> is a member, is defined as follows:
+        </p>
+        <!-- Original: *63·01, stated in the summary -->
+        <p>
+            *63·01.
+            <md>
+                <mrow>t\text{‘}x = \iota\text{‘}x \cup - \iota\text{‘}x \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            By what was said above, <q><m>t_0\text{‘}\iota\text{‘}x</m></q> is the type of the members of <m>\iota\text{‘}x</m>, <em>i.e.</em> the
+            type of <m>x</m>. By combining the definitions of <m>t\text{‘}x</m> and <m>t_0\text{‘}\alpha</m>, we obtain
+            <md>
+                <mrow>\vdash \mathpunct{.} t\text{‘}x = t_0\text{‘}\iota\text{‘}x.</mrow>
+            </md>
+            Thus
+            <!-- The page sets "Thus" at the left margin of this display line; ≠ is printed as =|=. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} x \in t\text{‘}x \quad \text{and} \quad \vdash : y \neq x \mathpunct{.} \supset \mathpunct{.} y \in t\text{‘}x.</mrow>
+            </md>
+        </p>
+        <p>
+            In short, <m>t\text{‘}x</m> consists of everything either identical or not identical with <m>x</m>,
+            that is, every <m>y</m> for which there is such a proposition, whether true or false,
+            as <q><m>y = x</m>.</q> We put <q><m>t\text{‘}x</m></q> here instead of <q><m>t\text{‘}\alpha</m>,</q> because <m>x</m> need not be a class,
+            and is in fact subject to no limitation whatever, whereas <q><m>t_0\text{‘}x</m></q> is not significant
+            unless <m>x</m> is a class, and therefore we write <q><m>t_0\text{‘}\alpha</m></q> rather than <q><m>t_0\text{‘}x</m>.</q>
+        </p>
+        <p>
+            We put also
+        </p>
+        <!-- Original: *63·011, stated in the summary -->
+        <p>
+            *63·011.
+            <md>
+                <mrow>t^{1}\text{‘}x = t\text{‘}x \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            This definition serves merely to bring <m>t\text{‘}x</m> notationally into line with <m>t_0\text{‘}x</m>
+            and the types <m>t^{2}\text{‘}x, t^{3}\text{‘}x, \ldots\ t_2\text{‘}x, t_3\text{‘}x, \ldots</m> defined below.
+        </p>
+        <p>
+            In virtue of *20·8<!-- XREF: *20·8, in star-20 -->, we have
+            <md>
+                <mrow>\vdash : \phi a \vee \sim \phi a \mathpunct{.} \supset \mathpunct{.} \hat{x} (\phi x \vee \sim \phi x) = t\text{‘}a,</mrow>
+            </md>
+            <!-- page 401 (PDF 453) -->
+            <em>i.e.</em> if <q><m>\phi a</m></q> is significant, then the range of significance of the function <m>\phi \hat{z}</m> is
+            the type of <m>a</m>. It follows that two ranges of significance which overlap are
+            identical, and two different ranges of significance have no member in common.
+        </p>
+        <p>
+            It will be seen that <m>\iota\text{‘}x</m> is always of the next type above that of <m>x</m>, and <m>s\text{‘}\kappa</m>
+            (if <m>\kappa</m> is a class of classes) is of the next type below that of <m>\kappa</m>. We put
+        </p>
+        <!-- Original: *63·03, stated in the summary -->
+        <p>
+            *63·03.
+            <md>
+                <mrow>t_1\text{‘}\kappa = t_0\text{‘}s\text{‘}\kappa \qquad \text{Df}</mrow>
+            </md>
+            so that <m>t_1\text{‘}\kappa</m> is the type next below that in which <m>\kappa</m> is contained. Thus if <m>\kappa</m> is
+            a class of classes of individuals, <m>t_1\text{‘}\kappa</m> is the class of individuals. We put also
+        </p>
+        <!-- Original: *63·04, *63·041, *63·05, *63·051, stated in the summary -->
+        <p>
+            *63·04.
+            <md>
+                <mrow>t^{2}\text{‘}x = t\text{‘}t\text{‘}x \qquad \text{Df}</mrow>
+            </md>
+            *63·041.
+            <md>
+                <mrow>t^{3}\text{‘}x = t\text{‘}t^{2}\text{‘}x \qquad \text{Df and so on}</mrow>
+            </md>
+            *63·05.
+            <md>
+                <mrow>t_2\text{‘}\kappa = t_1\text{‘}t_1\text{‘}\kappa \qquad \text{Df}</mrow>
+            </md>
+            *63·051.
+            <md>
+                <mrow>t_3\text{‘}\kappa = t_1\text{‘}t_2\text{‘}\kappa \qquad \text{Df and so on}</mrow>
+            </md>
+        </p>
+        <p>
+            Thus given any two objects which are members of any one of the following:
+            the type of <m>x</m>, the type of the classes to which <m>x</m> belongs, the type of the
+            classes to which these classes belong, and so on, we can express the type of
+            either of our two objects by means of its relation to the other object.
+        </p>
+        <p>
+            The propositions of this and the two following numbers will hardly ever
+            be used until we come to cardinal arithmetic. They are used constantly in
+            the first section on cardinal arithmetic, and they are constantly relevant in
+            the first section on relation-arithmetic. Moreover they are usually required for
+            cardinal and ordinal existence-theorems.
+        </p>
+        <p>
+            Among the most useful propositions of the present number are the
+            following:
+        </p>
+        <!-- Original: *63·103, stated in the summary -->
+        <p>
+            *63·103.
+            <md>
+                <mrow>\vdash \mathpunct{.} x \in t\text{‘}x</mrow>
+            </md>
+        </p>
+        <!-- Original: *63·105, stated in the summary -->
+        <p>
+            *63·105.
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \subset t_0\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *63·11, stated in the summary -->
+        <p>
+            *63·11.
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} t\text{‘}x = \alpha \cup - \alpha = t_0\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if <m>x</m> either is or is not a member of <m>\alpha</m>, then the type of <m>x</m> is the type
+            which contains <m>\alpha</m>. This proposition uses *20·8<!-- XREF: *20·8, in star-20 -->.
+        </p>
+        <!-- Original: *63·13, stated in the summary -->
+        <p>
+            *63·13.
+            <md>
+                <mrow>\vdash : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset \mathpunct{.} y \in t\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- The page prints "propositi" with the letter before the final n broken away; read "proposition". -->
+            <em>I.e.</em> if there is any function satisfied by both <m>x</m> and <m>y</m>, then <m>y</m> is of the type
+            of <m>x</m>. It is necessary to the use of this proposition that, if <m>\phi \hat{z}</m> is a typically
+            ambiguous function, it should receive the same typical determination for <m>x</m> and
+            for <m>y</m>. For example, we have always <m>x = x</m> and <m>y = y</m>; but we must not regard
+            these as values of one function <m>\hat{z} = \hat{z}</m>, because such a function is typically
+            ambiguous. On the other hand, <m>x = a</m> and <m>y = a</m> are values of one function
+            <m>\hat{z} = a</m>, because here the presence of <m>a</m> renders the function typically determinate.
+        </p>
+        <!-- Original: *63·15, stated in the summary -->
+        <p>
+            *63·15.
+            <md>
+                <mrow>\vdash \mathpunct{.} t_0\text{‘}t\text{‘}x = t\text{‘}x</mrow>
+            </md>
+        </p>
+        <!-- Original: *63·19, stated in the summary -->
+        <p>
+            *63·19.
+            <md>
+                <mrow>\vdash \mathpunct{.} t\text{‘}t_0\text{‘}\alpha = t\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <!-- page 402 (PDF 454) -->
+        <!-- Original: *63·16, stated in the summary -->
+        <p>
+            *63·16.
+            <md>
+                <mrow>\vdash : x \in t\text{‘}y \mathpunct{.} \equiv \mathpunct{.} y \in t\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \exists ! t\text{‘}x \cap t\text{‘}y \mathpunct{.} \equiv \mathpunct{.} t\text{‘}x = t\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition, which depends upon <xref ref="star-63-prop-63-11" text="custom">*63·11</xref>, and thence upon *20·8<!-- XREF: *20·8, in star-20 --> and
+            *13·3<!-- XREF: *13·3, in star-13 -->, and thence upon *9·14·15<!-- XREF: *9·14 and *9·15, in star-9 -->, is vital to the whole theory of types.
+        </p>
+        <!-- Original: *63·32, stated in the summary -->
+        <p>
+            *63·32.
+            <md>
+                <mrow>\vdash \mathpunct{.} t_1\text{‘}\kappa = s\text{‘}t_0\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <!-- Original: *63·371, stated in the summary -->
+        <p>
+            *63·371.
+            <md>
+                <mrow>\vdash : \beta \subset t_0\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \beta \in t\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *63·383, stated in the summary -->
+        <p>
+            *63·383.
+            <md>
+                <mrow>\vdash \mathpunct{.} t\text{‘}t_1\text{‘}\kappa = t_0\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            We shall have generally <m>t^{m}\text{‘}t^{n}\text{‘}\kappa = t^{m+n}\text{‘}\kappa</m>, where we may count suffixes as
+            negative indices, so that <m>t^{m}\text{‘}t_n\text{‘}\kappa = t^{m-n}\text{‘}\kappa</m> or <m>t_{n-m}\text{‘}\kappa</m> according as <m>m</m> or <m>n</m> is the
+            greater.
+        </p>
+        <!-- Original: *63·5, stated in the summary -->
+        <p>
+            *63·5.
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \alpha \in t^{2}\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \alpha \subset t\text{‘}x \mathpunct{.} \equiv \mathpunct{.} t\text{‘}x = t_0\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is used constantly.
+        </p>
+        <!-- Original: *63·51, stated in the summary -->
+        <p>
+            *63·51.
+            <md>
+                <mrow>\vdash : \alpha \in t_0\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} \alpha \subset t_1\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} \kappa \subset t\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} t\text{‘}\alpha = t_0\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <!-- Original: *63·52, stated in the summary -->
+        <p>
+            *63·52.
+            <md>
+                <mrow>\vdash : \alpha \in t_1\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} \alpha \subset t_2\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} \lambda \subset t^{2}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} t\text{‘}\alpha = t_1\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} t^{2}\text{‘}\alpha = t_0\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <!-- Original: *63·53, stated in the summary -->
+        <p>
+            *63·53.
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} t^{2}\text{‘}x = t\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} t\text{‘}x = t_0\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- The page prints "cr" for "or", the o broken on its right side (600 dpi); read "or". -->
+            The above four propositions, together with four similar ones (<xref ref="star-63-prop-63-54" text="custom">*63·54</xref><xref ref="star-63-prop-63-55" text="custom">·55</xref><xref ref="star-63-prop-63-56" text="custom">·56</xref><xref ref="star-63-prop-63-57" text="custom">·57</xref>),
+            give transformations which enable us to express any relation of type, as between
+            class and members or members of members or etc., that is likely to
+            occur in practice.
+        </p>
+        <!-- Original: *63·64, stated in the summary -->
+        <p>
+            *63·64.
+            <md>
+                <mrow>\vdash \mathpunct{.} t\text{‘}\beta = t_0\text{‘}\iota\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is often used in the first section on cardinal arithmetic.
+        </p>
+        <!-- Original: *63·66, stated in the summary -->
+        <p>
+            *63·66.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{‘}t\text{‘}x = t^{2}\text{‘}x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+
+    <!-- Original: *63·01 (definition) -->
+    <paragraphs xml:id="star-63-prop-63-01">
+        <title>*63·01</title>
+        <p>
+            <md>
+                <mrow>t\text{‘}x = \iota\text{‘}x \cup - \iota\text{‘}x \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·011 (definition) -->
+    <paragraphs xml:id="star-63-prop-63-011">
+        <title>*63·011</title>
+        <p>
+            <md>
+                <mrow>t^{1}\text{‘}x = t\text{‘}x \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·02 (definition) -->
+    <paragraphs xml:id="star-63-prop-63-02">
+        <title>*63·02</title>
+        <p>
+            <md>
+                <mrow>t_0\text{‘}\alpha = \alpha \cup - \alpha \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·03 (definition) -->
+    <paragraphs xml:id="star-63-prop-63-03">
+        <title>*63·03</title>
+        <p>
+            <md>
+                <mrow>t_1\text{‘}\kappa = t_0\text{‘}s\text{‘}\kappa \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·04 (definition) -->
+    <paragraphs xml:id="star-63-prop-63-04">
+        <title>*63·04</title>
+        <p>
+            <md>
+                <mrow>t^{2}\text{‘}x = t\text{‘}t\text{‘}x \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·041 (definition) -->
+    <paragraphs xml:id="star-63-prop-63-041">
+        <title>*63·041</title>
+        <p>
+            <md>
+                <mrow>t^{3}\text{‘}x = t\text{‘}t^{2}\text{‘}x \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·05 (definition) -->
+    <paragraphs xml:id="star-63-prop-63-05">
+        <title>*63·05</title>
+        <p>
+            <md>
+                <mrow>t_2\text{‘}\kappa = t_1\text{‘}t_1\text{‘}\kappa \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·051 (definition) -->
+    <paragraphs xml:id="star-63-prop-63-051">
+        <title>*63·051</title>
+        <p>
+            <md>
+                <mrow>t_3\text{‘}\kappa = t_1\text{‘}t_2\text{‘}\kappa \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·1 -->
+    <paragraphs xml:id="star-63-prop-63-1">
+        <title>*63·1</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (x) \mathpunct{.} x \in t_0\text{‘}\alpha \qquad \text{[*22·88]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·101 -->
+    <paragraphs xml:id="star-63-prop-63-101">
+        <title>*63·101</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t\text{‘}x = t_0\text{‘}\iota\text{‘}x = \iota\text{‘}x \cup - \iota\text{‘}x \qquad \text{[*20·2 . (*63·01·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·102 -->
+    <paragraphs xml:id="star-63-prop-63-102">
+        <title>*63·102</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (y) \mathpunct{.} y \in t\text{‘}x \qquad \text{[*63·1·101]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·103 -->
+    <paragraphs xml:id="star-63-prop-63-103">
+        <title>*63·103</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x \in t\text{‘}x \qquad \text{[*63·101 . *51·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·104 -->
+    <paragraphs xml:id="star-63-prop-63-104">
+        <title>*63·104</title>
+        <p>
+            <md>
+                <mrow>\vdash : \phi x \mathpunct{.} \sim \phi y \mathpunct{.} \supset \mathpunct{.} y \in t\text{‘}x \qquad \text{[*63·101 . *13·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·105 -->
+    <paragraphs xml:id="star-63-prop-63-105">
+        <title>*63·105</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \subset t_0\text{‘}\alpha \qquad \text{[*22·58]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·106 -->
+    <paragraphs xml:id="star-63-prop-63-106">
+        <title>*63·106</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t_0\text{‘}\alpha = t_0\text{‘} - \alpha \qquad \text{[*22·8]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 403 (PDF 455) -->
+    <!-- Original: *63·107 -->
+    <paragraphs xml:id="star-63-prop-63-107">
+        <title>*63·107</title>
+        <p>
+            <md>
+                <mrow>\vdash :. (x) \mathpunct{.} \phi x : f(\phi y) : \supset \mathpunct{.} \phi y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*2·11} \mathpunct{.} \text{*10·11} \mathpunct{.} \quad \amp \supset \vdash \mathpunct{.} (y) \mathpunct{.} f(\phi y) \vee \sim f(\phi y) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·13·221} \mathpunct{.} \amp \supset \vdash :. (x) \mathpunct{.} \phi x \mathpunct{.} \supset : \phi y \mathpunct{.} f(\phi y) \vee \sim f(\phi y) :</mrow>
+                <mrow>\text{[*5·1]} \amp \qquad\qquad \supset : \phi y \mathpunct{.} \equiv \mathpunct{.} f(\phi y) \vee \sim f(\phi y) :</mrow>
+                <mrow>\text{[*2·2]} \amp \qquad\qquad \supset : f(\phi y) \mathpunct{.} \supset \mathpunct{.} \phi y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·108 -->
+    <paragraphs xml:id="star-63-prop-63-108">
+        <title>*63·108</title>
+        <p>
+            <md>
+                <mrow>\vdash : f(y \in t\text{‘}x) \mathpunct{.} \supset \mathpunct{.} y \in t\text{‘}x \qquad \text{[*63·107·102]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·109 -->
+    <paragraphs xml:id="star-63-prop-63-109">
+        <title>*63·109</title>
+        <p>
+            <md>
+                <mrow>\vdash : f(y \in t_0\text{‘}\alpha) \mathpunct{.} \supset \mathpunct{.} y \in t_0\text{‘}\alpha \qquad \text{[*63·107·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·11 -->
+    <paragraphs xml:id="star-63-prop-63-11">
+        <title>*63·11</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} t\text{‘}x = \alpha \cup - \alpha = t_0\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- ≠ is printed as =|=. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·34} \mathpunct{.} (\text{*63·02}) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : x \in \alpha \mathpunct{.} \vee \mathpunct{.} x \sim\in \alpha :</mrow>
+                <mrow>\text{[*20·8]} \amp \supset : \hat{y} (y \in \alpha \mathpunct{.} \vee \mathpunct{.} y \sim\in \alpha) = \hat{y} (y = x \mathpunct{.} \vee \mathpunct{.} y \neq x) :</mrow>
+                <mrow>\text{[*22·3·31.*51·15]} \amp \supset : \alpha \cup - \alpha = \iota\text{‘}x \cup - \iota\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (\text{*63·01·02}) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·12 -->
+    <paragraphs xml:id="star-63-prop-63-12">
+        <title>*63·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \phi x \vee \sim \phi x \mathpunct{.} \supset : \phi y \vee \sim \phi y \mathpunct{.} \equiv_y \mathpunct{.} y \in t\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·11} \mathpunct{.} \text{*20·8} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : t\text{‘}x = \hat{z} (\phi z) \cup - \hat{z} (\phi z) :</mrow>
+                <mrow>\text{[*20·31.*22·391·392]} \amp \supset : y \in t\text{‘}x \mathpunct{.} \equiv_y \mathpunct{.} \phi y \vee \sim \phi y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·13 -->
+    <paragraphs xml:id="star-63-prop-63-13">
+        <title>*63·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : \phi x \mathpunct{.} \phi y \mathpunct{.} \supset \mathpunct{.} y \in t\text{‘}x \qquad \text{[*63·12 . Imp . Add]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·14 -->
+    <paragraphs xml:id="star-63-prop-63-14">
+        <title>*63·14</title>
+        <p>
+            <md>
+                <mrow>\vdash : (x) \mathpunct{.} x \in \alpha \mathpunct{.} \supset \mathpunct{.} t_0\text{‘}\alpha = \alpha \qquad \text{[*24·14·17·24 . (*63·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·15 -->
+    <paragraphs xml:id="star-63-prop-63-15">
+        <title>*63·15</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t_0\text{‘}t\text{‘}x = t\text{‘}x \qquad \text{[*63·14·102]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·151 -->
+    <paragraphs xml:id="star-63-prop-63-151">
+        <title>*63·151</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t_0\text{‘}t_0\text{‘}\alpha = t_0\text{‘}\alpha \qquad \text{[*63·14·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·152 -->
+    <paragraphs xml:id="star-63-prop-63-152">
+        <title>*63·152</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x \in t_0\text{‘}t\text{‘}x \qquad \text{[*63·103·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·16 -->
+    <paragraphs xml:id="star-63-prop-63-16">
+        <title>*63·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t\text{‘}y \mathpunct{.} \equiv \mathpunct{.} y \in t\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \exists ! t\text{‘}x \cap t\text{‘}y \mathpunct{.} \equiv \mathpunct{.} t\text{‘}x = t\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·101} \mathpunct{.} \text{*51·23} \mathpunct{.} \amp \supset \vdash : x \in t\text{‘}y \mathpunct{.} \equiv \mathpunct{.} y \in t\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*63·13} \mathpunct{.} \amp \supset \vdash : (\exists z) \mathpunct{.} z \in t\text{‘}x \mathpunct{.} z \in t\text{‘}y \mathpunct{.} \supset \mathpunct{.} y \in t\text{‘}x \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*63·103} \mathpunct{.} \amp \supset \vdash : y \in t\text{‘}x \mathpunct{.} \supset \mathpunct{.} y \in t\text{‘}x \mathpunct{.} y \in t\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \amp \qquad\qquad\qquad\qquad \supset \mathpunct{.} \exists ! t\text{‘}x \cap t\text{‘}y \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash : y \in t\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \exists ! t\text{‘}x \cap t\text{‘}y \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*63·103} \mathpunct{.} \amp \supset \vdash : t\text{‘}x = t\text{‘}y \mathpunct{.} \supset \mathpunct{.} y \in t\text{‘}x \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*63·13} \mathpunct{.} \amp \supset \vdash : y \in t\text{‘}x \mathpunct{.} z \in t\text{‘}x \mathpunct{.} \supset \mathpunct{.} z \in t\text{‘}y \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*63·13} \mathpunct{.} \amp \supset \vdash : x \in t\text{‘}y \mathpunct{.} z \in t\text{‘}y \mathpunct{.} \supset \mathpunct{.} z \in t\text{‘}x :</mrow>
+                <mrow>\text{[(1)]} \amp \supset \vdash : y \in t\text{‘}x \mathpunct{.} z \in t\text{‘}y \mathpunct{.} \supset \mathpunct{.} z \in t\text{‘}x \tag{7}</mrow>
+                <mrow>\vdash \mathpunct{.} (6) \mathpunct{.} (7) \mathpunct{.} \amp \supset \vdash :. y \in t\text{‘}x \mathpunct{.} \supset : z \in t\text{‘}x \mathpunct{.} \equiv \mathpunct{.} z \in t\text{‘}y \tag{8}</mrow>
+                <mrow>\vdash \mathpunct{.} (5) \mathpunct{.} (8) \mathpunct{.} \amp \supset \vdash :. y \in t\text{‘}x \mathpunct{.} \equiv \mathpunct{.} t\text{‘}x = t\text{‘}y \tag{9}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} (9) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 404 (PDF 456) -->
+    <!-- Original: *63·17 -->
+    <paragraphs xml:id="star-63-prop-63-17">
+        <title>*63·17</title>
+        <p>
+            <md>
+                <mrow>\vdash : y \in t\text{‘}x \mathpunct{.} z \in t\text{‘}y \mathpunct{.} \supset \mathpunct{.} z \in t\text{‘}x \qquad \text{[*63·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·18 -->
+    <paragraphs xml:id="star-63-prop-63-18">
+        <title>*63·18</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \exists ! t_0\text{‘}\alpha \qquad \text{[*10·25 . *63·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·181 -->
+    <paragraphs xml:id="star-63-prop-63-181">
+        <title>*63·181</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset t_0\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} \beta \subset t_0\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \exists ! t_0\text{‘}\alpha \cap t_0\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}\alpha = t_0\text{‘}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The point after the first ⊢ is printed low, like a comma; read as the usual dot. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·105} \mathpunct{.} \amp \supset \vdash : t_0\text{‘}\alpha = t_0\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} \alpha \subset t_0\text{‘}\beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*24·6} \mathpunct{.} \amp \supset \vdash :. \alpha \subset t_0\text{‘}\beta \mathpunct{.} \supset : \alpha = t_0\text{‘}\beta \mathpunct{.} \vee \mathpunct{.} \exists ! t_0\text{‘}\beta - \alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*63·151} \mathpunct{.} \amp \supset \vdash : \alpha = t_0\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} t_0\text{‘}\alpha = t_0\text{‘}\beta \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*63·11} \mathpunct{.} \amp \supset \vdash : x \in t_0\text{‘}\beta \mathpunct{.} x \in - \alpha \mathpunct{.} \supset \mathpunct{.} t\text{‘}x = t_0\text{‘}\beta \mathpunct{.} t\text{‘}x = t_0\text{‘} - \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*63·106]} \amp \qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} t_0\text{‘}\alpha = t_0\text{‘}\beta \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash : \alpha \subset t_0\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} t_0\text{‘}\alpha = t_0\text{‘}\beta \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (5) \mathpunct{.} \amp \supset \vdash : \alpha \subset t_0\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}\alpha = t_0\text{‘}\beta \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (6) \frac{\beta, \alpha}{\alpha, \beta} \mathpunct{.} \amp \supset \vdash : \beta \subset t_0\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}\alpha = t_0\text{‘}\beta \tag{7}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*63·11} \mathpunct{.} \amp \supset \vdash : x \in t_0\text{‘}\alpha \cap t_0\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} t\text{‘}x = t_0\text{‘}\alpha \mathpunct{.} t\text{‘}x = t_0\text{‘}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*13·171]} \amp \qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} t_0\text{‘}\alpha = t_0\text{‘}\beta \tag{8}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*63·18} \mathpunct{.} \amp \supset \vdash : t_0\text{‘}\alpha = t_0\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} \exists ! t_0\text{‘}\alpha \cap t_0\text{‘}\beta \tag{9}</mrow>
+                <mrow>\vdash \mathpunct{.} (8) \mathpunct{.} (9) \mathpunct{.} \amp \supset \vdash : \exists ! t_0\text{‘}\alpha \cap t_0\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}\alpha = t_0\text{‘}\beta \tag{10}</mrow>
+                <mrow>\vdash \mathpunct{.} (6) \mathpunct{.} (7) \mathpunct{.} (10) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·182 -->
+    <paragraphs xml:id="star-63-prop-63-182">
+        <title>*63·182</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset t_0\text{‘}\beta \mathpunct{.} \beta \subset t_0\text{‘}\gamma \mathpunct{.} \supset \mathpunct{.} \alpha \subset t_0\text{‘}\gamma \qquad \text{[*63·181]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·19 -->
+    <paragraphs xml:id="star-63-prop-63-19">
+        <title>*63·19</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t\text{‘}t_0\text{‘}\alpha = t\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·105} \mathpunct{.} \text{*22·42} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \alpha \subset t_0\text{‘}\alpha \mathpunct{.} t_0\text{‘}\alpha \subset t_0\text{‘}\alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*63·13]} \amp \supset \vdash \mathpunct{.} \alpha \in t\text{‘}t_0\text{‘}\alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*63·16]} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·191 -->
+    <paragraphs xml:id="star-63-prop-63-191">
+        <title>*63·191</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t_0\text{‘}\alpha \in t\text{‘}\alpha \qquad \text{[*63·103·19]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·2 -->
+    <paragraphs xml:id="star-63-prop-63-2">
+        <title>*63·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} \alpha \in t_0\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} t^{2}\text{‘}x = t\text{‘}\alpha = t_0\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·11} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} t\text{‘}x = t_0\text{‘}\alpha \mathpunct{.} t\text{‘}\alpha = t_0\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*63·19} \mathpunct{.} (\text{*63·04}) \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} t^{2}\text{‘}x = t\text{‘}\alpha = t_0\text{‘}\kappa : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·21 -->
+    <paragraphs xml:id="star-63-prop-63-21">
+        <title>*63·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset t\text{‘}x \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}\alpha = t\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·181·15} \mathpunct{.} \supset \vdash : \alpha \subset t\text{‘}x \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}\alpha \amp = t_0\text{‘}t\text{‘}x</mrow>
+                <mrow>\text{[*63·15]} \amp = t\text{‘}x : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·22 -->
+    <paragraphs xml:id="star-63-prop-63-22">
+        <title>*63·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset t\text{‘}x \mathpunct{.} \equiv \mathpunct{.} x \in t_0\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} t\text{‘}x = t_0\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·103} \mathpunct{.} \amp \supset \vdash : t\text{‘}x = t_0\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} x \in t_0\text{‘}\alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*63·11} \mathpunct{.} \amp \supset \vdash : x \in t_0\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} t\text{‘}x = t_0\text{‘}\alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*63·21} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 405 (PDF 457) -->
+    <!-- Original: *63·23 -->
+    <paragraphs xml:id="star-63-prop-63-23">
+        <title>*63·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset t\text{‘}x \mathpunct{.} \kappa \subset t\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} t^{2}\text{‘}x = t\text{‘}\alpha = t_0\text{‘}\kappa \qquad \text{[*63·2·22]}</mrow>
+            </md>
+        </p>
+        <p>
+            Propositions of the same kind as the above can obviously be extended to
+            <m>t^{3}\text{‘}x</m>, etc.
+        </p>
+    </paragraphs>
+    <!-- Original: *63·3 -->
+    <paragraphs xml:id="star-63-prop-63-3">
+        <title>*63·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : (\alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} x \in s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \mathrm{V} \in \kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*40·221]} \amp \supset \mathpunct{.} s\text{‘}\kappa = \mathrm{V} \mathpunct{.}</mrow>
+                <mrow>\text{[*24·14]} \amp \supset \mathpunct{.} (x) \mathpunct{.} x \in s\text{‘}\kappa : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·31 -->
+    <paragraphs xml:id="star-63-prop-63-31">
+        <title>*63·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}(\kappa \cup - \kappa) = s\text{‘}\kappa \cup - s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: the line after "*10·221·13 . ⊃" joins its two halves with a bare ":" (no ≡), checked at 600 dpi. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·171} \mathpunct{.} \amp \supset \vdash :. x \in s\text{‘}(\kappa \cup - \kappa) \mathpunct{.} \equiv : x \in s\text{‘}\kappa \mathpunct{.} \vee \mathpunct{.} x \in s\text{‘} - \kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*22·88} \mathpunct{.} \text{*63·3} \mathpunct{.} \amp \supset \vdash : x \in s\text{‘}\kappa \mathpunct{.} \vee \mathpunct{.} x \in s\text{‘} - \kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*22·88} \mathpunct{.} \amp \supset \vdash : x \in s\text{‘}\kappa \mathpunct{.} \vee \mathpunct{.} x \in - s\text{‘}\kappa \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*10·221·13} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\amp \quad \vdash :. x \in s\text{‘}\kappa \mathpunct{.} \vee \mathpunct{.} x \in s\text{‘} - \kappa : x \in s\text{‘}\kappa \mathpunct{.} \vee \mathpunct{.} x \in - s\text{‘}\kappa :.</mrow>
+                <mrow>\text{[(1).*5·1]} \amp \supset \vdash :. x \in s\text{‘}(\kappa \cup - \kappa) \mathpunct{.} \equiv : x \in s\text{‘}\kappa \mathpunct{.} \vee \mathpunct{.} x \in - s\text{‘}\kappa :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            Note that the use of *10·221<!-- XREF: *10·221, in star-10 --> in the above proof depends upon the fact
+            that <m>x \in s\text{‘}\kappa</m> occurs both in (2) and in (3), so that these are both of the form
+            <m>f(x \in s\text{‘}\kappa)</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *63·32 -->
+    <paragraphs xml:id="star-63-prop-63-32">
+        <title>*63·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t_1\text{‘}\kappa = s\text{‘}t_0\text{‘}\kappa \qquad \text{[*63·31 . (*63·02·03)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·321 -->
+    <paragraphs xml:id="star-63-prop-63-321">
+        <title>*63·321</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t_1\text{‘}\kappa = t_1\text{‘}t_0\text{‘}\kappa = t_0\text{‘}t_1\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*20·2} \mathpunct{.} (\text{*63·03}) \mathpunct{.} \supset \vdash \mathpunct{.} t_1\text{‘}t_0\text{‘}\kappa \amp = t_0\text{‘}s\text{‘}t_0\text{‘}\kappa</mrow>
+                <mrow>\text{[*63·32]} \amp = t_0\text{‘}t_1\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\text{[*20·2.(*63·03)]} \amp = t_0\text{‘}t_0\text{‘}s\text{‘}\kappa</mrow>
+                <mrow>\text{[*63·151]} \amp = t_0\text{‘}s\text{‘}\kappa</mrow>
+                <mrow>\text{[*20·2.(*63·03)]} \amp = t_1\text{‘}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·33 -->
+    <paragraphs xml:id="star-63-prop-63-33">
+        <title>*63·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : t_0\text{‘}\kappa = t_0\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} t_1\text{‘}\kappa = t_1\text{‘}\lambda \qquad \text{[*30·37 . *63·32]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·34 -->
+    <paragraphs xml:id="star-63-prop-63-34">
+        <title>*63·34</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t_1\text{‘}t\text{‘}\alpha = t_0\text{‘}\alpha = s\text{‘}t\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The last α of "α ∪ − α" has its tail worn away, so that it looks like σ; read α. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·32} \mathpunct{.} \supset \vdash \mathpunct{.} t_1\text{‘}t\text{‘}\alpha \amp = s\text{‘}t_0\text{‘}t\text{‘}\alpha</mrow>
+                <mrow>\text{[*63·15]} \amp = s\text{‘}t\text{‘}\alpha \tag{1}</mrow>
+                <mrow>\text{[*63·101]} \amp = s\text{‘}(\iota\text{‘}\alpha \cup - \iota\text{‘}\alpha)</mrow>
+                <mrow>\text{[*63·31]} \amp = s\text{‘}\iota\text{‘}\alpha \cup - s\text{‘}\iota\text{‘}\alpha</mrow>
+                <mrow>\text{[*53·02]} \amp = \alpha \cup - \alpha</mrow>
+                <mrow>\text{[(*63·02)]} \amp = t_0\text{‘}\alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 406 (PDF 458) -->
+    <!-- Original: *63·35 -->
+    <paragraphs xml:id="star-63-prop-63-35">
+        <title>*63·35</title>
+        <p>
+            <md>
+                <mrow>\vdash : t\text{‘}\alpha = t\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} t_0\text{‘}\alpha = t_0\text{‘}\beta \qquad \text{[*30·37 . *63·34]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·36 -->
+    <paragraphs xml:id="star-63-prop-63-36">
+        <title>*63·36</title>
+        <p>
+            <md>
+                <mrow>\vdash : t\text{‘}\kappa = t\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} t_1\text{‘}\kappa = t_1\text{‘}\lambda \qquad \text{[*63·35·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·361 -->
+    <paragraphs xml:id="star-63-prop-63-361">
+        <title>*63·361</title>
+        <p>
+            <md>
+                <mrow>\vdash : t_0\text{‘}\alpha = t_0\text{‘}\beta \mathpunct{.} \supset \mathpunct{.} t\text{‘}\alpha = t\text{‘}\beta \qquad \text{[*30·37 . *63·19]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·37 -->
+    <paragraphs xml:id="star-63-prop-63-37">
+        <title>*63·37</title>
+        <p>
+            <md>
+                <mrow>\vdash : t_0\text{‘}\alpha = t_0\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} t\text{‘}\alpha = t\text{‘}\beta \qquad \text{[*63·35·361]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·371 -->
+    <paragraphs xml:id="star-63-prop-63-371">
+        <title>*63·371</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \subset t_0\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \beta \in t\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·181} \mathpunct{.} \supset \vdash : \beta \subset t_0\text{‘}\alpha \mathpunct{.} \amp \equiv \mathpunct{.} t_0\text{‘}\alpha = t_0\text{‘}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*63·37]} \amp \equiv \mathpunct{.} t\text{‘}\alpha = t\text{‘}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*63·16]} \amp \equiv \mathpunct{.} \beta \in t\text{‘}\alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·38 -->
+    <paragraphs xml:id="star-63-prop-63-38">
+        <title>*63·38</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in t_0\text{‘}\kappa \mathpunct{.} x \in t_0\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} t\text{‘}x = t_0\text{‘}\alpha = t_1\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·11} \mathpunct{.} \quad \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} t\text{‘}x = t_0\text{‘}\alpha \mathpunct{.} t\text{‘}\alpha = t_0\text{‘}\kappa \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*63·34} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} t_0\text{‘}\alpha \amp = t_1\text{‘}t_0\text{‘}\kappa</mrow>
+                <mrow>\text{[*63·151·33]} \amp = t_1\text{‘}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·381 -->
+    <paragraphs xml:id="star-63-prop-63-381">
+        <title>*63·381</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t_1\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} t\text{‘}x = t_1\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·38·105} \mathpunct{.} \amp \supset \vdash : \alpha \in t_0\text{‘}\kappa \mathpunct{.} x \in \alpha \mathpunct{.} \supset \mathpunct{.} t\text{‘}x = t_1\text{‘}\kappa :</mrow>
+                <mrow>\text{[*10·11·23.*40·11]} \amp \supset \vdash : x \in s\text{‘}t_0\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} t\text{‘}x = t_1\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*63·32} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·382 -->
+    <paragraphs xml:id="star-63-prop-63-382">
+        <title>*63·382</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \exists ! t_1\text{‘}\kappa \qquad \text{[*63·18 . (*63·03)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·383 -->
+    <paragraphs xml:id="star-63-prop-63-383">
+        <title>*63·383</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t\text{‘}t_1\text{‘}\kappa = t_0\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·38·18} \mathpunct{.} \text{*10·11·23·35} \mathpunct{.} \supset \vdash : \alpha \in t_0\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} t\text{‘}t_1\text{‘}\kappa \amp = t\text{‘}t_0\text{‘}\alpha</mrow>
+                <mrow>\text{[*63·19]} \amp = t\text{‘}\alpha</mrow>
+                <mrow>\text{[*63·11]} \amp = t_0\text{‘}\kappa \tag{1}</mrow>
+                <!-- PDF 458: the page prints "*63:18" here, a colon for the decimal point (a printer's slip); read *63·18. -->
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \text{*63·18} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·384 -->
+    <paragraphs xml:id="star-63-prop-63-384">
+        <title>*63·384</title>
+        <p>
+            <md>
+                <mrow>\vdash : t_1\text{‘}\kappa = t_1\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} t_0\text{‘}\kappa = t_0\text{‘}\lambda \mathpunct{.} t\text{‘}\kappa = t\text{‘}\lambda \qquad \text{[*63·383·37]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·39 -->
+    <paragraphs xml:id="star-63-prop-63-39">
+        <title>*63·39</title>
+        <p>
+            <md>
+                <mrow>\vdash : t_1\text{‘}\kappa = t_1\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}\kappa = t_0\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} t\text{‘}\kappa = t\text{‘}\lambda \qquad \text{[*63·33·384·37]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·391 -->
+    <paragraphs xml:id="star-63-prop-63-391">
+        <title>*63·391</title>
+        <p>
+            <md>
+                <mrow>\vdash : t\text{‘}x = t\text{‘}y \mathpunct{.} \equiv \mathpunct{.} t^{2}\text{‘}x = t^{2}\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·39} \mathpunct{.} \supset \vdash : t^{2}\text{‘}x = t^{2}\text{‘}y \mathpunct{.} \amp \equiv \mathpunct{.} t_0\text{‘}t\text{‘}x = t_0\text{‘}t\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*63·15]} \amp \equiv \mathpunct{.} t\text{‘}x = t\text{‘}y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·392 -->
+    <paragraphs xml:id="star-63-prop-63-392">
+        <title>*63·392</title>
+        <p>
+            <md>
+                <mrow>\vdash : t_2\text{‘}\kappa = t_2\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} t_1\text{‘}\kappa = t_1\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}\kappa = t_0\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·39} \mathpunct{.} \supset \vdash : t_2\text{‘}\kappa = t_2\text{‘}\lambda \mathpunct{.} \amp \equiv \mathpunct{.} t_0\text{‘}t_1\text{‘}\kappa = t_0\text{‘}t_1\text{‘}\lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*63·321]} \amp \equiv \mathpunct{.} t_1\text{‘}\kappa = t_1\text{‘}\lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*63·39} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 407 (PDF 459) -->
+    <!-- Original: *63·4 -->
+    <paragraphs xml:id="star-63-prop-63-4">
+        <title>*63·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in t_0\text{‘}\kappa \mathpunct{.} \kappa \in t_0\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} t_0\text{‘}\alpha = t_1\text{‘}\kappa = t_2\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·38·18} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} t_0\text{‘}\alpha = t_1\text{‘}\kappa \mathpunct{.} t_0\text{‘}\kappa = t_1\text{‘}\lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*30·37.(*63·05)]} \amp \supset \mathpunct{.} t_0\text{‘}\alpha = t_1\text{‘}\kappa \mathpunct{.} t_1\text{‘}t_0\text{‘}\kappa = t_2\text{‘}\lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*63·321]} \amp \supset \mathpunct{.} t_0\text{‘}\alpha = t_1\text{‘}\kappa \mathpunct{.} t_1\text{‘}\kappa = t_2\text{‘}\lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·41 -->
+    <paragraphs xml:id="star-63-prop-63-41">
+        <title>*63·41</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t\text{‘}t_2\text{‘}\lambda = t_1\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·4·18} \mathpunct{.} \text{*10·11·23·35} \mathpunct{.} \supset \vdash : \kappa \in t_0\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} t\text{‘}t_2\text{‘}\lambda \amp = t\text{‘}t_1\text{‘}\kappa</mrow>
+                <mrow>\text{[*63·383]} \amp = t_0\text{‘}\kappa</mrow>
+                <mrow>\text{[*63·38·18.*10·11·23·35]} \amp = t_1\text{‘}\lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*63·18} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·42 -->
+    <paragraphs xml:id="star-63-prop-63-42">
+        <title>*63·42</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t^{2}\text{‘}t_2\text{‘}\lambda = t_0\text{‘}\lambda \qquad \text{[*30·37 . *63·41·383]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·43 -->
+    <paragraphs xml:id="star-63-prop-63-43">
+        <title>*63·43</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t_1\text{‘}t^{2}\text{‘}x = t\text{‘}x \qquad \text{[*63·34·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·44 -->
+    <paragraphs xml:id="star-63-prop-63-44">
+        <title>*63·44</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t_2\text{‘}t^{2}\text{‘}\alpha = t_0\text{‘}\alpha \qquad \text{[*63·43·34]}</mrow>
+            </md>
+        </p>
+        <p>
+            It is obvious that the analogues of the above propositions will hold for
+            <m>t^{3}</m> and <m>t_3</m>, <m>t^{4}</m> and <m>t_4</m>, etc. We shall not prove these analogues, but if occasion
+            arises we shall assume them, referring to the corresponding propositions for
+            <m>t^{2}</m> and <m>t_2</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *63·5 -->
+    <paragraphs xml:id="star-63-prop-63-5">
+        <title>*63·5</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \alpha \in t^{2}\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \alpha \subset t\text{‘}x \mathpunct{.} \equiv \mathpunct{.} t\text{‘}x = t_0\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·15} \mathpunct{.} \supset \vdash : \alpha \subset t\text{‘}x \mathpunct{.} \amp \equiv \mathpunct{.} \alpha \subset t_0\text{‘}t\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*63·371]} \amp \equiv \mathpunct{.} \alpha \in t^{2}\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*63·22} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·51 -->
+    <paragraphs xml:id="star-63-prop-63-51">
+        <title>*63·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in t_0\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} \alpha \subset t_1\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} \kappa \subset t\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} t\text{‘}\alpha = t_0\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·2} \mathpunct{.} (\text{*63·03}) \mathpunct{.} \supset \vdash : \alpha \subset t_1\text{‘}\kappa \mathpunct{.} \amp \equiv \mathpunct{.} \alpha \subset t_0\text{‘}s\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*63·371·19]} \amp \equiv \mathpunct{.} \alpha \in t\text{‘}t_0\text{‘}s\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*4·2.(*63·03)]} \amp \equiv \mathpunct{.} \alpha \in t\text{‘}t_1\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*63·383]} \amp \equiv \mathpunct{.} \alpha \in t_0\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*63·5·22} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·52 -->
+    <paragraphs xml:id="star-63-prop-63-52">
+        <title>*63·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in t_1\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} \alpha \subset t_2\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} \lambda \subset t^{2}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} t\text{‘}\alpha = t_1\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} t^{2}\text{‘}\alpha = t_0\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The demonstration runs over from page 407 to page 408; it is one display here. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·51} \frac{s\text{‘}\lambda}{\kappa} \mathpunct{.} (\text{*63·03}) \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : \alpha \in t_1\text{‘}\lambda \mathpunct{.} \amp \equiv \mathpunct{.} \alpha \subset t_1\text{‘}s\text{‘}\lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*63·321]} \amp \equiv \mathpunct{.} \alpha \subset t_1\text{‘}t_0\text{‘}s\text{‘}\lambda \mathpunct{.}</mrow>
+                <mrow>\text{[(*63·03·05)]} \amp \equiv \mathpunct{.} \alpha \subset t_2\text{‘}\lambda \tag{1}</mrow>
+                <!-- page 408 (PDF 460) -->
+                <mrow>\vdash \mathpunct{.} \text{*63·321} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : \alpha \in t_1\text{‘}\lambda \mathpunct{.} \amp \equiv \mathpunct{.} \alpha \in t_0\text{‘}t_1\text{‘}\lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*63·22]} \amp \equiv \mathpunct{.} t\text{‘}\alpha = t_0\text{‘}t_1\text{‘}\lambda</mrow>
+                <mrow>\text{[*63·321]} \amp \qquad\qquad = t_1\text{‘}\lambda \mathpunct{.} \tag{2}</mrow>
+                <mrow>\text{[*63·391·41·42]} \amp \equiv \mathpunct{.} t^{2}\text{‘}\alpha = t_0\text{‘}\lambda \mathpunct{.} \tag{3}</mrow>
+                <mrow>\text{[*63·15·181]} \amp \equiv \mathpunct{.} \lambda \subset t_0\text{‘}t^{2}\text{‘}\alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*63·15]} \amp \equiv \mathpunct{.} \lambda \subset t^{2}\text{‘}\alpha \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·53 -->
+    <paragraphs xml:id="star-63-prop-63-53">
+        <title>*63·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} t^{2}\text{‘}x = t\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} t\text{‘}x = t_0\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \supset \vdash : t^{2}\text{‘}x = t\text{‘}\alpha \mathpunct{.} \amp \supset \mathpunct{.} t_1\text{‘}t^{2}\text{‘}x = t_1\text{‘}t\text{‘}\alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*63·43·34]} \amp \supset \mathpunct{.} t\text{‘}x = t_0\text{‘}\alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*63·19} \mathpunct{.} \supset \vdash : t\text{‘}x = t_0\text{‘}\alpha \mathpunct{.} \amp \supset \mathpunct{.} t^{2}\text{‘}x = t\text{‘}\alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*63·5} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·54 -->
+    <paragraphs xml:id="star-63-prop-63-54">
+        <title>*63·54</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in t_0\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}\alpha = t_1\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} t\text{‘}\alpha = t_0\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} t^{2}\text{‘}\alpha = t\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: "t‘t_0‘α ≡ t‘t_1‘κ" in the third line, with ≡ (three bars, 600 dpi) where = is expected. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \supset \vdash : t\text{‘}\alpha = t_0\text{‘}\kappa \mathpunct{.} \amp \supset \mathpunct{.} t_1\text{‘}t\text{‘}\alpha = t_1\text{‘}t_0\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*63·34·321]} \amp \supset \mathpunct{.} t_0\text{‘}\alpha = t_1\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \supset \vdash : t_0\text{‘}\alpha = t_1\text{‘}\kappa \mathpunct{.} \amp \supset \mathpunct{.} t\text{‘}t_0\text{‘}\alpha \equiv t\text{‘}t_1\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*63·19·383]} \amp \supset \mathpunct{.} t\text{‘}\alpha = t_0\text{‘}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*63·51·53} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·55 -->
+    <paragraphs xml:id="star-63-prop-63-55">
+        <title>*63·55</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in t_0\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} t_1\text{‘}\kappa = t_2\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}\kappa = t_1\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} t\text{‘}\kappa = t_0\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} t^{2}\text{‘}\kappa = t\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            [Proof as in <xref ref="star-63-prop-63-54" text="custom">*63·54</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *63·56 -->
+    <paragraphs xml:id="star-63-prop-63-56">
+        <title>*63·56</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t_1\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} t\text{‘}x = t_1\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} t^{2}\text{‘}x = t_0\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·321} \mathpunct{.} \quad \supset \vdash : x \in t_1\text{‘}\kappa \mathpunct{.} \amp \equiv \mathpunct{.} x \in t_0\text{‘}t_1\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*63·53]} \amp \equiv \mathpunct{.} t^{2}\text{‘}x = t\text{‘}t_1\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\text{[*63·383]} \amp \qquad\qquad\quad = t_0\text{‘}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*63·53} \mathpunct{.} \supset \vdash : x \in t_1\text{‘}\kappa \mathpunct{.} \amp \equiv \mathpunct{.} t\text{‘}x = t_0\text{‘}t_1\text{‘}\kappa</mrow>
+                <mrow>\text{[*63·321]} \amp \qquad\qquad\quad = t_1\text{‘}\kappa \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·57 -->
+    <paragraphs xml:id="star-63-prop-63-57">
+        <title>*63·57</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in t_1\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} t_0\text{‘}\alpha = t_2\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} t\text{‘}\alpha = t_1\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} t^{2}\text{‘}\alpha = t_0\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            [Proof as in <xref ref="star-63-prop-63-56" text="custom">*63·56</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *63·61 -->
+    <paragraphs xml:id="star-63-prop-63-61">
+        <title>*63·61</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t^{2}\text{‘}x = t\text{‘}\iota\text{‘}x \qquad \text{[*63·19·101]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·62 -->
+    <paragraphs xml:id="star-63-prop-63-62">
+        <title>*63·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \in t\text{‘}\alpha \mathpunct{.} t\text{‘}\iota\text{‘}x = t\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·53} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} t^{2}\text{‘}x = t\text{‘}\alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*63·61]} \amp \supset \mathpunct{.} t\text{‘}\iota\text{‘}x = t\text{‘}\alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*63·16]} \amp \supset \mathpunct{.} \iota\text{‘}x \in t\text{‘}\alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 409 (PDF 461) -->
+    <!-- Original: *63·621 -->
+    <paragraphs xml:id="star-63-prop-63-621">
+        <title>*63·621</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in \alpha \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \in t\text{‘}\alpha \mathpunct{.} t\text{‘}\iota\text{‘}x = t\text{‘}\alpha \qquad \text{[*63·62 . *63·105]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·63 -->
+    <paragraphs xml:id="star-63-prop-63-63">
+        <title>*63·63</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in t_0\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}\iota\text{‘}x \in t^{2}\text{‘}\alpha \mathpunct{.} t\text{‘}\iota\text{‘}\iota\text{‘}x = t^{2}\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: "t‘α ≡ t_0‘ι‘ι‘x" in the second line, with ≡ (three bars, 600 dpi) where = is expected. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*63·101} \mathpunct{.} \amp \supset \vdash \mathpunct{.} t\text{‘}\iota\text{‘}x = t_0\text{‘}\iota\text{‘}\iota\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*63·62]} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} t\text{‘}\alpha \equiv t_0\text{‘}\iota\text{‘}\iota\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*63·19]} \amp \qquad\qquad\quad \supset \mathpunct{.} t^{2}\text{‘}\alpha = t\text{‘}\iota\text{‘}\iota\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*63·103} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·64 -->
+    <paragraphs xml:id="star-63-prop-63-64">
+        <title>*63·64</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t\text{‘}\beta = t_0\text{‘}\iota\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·16} \mathpunct{.} \text{*37·62} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : x \in \beta \mathpunct{.} \amp \supset \mathpunct{.} x \in \iota\text{‘}x \mathpunct{.} \iota\text{‘}x \in \iota\text{“}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*63·105·38]} \amp \supset \mathpunct{.} x \in t_0\text{‘}\iota\text{‘}x \mathpunct{.} t_0\text{‘}\iota\text{‘}x = t_1\text{‘}\iota\text{“}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*13·13]} \amp \supset \mathpunct{.} x \in t_1\text{‘}\iota\text{“}\beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*63·51} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·65 -->
+    <paragraphs xml:id="star-63-prop-63-65">
+        <title>*63·65</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{‘}t_0\text{‘}\alpha = t\text{‘}\alpha \qquad \text{[*63·371 . *60·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·66 -->
+    <paragraphs xml:id="star-63-prop-63-66">
+        <title>*63·66</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{‘}t\text{‘}x = t^{2}\text{‘}x \qquad \text{[*63·5 . *60·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·661 -->
+    <paragraphs xml:id="star-63-prop-63-661">
+        <title>*63·661</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} t\text{‘}\mathrm{Cl}\text{‘}\alpha = t^{2}\text{‘}\alpha \qquad \text{[*60·34 . *63·105·53]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·67 -->
+    <paragraphs xml:id="star-63-prop-63-67">
+        <title>*63·67</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{‘}t_1\text{‘}\kappa = t_0\text{‘}\kappa \qquad \text{[*63·51 . *60·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *63·68 -->
+    <paragraphs xml:id="star-63-prop-63-68">
+        <title>*63·68</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{‘}t_2\text{‘}\kappa = t_1\text{‘}\kappa \qquad \text{[*63·52 . *60·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
