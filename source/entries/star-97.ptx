@@ -430,7 +430,7 @@
                 <mrow>\text{[*10·1]} \qquad \supset :: x, y \in C\text{‘}R \mathpunct{.} \supset_{x,y} :. xRx \mathpunct{.} \vee \mathpunct{.} x = x \mathpunct{.} \vee \mathpunct{.} xRx : \equiv :</mrow>
                 <mrow>\qquad\qquad\qquad\qquad xRy \mathpunct{.} \vee \mathpunct{.} x = y \mathpunct{.} \vee \mathpunct{.} yRx :.</mrow>
                 <mrow>\text{[*13·15]} \qquad\qquad\qquad \supset_{x,y} :. xRy \mathpunct{.} \vee \mathpunct{.} x = y \mathpunct{.} \vee \mathpunct{.} yRx \tag{2}</mrow>
-                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \supset \vdash :: x, y \in C\text{‘}R : z \in C\text{‘}R :. x, y \in C\text{‘}R \mathpunct{.} \supset_{x,y} : xRy \mathpunct{.} \vee \mathpunct{.} x = y \mathpunct{.} \vee \mathpunct{.} yRx :. \supset :</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \supset \vdash :: x, y \in C\text{‘}R : z \in C\text{‘}R :. x, y \in C\text{‘}R \mathpunct{.} \supset_{x,y} : xRy \mathpunct{.} \vee \mathpunct{.} x = y \mathpunct{.} \vee \mathpunct{.} yRx :. \supset :.</mrow>
                 <mrow>\qquad\qquad xRz \mathpunct{.} \vee \mathpunct{.} x = z \mathpunct{.} \vee \mathpunct{.} zRx : yRz \mathpunct{.} \vee \mathpunct{.} y = z \mathpunct{.} \vee \mathpunct{.} zRy :.</mrow>
                 <mrow>\text{[*5·1]} \qquad \supset :. xRz \mathpunct{.} \vee \mathpunct{.} x = z \mathpunct{.} \vee \mathpunct{.} zRx : \equiv : yRz \mathpunct{.} \vee \mathpunct{.} y = z \mathpunct{.} \vee \mathpunct{.} zRy \tag{3}</mrow>
                 <mrow>\vdash \mathpunct{.} \text{*33·132} \mathpunct{.} \text{Transp} \mathpunct{.} \text{*13·14} \mathpunct{.} \supset</mrow>

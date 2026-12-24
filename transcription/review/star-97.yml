@@ -1,0 +1,10 @@
+entry: star-97
+decisions:
+  - pdf_page: 679
+    where: "*97·23, Dem., line '⊢ . *10·1 . ⊃ ⊢ :: x, y ∈ C‘R : z ∈ C‘R ...' (before (3)), last dot group"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints ':.' after the final ⊃ at the end of this line (zoom confirms). The transcription had ':'."
+summary: "The one finding was real: in the proof of *97·23 the dot group after the final ⊃ was ':' where the page prints ':.'. It is now corrected. Nothing else was reported or found."
