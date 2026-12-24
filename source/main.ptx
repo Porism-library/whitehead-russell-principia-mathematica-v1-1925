@@ -36,13 +36,14 @@
         <title>Principia Mathematica, Volume I</title>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>Alfred North Whitehead</personname></author>
-                <author><personname>Bertrand Russell</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: Preface, printed pages v-viii -->
             <xi:include href="entries/preface.ptx"/>
             <!-- Original: Alphabetical List of Propositions Referred to by Names, printed pages xii -->
