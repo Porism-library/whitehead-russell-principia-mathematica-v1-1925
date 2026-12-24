@@ -1,8 +1,470 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *61. The Sub-Relations of a Given Relation -->
 <chapter xml:id="star-61" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*61. THE SUB-RELATIONS OF A GIVEN RELATION"; the star number is the chapter's label. -->
     <title>The Sub-Relations of a Given Relation</title>
-    <p>
-        Not yet transcribed (printed pages 393-394).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *35, *56 and *60: Rl,  -->
+    <!-- Rl ex, Rel and Cl upright (\mathrm{Rl}, \mathrm{Rl\ ex}, \mathrm{Rel}, \mathrm{Cl}), the      -->
+    <!-- relation form "λ Rl P" with \mathrel; the dotted signs for relations \mathrel{\dot\subset},  -->
+    <!-- \mathbin{\dot\cap}, \mathbin{\dot\cup}, \dot\Lambda, \dot\exists, \dot{s}, \dot{p}; the        -->
+    <!-- undotted class signs \subset, \cup, \cap, \Lambda, \exists; the dotted 2 \dot{2} and the      -->
+    <!-- suffixed 2_r, 0_r; the ordinal couple x \downarrow y; the up arrow of *35·04 \uparrow;        -->
+    <!-- membership \in; the inverted commas \text{‘}, \text{“}; E! (upright E) for "exists".          -->
+    <!-- Each numbered definition or proposition after the rule on page 393 is a titled paragraphs    -->
+    <!-- element with the printed star number as its title and an xml:id star-61-prop-61-NNN;          -->
+    <!-- PreTeXt numbers none.  The page prints no proofs.                                             -->
+
+    <!-- page 393 (PDF 445) -->
+    <!-- Original: unnumbered italic heading "Summary of *61.", running to the rule on page 393 -->
+    <paragraphs xml:id="star-61-summary">
+        <title>Summary of *61</title>
+        <p>
+            The propositions of this number (except that <xref ref="star-61-prop-61-371" text="custom">*61·371</xref><xref ref="star-61-prop-61-372" text="custom">·372</xref><xref ref="star-61-prop-61-373" text="custom">·373</xref> imperfectly
+            correspond to *60·371<!-- XREF: *60·371, in star-60 (star-60-prop-60-371) -->) are the analogues of those with the same decimal part
+            in <xref ref="star-60" text="custom">*60</xref>. Proofs are omitted, as they are exactly analogous to those in <xref ref="star-60" text="custom">*60</xref>.
+            There are very few subsequent references to the propositions of this number.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+
+    <!-- Original: *61·01 (definition) -->
+    <paragraphs xml:id="star-61-prop-61-01">
+        <title>*61·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Rl} = \hat{\lambda}\hat{P} \{\lambda = \hat{R} (R \mathrel{\dot\subset} P)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·02 (definition) -->
+    <paragraphs xml:id="star-61-prop-61-02">
+        <title>*61·02</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Rl\ ex} = \hat{\lambda}\hat{P} \{\lambda = \hat{R} (R \mathrel{\dot\subset} P \mathpunct{.} \dot\exists ! R)\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·03 (definition) -->
+    <paragraphs xml:id="star-61-prop-61-03">
+        <title>*61·03</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Rel}^2 = \mathrm{Rl}\text{‘}(\mathrm{Rel} \uparrow \mathrm{Rel}) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·04 (definition) -->
+    <paragraphs xml:id="star-61-prop-61-04">
+        <title>*61·04</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Rel}^3 = \mathrm{Rl}\text{‘}(\mathrm{Rel}^2 \uparrow \mathrm{Rel}^2) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·1 -->
+    <paragraphs xml:id="star-61-prop-61-1">
+        <title>*61·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : \lambda \mathrel{\mathrm{Rl}} P \mathpunct{.} \equiv \mathpunct{.} \lambda = \hat{R} (R \mathrel{\dot\subset} P)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·11 -->
+    <paragraphs xml:id="star-61-prop-61-11">
+        <title>*61·11</title>
+        <p>
+            <md>
+                <mrow>\vdash : \lambda \mathrel{\mathrm{Rl\ ex}} P \mathpunct{.} \equiv \mathpunct{.} \lambda = \hat{R} (R \mathrel{\dot\subset} P \mathpunct{.} \dot\exists ! R)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·12 -->
+    <paragraphs xml:id="star-61-prop-61-12">
+        <title>*61·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl}\text{‘}P = \hat{R} (R \mathrel{\dot\subset} P)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·13 -->
+    <paragraphs xml:id="star-61-prop-61-13">
+        <title>*61·13</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl\ ex}\text{‘}P = \hat{R} (R \mathrel{\dot\subset} P \mathpunct{.} \dot\exists ! R)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·14 -->
+    <paragraphs xml:id="star-61-prop-61-14">
+        <title>*61·14</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E!\, \mathrm{Rl}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·15 -->
+    <paragraphs xml:id="star-61-prop-61-15">
+        <title>*61·15</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E!\, \mathrm{Rl\ ex}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·2 -->
+    <paragraphs xml:id="star-61-prop-61-2">
+        <title>*61·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Rl}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} R \mathrel{\dot\subset} P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·21 -->
+    <paragraphs xml:id="star-61-prop-61-21">
+        <title>*61·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Rl\ ex}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} R \mathrel{\dot\subset} P \mathpunct{.} \dot\exists ! R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·22 -->
+    <paragraphs xml:id="star-61-prop-61-22">
+        <title>*61·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Rl\ ex}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} R \in \mathrm{Rl}\text{‘}P \mathpunct{.} \dot\exists ! R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·23 -->
+    <paragraphs xml:id="star-61-prop-61-23">
+        <title>*61·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Rl\ ex}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} R \in \mathrm{Rl}\text{‘}P - \iota\text{‘}\dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·24 -->
+    <paragraphs xml:id="star-61-prop-61-24">
+        <title>*61·24</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl\ ex}\text{‘}P = \mathrm{Rl}\text{‘}P - \iota\text{‘}\dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·3 -->
+    <paragraphs xml:id="star-61-prop-61-3">
+        <title>*61·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot\Lambda \in \mathrm{Rl}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·31 -->
+    <paragraphs xml:id="star-61-prop-61-31">
+        <title>*61·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \exists ! \mathrm{Rl}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·32 -->
+    <paragraphs xml:id="star-61-prop-61-32">
+        <title>*61·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl}\text{‘}\dot\Lambda = \iota\text{‘}\dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·321 -->
+    <paragraphs xml:id="star-61-prop-61-321">
+        <title>*61·321</title>
+        <p>
+            <md>
+                <mrow>\vdash : P = \dot\Lambda \mathpunct{.} \equiv \mathpunct{.} \mathrm{Rl}\text{‘}P = \iota\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·33 -->
+    <paragraphs xml:id="star-61-prop-61-33">
+        <title>*61·33</title>
+        <p>
+            <!-- The right side is printed with an undotted Λ and an undotted ∩ (checked at 600 dpi). -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl\ ex}\text{‘}\dot\Lambda = \Lambda \cap \mathrm{Rel}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·34 -->
+    <paragraphs xml:id="star-61-prop-61-34">
+        <title>*61·34</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P \in \mathrm{Rl}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·35 -->
+    <paragraphs xml:id="star-61-prop-61-35">
+        <title>*61·35</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! P \mathpunct{.} \supset \mathpunct{.} P \in \mathrm{Rl\ ex}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·36 -->
+    <paragraphs xml:id="star-61-prop-61-36">
+        <title>*61·36</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! P \mathpunct{.} \supset \mathpunct{.} \exists ! \mathrm{Rl\ ex}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·361 -->
+    <paragraphs xml:id="star-61-prop-61-361">
+        <title>*61·361</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! P \mathpunct{.} \equiv \mathpunct{.} \exists ! \mathrm{Rl\ ex}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·362 -->
+    <paragraphs xml:id="star-61-prop-61-362">
+        <title>*61·362</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl}\text{‘}(x \downarrow y) = \iota\text{‘}\dot\Lambda \cup \iota\text{‘}(x \downarrow y)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·37 -->
+    <paragraphs xml:id="star-61-prop-61-37">
+        <title>*61·37</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl\ ex}\text{‘}(x \downarrow y) = \iota\text{‘}(x \downarrow y)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·371 -->
+    <paragraphs xml:id="star-61-prop-61-371">
+        <title>*61·371</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \dot{2} \mathpunct{.} \supset \mathpunct{.} \mathrm{Rl}\text{‘}R = \iota\text{‘}\dot\Lambda \cup \iota\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 394 (PDF 446) -->
+    <!-- Original: *61·372 -->
+    <paragraphs xml:id="star-61-prop-61-372">
+        <title>*61·372</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \dot{2} \mathpunct{.} \supset \mathpunct{.} \mathrm{Rl}\text{‘}R \subset 0_r \cup \dot{2}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·373 -->
+    <paragraphs xml:id="star-61-prop-61-373">
+        <title>*61·373</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} \supset \mathpunct{.} \mathrm{Rl}\text{‘}R \subset 0_r \cup 2_r</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·38 -->
+    <paragraphs xml:id="star-61-prop-61-38">
+        <title>*61·38</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \dot{2} \mathpunct{.} \equiv \mathpunct{.} \mathrm{Rl\ ex}\text{‘}R = \iota\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·39 -->
+    <paragraphs xml:id="star-61-prop-61-39">
+        <title>*61·39</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl}\text{‘}(x \downarrow y \mathbin{\dot\cup} z \downarrow w) = \iota\text{‘}\dot\Lambda \cup \iota\text{‘}(x \downarrow y) \cup \iota\text{‘}(z \downarrow w) \cup \iota\text{‘}(x \downarrow y \mathbin{\dot\cup} z \downarrow w)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·391 -->
+    <paragraphs xml:id="star-61-prop-61-391">
+        <title>*61·391</title>
+        <p>
+            <md>
+                <mrow>\vdash : P, Q \in \dot{2} \mathpunct{.} \supset \mathpunct{.} \mathrm{Rl}\text{‘}(P \mathbin{\dot\cup} Q) = \iota\text{‘}\dot\Lambda \cup \iota\text{‘}P \cup \iota\text{‘}Q \cup \iota\text{‘}(P \mathbin{\dot\cup} Q)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·4 -->
+    <paragraphs xml:id="star-61-prop-61-4">
+        <title>*61·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \in \mathrm{Rl}\text{‘}P \mathpunct{.} R \mathrel{\dot\subset} Q \mathpunct{.} \supset \mathpunct{.} R \in \mathrm{Rl}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·41 -->
+    <paragraphs xml:id="star-61-prop-61-41">
+        <title>*61·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \in \mathrm{Rl}\text{‘}P \mathpunct{.} \supset \mathpunct{.} Q \mathbin{\dot\cap} R \in \mathrm{Rl}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·42 -->
+    <paragraphs xml:id="star-61-prop-61-42">
+        <title>*61·42</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \in \mathrm{Rl}\text{‘}P \mathpunct{.} R \mathrel{\dot\subset} Q \mathpunct{.} \dot\exists ! R \mathpunct{.} \supset \mathpunct{.} R \in \mathrm{Rl\ ex}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·43 -->
+    <paragraphs xml:id="star-61-prop-61-43">
+        <title>*61·43</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q, R \in \mathrm{Rl}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} Q \mathbin{\dot\cup} R \in \mathrm{Rl}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·44 -->
+    <paragraphs xml:id="star-61-prop-61-44">
+        <title>*61·44</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \in \mathrm{Rl}\text{‘}P \mathpunct{.} R \in \mathrm{Rl\ ex}\text{‘}P \mathpunct{.} \supset \mathpunct{.} Q \mathbin{\dot\cup} R \in \mathrm{Rl\ ex}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·5 -->
+    <paragraphs xml:id="star-61-prop-61-5">
+        <title>*61·5</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}\mathrm{Rl}\text{‘}P = P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·501 -->
+    <paragraphs xml:id="star-61-prop-61-501">
+        <title>*61·501</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}\mathrm{Rl\ ex}\text{‘}P = P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·51 -->
+    <paragraphs xml:id="star-61-prop-61-51">
+        <title>*61·51</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{p}\text{‘}\mathrm{Rl}\text{‘}P = \dot\Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·52 -->
+    <paragraphs xml:id="star-61-prop-61-52">
+        <title>*61·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot{s}\text{‘}\lambda \mathrel{\dot\subset} Q \mathpunct{.} \equiv \mathpunct{.} \lambda \subset \mathrm{Rl}\text{‘}Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·53 -->
+    <paragraphs xml:id="star-61-prop-61-53">
+        <title>*61·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \mathrel{\dot\subset} \dot{p}\text{‘}\lambda \mathpunct{.} \equiv \mathpunct{.} Q \in p\text{‘}\mathrm{Rl}\text{“}\lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·54 -->
+    <paragraphs xml:id="star-61-prop-61-54">
+        <title>*61·54</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl}\text{‘}\dot{p}\text{‘}\lambda = p\text{‘}\mathrm{Rl}\text{“}\lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·55 -->
+    <paragraphs xml:id="star-61-prop-61-55">
+        <title>*61·55</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl}\text{‘}P = \mathrm{Rl}\text{‘}Q \mathpunct{.} \equiv \mathpunct{.} P = Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·56 -->
+    <paragraphs xml:id="star-61-prop-61-56">
+        <title>*61·56</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl\ ex}\text{‘}P = \mathrm{Rl\ ex}\text{‘}Q \mathpunct{.} \equiv \mathpunct{.} P = Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·6 -->
+    <paragraphs xml:id="star-61-prop-61-6">
+        <title>*61·6</title>
+        <p>
+            <md>
+                <mrow>\vdash : x P y \mathpunct{.} \supset \mathpunct{.} x \downarrow y \in \mathrm{Rl\ ex}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            The analogue of *60·61<!-- XREF: *60·61, in star-60 (star-60-prop-60-61) --> is not given, because we have no suitable notation
+            for expressing it.
+        </p>
+    </paragraphs>
+    <!-- Original: *61·62 -->
+    <paragraphs xml:id="star-61-prop-61-62">
+        <title>*61·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : x P y \mathpunct{.} z P w \mathpunct{.} \supset \mathpunct{.} x \downarrow y \mathbin{\dot\cup} z \downarrow w \in \mathrm{Rl\ ex}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *61·7 -->
+    <paragraphs xml:id="star-61-prop-61-7">
+        <title>*61·7</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Rl}\text{‘}P \in \mathrm{Cl}\text{‘}\mathrm{Rel}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
