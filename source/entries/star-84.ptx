@@ -1,8 +1,964 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *84. Classes of Mutually Exclusive Classes -->
 <chapter xml:id="star-84" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*84. CLASSES OF MUTUALLY EXCLUSIVE CLASSES"; the star number -->
+    <!-- is the chapter's label. -->
     <title>Classes of Mutually Exclusive Classes</title>
+    <!-- Notation, after transcription/conventions.md and the house style of *80 to *83: membership  -->
+    <!-- \in; the class of selections \in_\Delta; "Cls² excl", "Cls ex² excl", "Cl excl‘γ" upright,  -->
+    <!-- \mathrm{Cls}^2\,\mathrm{excl} and so on; the sign of diversity (= with a vertical stroke)   -->
+    <!-- \neq; negated membership \sim\in; the inverted commas \text{‘}, \text{“}, \text{‘‘‘};       -->
+    <!-- \overrightarrow{R}, \overleftarrow{\in}, \breve{R}, \breve{\in}; domain \mathrm{D}, converse -->
+    <!-- domain \convdom; R \upharpoonright \kappa, \kappa \upharpoonleft \breve{\in}; the dotted     -->
+    <!-- signs \mathrel{\dot\subset}, \mathbin{\dot\cap}; the description sign \text{℩}; similarity  -->
+    <!-- \sm.  Each numbered definition or proposition after the rule on page 518 is a titled        -->
+    <!-- paragraphs element with the printed star number as its title and an xml:id                 -->
+    <!-- star-84-prop-84-NNN; PreTeXt numbers none.  The propositions restated in the Summary are    -->
+    <!-- plain paragraphs, their printed number an xref to the proposition.  The labels (1), (2),    -->
+    <!-- ... of the demonstrations are hand tags.                                                    -->
+
+    <!-- page 517 (PDF 569) -->
+    <!-- Original: unnumbered italic heading "Summary of *84.", running to the rule on page 518 -->
+    <paragraphs xml:id="star-84-summary">
+        <title>Summary of *84</title>
+        <p>
+            A class <m>\kappa</m> of mutually exclusive classes is one such that, if <m>\alpha</m> and <m>\beta</m> are
+            two different members of <m>\kappa</m>, <m>\alpha</m> and <m>\beta</m> have no common members; <em>i.e.</em> it is
+            a class composed of non-overlapping classes. Classes of mutually exclusive
+            classes have many important properties. They are important in cardinal
+            arithmetic, among other reasons, because if <m>\kappa</m> is a class of mutually exclusive
+            classes, the cardinal number of <m>s\text{‘}\kappa</m> is the sum of the cardinal numbers of the
+            members of <m>\kappa</m>. Also if <m>\kappa</m> is a class of mutually exclusive classes, the number
+            of selected classes of <m>\kappa</m> (<em>i.e.</em> <m>\mathrm{D}\text{“}\in_\Delta\text{‘}\kappa</m>) is the same as the number of selective
+            relations (<em>i.e.</em> <m>\in_\Delta\text{‘}\kappa</m>).
+        </p>
+        <p>
+            <q><m>\kappa</m> is a class of mutually exclusive classes</q> is written <q><m>\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</m>.</q>
+        </p>
+        <p>
+            An important case is when no member of <m>\kappa</m> is null; in this case we write
+            <md>
+                <mrow>\kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}.</mrow>
+            </md>
+        </p>
+        <p>
+            For a <m>\mathrm{Cls}^2\,\mathrm{excl}</m> which is contained in a class of classes <m>\gamma</m>, we write
+            <md>
+                <mrow>\mathrm{Cl}\,\mathrm{excl}\text{‘}\gamma,</mrow>
+            </md>
+            on the analogy of the notation <m>\mathrm{Cl}\text{‘}\gamma</m>.
+        </p>
+        <p>
+            The definitions are as follows:
+        </p>
+        <!-- Original: *84·01 to *84·03, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-01" text="custom">*84·01</xref>.
+            <md>
+                <mrow>\mathrm{Cls}^2\,\mathrm{excl} = \hat{\kappa}(\alpha, \beta \in \kappa \mathpunct{.} \alpha \neq \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha \cap \beta = \Lambda) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            <xref ref="star-84-prop-84-02" text="custom">*84·02</xref>.
+            <md>
+                <mrow>\mathrm{Cl}\,\mathrm{excl}\text{‘}\gamma = \mathrm{Cls}^2\,\mathrm{excl} \cap \mathrm{Cl}\text{‘}\gamma \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            <xref ref="star-84-prop-84-03" text="custom">*84·03</xref>.
+            <md>
+                <mrow>\mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} = \mathrm{Cls}^2\,\mathrm{excl} - \overleftarrow{\in}\text{‘}\Lambda \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            The propositions of this number begin (<xref ref="star-84-prop-84-1" text="custom">*84·1</xref><mdash/><xref ref="star-84-prop-84-14" text="custom">·14</xref>) with various equivalent
+            forms for the definitions. Of these the most useful are:
+        </p>
+        <!-- Original: *84·11, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-11" text="custom">*84·11</xref>.
+            <md>
+                <mrow>\vdash :. \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \equiv : \alpha, \beta \in \kappa \mathpunct{.} \exists ! \alpha \cap \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha = \beta</mrow>
+            </md>
+        </p>
+        <!-- Original: *84·13, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-13" text="custom">*84·13</xref>.
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \equiv \mathpunct{.} \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \Lambda \sim\in \kappa</mrow>
+            </md>
+        </p>
+        <!-- Original: *84·14, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-14" text="custom">*84·14</xref>.
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \equiv \mathpunct{.} \in \upharpoonright \kappa \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            The last of these is specially important, because it renders the propositions
+            of <xref ref="star-81" text="custom">*81</xref> applicable to <m>\in_\Delta\text{‘}\kappa</m> when <m>\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</m>.
+        </p>
+        <p>
+            We have next (<xref ref="star-84-prop-84-2" text="custom">*84·2</xref><mdash/><xref ref="star-84-prop-84-28" text="custom">·28</xref>) a set of propositions dealing with various
+            special cases, such as <m>\Lambda</m> and 1. The most useful of these are
+        </p>
+        <!-- Original: *84·23, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-23" text="custom">*84·23</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} \iota\text{‘}\alpha \in \mathrm{Cls}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <!-- Original: *84·241, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-241" text="custom">*84·241</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} \iota\text{“}\alpha \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <!-- Original: *84·25, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-25" text="custom">*84·25</xref>.
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \lambda \subset \kappa \mathpunct{.} \supset \mathpunct{.} \lambda \in \mathrm{Cls}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <!-- page 518 (PDF 570) -->
+        <p>
+            We next have a set of propositions (<xref ref="star-84-prop-84-3" text="custom">*84·3</xref><mdash/><xref ref="star-84-prop-84-37" text="custom">·37</xref>) which are immediate
+            consequences of propositions in <xref ref="star-81" text="custom">*81</xref>, by means of <xref ref="star-84-prop-84-14" text="custom">*84·14</xref>. The most useful
+            of these is
+        </p>
+        <!-- Original: *84·3, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-3" text="custom">*84·3</xref>.
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} \in_\Delta\text{‘}\kappa \subset 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            We next have a set of propositions (<xref ref="star-84-prop-84-4" text="custom">*84·4</xref><mdash/><xref ref="star-84-prop-84-43" text="custom">·43</xref>) dealing with the domains
+            of selections from a <m>\mathrm{Cls}^2\,\mathrm{excl}</m>. These are for the most part still immediate
+            consequences of propositions in <xref ref="star-81" text="custom">*81</xref>, in virtue of <xref ref="star-84-prop-84-14" text="custom">*84·14</xref>. The most useful are
+        </p>
+        <!-- Original: *84·41, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-41" text="custom">*84·41</xref>.
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} \mathrm{D} \upharpoonright \in_\Delta\text{‘}\kappa \in 1 \rightarrow 1 \mathpunct{.} \mathrm{D}\text{“}\in_\Delta\text{‘}\kappa \sm \in_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <!-- Original: *84·412, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-412" text="custom">*84·412</xref>.
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{“}\in_\Delta\text{‘}\kappa = \hat{\mu}\{\alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1 : \mu \subset s\text{‘}\kappa\}</mrow>
+            </md>
+        </p>
+        <!-- Original: *84·43, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-43" text="custom">*84·43</xref>.
+            <md>
+                <mrow>\vdash :. \alpha, \beta \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} s\text{‘}\alpha = s\text{‘}\beta \mathpunct{.} \supset : \alpha \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} \beta \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition applies to such cases as the relations of rows and columns.
+            Imagine any set of terms arranged in rows and columns so as to form a
+            rectangle. Then each column is a selection from the rows, and each row is a
+            selection from the columns. This is a particular case of the above proposition.
+        </p>
+        <p>
+            We next have a set of propositions on <m>\overrightarrow{R}\text{“}\kappa</m>, <m>R\text{‘‘‘}\kappa</m>, and <m>P_\Delta\text{“}\kappa</m> (<xref ref="star-84-prop-84-5" text="custom">*84·5</xref><mdash/><xref ref="star-84-prop-84-55" text="custom">·55</xref>).
+            The most important of these are
+        </p>
+        <!-- Original: *84·51, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-51" text="custom">*84·51</xref>.
+            <md>
+                <mrow>\vdash : R \upharpoonright \kappa \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <!-- Original: *84·53, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-53" text="custom">*84·53</xref>.
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} R\text{‘‘‘}\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            Finally we have a set of propositions (<xref ref="star-84-prop-84-59" text="custom">*84·59</xref><mdash/><xref ref="star-84-prop-84-62" text="custom">·62</xref>) showing circumstances
+            under which <m>\kappa \cup \lambda</m> is a <m>\mathrm{Cls}^2\,\mathrm{excl}</m>. The only one of these which is used subsequently is
+        </p>
+        <!-- Original: *84·62, stated in the summary -->
+        <p>
+            <xref ref="star-84-prop-84-62" text="custom">*84·62</xref>.
+            <md>
+                <mrow>\vdash :. \alpha \neq \beta \mathpunct{.} \supset : \iota\text{‘}\alpha \cup \iota\text{‘}\beta \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \equiv \mathpunct{.} \alpha \cap \beta = \Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule ending the summary -->
+    <!-- Original: *84·01 -->
+    <paragraphs xml:id="star-84-prop-84-01">
+        <title>*84·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Cls}^2\,\mathrm{excl} = \hat{\kappa}(\alpha, \beta \in \kappa \mathpunct{.} \alpha \neq \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha \cap \beta = \Lambda) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·02 -->
+    <paragraphs xml:id="star-84-prop-84-02">
+        <title>*84·02</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Cl}\,\mathrm{excl}\text{‘}\gamma = \mathrm{Cls}^2\,\mathrm{excl} \cap \mathrm{Cl}\text{‘}\gamma \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·03 -->
+    <paragraphs xml:id="star-84-prop-84-03">
+        <title>*84·03</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} = \mathrm{Cls}^2\,\mathrm{excl} - \overleftarrow{\in}\text{‘}\Lambda \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·1 -->
+    <paragraphs xml:id="star-84-prop-84-1">
+        <title>*84·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \equiv : \alpha, \beta \in \kappa \mathpunct{.} \alpha \neq \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha \cap \beta = \Lambda</mrow>
+                <mrow>\text{[*20·3 . (*84·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·11 -->
+    <paragraphs xml:id="star-84-prop-84-11">
+        <title>*84·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \equiv : \alpha, \beta \in \kappa \mathpunct{.} \exists ! \alpha \cap \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha = \beta</mrow>
+                <mrow>\text{[*84·1 . Transp]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·12 -->
+    <paragraphs xml:id="star-84-prop-84-12">
+        <title>*84·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \in \mathrm{Cl}\,\mathrm{excl}\text{‘}\gamma \mathpunct{.} \equiv : \alpha, \beta \in \kappa \mathpunct{.} \alpha \neq \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha \cap \beta = \Lambda : \kappa \subset \gamma : \equiv :</mrow>
+                <mrow>\qquad \qquad \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \kappa \subset \gamma \qquad \text{[*20·3 . (*84·02) . *22·33 . *84·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·121 -->
+    <paragraphs xml:id="star-84-prop-84-121">
+        <title>*84·121</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \in \mathrm{Cl}\,\mathrm{excl}\text{‘}\gamma \mathpunct{.} \equiv : \alpha, \beta \in \kappa \mathpunct{.} \exists ! \alpha \cap \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha = \beta : \kappa \subset \gamma</mrow>
+                <mrow>\text{[*20·3 . (*84·02) . *22·33 . *84·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 519 (PDF 571) -->
+    <!-- Original: *84·13 -->
+    <paragraphs xml:id="star-84-prop-84-13">
+        <title>*84·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \equiv \mathpunct{.} \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \Lambda \sim\in \kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·33·35} \mathpunct{.} (\text{*84·03}) \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \amp \equiv \mathpunct{.} \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \kappa \sim\in \overleftarrow{\in}\text{‘}\Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*62·21]} \amp \equiv \mathpunct{.} \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \Lambda \sim\in \kappa : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·131 -->
+    <paragraphs xml:id="star-84-prop-84-131">
+        <title>*84·131</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \equiv : \alpha, \beta \in \kappa \mathpunct{.} \alpha \neq \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha \cap \beta = \Lambda : \Lambda \sim\in \kappa</mrow>
+                <mrow>\text{[*84·13·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·132 -->
+    <paragraphs xml:id="star-84-prop-84-132">
+        <title>*84·132</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \equiv : \alpha, \beta \in \kappa \mathpunct{.} \exists ! \alpha \cap \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha = \beta : \Lambda \sim\in \kappa</mrow>
+                <mrow>\text{[*84·13·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·133 -->
+    <paragraphs xml:id="star-84-prop-84-133">
+        <title>*84·133</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \equiv : \alpha, \beta \in \kappa \mathpunct{.} \exists ! \alpha \cap \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha = \beta : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \exists ! \alpha</mrow>
+                <mrow>\text{[*84·132 . *24·63]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·134 -->
+    <paragraphs xml:id="star-84-prop-84-134">
+        <title>*84·134</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \equiv :. \alpha, \beta \in \kappa \mathpunct{.} \supset_{\alpha,\beta} : \exists ! \alpha \mathpunct{.} \exists ! \beta : \exists ! \alpha \cap \beta \mathpunct{.} \supset \mathpunct{.} \alpha = \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·59} \mathpunct{.} \amp \supset \vdash :. \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \exists ! \alpha : \equiv : \alpha, \beta \in \kappa \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \exists ! \alpha \mathpunct{.} \exists ! \beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*4·87} \mathpunct{.} \text{*11·33} \mathpunct{.} \amp \supset \vdash :: \alpha, \beta \in \kappa \mathpunct{.} \exists ! \alpha \cap \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha = \beta : \equiv :.</mrow>
+                <mrow>\amp \qquad \qquad \alpha, \beta \in \kappa \mathpunct{.} \supset_{\alpha,\beta} : \exists ! \alpha \cap \beta \mathpunct{.} \supset \mathpunct{.} \alpha = \beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*84·133} \mathpunct{.} \supset \vdash :: \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \equiv :.</mrow>
+                <mrow>\qquad \alpha, \beta \in \kappa \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \exists ! \alpha \mathpunct{.} \exists ! \beta :. \alpha, \beta \in \kappa \mathpunct{.} \supset_{\alpha,\beta} : \exists ! \alpha \cap \beta \mathpunct{.} \supset \mathpunct{.} \alpha = \beta :.</mrow>
+                <mrow>\text{[*11·391]} \equiv :. \alpha, \beta \in \kappa \mathpunct{.} \supset_{\alpha,\beta} : \exists ! \alpha \mathpunct{.} \exists ! \beta : \exists ! \alpha \cap \beta \mathpunct{.} \supset \mathpunct{.} \alpha = \beta :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·135 -->
+    <paragraphs xml:id="star-84-prop-84-135">
+        <title>*84·135</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \equiv :. \alpha, \beta \in \kappa \mathpunct{.} \supset_{\alpha,\beta} : \exists ! \alpha \cap \beta \mathpunct{.} \equiv \mathpunct{.} \alpha = \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*84·133} \mathpunct{.} \text{*22·5} \mathpunct{.} \text{*13·191} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :: \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \amp \equiv :. \alpha, \beta \in \kappa \mathpunct{.} \exists ! \alpha \cap \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha = \beta :</mrow>
+                <mrow>\amp \qquad \qquad \qquad \alpha, \beta \in \kappa \mathpunct{.} \alpha = \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \exists ! \alpha \cap \beta :.</mrow>
+                <mrow>\text{[*11·31]} \amp \equiv :. (\alpha, \beta) :. \alpha, \beta \in \kappa \mathpunct{.} \exists ! \alpha \cap \beta \mathpunct{.} \supset \mathpunct{.} \alpha = \beta :</mrow>
+                <mrow>\amp \qquad \qquad \qquad \alpha, \beta \in \kappa \mathpunct{.} \alpha = \beta \mathpunct{.} \supset \mathpunct{.} \exists ! \alpha \cap \beta :.</mrow>
+                <mrow>\text{[*4·87.Comp.*11·33]} \amp \equiv :. (\alpha, \beta) :. \alpha, \beta \in \kappa \mathpunct{.} \supset : \exists ! \alpha \cap \beta \mathpunct{.} \equiv \mathpunct{.} \alpha = \beta :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·14 -->
+    <paragraphs xml:id="star-84-prop-84-14">
+        <title>*84·14</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \equiv \mathpunct{.} \in \upharpoonright \kappa \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·23} \mathpunct{.} \text{*84·11} \mathpunct{.} \supset \vdash :. \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \amp \equiv : \alpha, \beta \in \kappa \mathpunct{.} x \in \alpha \mathpunct{.} x \in \beta \mathpunct{.} \supset_{x,\alpha,\beta} \mathpunct{.} \alpha = \beta :</mrow>
+                <mrow>\text{[*35·101]} \amp \equiv : x (\in \upharpoonright \kappa) \alpha \mathpunct{.} x (\in \upharpoonright \kappa) \beta \mathpunct{.} \supset_{x,\alpha,\beta} \mathpunct{.} \alpha = \beta :</mrow>
+                <mrow>\text{[*71·171]} \amp \equiv : \in \upharpoonright \kappa \in \mathrm{Cls} \rightarrow 1 :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is important, since it enables us to apply the propositions
+            of <xref ref="star-81" text="custom">*81</xref> to <m>\in_\Delta\text{‘}\kappa</m> when <m>\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *84·2 -->
+    <paragraphs xml:id="star-84-prop-84-2">
+        <title>*84·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \Lambda \cap \mathrm{Cls} \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·105} \mathpunct{.} \text{*11·57} \mathpunct{.} \amp \supset \vdash \mathpunct{.} (\alpha, \beta) \mathpunct{.} \alpha, \beta \sim\in \Lambda \cap \mathrm{Cls} \mathpunct{.}</mrow>
+                <mrow>\text{[*11·25·63]} \amp \supset \vdash :. \alpha, \beta \in \Lambda \cap \mathrm{Cls} \mathpunct{.} \supset_{\alpha,\beta} : \exists ! \alpha \cap \beta \mathpunct{.} \equiv \mathpunct{.} \alpha = \beta :.</mrow>
+                <mrow>\text{[*84·135]} \amp \supset \vdash \mathpunct{.} \Lambda \cap \mathrm{Cls} \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 520 (PDF 572) -->
+    <!-- Original: *84·21 -->
+    <paragraphs xml:id="star-84-prop-84-21">
+        <title>*84·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} 1_{\mathrm{Cls}} \subset \mathrm{Cls}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Note.</em> <m>1_{\mathrm{Cls}}</m> is the class of all unit classes whose members are classes;
+            this results from <xref ref="star-65-prop-65-01" text="custom">*65·01</xref>. Thus <q><m>\alpha \in 1_{\mathrm{Cls}}</m></q> is equivalent to <q><m>\alpha</m> consists of
+            one class.</q>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·33} \mathpunct{.} (\text{*65·01}) \mathpunct{.} \supset \vdash :. \alpha \in 1_{\mathrm{Cls}} \mathpunct{.} \amp \equiv : \alpha \in 1 \mathpunct{.} \alpha \subset \mathrm{Cls} :</mrow>
+                <mrow>\text{[*52·16]} \amp \supset : \beta, \gamma \in \alpha \mathpunct{.} \supset_{\beta,\gamma} \mathpunct{.} \beta = \gamma :</mrow>
+                <mrow>\text{[*3·41]} \amp \supset : \beta, \gamma \in \alpha \mathpunct{.} \exists ! \beta \cap \gamma \mathpunct{.} \supset_{\beta,\gamma} \mathpunct{.} \beta = \gamma :</mrow>
+                <mrow>\text{[*84·11]} \amp \supset : \alpha \in \mathrm{Cls}^2\,\mathrm{excl} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·22 -->
+    <paragraphs xml:id="star-84-prop-84-22">
+        <title>*84·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} 1 \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*52·46} \mathpunct{.} \supset \vdash :. \alpha, \beta \in 1 \mathpunct{.} \supset : \exists ! \alpha \cap \beta \mathpunct{.} \equiv \mathpunct{.} \alpha = \beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*84·135} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·23 -->
+    <paragraphs xml:id="star-84-prop-84-23">
+        <title>*84·23</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \iota\text{‘}\alpha \in \mathrm{Cls}^2\,\mathrm{excl} \qquad \text{[*84·21 . *52·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·24 -->
+    <paragraphs xml:id="star-84-prop-84-24">
+        <title>*84·24</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}\alpha \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*13·191} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : \beta = \alpha \mathpunct{.} \supset_\beta \mathpunct{.} \exists ! \beta :</mrow>
+                <mrow>\text{[*51·15]} \amp \supset : \beta \in \iota\text{‘}\alpha \mathpunct{.} \supset_\beta \mathpunct{.} \exists ! \beta :</mrow>
+                <mrow>\text{[*24·63]} \amp \supset : \Lambda \sim\in \iota\text{‘}\alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*84·23·13} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·241 -->
+    <paragraphs xml:id="star-84-prop-84-241">
+        <title>*84·241</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \iota\text{“}\alpha \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*52·3} \mathpunct{.} \supset \vdash :. \beta, \gamma \in \iota\text{“}\alpha \mathpunct{.} \amp \supset_{\beta,\gamma} : \beta, \gamma \in 1 :</mrow>
+                <mrow>\text{[*52·46]} \amp \supset_{\beta,\gamma} : \exists ! \beta \cap \gamma \mathpunct{.} \equiv \mathpunct{.} \beta = \gamma \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*84·135} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·242 -->
+    <paragraphs xml:id="star-84-prop-84-242">
+        <title>*84·242</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \subset 1 \mathpunct{.} \supset \mathpunct{.} \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \qquad \text{[*52·46 . *84·135]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·25 -->
+    <paragraphs xml:id="star-84-prop-84-25">
+        <title>*84·25</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \lambda \subset \kappa \mathpunct{.} \supset \mathpunct{.} \lambda \in \mathrm{Cls}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·1} \mathpunct{.} \text{*11·59} \mathpunct{.} \supset \vdash :. \lambda \subset \kappa \mathpunct{.} \amp \supset : \alpha, \beta \in \lambda \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha, \beta \in \kappa :</mrow>
+                <mrow>\text{[*11·38]} \amp \supset : \alpha, \beta \in \lambda \mathpunct{.} \alpha \neq \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha, \beta \in \kappa \mathpunct{.} \alpha \neq \beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*84·1} \mathpunct{.} \supset \vdash :. \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \amp \supset : \alpha, \beta \in \kappa \mathpunct{.} \alpha \neq \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha \cap \beta = \Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*11·37} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : \alpha, \beta \in \lambda \mathpunct{.} \alpha \neq \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha \cap \beta = \Lambda :</mrow>
+                <mrow>\text{[*84·1]} \amp \supset : \lambda \in \mathrm{Cls}^2\,\mathrm{excl} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·26 -->
+    <paragraphs xml:id="star-84-prop-84-26">
+        <title>*84·26</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \lambda \subset \kappa \mathpunct{.} \supset \mathpunct{.} \lambda \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*84·13·25} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*22·1} \mathpunct{.} \text{*10·1} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \Lambda \in \lambda \mathpunct{.} \supset \mathpunct{.} \Lambda \in \kappa :</mrow>
+                <mrow>\text{[Transp]} \amp \qquad \qquad \supset : \Lambda \sim\in \kappa \mathpunct{.} \supset \mathpunct{.} \Lambda \sim\in \lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*84·13} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \Lambda \sim\in \kappa \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \Lambda \sim\in \lambda \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \text{*84·13} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 521 (PDF 573) -->
+    <!-- Original: *84·28 (the numbering goes from *84·26 to *84·28, as printed) -->
+    <paragraphs xml:id="star-84-prop-84-28">
+        <title>*84·28</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cl}\,\mathrm{excl}\text{‘}\gamma \mathpunct{.} \lambda \subset \kappa \mathpunct{.} \gamma \subset \delta \mathpunct{.} \supset \mathpunct{.} \lambda \in \mathrm{Cl}\,\mathrm{excl}\text{‘}\delta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*84·12·25} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*84·12} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \kappa \subset \gamma \mathpunct{.} \lambda \subset \kappa \mathpunct{.} \gamma \subset \delta \mathpunct{.}</mrow>
+                <mrow>\text{[*22·44]} \amp \qquad \qquad \quad \supset \mathpunct{.} \lambda \subset \delta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*84·12} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 517-524).
+        The following propositions are concerned with selections from a <m>\mathrm{Cls}^2\,\mathrm{excl}</m>.
+        In virtue of <xref ref="star-84-prop-84-14" text="custom">*84·14</xref>, the propositions of <xref ref="star-81" text="custom">*81</xref> which have the hypothesis
+        <m>R \upharpoonright \kappa \in \mathrm{Cls} \rightarrow 1</m> become applicable when <m>R</m> is <m>\in</m> and <m>\kappa</m> is a <m>\mathrm{Cls}^2\,\mathrm{excl}</m>. Thus
+        <m>\in_\Delta\text{‘}\kappa</m> has many important properties when <m>\kappa</m> is a <m>\mathrm{Cls}^2\,\mathrm{excl}</m> which it does not
+        have in the general case.
     </p>
+    <!-- Original: *84·3 (the page prints "*84 3", the point faint or missing; read as *84·3) -->
+    <paragraphs xml:id="star-84-prop-84-3">
+        <title>*84·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} \in_\Delta\text{‘}\kappa \subset 1 \rightarrow 1 \qquad \text{[*84·14 . *81·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·31 -->
+    <paragraphs xml:id="star-84-prop-84-31">
+        <title>*84·31</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} R \in \in_\Delta\text{‘}\kappa \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} E!\, \breve{R}\text{‘}x \qquad \text{[*84·14 . *81·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·32 -->
+    <paragraphs xml:id="star-84-prop-84-32">
+        <title>*84·32</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} R \in \in_\Delta\text{‘}\kappa \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} x \in \breve{R}\text{‘}x \mathpunct{.} \breve{R}\text{‘}x \in \kappa</mrow>
+                <mrow>\text{[*84·14 . *81·11 . *35·101]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·33 -->
+    <paragraphs xml:id="star-84-prop-84-33">
+        <title>*84·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} R \in \in_\Delta\text{‘}\kappa \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{‘}x = (\text{℩}\alpha)(\alpha \in \kappa \mathpunct{.} x \in \alpha) = (\kappa \upharpoonleft \breve{\in})\text{‘}x</mrow>
+                <mrow>\text{[*84·14 . *81·12]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·34 -->
+    <paragraphs xml:id="star-84-prop-84-34">
+        <title>*84·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} R \in \in_\Delta\text{‘}\kappa \mathpunct{.} \supset : x R \alpha \mathpunct{.} \equiv \mathpunct{.} x \in \alpha \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \alpha \in \kappa</mrow>
+                <mrow>\text{[*81·13 . *84·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·341 -->
+    <paragraphs xml:id="star-84-prop-84-341">
+        <title>*84·341</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} R \in \in_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} R = \mathrm{D}\text{‘}R \upharpoonleft \in \upharpoonright \kappa = \in \mathbin{\dot\cap} \mathrm{D}\text{‘}R \uparrow \kappa</mrow>
+                <mrow>\text{[*81·14 . *84·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·342 -->
+    <paragraphs xml:id="star-84-prop-84-342">
+        <title>*84·342</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} R \in \in_\Delta\text{‘}\kappa \mathpunct{.} \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}R\text{‘}\alpha = \alpha \cap \mathrm{D}\text{‘}R</mrow>
+                <mrow>\text{[*81·15 . *84·14 . *62·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·35 -->
+    <paragraphs xml:id="star-84-prop-84-35">
+        <title>*84·35</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \supset : R \in \in_\Delta\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} R \in 1 \rightarrow 1 \mathpunct{.} R \mathrel{\dot\subset} \in \upharpoonright \kappa \mathpunct{.} \convdom\text{‘}R = \convdom\text{‘}\in \upharpoonright \kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*84·13} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \Lambda \sim\in \kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*62·42]} \amp \supset \mathpunct{.} \convdom\text{‘}\in \upharpoonright \kappa = \kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*71·103} \mathpunct{.} \text{*80·14} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \supset : R \in 1 \rightarrow 1 \mathpunct{.} R \mathrel{\dot\subset} \in \upharpoonright \kappa \mathpunct{.} \convdom\text{‘}R = \convdom\text{‘}\in \upharpoonright \kappa \mathpunct{.} \supset \mathpunct{.} R \in \in_\Delta\text{‘}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : R \in \in_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}R = \convdom\text{‘}\in \upharpoonright \kappa \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*80·291} \mathpunct{.} \text{*84·3} \mathpunct{.} \supset</mrow>
+                <!-- PDF 573, line (4): a speck over the second R ("R ∊ 1 → 1"); read as plain R -->
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \supset : R \in \in_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} R \in 1 \rightarrow 1 \mathpunct{.} R \mathrel{\dot\subset} \in \upharpoonright \kappa \mathpunct{.} \convdom\text{‘}R = \convdom\text{‘}\in \upharpoonright \kappa \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·37 (no *84·36 is printed) -->
+    <paragraphs xml:id="star-84-prop-84-37">
+        <title>*84·37</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \qquad \text{[*83·1 . *84·13]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·4 -->
+    <paragraphs xml:id="star-84-prop-84-4">
+        <title>*84·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} R, S \in \in_\Delta\text{‘}\kappa \mathpunct{.} \supset : \mathrm{D}\text{‘}R = \mathrm{D}\text{‘}S \mathpunct{.} \equiv \mathpunct{.} R = S \qquad \text{[*81·2 . *84·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 522 (PDF 574) -->
+    <!-- Original: *84·41 -->
+    <paragraphs xml:id="star-84-prop-84-41">
+        <title>*84·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} \mathrm{D} \upharpoonright \in_\Delta\text{‘}\kappa \in 1 \rightarrow 1 \mathpunct{.} \mathrm{D}\text{“}\in_\Delta\text{‘}\kappa \sm \in_\Delta\text{‘}\kappa \qquad \text{[*81·21 . *84·14]}</mrow>
+            </md>
+        </p>
+        <p>
+            This is an important proposition, since it shows that, when <m>\kappa</m> is a <m>\mathrm{Cls}^2\,\mathrm{excl}</m>,
+            the number of classes that can be selected from <m>\kappa</m> is the product of the numbers
+            of the various classes that are members of <m>\kappa</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *84·411 -->
+    <paragraphs xml:id="star-84-prop-84-411">
+        <title>*84·411</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1 : \mu \subset s\text{‘}\kappa : \supset \mathpunct{.} \mu \in \mathrm{D}\text{“}\in_\Delta\text{‘}\kappa \qquad \text{[*81·212 . *62·2·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·412 -->
+    <paragraphs xml:id="star-84-prop-84-412">
+        <title>*84·412</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{“}\in_\Delta\text{‘}\kappa = \hat{\mu}\{\alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1 : \mu \subset s\text{‘}\kappa\}</mrow>
+                <mrow>\text{[*81·22 . *84·14 . *62·2·3]}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition gives what might be taken as the definition of the class
+            of selected classes, namely
+            <md>
+                <mrow>\hat{\mu}\{\alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1 : \mu \subset s\text{‘}\kappa\}.</mrow>
+            </md>
+        </p>
+        <p>
+            We might, starting with this as our definition, deal with the class of
+            selected classes without first considering selective relations. The disadvantages
+            of this method would be, first, that it requires that <m>\kappa</m> should be a <m>\mathrm{Cls}^2\,\mathrm{excl}</m> if
+            it is to give the results desired in arithmetic; secondly, that it is much more
+            cumbrous technically than the method which proceeds by selective relations;
+            thirdly, that it does not enable us to deal with selection from a class of classes
+            as a particular case of selection from a relation (namely from <m>\in \upharpoonright \kappa</m>), and therefore
+            does not yield theorems of such generality as those obtained by the
+            method adopted above.
+        </p>
+    </paragraphs>
+    <!-- Original: *84·42 -->
+    <paragraphs xml:id="star-84-prop-84-42">
+        <title>*84·42</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \alpha \in \kappa \mathpunct{.} \mu \in \mathrm{D}\text{“}\in_\Delta\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} \mu - \alpha \in \mathrm{D}\text{“}\in_\Delta\text{‘}(\kappa - \iota\text{‘}\alpha)</mrow>
+                <mrow>\text{[*81·24 . *84·14 . *62·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·421 -->
+    <paragraphs xml:id="star-84-prop-84-421">
+        <title>*84·421</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in \kappa \mathpunct{.} x \in \alpha \mathpunct{.} \mu \in \mathrm{D}\text{“}\in_\Delta\text{‘}(\kappa - \iota\text{‘}\alpha) \mathpunct{.} \supset \mathpunct{.} \mu \cup \iota\text{‘}x \in \mathrm{D}\text{“}\in_\Delta\text{‘}\kappa \qquad \text{[*81·25]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·422 -->
+    <paragraphs xml:id="star-84-prop-84-422">
+        <title>*84·422</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \alpha \in \kappa \mathpunct{.} \mu \cap \alpha \in 1 \mathpunct{.} \supset : \mu - \alpha \in \mathrm{D}\text{“}\in_\Delta\text{‘}(\kappa - \iota\text{‘}\alpha) \mathpunct{.} \equiv \mathpunct{.} \mu \in \mathrm{D}\text{“}\in_\Delta\text{‘}\kappa</mrow>
+                <mrow>\text{[*81·26 . *84·14 . *62·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·43 -->
+    <paragraphs xml:id="star-84-prop-84-43">
+        <title>*84·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha, \beta \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} s\text{‘}\alpha = s\text{‘}\beta \mathpunct{.} \supset : \alpha \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\beta \mathpunct{.} \equiv \mathpunct{.} \beta \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*84·412} \mathpunct{.} \supset \vdash ::. \mathrm{Hp} \mathpunct{.} \supset ::</mrow>
+                <mrow>\alpha \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\beta \mathpunct{.} \amp \equiv :. \xi \in \alpha \mathpunct{.} \supset_\xi : \eta \in \beta \mathpunct{.} \supset_\eta \mathpunct{.} \xi \cap \eta \in 1 : \xi \subset s\text{‘}\beta :.</mrow>
+                <mrow>\text{[*40·13.Hp]} \amp \equiv :. \xi \in \alpha \mathpunct{.} \supset_\xi : \eta \in \beta \mathpunct{.} \supset_\eta \mathpunct{.} \xi \cap \eta \in 1 :.</mrow>
+                <mrow>\text{[*10·542·21]} \amp \equiv :. \eta \in \beta \mathpunct{.} \supset_\eta : \xi \in \alpha \mathpunct{.} \supset_\xi \mathpunct{.} \xi \cap \eta \in 1 :.</mrow>
+                <mrow>\text{[*40·13.Hp]} \amp \equiv :. \eta \in \beta \mathpunct{.} \supset_\eta : \xi \in \alpha \mathpunct{.} \supset_\xi \mathpunct{.} \xi \cap \eta \in 1 : \eta \subset s\text{‘}\alpha :.</mrow>
+                <mrow>\text{[*84·412]} \amp \equiv :. \eta \in \beta \mathpunct{.} \supset_\eta : \eta \in \mathrm{D}\text{“}\in_\Delta\text{‘}\alpha ::. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·5 -->
+    <paragraphs xml:id="star-84-prop-84-5">
+        <title>*84·5</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·181} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \exists ! \overrightarrow{R}\text{‘}x \cap \overrightarrow{R}\text{‘}y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y \mathpunct{.}</mrow>
+                <mrow>\text{[*30·37]} \amp \qquad \qquad \qquad \qquad \qquad \supset_{x,y} \mathpunct{.} \overrightarrow{R}\text{‘}x = \overrightarrow{R}\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*33·41} \mathpunct{.} \text{*11·59} \mathpunct{.} \supset \vdash : x, y \in \convdom\text{‘}R \mathpunct{.} \supset_{x,y} \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}x \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}y \tag{2}</mrow>
+                <!-- page 523 (PDF 575) -->
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. x, y \in \convdom\text{‘}R \mathpunct{.} \supset_{x,y} :</mrow>
+                <mrow>\amp \qquad \exists ! \overrightarrow{R}\text{‘}x \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}y : \exists ! \overrightarrow{R}\text{‘}x \cap \overrightarrow{R}\text{‘}y \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{‘}x = \overrightarrow{R}\text{‘}y :.</mrow>
+                <mrow>\text{[*37·63]} \amp \supset :. \alpha, \beta \in \overrightarrow{R}\text{“}\convdom\text{‘}R \mathpunct{.} \supset_{\alpha,\beta} : \exists ! \alpha \mathpunct{.} \exists ! \beta : \exists ! \alpha \cap \beta \mathpunct{.} \supset \mathpunct{.} \alpha = \beta :.</mrow>
+                <mrow>\text{[*84·134]} \amp \supset :. \overrightarrow{R}\text{“}\convdom\text{‘}R \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            It might be supposed that the converse of the above would also hold.
+            But this is not the case; for although <m>\overrightarrow{R}\text{“}\convdom\text{‘}R \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}</m> secures that
+            <m>\overrightarrow{R}\text{‘}x</m> and <m>\overrightarrow{R}\text{‘}y</m> cannot overlap when they are unequal, yet we may have
+            <m>\overrightarrow{R}\text{‘}x = \overrightarrow{R}\text{‘}y</m> without having <m>x = y</m>, so that if <m>\overrightarrow{R}\text{‘}x = \alpha = \overrightarrow{R}\text{‘}y</m>, we shall have
+            <m>z \in \alpha \mathpunct{.} \supset \mathpunct{.} zRx \mathpunct{.} zRy</m>, whence, if <m>\exists ! \alpha \mathpunct{.} x \neq y</m>, it follows that <m>R</m> is not a <m>\mathrm{Cls} \rightarrow 1</m>
+            even if <m>\overrightarrow{R}\text{“}\convdom\text{‘}R \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *84·51 -->
+    <paragraphs xml:id="star-84-prop-84-51">
+        <title>*84·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \upharpoonright \kappa \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·171} \mathpunct{.} \text{*35·101} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \supset : xRy \mathpunct{.} y \in \kappa \mathpunct{.} xRz \mathpunct{.} z \in \kappa \mathpunct{.} \amp \supset_{x,y,z} \mathpunct{.} y = z \mathpunct{.}</mrow>
+                <mrow>\text{[*30·37]} \amp \supset_{x,y,z} \mathpunct{.} \overrightarrow{R}\text{‘}y = \overrightarrow{R}\text{‘}z :</mrow>
+                <mrow>\text{[*32·18]} \supset : y, z \in \kappa \mathpunct{.} x \in \overrightarrow{R}\text{‘}y \cap \overrightarrow{R}\text{‘}z \mathpunct{.} \amp \supset_{x,y,z} \mathpunct{.} \overrightarrow{R}\text{‘}y = \overrightarrow{R}\text{‘}z :</mrow>
+                <mrow>\text{[*10·23]} \supset : y, z \in \kappa \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}y \cap \overrightarrow{R}\text{‘}z \mathpunct{.} \amp \supset_{y,z} \mathpunct{.} \overrightarrow{R}\text{‘}y = \overrightarrow{R}\text{‘}z :</mrow>
+                <mrow>\text{[*37·63]} \supset : \alpha, \beta \in \overrightarrow{R}\text{“}\kappa \mathpunct{.} \exists ! \alpha \cap \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha = \beta :</mrow>
+                <mrow>\text{[*84·11]} \supset : \overrightarrow{R}\text{“}\kappa \in \mathrm{Cls}^2\,\mathrm{excl} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·52 -->
+    <paragraphs xml:id="star-84-prop-84-52">
+        <title>*84·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \upharpoonright \kappa \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \kappa \subset \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}\kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·2} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \alpha \in \overrightarrow{R}\text{“}\kappa \mathpunct{.} \amp \supset \mathpunct{.} \alpha \in \overrightarrow{R}\text{“}\convdom\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*37·77]} \amp \supset \mathpunct{.} \exists ! \alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*84·51·13} \mathpunct{.} \text{*24·63} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·521 -->
+    <paragraphs xml:id="star-84-prop-84-521">
+        <title>*84·521</title>
+        <p>
+            <md>
+                <mrow>\vdash : \overrightarrow{R} \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \overrightarrow{R}\text{“}\beta \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \beta \in \mathrm{Cls} \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·55} \mathpunct{.} \text{*84·11} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \overrightarrow{R} \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \overrightarrow{R}\text{“}\beta \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \amp \supset : y, z \in \beta \mathpunct{.} \overrightarrow{R}\text{‘}y = \overrightarrow{R}\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z :</mrow>
+                <mrow>\amp \qquad \quad y, z \in \beta \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}y \cap \overrightarrow{R}\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} \overrightarrow{R}\text{‘}y = \overrightarrow{R}\text{‘}z :</mrow>
+                <mrow>\text{[*11·37]} \amp \supset : y, z \in \beta \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}y \cap \overrightarrow{R}\text{‘}z \mathpunct{.} \supset_{y,z} \mathpunct{.} y = z :</mrow>
+                <mrow>\text{[*74·62.Transp]} \amp \supset : R \upharpoonright \beta \in \mathrm{Cls} \rightarrow 1 :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is a lemma for <xref ref="star-84-prop-84-522" text="custom">*84·522</xref>, which is used in an
+            important proposition on relations of mutually exclusive relations (*163·17<!-- XREF: *163·17, in Volume II -->).
+        </p>
+    </paragraphs>
+    <!-- page 524 (PDF 576) -->
+    <!-- Original: *84·522 -->
+    <paragraphs xml:id="star-84-prop-84-522">
+        <title>*84·522</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \beta \subset \convdom\text{‘}R \mathpunct{.} \supset : R \upharpoonright \beta \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{R} \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \overrightarrow{R}\text{“}\beta \in \mathrm{Cls}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·31} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : y, z \in \beta \mathpunct{.} \supset \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}y \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}z :</mrow>
+                <mrow>\text{[*22·5]} \amp \supset : y, z \in \beta \mathpunct{.} \overrightarrow{R}\text{‘}y = \overrightarrow{R}\text{‘}z \mathpunct{.} \supset \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}y \cap \overrightarrow{R}\text{‘}z :</mrow>
+                <mrow>\text{[*74·62]} \amp \supset : R \upharpoonright \beta \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} y, z \in \beta \mathpunct{.} \overrightarrow{R}\text{‘}y = \overrightarrow{R}\text{‘}z \mathpunct{.} \supset \mathpunct{.} y = z :</mrow>
+                <mrow>\text{[*71·55]} \amp \supset : R \upharpoonright \beta \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R} \upharpoonright \beta \in 1 \rightarrow 1 \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*84·51} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \supset : R \upharpoonright \beta \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R} \upharpoonright \beta \in 1 \rightarrow 1 \mathpunct{.} \overrightarrow{R}\text{“}\beta \in \mathrm{Cls}^2\,\mathrm{excl} \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*84·521} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·53 -->
+    <paragraphs xml:id="star-84-prop-84-53">
+        <title>*84·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} R\text{‘‘‘}\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*72·421} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \alpha, \beta \in \kappa \mathpunct{.} \exists ! R\text{“}\alpha \cap R\text{“}\beta \mathpunct{.} \supset \mathpunct{.} \exists ! \alpha \cap \beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{Syll} \mathpunct{.} \supset \vdash :. R \in \mathrm{Cls} \rightarrow 1 : \alpha, \beta \in \kappa \mathpunct{.} \exists ! \alpha \cap \beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha = \beta : \supset :</mrow>
+                <mrow>\amp \alpha, \beta \in \kappa \mathpunct{.} \exists ! R\text{“}\alpha \cap R\text{“}\beta \mathpunct{.} \supset_{\alpha,\beta} \mathpunct{.} \alpha = \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*30·37.*37·11·111]} \amp \qquad \qquad \qquad \qquad \qquad \supset_{\alpha,\beta} \mathpunct{.} R\text{“}\alpha = R\text{“}\beta :</mrow>
+                <mrow>\text{[*37·63.(*37·04)]} \supset : \rho, \sigma \in R\text{‘‘‘}\kappa \mathpunct{.} \exists ! \rho \cap \sigma \mathpunct{.} \supset_{\rho,\sigma} \mathpunct{.} \rho = \sigma \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*84·11} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·54 -->
+    <paragraphs xml:id="star-84-prop-84-54">
+        <title>*84·54</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{‘‘‘}\kappa \in \mathrm{Cls}^2\,\mathrm{excl} \qquad \left[\text{*84·53}\, \frac{\breve{R}}{R}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·55 -->
+    <paragraphs xml:id="star-84-prop-84-55">
+        <title>*84·55</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P_\Delta\text{“}\kappa \in \mathrm{Cls}^2\,\mathrm{excl} \qquad \text{[*80·82]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·59 (the numbering goes from *84·55 to *84·59, as printed) -->
+    <paragraphs xml:id="star-84-prop-84-59">
+        <title>*84·59</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \cup \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \equiv \mathpunct{.} \kappa, \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} s\text{‘}(\kappa - \lambda) \cap s\text{‘}\lambda = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*84·14} \mathpunct{.} \supset \vdash : \kappa \cup \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \amp \equiv \mathpunct{.} \in \upharpoonright (\kappa \cup \lambda) \in \mathrm{Cls} \rightarrow 1 \mathpunct{.}</mrow>
+                <mrow>\text{[*74·821]} \amp \equiv \mathpunct{.} \in \upharpoonright \kappa, \in \upharpoonright \lambda \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \in\text{“}(\kappa - \lambda) \cap \in\text{“}\lambda = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*84·14.*62·3]} \amp \equiv \mathpunct{.} \kappa, \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} s\text{‘}(\kappa - \lambda) \cap s\text{‘}\lambda = \Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·6 -->
+    <paragraphs xml:id="star-84-prop-84-6">
+        <title>*84·6</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \cap \lambda = \Lambda \mathpunct{.} \supset : \kappa \cup \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \equiv \mathpunct{.} \kappa, \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} s\text{‘}\kappa \cap s\text{‘}\lambda = \Lambda</mrow>
+                <mrow>\text{[*84·59 . *24·313]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·61 -->
+    <paragraphs xml:id="star-84-prop-84-61">
+        <title>*84·61</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \beta \sim\in \kappa \mathpunct{.} \supset : \kappa \cup \iota\text{‘}\beta \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \equiv \mathpunct{.} \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \beta \cap s\text{‘}\kappa = \Lambda</mrow>
+                <mrow>\text{[*51·211 . *53·02 . *84·23·6]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *84·62 -->
+    <paragraphs xml:id="star-84-prop-84-62">
+        <title>*84·62</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \neq \beta \mathpunct{.} \supset : \iota\text{‘}\alpha \cup \iota\text{‘}\beta \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \equiv \mathpunct{.} \alpha \cap \beta = \Lambda</mrow>
+                <mrow>\text{[*84·61 . *51·15 . *53·02 . *84·23]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
