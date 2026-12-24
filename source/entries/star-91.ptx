@@ -1,8 +1,1898 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *91. On Powers of a Relation -->
 <chapter xml:id="star-91" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*91. ON POWERS OF A RELATION"; the star number is the -->
+    <!-- chapter's label. -->
     <title>On Powers of a Relation</title>
-    <p>
-        Not yet transcribed (printed pages 558-572).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *88 and *90:      -->
+    <!-- R_* the ancestral relation; R_{\mathrm{ts}}, R_{\mathrm{st}}, R_{\mathrm{po}} with roman  -->
+    <!-- suffixes, \mathrm{Pot}, \mathrm{Potid}, as in the List of Definitions; the arrow of     -->
+    <!-- \overrightarrow{R}_{\mathrm{ts}}, \overleftarrow{R}_{\mathrm{ts}} stands over the letter   -->
+    <!-- only, as printed; (| R) and (R |) the functions of *38/*43; \dot{s} the sum of a class   -->
+    <!-- of relations; the dotted inclusion \mathrel{\dot\subset} and union \mathbin{\dot\cup}   -->
+    <!-- of relations.  Each numbered definition or proposition after the summary is a titled    -->
+    <!-- paragraphs element with the printed star number as its title and an xml:id            -->
+    <!-- star-91-prop-91-NNN; PreTeXt numbers none.  Propositions restated in the Summary are    -->
+    <!-- plain paragraphs, their printed number an xref to the proposition.  The labels (1),     -->
+    <!-- (2), ... of the demonstrations are hand tags; references in square brackets inside     -->
+    <!-- demonstrations are text.                                                               -->
+
+    <!-- page 558 (PDF 610) -->
+    <!-- Original: unnumbered italic heading "Summary of *91.", running to the rule on page 560 -->
+    <paragraphs xml:id="star-91-summary">
+        <title>Summary of *91</title>
+        <p>
+            In the present number, we consider the class of relations
+            <md>
+                <mrow>R, R^2, R^3, \ldots.</mrow>
+            </md>
+            Each of these has to its predecessor the relation <m>| R</m>; we have
+            <md>
+                <mrow>R^2 = | R\text{‘}R, \quad R^3 = | R\text{‘}R^2, \text{ etc.}</mrow>
+            </md>
+            Thus every term of the series has to <m>R</m> the relation <m>(| R)_*</m>; hence the powers
+            of <m>R</m> may be defined as those relations which have to <m>R</m> the relation <m>(| R)_*</m>.
+            The series of powers starting with <m>I \upharpoonright C\text{‘}R</m> instead of with <m>R</m> is similarly
+            composed of those relations which have to <m>I \upharpoonright C\text{‘}R</m> the relation <m>(| R)_*</m>. (This
+            class consists of the previous class together with <m>I \upharpoonright C\text{‘}R</m>.) To say that the
+            relation <m>R_*</m> holds between <m>x</m> and <m>y</m> turns out to be equivalent to saying that
+            one of the relations
+            <md>
+                <mrow>I \upharpoonright C\text{‘}R, R, R^2, R^3, \ldots</mrow>
+            </md>
+            holds between <m>x</m> and <m>y</m>; and to say that the relation <m>R | R_*</m> holds between
+            <m>x</m> and <m>y</m> turns out to be equivalent to saying that one of the relations
+            <md>
+                <mrow>R, R^2, R^3, \ldots</mrow>
+            </md>
+            holds between <m>x</m> and <m>y</m>. Thus we might have begun by defining powers of <m>R</m>,
+            and proceeded to define <m>R_*</m> as their sum.
+        </p>
+        <!-- Original: *91·02, stated in the summary without its number -->
+        <p>
+            For notational convenience we put
+            <md>
+                <mrow>R_{\mathrm{ts}} = (| R)_* \qquad \text{Df.}</mrow>
+            </md>
+            Then the definition of powers of <m>R</m> excluding <m>I \upharpoonright C\text{‘}R</m> is
+            <md>
+                <mrow>\mathrm{Pot}\text{‘}R = \overrightarrow{R}_{\mathrm{ts}}\text{‘}R \qquad \text{Df,}</mrow>
+            </md>
+            and the definition of powers of <m>R</m> including <m>I \upharpoonright C\text{‘}R</m> is
+            <md>
+                <mrow>\mathrm{Potid}\text{‘}R = \overrightarrow{R}_{\mathrm{ts}}\text{‘}(I \upharpoonright C\text{‘}R) \qquad \text{Df.}</mrow>
+            </md>
+            (Here the letters <q>id</q> are added to suggest that identity is to be added to
+            <m>\mathrm{Pot}\text{‘}R</m>.)
+        </p>
+        <p>
+            We put also
+            <md>
+                <mrow>R_{\mathrm{po}} = \dot{s}\text{‘}\mathrm{Pot}\text{‘}R \qquad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            Many of the propositions in this number are very often used. Among the
+            more important propositions are the following:
+        </p>
+        <!-- Original: *91·17, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-17" text="custom">*91·17</xref>.
+            <md>
+                <mrow>\vdash :. P \in \mathrm{Potid}\text{‘}R : \phi S \mathpunct{.} \supset_S \mathpunct{.} \phi (S | R) : \phi (I \upharpoonright C\text{‘}R) : \supset \mathpunct{.} \phi P</mrow>
+            </md>
+        </p>
+        <!-- Original: *91·171, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-171" text="custom">*91·171</xref>.
+            <md>
+                <mrow>\vdash :. P \in \mathrm{Pot}\text{‘}R : \phi S \mathpunct{.} \supset_S \mathpunct{.} \phi (S | R) : \phi R : \supset \mathpunct{.} \phi P</mrow>
+            </md>
+        </p>
+        <!-- Original: *91·373, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-373" text="custom">*91·373</xref>.
+            <md>
+                <mrow>\vdash :. P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset_P \mathpunct{.} \phi P : \equiv : \phi R : S \in \mathrm{Pot}\text{‘}R \mathpunct{.} \phi S \mathpunct{.} \supset_S \mathpunct{.} \phi (S | R)</mrow>
+            </md>
+        </p>
+        <!-- page 559 (PDF 611) -->
+        <p>
+            These are formulae of induction. The first two state that if the property
+            <m>\phi</m> is hereditary with respect to <m>| R</m>, then if <m>\phi</m> belongs to <m>I \upharpoonright C\text{‘}R</m> it belongs to
+            any member of <m>\mathrm{Potid}\text{‘}R</m>, while if <m>\phi</m> belongs to <m>R</m> it belongs to any member of
+            <m>\mathrm{Pot}\text{‘}R</m>. The third gives a form of induction which is sometimes more powerful
+            than the second. It states that if <m>\phi</m> is hereditary provided its argument is a
+            power of <m>R</m>, and if <m>\phi R</m>, then every power of <m>R</m> satisfies <m>\phi</m>, and vice versa.
+        </p>
+        <!-- Original: *91·23, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-23" text="custom">*91·23</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Potid}\text{‘}R = \iota\text{‘}(I \upharpoonright C\text{‘}R) \cup \mathrm{Pot}\text{‘}R</mrow>
+            </md>
+        </p>
+        <!-- Original: *91·24, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-24" text="custom">*91·24</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Pot}\text{‘}R = | R\text{“}\mathrm{Potid}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            These two propositions are very useful as giving relations of <m>\mathrm{Pot}\text{‘}R</m> and
+            <m>\mathrm{Potid}\text{‘}R</m>.
+        </p>
+        <!-- Original: *91·27, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-27" text="custom">*91·27</xref>.
+            <md>
+                <mrow>\vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} C\text{‘}P \subset C\text{‘}R</mrow>
+            </md>
+        </p>
+        <!-- Original: *91·271, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-271" text="custom">*91·271</xref>.
+            <md>
+                <mrow>\vdash : P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}P \subset \mathrm{D}\text{‘}R \mathpunct{.} \convdom\text{‘}P \subset \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            We do not have in general <m>P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}P = \mathrm{D}\text{‘}R \mathpunct{.} \convdom\text{‘}P = \convdom\text{‘}R</m>. If
+            <m>R</m> is the sort of relation which generates a series (<em>i.e.</em> is either itself serial, or
+            such that <m>R_{\mathrm{po}}</m> is serial), the above would characterize a series without a first
+            or last term. To illustrate the matter, consider a series of four terms, <m>x, y, z, w</m>,
+            and let <m>R</m> be the relation of immediately preceding in this series. Thus <m>R</m>
+            holds between <m>x</m> and <m>y</m>, <m>y</m> and <m>z</m>, <m>z</m> and <m>w</m>. Then <m>R^2</m> holds between <m>x</m> and <m>z</m>, <m>y</m>
+            and <m>w</m>; thus <m>z</m>, which belongs to <m>\mathrm{D}\text{‘}R</m>, does not belong to <m>\mathrm{D}\text{‘}R^2</m>. <m>R^3</m> holds only
+            between <m>x</m> and <m>w</m>; thus neither <m>y</m> nor <m>z</m> belongs to <m>\mathrm{D}\text{‘}R^3</m>. All powers of <m>R</m>
+            beyond the third are null. On the other hand, if we take a cyclic relation,
+            such as that of left-hand neighbour at a dinner-table, we shall always have
+            <m>\mathrm{D}\text{‘}P = \mathrm{D}\text{‘}R \mathpunct{.} \convdom\text{‘}P = \convdom\text{‘}R</m>, whatever power of <m>R</m> <m>P</m> may be.
+        </p>
+        <!-- Original: *91·282, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-282" text="custom">*91·282</xref>.
+            <md>
+                <mrow>\vdash : P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | R \in \mathrm{Pot}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition shows that <m>\mathrm{Pot}\text{‘}R</m> is a hereditary class with respect to <m>| R</m>.
+        </p>
+        <!-- Original: *91·34, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-34" text="custom">*91·34</xref>.
+            <md>
+                <mrow>\vdash : P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | Q = Q | P</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition states that the relative product is commutative when
+            each factor is <m>I \upharpoonright C\text{‘}R</m> or a power of <m>R</m>.
+        </p>
+        <p>
+            We come next to propositions concerning <m>R_{\mathrm{po}}</m>. We have
+        </p>
+        <!-- Original: *91·502, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-502" text="custom">*91·502</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathrel{\dot\subset} R_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <!-- Original: *91·504, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-504" text="custom">*91·504</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}R_{\mathrm{po}} = \mathrm{D}\text{‘}R \mathpunct{.} \convdom\text{‘}R_{\mathrm{po}} = \convdom\text{‘}R \mathpunct{.} C\text{‘}R_{\mathrm{po}} = C\text{‘}R</mrow>
+            </md>
+        </p>
+        <!-- Original: *91·511, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-511" text="custom">*91·511</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}} | R \mathrel{\dot\subset} R_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <!-- Original: *91·52, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-52" text="custom">*91·52</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}} = R_* | R = R | R_*</mrow>
+            </md>
+        </p>
+        <!-- Original: *91·54, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-54" text="custom">*91·54</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* = I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <xref ref="star-91-prop-91-52" text="custom">*91·52</xref><xref ref="star-91-prop-91-54" text="custom">·54</xref> are fundamental in the theory of inductive relations.
+        </p>
+        <!-- Original: *91·542, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-542" text="custom">*91·542</xref>.
+            <md>
+                <mrow>\vdash : xR_*y \mathpunct{.} x \neq y \mathpunct{.} \equiv \mathpunct{.} xR_{\mathrm{po}}y \mathpunct{.} x \neq y</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is particularly useful when (as often happens) we have
+            <m>R_{\mathrm{po}} \mathrel{\dot\subset} J</m>. In that case, it gives <m>R_{\mathrm{po}} = R_* \mathbin{\dot\cap} J</m>.
+        </p>
+        <!-- page 560 (PDF 612) -->
+        <!-- Original: *91·55, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-55" text="custom">*91·55</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* = \dot{s}\text{‘}\mathrm{Potid}\text{‘}R</mrow>
+            </md>
+        </p>
+        <!-- Original: *91·56, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-56" text="custom">*91·56</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}}^2 \mathrel{\dot\subset} R_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            Thus <m>R_{\mathrm{po}}</m> is always transitive, which is one of the three characteristics
+            of serial relations (cf. *204<!-- XREF: *204, in Volume II -->). We shall find that <m>R_{\mathrm{po}}</m> is often serial when <m>R</m> is
+            not so.
+        </p>
+        <!-- Original: *91·574, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-574" text="custom">*91·574</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* | R_{\mathrm{po}} = R_{\mathrm{po}} | R_* = R_{\mathrm{po}} = R | R_* = R_* | R</mrow>
+            </md>
+        </p>
+        <!-- Original: *91·602, stated in the summary -->
+        <p>
+            <xref ref="star-91-prop-91-602" text="custom">*91·602</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} (R_{\mathrm{po}})_* = R_*</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule ending the summary -->
+    <!-- Original: *91·01 -->
+    <paragraphs xml:id="star-91-prop-91-01">
+        <title>*91·01</title>
+        <p>
+            <md>
+                <mrow>R_{\mathrm{st}} = (R |)_* \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·02 -->
+    <paragraphs xml:id="star-91-prop-91-02">
+        <title>*91·02</title>
+        <p>
+            <md>
+                <mrow>R_{\mathrm{ts}} = (| R)_* \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·03 -->
+    <paragraphs xml:id="star-91-prop-91-03">
+        <title>*91·03</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Pot}\text{‘}R = \overrightarrow{R}_{\mathrm{ts}}\text{‘}R \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·04 -->
+    <paragraphs xml:id="star-91-prop-91-04">
+        <title>*91·04</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Potid}\text{‘}R = \overrightarrow{R}_{\mathrm{ts}}\text{‘}(I \upharpoonright C\text{‘}R) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·05 -->
+    <paragraphs xml:id="star-91-prop-91-05">
+        <title>*91·05</title>
+        <p>
+            <md>
+                <mrow>R_{\mathrm{po}} = \dot{s}\text{‘}\mathrm{Pot}\text{‘}R \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            The first two of the above definitions are introduced merely for notational
+            convenience. The other three represent ideas of great importance. The last
+            is especially useful when a series is given as the field of a one-one relation
+            between consecutive terms<mdash/>as, <em>e.g.</em>, when the series of natural numbers is
+            given as the field of the relation of <m>n</m> to <m>n + 1</m>. Then <m>R_{\mathrm{po}}</m> is the relation of
+            any earlier term to any later term<mdash/><em>e.g.</em>, in the above case of the natural
+            numbers, the relation of a less integer to a greater.
+        </p>
+    </paragraphs>
+    <!-- Original: *91·1 -->
+    <paragraphs xml:id="star-91-prop-91-1">
+        <title>*91·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :: PR_{\mathrm{st}}Q \mathpunct{.} \equiv :. S \in \mu \mathpunct{.} \supset_S \mathpunct{.} R | S \in \mu : Q \in \mu : \supset_\mu \mathpunct{.} P \in \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·2} \mathpunct{.} (\text{*91·01}) \mathpunct{.} \supset</mrow>
+                <mrow>\qquad \vdash :: PR_{\mathrm{st}}Q \mathpunct{.} \equiv :. P (R |)_* Q :.</mrow>
+                <mrow>\text{[*90·11]} \qquad \equiv :. P \in C\text{‘}(R |) : (R |)\text{“}\mu \subset \mu \mathpunct{.} Q \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} P \in \mu :.</mrow>
+                <mrow>\text{[*43·3 . *33·161]} \qquad \equiv :. (R |)\text{“}\mu \subset \mu \mathpunct{.} Q \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} P \in \mu :.</mrow>
+                <mrow>\text{[*37·61]} \qquad \equiv :. S \in \mu \mathpunct{.} \supset_S \mathpunct{.} R |\text{‘}S \in \mu : Q \in \mu : \supset_\mu \mathpunct{.} P \in \mu :.</mrow>
+                <mrow>\text{[*43·11]} \qquad \equiv :. S \in \mu \mathpunct{.} \supset_S \mathpunct{.} R | S \in \mu : Q \in \mu : \supset_\mu \mathpunct{.} P \in \mu :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·11 -->
+    <paragraphs xml:id="star-91-prop-91-11">
+        <title>*91·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :: PR_{\mathrm{ts}}Q \mathpunct{.} \equiv :. S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S | R \in \mu : Q \in \mu : \supset_\mu \mathpunct{.} P \in \mu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·12 -->
+    <paragraphs xml:id="star-91-prop-91-12">
+        <title>*91·12</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} PR_{\mathrm{ts}}R \qquad \text{[*32·18 . (*91·03)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·13 -->
+    <paragraphs xml:id="star-91-prop-91-13">
+        <title>*91·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :: P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \equiv :. S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S | R \in \mu : R \in \mu : \supset_\mu \mathpunct{.} P \in \mu</mrow>
+                <mrow>\text{[*91·11·12]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·14 -->
+    <paragraphs xml:id="star-91-prop-91-14">
+        <title>*91·14</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} PR_{\mathrm{ts}}(I \upharpoonright C\text{‘}R) \qquad \text{[*32·18 . (*91·04)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·15 -->
+    <paragraphs xml:id="star-91-prop-91-15">
+        <title>*91·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :: P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \equiv :. S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S | R \in \mu : I \upharpoonright C\text{‘}R \in \mu : \supset_\mu \mathpunct{.} P \in \mu</mrow>
+                <mrow>\text{[*91·11·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·16 -->
+    <paragraphs xml:id="star-91-prop-91-16">
+        <title>*91·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :: xR_{\mathrm{po}}y \mathpunct{.} \equiv :. (\exists P) :. S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S | R \in \mu : R \in \mu : \supset_\mu \mathpunct{.} P \in \mu :. xPy</mrow>
+                <mrow>\text{[*41·11 . (*91·05) . *91·13]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 561 (PDF 613) -->
+    <!-- Original: *91·17 -->
+    <paragraphs xml:id="star-91-prop-91-17">
+        <title>*91·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \in \mathrm{Potid}\text{‘}R : \phi S \mathpunct{.} \supset_S \mathpunct{.} \phi (S | R) : \phi (I \upharpoonright C\text{‘}R) : \supset \mathpunct{.} \phi P</mrow>
+                <mrow>\left[\text{*91·15} \frac{\hat{S}(\phi S)}{\mu}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·171 -->
+    <paragraphs xml:id="star-91-prop-91-171">
+        <title>*91·171</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \in \mathrm{Pot}\text{‘}R : \phi S \mathpunct{.} \supset_S \mathpunct{.} \phi (S | R) : \phi R : \supset \mathpunct{.} \phi P</mrow>
+                <mrow>\left[\text{*91·13} \frac{\hat{S}(\phi S)}{\mu}\right]</mrow>
+            </md>
+        </p>
+        <p>
+            These propositions are of great importance, because they enable us to
+            prove that a property <m>\phi</m> belongs to every power of <m>R</m> if it belongs to <m>R</m>
+            (or <m>I \upharpoonright C\text{‘}R</m>) and also belongs to <m>S | R</m> whenever it belongs to <m>S</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *91·2 -->
+    <paragraphs xml:id="star-91-prop-91-2">
+        <title>*91·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : QR_{\mathrm{ts}}P \mathpunct{.} \supset \mathpunct{.} (Q | R) R_{\mathrm{ts}}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*43·101} \mathpunct{.} (\text{*91·02}) \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (Q | R) (| R) Q \mathpunct{.} Q (| R)_* P \mathpunct{.}</mrow>
+                <mrow>\text{[*90·172]} \qquad \supset \mathpunct{.} (Q | R) (| R)_* P \mathpunct{.}</mrow>
+                <mrow>\text{[Id . (*91·02)]} \qquad \supset \mathpunct{.} (Q | R) R_{\mathrm{ts}} P : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·201 -->
+    <paragraphs xml:id="star-91-prop-91-201">
+        <title>*91·201</title>
+        <p>
+            <md>
+                <mrow>\vdash : QR_{\mathrm{st}}P \mathpunct{.} \supset \mathpunct{.} (R | Q) R_{\mathrm{st}}P \qquad \text{[Proof as in *91·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·204 -->
+    <paragraphs xml:id="star-91-prop-91-204">
+        <title>*91·204</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \{R_{\mathrm{ts}} | (| R)\} Q \mathpunct{.} \equiv \mathpunct{.} PR_{\mathrm{ts}} (Q | R)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·1} \mathpunct{.} \supset \vdash : P \{R_{\mathrm{ts}} | (| R)\} Q \mathpunct{.} \equiv \mathpunct{.} (\exists T) \mathpunct{.} PR_{\mathrm{ts}}T \mathpunct{.} T (| R) Q \mathpunct{.}</mrow>
+                <mrow>\text{[*43·101]} \qquad \equiv \mathpunct{.} (\exists T) \mathpunct{.} PR_{\mathrm{ts}}T \mathpunct{.} T = Q | R \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \qquad \equiv \mathpunct{.} PR_{\mathrm{ts}} (Q | R) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·205 -->
+    <paragraphs xml:id="star-91-prop-91-205">
+        <title>*91·205</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \{R_{\mathrm{st}} | (R |)\} Q \mathpunct{.} \equiv \mathpunct{.} PR_{\mathrm{st}} (R | Q)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·21 -->
+    <paragraphs xml:id="star-91-prop-91-21">
+        <title>*91·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{ts}} = I \mathbin{\dot\cup} R_{\mathrm{ts}} | (| R)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·31} \mathpunct{.} (\text{*91·02}) \mathpunct{.} \supset \vdash \mathpunct{.} R_{\mathrm{ts}} = I \upharpoonright C\text{‘}(| R) \mathbin{\dot\cup} R_{\mathrm{ts}} | (| R)</mrow>
+                <mrow>\text{[*43·311]} \qquad = I \mathbin{\dot\cup} R_{\mathrm{ts}} | (| R) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·211 -->
+    <paragraphs xml:id="star-91-prop-91-211">
+        <title>*91·211</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{st}} = I \mathbin{\dot\cup} R_{\mathrm{st}} | (R |)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·212 -->
+    <paragraphs xml:id="star-91-prop-91-212">
+        <title>*91·212</title>
+        <p>
+            <md>
+                <mrow>\vdash :. PR_{\mathrm{ts}}Q \mathpunct{.} \equiv : P = Q \mathpunct{.} \vee \mathpunct{.} PR_{\mathrm{ts}} (Q | R)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·21} \mathpunct{.} \text{*50·1} \mathpunct{.} \supset \vdash :. PR_{\mathrm{ts}}Q \mathpunct{.} \equiv : P = Q \mathpunct{.} \vee \mathpunct{.} P \{R_{\mathrm{ts}} | (| R)\} Q :</mrow>
+                <mrow>\text{[*91·204]} \qquad \equiv : P = Q \mathpunct{.} \vee \mathpunct{.} PR_{\mathrm{ts}} (Q | R) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·213 -->
+    <paragraphs xml:id="star-91-prop-91-213">
+        <title>*91·213</title>
+        <p>
+            <md>
+                <mrow>\vdash :. PR_{\mathrm{st}}Q \mathpunct{.} \equiv : P = Q \mathpunct{.} \vee \mathpunct{.} PR_{\mathrm{st}} (R | Q)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·22 -->
+    <paragraphs xml:id="star-91-prop-91-22">
+        <title>*91·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}_{\mathrm{ts}}\text{‘}Q = \iota\text{‘}Q \cup \overrightarrow{R}_{\mathrm{ts}}\text{‘}(Q | R) \qquad \text{[*91·212 . *32·18 . *51·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·221 -->
+    <paragraphs xml:id="star-91-prop-91-221">
+        <title>*91·221</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}_{\mathrm{st}}\text{‘}Q = \iota\text{‘}Q \cup \overrightarrow{R}_{\mathrm{st}}\text{‘}(R | Q)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·23 -->
+    <paragraphs xml:id="star-91-prop-91-23">
+        <title>*91·23</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Potid}\text{‘}R = \iota\text{‘}(I \upharpoonright C\text{‘}R) \cup \mathrm{Pot}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·22} \mathpunct{.} (\text{*91·04}) \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Potid}\text{‘}R = \iota\text{‘}(I \upharpoonright C\text{‘}R) \cup \overrightarrow{R}_{\mathrm{ts}}\text{‘}\{(I \upharpoonright C\text{‘}R) | R\}</mrow>
+                <mrow>\text{[*50·65 . (*91·03)]} \qquad = \iota\text{‘}(I \upharpoonright C\text{‘}R) \cup \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 562 (PDF 614) -->
+    <!-- Original: *91·231 -->
+    <!-- The page prints R_ts'I = ι'I (italic capital I, the identity relation), seen at 260 dpi. -->
+    <paragraphs xml:id="star-91-prop-91-231">
+        <title>*91·231</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}_{\mathrm{ts}}\text{‘}I = \iota\text{‘}I \cup \mathrm{Pot}\text{‘}R \qquad \text{[*91·22 . (*91·03) . *50·4]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·24 -->
+    <paragraphs xml:id="star-91-prop-91-24">
+        <title>*91·24</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Pot}\text{‘}R = | R\text{“}\mathrm{Potid}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·12} \mathpunct{.} \supset \vdash : P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} PR_{\mathrm{ts}}R \mathpunct{.}</mrow>
+                <mrow>\text{[*50·65]} \qquad \equiv \mathpunct{.} PR_{\mathrm{ts}} (I \upharpoonright C\text{‘}R | R) \mathpunct{.}</mrow>
+                <mrow>\text{[*91·204]} \qquad \equiv \mathpunct{.} P \{R_{\mathrm{ts}} | (| R)\} (I \upharpoonright C\text{‘}R) \mathpunct{.}</mrow>
+                <mrow>\text{[*90·32 . (*91·02)]} \qquad \equiv \mathpunct{.} P \{(| R) | R_{\mathrm{ts}}\} (I \upharpoonright C\text{‘}R) \mathpunct{.}</mrow>
+                <mrow>\text{[*37·3]} \qquad \equiv \mathpunct{.} P \in | R\text{“}\overrightarrow{R}_{\mathrm{ts}}\text{‘}(I \upharpoonright C\text{‘}R) \mathpunct{.}</mrow>
+                <mrow>\text{[*4·2 . (*91·04)]} \qquad \equiv \mathpunct{.} P \in | R\text{“}\mathrm{Potid}\text{‘}R : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·241 -->
+    <paragraphs xml:id="star-91-prop-91-241">
+        <title>*91·241</title>
+        <p>
+            <md>
+                <mrow>\vdash : TR_{\mathrm{ts}}P \mathpunct{.} \supset \mathpunct{.} (Q | T) R_{\mathrm{ts}} (Q | P)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·212} \mathpunct{.} \supset \vdash \mathpunct{.} (Q | P) R_{\mathrm{ts}} (Q | P) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·2} \mathpunct{.} \qquad \supset \vdash : (Q | S) R_{\mathrm{ts}} (Q | P) \mathpunct{.} \supset \mathpunct{.} (Q | S | R) R_{\mathrm{ts}} (Q | P) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·11} \frac{\hat{S}\{(Q | S) R_{\mathrm{ts}} (Q | P)\}}{\mu} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <!-- The two displays below repeat the labels (1) and (2) of the demonstration, with -->
+        <!-- the punctuation the page prints after them; written as hand tags.               -->
+        <p>
+            The last line of the above proof is obtained as follows: writing <m>\mu</m> for
+            <m>\hat{S}\{(Q | S) R_{\mathrm{ts}} (Q | P)\}</m>, (1) becomes
+            <md>
+                <mrow>P \in \mu \tag*{(1),}</mrow>
+            </md>
+            while (2) becomes
+            <md>
+                <mrow>S \in \mu \mathpunct{.} \supset \mathpunct{.} S | R \in \mu \tag*{(2).}</mrow>
+            </md>
+        </p>
+        <!-- In the display after "we have" a speck stands between S and the bar of S|R; not a sign. -->
+        <p>
+            But by <xref ref="star-91-prop-91-11" text="custom">*91·11</xref>, writing <m>T</m> for the <m>P</m> of <xref ref="star-91-prop-91-11" text="custom">*91·11</xref>, and <m>P</m> for the <m>Q</m>, we have
+            <md>
+                <mrow>TR_{\mathrm{ts}}P \mathpunct{.} \supset :. S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S | R \in \mu : P \in \mu : \supset \mathpunct{.} T \in \mu.</mrow>
+            </md>
+            Hence, by (1) and (2), <m>TR_{\mathrm{ts}}P \mathpunct{.} \supset \mathpunct{.} T \in \mu</m>, <em>i.e.</em>
+            <md>
+                <mrow>TR_{\mathrm{ts}}P \mathpunct{.} \supset \mathpunct{.} (Q | T) R_{\mathrm{ts}} (Q | P),</mrow>
+            </md>
+            which is the proposition to be proved.
+        </p>
+    </paragraphs>
+    <!-- Original: *91·242 -->
+    <paragraphs xml:id="star-91-prop-91-242">
+        <title>*91·242</title>
+        <p>
+            <md>
+                <mrow>\vdash : SR_{\mathrm{ts}} (Q | P) \mathpunct{.} \supset \mathpunct{.} S \in Q |\text{“}\overrightarrow{R}_{\mathrm{ts}}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·22} \mathpunct{.} \text{*43·11} \mathpunct{.} \supset \vdash \mathpunct{.} Q | P \in Q |\text{“}\overrightarrow{R}_{\mathrm{ts}}\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·1} \mathpunct{.} \text{*43·1} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : S \in Q |\text{“}\overrightarrow{R}_{\mathrm{ts}}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} (\exists T) \mathpunct{.} T \in \overrightarrow{R}_{\mathrm{ts}}\text{‘}P \mathpunct{.} S = Q | T \mathpunct{.}</mrow>
+                <mrow>\text{[*91·2]} \qquad \supset \mathpunct{.} (\exists T) \mathpunct{.} T | R \in \overrightarrow{R}_{\mathrm{ts}}\text{‘}P \mathpunct{.} S | R = Q | T | R \mathpunct{.}</mrow>
+                <mrow>\text{[*37·1 . *43·1]} \qquad \supset \mathpunct{.} S | R \in Q |\text{“}\overrightarrow{R}_{\mathrm{ts}}\text{‘}P \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·11} \frac{Q |\text{“}\overrightarrow{R}_{\mathrm{ts}}\text{‘}P}{\mu} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·25 -->
+    <paragraphs xml:id="star-91-prop-91-25">
+        <title>*91·25</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}_{\mathrm{ts}}\text{‘}(Q | P) = Q |\text{“}\overrightarrow{R}_{\mathrm{ts}}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·242} \mathpunct{.} \supset \vdash \mathpunct{.} \overrightarrow{R}_{\mathrm{ts}}\text{‘}(Q | P) \subset Q |\text{“}\overrightarrow{R}_{\mathrm{ts}}\text{‘}P \tag{1}</mrow>
+                <!-- page 563 (PDF 615) -->
+                <mrow>\vdash \mathpunct{.} \text{*91·241} \mathpunct{.} \supset \vdash : T \in \overrightarrow{R}_{\mathrm{ts}}\text{‘}P \mathpunct{.} S = Q | T \mathpunct{.} \supset \mathpunct{.} S \in \overrightarrow{R}_{\mathrm{ts}}\text{‘}(Q | P) :</mrow>
+                <mrow>\text{[*10·11·23]} \qquad \supset \vdash : (\exists T) \mathpunct{.} T \in \overrightarrow{R}_{\mathrm{ts}}\text{‘}P \mathpunct{.} S = Q | T \mathpunct{.} \supset \mathpunct{.} S \in \overrightarrow{R}_{\mathrm{ts}}\text{‘}(Q | P) :</mrow>
+                <mrow>\text{[*37·1 . *43·1]} \qquad \supset \vdash : S \in Q |\text{“}\overrightarrow{R}_{\mathrm{ts}}\text{‘}P \mathpunct{.} \supset \mathpunct{.} S \in \overrightarrow{R}_{\mathrm{ts}}\text{‘}(Q | P) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·251 -->
+    <paragraphs xml:id="star-91-prop-91-251">
+        <title>*91·251</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}_{\mathrm{st}}\text{‘}(Q | P) = | P\text{“}\overrightarrow{R}_{\mathrm{st}}\text{‘}Q \qquad \text{[Proof as in *91·25]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·26 -->
+    <paragraphs xml:id="star-91-prop-91-26">
+        <title>*91·26</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}_{\mathrm{ts}}\text{‘}Q = Q |\text{“}\overrightarrow{R}_{\mathrm{ts}}\text{‘}I \qquad \left[\text{*91·25} \frac{I}{P}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·261 -->
+    <paragraphs xml:id="star-91-prop-91-261">
+        <title>*91·261</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}_{\mathrm{st}}\text{‘}Q = | Q\text{“}\overrightarrow{R}_{\mathrm{st}}\text{‘}I \qquad \left[\text{*91·251} \frac{I, Q}{Q, P}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·262 -->
+    <paragraphs xml:id="star-91-prop-91-262">
+        <title>*91·262</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}Q \subset C\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}_{\mathrm{ts}}\text{‘}Q = Q |\text{“}\mathrm{Potid}\text{‘}R</mrow>
+                <mrow>\left[\text{*91·25} \frac{I \upharpoonright C\text{‘}R}{P} \mathpunct{.} \text{*50·62} \mathpunct{.} (\text{*91·04})\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·263 -->
+    <paragraphs xml:id="star-91-prop-91-263">
+        <title>*91·263</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}_{\mathrm{ts}}\text{‘}(Q | R) = Q |\text{“}\mathrm{Pot}\text{‘}R \qquad \left[\text{*91·25} \frac{R}{P} \mathpunct{.} (\text{*91·03})\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·264 -->
+    <paragraphs xml:id="star-91-prop-91-264">
+        <title>*91·264</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Pot}\text{‘}R = \iota\text{‘}R \cup R |\text{“}\mathrm{Pot}\text{‘}R \qquad \left[\text{*91·22·263} \frac{R}{Q}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·27 -->
+    <paragraphs xml:id="star-91-prop-91-27">
+        <title>*91·27</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} C\text{‘}P \subset C\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·5·52} \mathpunct{.} \supset \vdash \mathpunct{.} C\text{‘}(I \upharpoonright C\text{‘}R) = C\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*22·42]} \qquad \supset \vdash \mathpunct{.} C\text{‘}(I \upharpoonright C\text{‘}R) \subset C\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*34·38} \mathpunct{.} \qquad \supset \vdash : C\text{‘}S \subset C\text{‘}R \mathpunct{.} \supset \mathpunct{.} C\text{‘}(S | R) \subset C\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·17} \frac{C\text{‘}S \subset C\text{‘}R}{\phi S} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·271 -->
+    <paragraphs xml:id="star-91-prop-91-271">
+        <title>*91·271</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}P \subset \mathrm{D}\text{‘}R \mathpunct{.} \convdom\text{‘}P \subset \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·42} \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} \convdom\text{‘}R \subset \convdom\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*34·36} \mathpunct{.} \supset \vdash : \mathrm{D}\text{‘}S \subset \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}(S | R) \subset \mathrm{D}\text{‘}R \mathpunct{.} \convdom\text{‘}(S | R) \subset \convdom\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·171} \frac{\mathrm{D}\text{‘}S \subset \mathrm{D}\text{‘}R \mathpunct{.} \convdom\text{‘}S \subset \convdom\text{‘}R}{\phi S} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·28 -->
+    <paragraphs xml:id="star-91-prop-91-28">
+        <title>*91·28</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | R \in \mathrm{Pot}\text{‘}R \qquad \text{[*91·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·281 -->
+    <paragraphs xml:id="star-91-prop-91-281">
+        <title>*91·281</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{Pot}\text{‘}R \subset \mathrm{Potid}\text{‘}R \mathpunct{.} | R\text{“}\mathrm{Potid}\text{‘}R \subset \mathrm{Potid}\text{‘}R \qquad \text{[*91·23·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·282 -->
+    <paragraphs xml:id="star-91-prop-91-282">
+        <title>*91·282</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | R \in \mathrm{Pot}\text{‘}R \qquad \text{[*91·28·281]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·283 -->
+    <paragraphs xml:id="star-91-prop-91-283">
+        <title>*91·283</title>
+        <p>
+            <md>
+                <mrow>\vdash : | R\text{“}\mathrm{Pot}\text{‘}R \subset \mathrm{Pot}\text{‘}R \qquad \text{[*91·282]}</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions show that the relative product of two powers
+            of <m>R</m> is commutative, <em>i.e.</em> (cf. <xref ref="star-91-prop-91-34" text="custom">*91·34</xref>)
+            <md>
+                <mrow>P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | Q = Q | P.</mrow>
+            </md>
+            We also have (cf. <xref ref="star-91-prop-91-341" text="custom">*91·341</xref>)
+            <md>
+                <mrow>P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | Q \in \mathrm{Potid}\text{‘}R.</mrow>
+            </md>
+        </p>
+        <!-- page 564 (PDF 616) -->
+        <p>
+            It is these propositions (as will appear in the sequel) which are the source
+            of the commutative law for the addition of finite ordinals. Ordinals in general
+            are not commutative, just as relative products in general are not commutative;
+            but owing to the fact that relative products whose factors are powers of a
+            given relation are commutative, <em>finite</em> ordinals are commutative.
+        </p>
+    </paragraphs>
+    <!-- Original: *91·3 -->
+    <paragraphs xml:id="star-91-prop-91-3">
+        <title>*91·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} R | P = P | R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·64·65} \mathpunct{.} \supset \vdash \mathpunct{.} R | I \upharpoonright C\text{‘}R = I \upharpoonright C\text{‘}R | R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*34·21} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} R | (S | R) = (R | S) | R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*34·27} \mathpunct{.} \qquad \supset \vdash : R | S = S | R \mathpunct{.} \supset \mathpunct{.} (R | S) | R = (S | R) | R \mathpunct{.}</mrow>
+                <mrow>\text{[(2)]} \qquad \supset \mathpunct{.} R | (S | R) = (S | R) | R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·17} \frac{R | S = S | R}{\phi S} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. P \in \mathrm{Potid}\text{‘}R : R | S = S | R \mathpunct{.} \supset_S \mathpunct{.} R | (S | R) = (S | R) | R : R | I \upharpoonright C\text{‘}R = I \upharpoonright C\text{‘}R | R :</mrow>
+                <mrow>\qquad \supset \mathpunct{.} R | P = P | R \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·301 -->
+    <paragraphs xml:id="star-91-prop-91-301">
+        <title>*91·301</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \overrightarrow{R}_{\mathrm{st}}\text{‘}(I \upharpoonright C\text{‘}R) \mathpunct{.} \supset \mathpunct{.} R | P = P | R \qquad \text{[Proof as in *91·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·302 -->
+    <paragraphs xml:id="star-91-prop-91-302">
+        <title>*91·302</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} | R\text{“}\mathrm{Potid}\text{‘}R = R |\text{“}\mathrm{Potid}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·3} \mathpunct{.} \text{*13·182} \mathpunct{.} \supset \vdash :. P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset : S = R | P \mathpunct{.} \equiv \mathpunct{.} S = P | R :</mrow>
+                <mrow>\text{[*43·1·101]} \qquad \supset : S (R |) P \mathpunct{.} \equiv \mathpunct{.} S (| R) P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*5·32} \mathpunct{.} \supset \vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} S (R |) P \mathpunct{.} \equiv \mathpunct{.} P \in \mathrm{Potid}\text{‘}R \mathpunct{.} S (| R) P :</mrow>
+                <mrow>\text{[*10·11·281]} \qquad \supset \vdash : (\exists P) \mathpunct{.} P \in \mathrm{Potid}\text{‘}R \mathpunct{.} S (R |) P \mathpunct{.} \equiv \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad (\exists P) \mathpunct{.} P \in \mathrm{Potid}\text{‘}R \mathpunct{.} S (| R) P :</mrow>
+                <mrow>\text{[*37·1]} \qquad \supset \vdash : S \in R |\text{“}\mathrm{Potid}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} S \in | R\text{“}\mathrm{Potid}\text{‘}R : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·303 -->
+    <paragraphs xml:id="star-91-prop-91-303">
+        <title>*91·303</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} | R\text{“}\overrightarrow{R}_{\mathrm{st}}\text{‘}(I \upharpoonright C\text{‘}R) = R |\text{“}\overrightarrow{R}_{\mathrm{st}}\text{‘}(I \upharpoonright C\text{‘}R) \qquad \text{[Proof as in *91·302]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·304 -->
+    <paragraphs xml:id="star-91-prop-91-304">
+        <title>*91·304</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} | R\text{“}\mathrm{Pot}\text{‘}R = R |\text{“}\mathrm{Pot}\text{‘}R \qquad \text{[Proof as in *91·302]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·31 -->
+    <paragraphs xml:id="star-91-prop-91-31">
+        <title>*91·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Pot}\text{‘}R = R |\text{“}\mathrm{Potid}\text{‘}R \qquad \text{[*91·24·301]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·33 -->
+    <paragraphs xml:id="star-91-prop-91-33">
+        <title>*91·33</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Potid}\text{‘}R = \overrightarrow{R}_{\mathrm{st}}\text{‘}(I \upharpoonright C\text{‘}R)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·23} \mathpunct{.} \supset \vdash \mathpunct{.} I \upharpoonright C\text{‘}R \in \mathrm{Potid}\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·3} \mathpunct{.} \qquad \supset \vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} R | P = P | R \mathpunct{.}</mrow>
+                <mrow>\text{[*91·281]} \qquad \supset \mathpunct{.} R | P \in \mathrm{Potid}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·1} \frac{\mathrm{Potid}\text{‘}R}{\mu} \mathpunct{.} \supset \vdash : PR_{\mathrm{st}} (I \upharpoonright C\text{‘}R) \mathpunct{.} \supset \mathpunct{.} P \in \mathrm{Potid}\text{‘}R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·301} \mathpunct{.} \supset \vdash : PR_{\mathrm{st}} (I \upharpoonright C\text{‘}R) \mathpunct{.} \supset \mathpunct{.} P | R = R | P \mathpunct{.}</mrow>
+                <mrow>\text{[*91·201]} \qquad \supset \mathpunct{.} (P | R) R_{\mathrm{st}} (I \upharpoonright C\text{‘}R) \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·213} \mathpunct{.} \supset \vdash \mathpunct{.} (I \upharpoonright C\text{‘}R) R_{\mathrm{st}} (I \upharpoonright C\text{‘}R) \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \text{*91·17} \mathpunct{.} \supset \vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} PR_{\mathrm{st}} (I \upharpoonright C\text{‘}R) \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (6) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 565 (PDF 617) -->
+    <!-- Original: *91·331 -->
+    <paragraphs xml:id="star-91-prop-91-331">
+        <title>*91·331</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Pot}\text{‘}R = \overrightarrow{R}_{\mathrm{st}}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·24·33} \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Pot}\text{‘}R = | R\text{“}\overrightarrow{R}_{\mathrm{st}}\text{‘}(I \upharpoonright C\text{‘}R)</mrow>
+                <mrow>\text{[*91·251 . *50·65]} \qquad = \overrightarrow{R}_{\mathrm{st}}\text{‘}R \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·34 -->
+    <!-- The first line of the demonstration begins "*50·62 . *91·27 ." with no assertion sign, -->
+    <!-- seen at 600 dpi; kept as printed. -->
+    <paragraphs xml:id="star-91-prop-91-34">
+        <title>*91·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | Q = Q | P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\text{*50·62} \mathpunct{.} \text{*91·27} \mathpunct{.} \supset \vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | (I \upharpoonright C\text{‘}R) = P</mrow>
+                <mrow>\text{[*50·63 . *91·27]} \qquad = (I \upharpoonright C\text{‘}R) | P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*34·27} \mathpunct{.} \qquad \supset \vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} P | S = S | P \mathpunct{.} \supset \mathpunct{.} P | S | R = S | P | R</mrow>
+                <mrow>\text{[*91·3]} \qquad = S | R | P \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·17} \frac{P | S = S | P}{\phi S} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This is the commutative law for the relative product of two powers of <m>R</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *91·341 -->
+    <paragraphs xml:id="star-91-prop-91-341">
+        <title>*91·341</title>
+        <p>
+            <md>
+                <mrow>\vdash : P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | Q \in \mathrm{Potid}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·62} \mathpunct{.} \text{*91·27} \mathpunct{.} \supset \vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | (I \upharpoonright C\text{‘}R) = P \mathpunct{.}</mrow>
+                <mrow>\text{[*13·12]} \qquad \supset \mathpunct{.} P | (I \upharpoonright C\text{‘}R) \in \mathrm{Potid}\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·281} \mathpunct{.} \qquad \supset \vdash : P | S \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | S | R \in \mathrm{Potid}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·17} \frac{P | S \in \mathrm{Potid}\text{‘}R}{\phi S} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·342 -->
+    <paragraphs xml:id="star-91-prop-91-342">
+        <title>*91·342</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} Q \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | Q \in \mathrm{Pot}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·28} \mathpunct{.} \qquad \supset \vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | R \in \mathrm{Pot}\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·282} \mathpunct{.} \supset \vdash : P | Q \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | Q | R \in \mathrm{Pot}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·171} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·343 -->
+    <paragraphs xml:id="star-91-prop-91-343">
+        <title>*91·343</title>
+        <p>
+            <md>
+                <mrow>\vdash : P, Q \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | Q \in \mathrm{Pot}\text{‘}R \qquad \text{[*91·342·23]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·35 -->
+    <paragraphs xml:id="star-91-prop-91-35">
+        <title>*91·35</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} I \upharpoonright C\text{‘}R \in \mathrm{Potid}\text{‘}R \qquad \text{[*91·23]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·351 -->
+    <paragraphs xml:id="star-91-prop-91-351">
+        <title>*91·351</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \in \mathrm{Pot}\text{‘}R \qquad \text{[*91·264]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·352 -->
+    <paragraphs xml:id="star-91-prop-91-352">
+        <title>*91·352</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R^2 \in \mathrm{Pot}\text{‘}R \qquad \text{[*91·282·351]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·36 -->
+    <paragraphs xml:id="star-91-prop-91-36">
+        <title>*91·36</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | R, R | P \in \mathrm{Pot}\text{‘}R \qquad \text{[*91·343·351]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·37 -->
+    <paragraphs xml:id="star-91-prop-91-37">
+        <title>*91·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \mathrm{Potid}\text{‘}R \subset \mu \mathpunct{.} \equiv : I \upharpoonright C\text{‘}R \in \mu : S \in \mathrm{Potid}\text{‘}R \mathpunct{.} S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S | R \in \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·281·35} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. I \upharpoonright C\text{‘}R \in \mu : S \in \mathrm{Potid}\text{‘}R \mathpunct{.} S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S | R \in \mu : \equiv :</mrow>
+                <mrow>I \upharpoonright C\text{‘}R \in \mathrm{Potid}\text{‘}R \mathpunct{.} I \upharpoonright C\text{‘}R \in \mu : S \in \mathrm{Potid}\text{‘}R \mathpunct{.} S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S | R \in \mathrm{Potid}\text{‘}R \mathpunct{.} S | R \in \mu :</mrow>
+                <mrow>\text{[*91·17]} \supset : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P \in \mu \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·35} \mathpunct{.} \qquad \supset \vdash : \mathrm{Potid}\text{‘}R \subset \mu \mathpunct{.} \supset \mathpunct{.} I \upharpoonright C\text{‘}R \in \mu \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·281} \mathpunct{.} \supset \vdash :. \mathrm{Potid}\text{‘}R \subset \mu \mathpunct{.} \supset : S \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset_S \mathpunct{.} S | R \in \mu :</mrow>
+                <mrow>\text{[*3·41]} \qquad \supset : S \in \mathrm{Potid}\text{‘}R \mathpunct{.} S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S | R \in \mu \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 566 (PDF 618) -->
+    <!-- Original: *91·371 -->
+    <paragraphs xml:id="star-91-prop-91-371">
+        <title>*91·371</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset_P \mathpunct{.} \phi P : \equiv :</mrow>
+                <mrow>\qquad \phi (I \upharpoonright C\text{‘}R) : S \in \mathrm{Potid}\text{‘}R \mathpunct{.} \phi S \mathpunct{.} \supset_S \mathpunct{.} \phi (S | R) \qquad \text{[*91·37]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·372 -->
+    <paragraphs xml:id="star-91-prop-91-372">
+        <title>*91·372</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \mathrm{Pot}\text{‘}R \subset \mu \mathpunct{.} \equiv : R \in \mu : S \in \mathrm{Pot}\text{‘}R \mathpunct{.} S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S | R \in \mu</mrow>
+                <mrow>\text{[Proof as in *91·37]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·373 -->
+    <paragraphs xml:id="star-91-prop-91-373">
+        <title>*91·373</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset_P \mathpunct{.} \phi P : \equiv : \phi R : S \in \mathrm{Pot}\text{‘}R \mathpunct{.} \phi S \mathpunct{.} \supset_S \mathpunct{.} \phi (S | R)</mrow>
+                <mrow>\text{[*91·372]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·41 -->
+    <paragraphs xml:id="star-91-prop-91-41">
+        <title>*91·41</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}_{\mathrm{ts}}\text{‘}(P | R) = P |\text{“}\mathrm{Pot}\text{‘}R \qquad \left[\text{*91·25} \frac{P, R}{Q, P} \mathpunct{.} (\text{*91·03})\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·411 -->
+    <paragraphs xml:id="star-91-prop-91-411">
+        <title>*91·411</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}_{\mathrm{st}}\text{‘}(R | P) = | P\text{“}\mathrm{Pot}\text{‘}R \qquad \left[\text{*91·251} \frac{R}{Q} \mathpunct{.} \text{*91·331}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·42 -->
+    <paragraphs xml:id="star-91-prop-91-42">
+        <title>*91·42</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}_{\mathrm{ts}}\text{‘}P = \iota\text{‘}P \cup P |\text{“}\mathrm{Pot}\text{‘}R \qquad \text{[*91·22·41]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·421 -->
+    <paragraphs xml:id="star-91-prop-91-421">
+        <title>*91·421</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}_{\mathrm{st}}\text{‘}P = \iota\text{‘}P \cup | P\text{“}\mathrm{Pot}\text{‘}R \qquad \text{[*91·221·411]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·43 -->
+    <paragraphs xml:id="star-91-prop-91-43">
+        <title>*91·43</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Pot}\text{‘}R \mathpunct{.} QR_{\mathrm{ts}}P \mathpunct{.} \supset \mathpunct{.} Q \in \mathrm{Pot}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·42} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : Q = P \mathpunct{.} \vee \mathpunct{.} Q \in P |\text{“}\mathrm{Pot}\text{‘}R :</mrow>
+                <mrow>\text{[*37·1 . *43·1]} \qquad \supset : Q = P \mathpunct{.} \vee \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Pot}\text{‘}R \mathpunct{.} Q = P | T :</mrow>
+                <mrow>\text{[*13·12 . *91·343]} \qquad \supset : Q \in \mathrm{Pot}\text{‘}R :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·431 -->
+    <paragraphs xml:id="star-91-prop-91-431">
+        <title>*91·431</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} QR_{\mathrm{ts}}P \mathpunct{.} \supset \mathpunct{.} Q \in \mathrm{Potid}\text{‘}R \qquad \text{[Proof as in *91·43]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·44 -->
+    <paragraphs xml:id="star-91-prop-91-44">
+        <title>*91·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset : QR_{\mathrm{ts}}P \mathpunct{.} \vee \mathpunct{.} PR_{\mathrm{ts}}Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·14} \mathpunct{.} \quad \supset \vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} PR_{\mathrm{ts}} (I \upharpoonright C\text{‘}R) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·2} \mathpunct{.} \quad \supset \vdash : QR_{\mathrm{ts}}P \mathpunct{.} \supset \mathpunct{.} (Q | R) R_{\mathrm{ts}}P \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·212} \mathpunct{.} \supset \vdash :. PR_{\mathrm{ts}}Q \mathpunct{.} \supset : P = Q \mathpunct{.} \vee \mathpunct{.} PR_{\mathrm{ts}} (Q | R) \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·212} \mathpunct{.} \supset \vdash : P = Q \mathpunct{.} \supset \mathpunct{.} QR_{\mathrm{ts}}P \mathpunct{.}</mrow>
+                <mrow>\text{[*91·2]} \qquad \supset \mathpunct{.} (Q | R) R_{\mathrm{ts}}P \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash :. PR_{\mathrm{ts}}Q \mathpunct{.} \supset : (Q | R) R_{\mathrm{ts}}P \mathpunct{.} \vee \mathpunct{.} PR_{\mathrm{ts}} (Q | R) \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (5) \mathpunct{.} \supset \vdash :. QR_{\mathrm{ts}}P \mathpunct{.} \vee \mathpunct{.} PR_{\mathrm{ts}}Q : \supset : (Q | R) R_{\mathrm{ts}}P \mathpunct{.} \vee \mathpunct{.} PR_{\mathrm{ts}} (Q | R) \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (6) \mathpunct{.} \text{*91·17} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·45 -->
+    <paragraphs xml:id="star-91-prop-91-45">
+        <title>*91·45</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset : (\exists T) : T \in \mathrm{Potid}\text{‘}R : Q = P | T \mathpunct{.} \vee \mathpunct{.} P = Q | T</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·262·27} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \overrightarrow{R}_{\mathrm{ts}}\text{‘}P = P |\text{“}\mathrm{Potid}\text{‘}R \mathpunct{.} \overrightarrow{R}_{\mathrm{ts}}\text{‘}Q = Q |\text{“}\mathrm{Potid}\text{‘}R :</mrow>
+                <mrow>\text{[*37·1 . *43·1]} \qquad \supset : QR_{\mathrm{ts}}P \mathpunct{.} \equiv \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} Q = P | T :</mrow>
+                <mrow>\qquad\qquad PR_{\mathrm{ts}}Q \mathpunct{.} \equiv \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} P = Q | T \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*91·44} \mathpunct{.} \text{*10·42} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·46 -->
+    <paragraphs xml:id="star-91-prop-91-46">
+        <title>*91·46</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset : (\exists T) : T \in \mathrm{Potid}\text{‘}R : Q = T | P \mathpunct{.} \vee \mathpunct{.} P = T | Q</mrow>
+                <mrow>\text{[*91·45·34]}</mrow>
+            </md>
+        </p>
+        <p>
+            The remainder of this number is concerned with <m>R_{\mathrm{po}}</m> and its relations
+            to <m>R_*</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *91·502 -->
+    <paragraphs xml:id="star-91-prop-91-502">
+        <title>*91·502</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathrel{\dot\subset} R_{\mathrm{po}} \qquad \text{[*91·351 . (*91·05) . *41·13]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·503 -->
+    <paragraphs xml:id="star-91-prop-91-503">
+        <title>*91·503</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R^2 \mathrel{\dot\subset} R_{\mathrm{po}} \qquad \text{[*91·352 . (*91·05) . *41·13]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 567 (PDF 619) -->
+    <!-- Original: *91·504 -->
+    <paragraphs xml:id="star-91-prop-91-504">
+        <title>*91·504</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}R_{\mathrm{po}} = \mathrm{D}\text{‘}R \mathpunct{.} \convdom\text{‘}R_{\mathrm{po}} = \convdom\text{‘}R \mathpunct{.} C\text{‘}R_{\mathrm{po}} = C\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·502} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}R \subset \mathrm{D}\text{‘}R_{\mathrm{po}} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·271} \mathpunct{.} \text{*40·43} \mathpunct{.} \supset \vdash \mathpunct{.} s\text{‘}\mathrm{D}\text{“}\mathrm{Pot}\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*41·43]} \qquad \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}R_{\mathrm{po}} \subset \mathrm{D}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \qquad \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}R = \mathrm{D}\text{‘}R_{\mathrm{po}} \tag{3}</mrow>
+                <mrow>\text{Similarly} \qquad \vdash \mathpunct{.} \convdom\text{‘}R = \convdom\text{‘}R_{\mathrm{po}} \mathpunct{.} C\text{‘}R = C\text{‘}R_{\mathrm{po}} \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <!-- The labels in parentheses after the three displayed formulae are references to the -->
+        <!-- propositions, printed beside them; written as text inside the display.           -->
+        <p>
+            The following propositions are concerned mainly with the relations of <m>R_{\mathrm{po}}</m>
+            and <m>R_*</m>. These relations are embodied in the propositions
+            <md>
+                <mrow>R_{\mathrm{po}} = R_* | R = R | R_* \quad (\text{*91·52})</mrow>
+                <mrow>R_* = I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_{\mathrm{po}} \quad (\text{*91·54})</mrow>
+                <mrow>\text{and} \qquad R_* = \dot{s}\text{‘}\mathrm{Potid}\text{‘}R \quad (\text{*91·55})</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·51 -->
+    <paragraphs xml:id="star-91-prop-91-51">
+        <title>*91·51</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}} | R = R | R_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*43·421} \mathpunct{.} (\text{*91·05}) \mathpunct{.} \supset \vdash \mathpunct{.} R_{\mathrm{po}} | R = \dot{s}\text{‘} | R\text{“}\mathrm{Pot}\text{‘}R</mrow>
+                <mrow>\text{[*91·304]} \qquad = \dot{s}\text{‘}R |\text{“}\mathrm{Pot}\text{‘}R</mrow>
+                <mrow>\text{[*43·42 . (*91·05)]} \qquad = R | R_{\mathrm{po}} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·511 -->
+    <paragraphs xml:id="star-91-prop-91-511">
+        <title>*91·511</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}} | R \mathrel{\dot\subset} R_{\mathrm{po}} \qquad \text{[*43·421 . *91·283 . *41·161]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·512 -->
+    <!-- A speck stands over the first inclusion sign of the second line of the demonstration. -->
+    <paragraphs xml:id="star-91-prop-91-512">
+        <title>*91·512</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}} \mathrel{\dot\subset} R_* | R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·32} \mathpunct{.} \supset \vdash \mathpunct{.} R \mathrel{\dot\subset} R_* | R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·16} \mathpunct{.} \supset \vdash : S \mathrel{\dot\subset} R_* | R \mathpunct{.} \supset \mathpunct{.} S \mathrel{\dot\subset} R_* \mathpunct{.}</mrow>
+                <mrow>\text{[*34·34]} \qquad \supset \mathpunct{.} S | R \mathrel{\dot\subset} R_* | R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·171} \frac{S \mathrel{\dot\subset} R_* | R}{\phi S} \mathpunct{.} \supset \vdash : P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P \mathrel{\dot\subset} R_* | R :</mrow>
+                <mrow>\text{[*41·151 . (*91·05)]} \qquad \supset \vdash \mathpunct{.} R_{\mathrm{po}} \mathrel{\dot\subset} R_* | R \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·513 -->
+    <!-- The label (2) in the last line but one has a damaged closing bracket; read as (2). -->
+    <paragraphs xml:id="star-91-prop-91-513">
+        <title>*91·513</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* \mathrel{\dot\subset} \dot{s}\text{‘}\mathrm{Potid}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·112} \frac{x (\dot{s}\text{‘}\mathrm{Potid}\text{‘}R) z}{\phi z} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. xR_*y : x (\dot{s}\text{‘}\mathrm{Potid}\text{‘}R) z \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} x (\dot{s}\text{‘}\mathrm{Potid}\text{‘}R) w :</mrow>
+                <mrow>\qquad\qquad x (\dot{s}\text{‘}\mathrm{Potid}\text{‘}R) x : \supset \mathpunct{.} x (\dot{s}\text{‘}\mathrm{Potid}\text{‘}R) y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*43·421} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} (\dot{s}\text{‘}\mathrm{Potid}\text{‘}R) | R = \dot{s}\text{‘} | R\text{“}\mathrm{Potid}\text{‘}R</mrow>
+                <mrow>\text{[*91·281 . *41·161]} \qquad \mathrel{\dot\subset} \dot{s}\text{‘}\mathrm{Potid}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*34·1 . *10·23]} \supset \vdash : x (\dot{s}\text{‘}\mathrm{Potid}\text{‘}R) z \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} x (\dot{s}\text{‘}\mathrm{Potid}\text{‘}R) w \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·13} \mathpunct{.} \qquad \supset \vdash : xR_*y \mathpunct{.} \supset \mathpunct{.} x \in C\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*50·3 . *35·101]} \qquad \supset \mathpunct{.} x (I \upharpoonright C\text{‘}R) x \mathpunct{.}</mrow>
+                <mrow>\text{[*91·35 . *41·13]} \qquad \supset \mathpunct{.} x (\dot{s}\text{‘}\mathrm{Potid}\text{‘}R) x \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*4·71·73} \mathpunct{.} \supset \vdash : \mathrm{Hp} (1) \mathpunct{.} \equiv \mathpunct{.} xR_*y \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \supset \vdash : xR_*y \mathpunct{.} \supset \mathpunct{.} x (\dot{s}\text{‘}\mathrm{Potid}\text{‘}R) y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 568 (PDF 620) -->
+    <!-- Original: *91·514 -->
+    <paragraphs xml:id="star-91-prop-91-514">
+        <title>*91·514</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* | R \mathrel{\dot\subset} R_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·513} \mathpunct{.} \supset \vdash \mathpunct{.} R_* | R \mathrel{\dot\subset} (\dot{s}\text{‘}\mathrm{Potid}\text{‘}R) | R</mrow>
+                <mrow>\text{[*43·421]} \qquad \mathrel{\dot\subset} \dot{s}\text{‘} | R\text{“}\mathrm{Potid}\text{‘}R</mrow>
+                <mrow>\text{[*91·24]} \qquad \mathrel{\dot\subset} \dot{s}\text{‘}\mathrm{Pot}\text{‘}R</mrow>
+                <mrow>\text{[(*91·05)]} \qquad \mathrel{\dot\subset} R_{\mathrm{po}} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·52 -->
+    <paragraphs xml:id="star-91-prop-91-52">
+        <title>*91·52</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}} = R_* | R = R | R_* \qquad \text{[*91·512·514 . *90·32]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·521 -->
+    <!-- In line (1) of the demonstration the page prints I ↾ C'R without a breve over R (seen at 400 dpi); as printed. -->
+    <paragraphs xml:id="star-91-prop-91-521">
+        <title>*91·521</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} \breve{P} \in \mathrm{Potid}\text{‘}\breve{R}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·15} \frac{\mathrm{Cnv}\text{“}\mu}{\mu} \mathpunct{.} \supset \vdash :: \breve{P} \in \mathrm{Potid}\text{‘}\breve{R} \mathpunct{.} \supset :.</mrow>
+                <mrow>\qquad I \upharpoonright C\text{‘}R \in \mathrm{Cnv}\text{“}\mu : S \in \mathrm{Cnv}\text{“}\mu \mathpunct{.} \supset_S \mathpunct{.} S | \breve{R} \in \mathrm{Cnv}\text{“}\mu : \supset \mathpunct{.} \breve{P} \in \mathrm{Cnv}\text{“}\mu \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*72·513·11} \mathpunct{.} \qquad \supset \vdash : \breve{P} \in \mathrm{Cnv}\text{“}\mu \mathpunct{.} \equiv \mathpunct{.} P \in \mu \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*50·5·51} \mathpunct{.} \supset \vdash : I \upharpoonright C\text{‘}R \in \mathrm{Cnv}\text{“}\mu \mathpunct{.} \equiv \mathpunct{.} I \upharpoonright C\text{‘}R \in \mu \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*31·51} \mathpunct{.} \qquad \supset \vdash :. S \in \mathrm{Cnv}\text{“}\mu \mathpunct{.} \supset_S \mathpunct{.} S | \breve{R} \in \mathrm{Cnv}\text{“}\mu : \equiv :</mrow>
+                <mrow>\qquad\qquad \breve{S} \in \mathrm{Cnv}\text{“}\mu \mathpunct{.} \supset_S \mathpunct{.} \breve{S} | \breve{R} \in \mathrm{Cnv}\text{“}\mu :</mrow>
+                <mrow>\text{[(2) . *34·2]} \qquad \equiv : S \in \mu \mathpunct{.} \supset_S \mathpunct{.} R | S \in \mu \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :: \breve{P} \in \mathrm{Potid}\text{‘}\breve{R} \mathpunct{.} \supset :. I \upharpoonright C\text{‘}R \in \mu : S \in \mu \mathpunct{.} \supset_S \mathpunct{.} R | S \in \mu : \supset \mathpunct{.} P \in \mu \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (5) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \text{*91·1·33} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : \breve{P} \in \mathrm{Potid}\text{‘}\breve{R} \mathpunct{.} \supset \mathpunct{.} P \in \mathrm{Potid}\text{‘}R \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (6) \frac{\breve{P}, \breve{R}}{P, R} \mathpunct{.} \text{*31·33} \mathpunct{.} \supset \vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{P} \in \mathrm{Potid}\text{‘}\breve{R} \tag{7}</mrow>
+                <mrow>\vdash \mathpunct{.} (6) \mathpunct{.} (7) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·522 -->
+    <paragraphs xml:id="star-91-prop-91-522">
+        <title>*91·522</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} \breve{P} \in \mathrm{Pot}\text{‘}\breve{R} \qquad \text{[Proof as in *91·521]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·53 -->
+    <paragraphs xml:id="star-91-prop-91-53">
+        <title>*91·53</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{R}_{\mathrm{po}} = (\breve{R})_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·52} \mathpunct{.} \supset \vdash \mathpunct{.} \breve{R}_{\mathrm{po}} = \breve{R} | \breve{R}_*</mrow>
+                <mrow>\text{[*90·132]} \qquad = \breve{R} | (\breve{R})_*</mrow>
+                <mrow>\text{[*91·52]} \qquad = (\breve{R})_{\mathrm{po}} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·54 -->
+    <paragraphs xml:id="star-91-prop-91-54">
+        <title>*91·54</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* = I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_{\mathrm{po}} \qquad \text{[*90·31 . *91·52]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·541 -->
+    <paragraphs xml:id="star-91-prop-91-541">
+        <title>*91·541</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* \mathbin{\dot\cap} J = R_{\mathrm{po}} \mathbin{\dot\cap} J \qquad \text{[*25·401 . (*50·02) . *35·441 . *91·54]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·542 -->
+    <paragraphs xml:id="star-91-prop-91-542">
+        <title>*91·542</title>
+        <p>
+            <md>
+                <mrow>\vdash : xR_*y \mathpunct{.} x \neq y \mathpunct{.} \equiv \mathpunct{.} xR_{\mathrm{po}}y \mathpunct{.} x \neq y \qquad \text{[*91·541 . *50·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·543 -->
+    <paragraphs xml:id="star-91-prop-91-543">
+        <title>*91·543</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_*\text{“}\beta = (\beta \cap C\text{‘}R) \cup R_{\mathrm{po}}\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·54} \mathpunct{.} \text{*37·221} \mathpunct{.} \supset \vdash \mathpunct{.} R_*\text{“}\beta = (I \upharpoonright C\text{‘}R)\text{“}\beta \cup R_{\mathrm{po}}\text{“}\beta</mrow>
+                <mrow>\text{[*50·59]} \qquad = (\beta \cap C\text{‘}R) \cup R_{\mathrm{po}}\text{“}\beta \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 569 (PDF 621) -->
+    <!-- Original: *91·544 -->
+    <paragraphs xml:id="star-91-prop-91-544">
+        <title>*91·544</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{R}_*\text{“}\beta = (\beta \cap C\text{‘}R) \cup \breve{R}_{\mathrm{po}}\text{“}\beta</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·545 -->
+    <paragraphs xml:id="star-91-prop-91-545">
+        <title>*91·545</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \subset C\text{‘}R \mathpunct{.} \supset \mathpunct{.} R_*\text{“}\beta = \beta \cup R_{\mathrm{po}}\text{“}\beta \qquad \text{[*91·543 . *22·621]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·546 -->
+    <paragraphs xml:id="star-91-prop-91-546">
+        <title>*91·546</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \subset C\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{R}_*\text{“}\beta = \beta \cup \breve{R}_{\mathrm{po}}\text{“}\beta</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·55 -->
+    <paragraphs xml:id="star-91-prop-91-55">
+        <title>*91·55</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* = \dot{s}\text{‘}\mathrm{Potid}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·23} \mathpunct{.} \supset \vdash \mathpunct{.} \dot{s}\text{‘}\mathrm{Potid}\text{‘}R = \dot{s}\text{‘}\{\iota\text{‘}(I \upharpoonright C\text{‘}R) \cup \mathrm{Pot}\text{‘}R\}</mrow>
+                <mrow>\text{[*53·17 . (*91·05)]} \qquad = I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_{\mathrm{po}}</mrow>
+                <mrow>\text{[*91·54]} \qquad = R_* \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·56 -->
+    <paragraphs xml:id="star-91-prop-91-56">
+        <title>*91·56</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}}^2 \mathrel{\dot\subset} R_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·52} \mathpunct{.} \supset \vdash \mathpunct{.} R_{\mathrm{po}}^2 = R_* | R | R_* | R</mrow>
+                <mrow>\text{[*90·16]} \qquad \mathrel{\dot\subset} R_* | R_* | R</mrow>
+                <mrow>\text{[*90·17]} \qquad \mathrel{\dot\subset} R_* | R</mrow>
+                <mrow>\text{[*91·52]} \qquad \mathrel{\dot\subset} R_{\mathrm{po}} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·561 -->
+    <paragraphs xml:id="star-91-prop-91-561">
+        <title>*91·561</title>
+        <p>
+            <md>
+                <mrow>\vdash : S \mathrel{\dot\subset} R_{\mathrm{po}} \mathpunct{.} T \mathrel{\dot\subset} R_{\mathrm{po}} \mathpunct{.} \supset \mathpunct{.} S | T \mathrel{\dot\subset} R_{\mathrm{po}} \qquad \text{[*34·34 . *91·56]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·562 -->
+    <paragraphs xml:id="star-91-prop-91-562">
+        <title>*91·562</title>
+        <p>
+            <md>
+                <mrow>\vdash : S \mathrel{\dot\subset} R_{\mathrm{po}} \mathpunct{.} \supset \mathpunct{.} S | R \mathrel{\dot\subset} R_{\mathrm{po}} \mathpunct{.} R | S \mathrel{\dot\subset} R_{\mathrm{po}} \qquad \text{[*91·561·502]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·57 -->
+    <paragraphs xml:id="star-91-prop-91-57">
+        <title>*91·57</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}} = R \mathbin{\dot\cup} R_{\mathrm{po}} | R = R \mathbin{\dot\cup} R | R_{\mathrm{po}} \qquad \text{[*90·32 . *91·52]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·571 -->
+    <paragraphs xml:id="star-91-prop-91-571">
+        <title>*91·571</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}} | R = R | R_{\mathrm{po}} \qquad \text{[*91·52]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·572 -->
+    <paragraphs xml:id="star-91-prop-91-572">
+        <title>*91·572</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}} \mathbin{\dot{-}} (R_{\mathrm{po}} | R) \mathrel{\dot\subset} R \qquad \text{[*91·57 . *22·9·43]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·573 -->
+    <paragraphs xml:id="star-91-prop-91-573">
+        <title>*91·573</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}} \mathbin{\dot{-}} (R | R_{\mathrm{po}}) \mathrel{\dot\subset} R \qquad \text{[*91·571·572]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·574 -->
+    <paragraphs xml:id="star-91-prop-91-574">
+        <title>*91·574</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* | R_{\mathrm{po}} = R_{\mathrm{po}} | R_* = R_{\mathrm{po}} = R | R_* = R_* | R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·52} \mathpunct{.} \supset \vdash \mathpunct{.} R_* | R_{\mathrm{po}} = R_* | R_* | R</mrow>
+                <mrow>\text{[*90·17]} \qquad = R_* | R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·52} \mathpunct{.} \supset \vdash \mathpunct{.} R_{\mathrm{po}} | R_* = R | R_* | R_*</mrow>
+                <mrow>\text{[*90·17]} \qquad = R | R_* \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·52} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·575 -->
+    <paragraphs xml:id="star-91-prop-91-575">
+        <title>*91·575</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}}^2 = R | R_{\mathrm{po}} = R_{\mathrm{po}} | R = R^2 | R_* = R_* | R^2 = R | R_* | R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·574·52} \mathpunct{.} \supset \vdash \mathpunct{.} R_{\mathrm{po}}^2 = R | R_{\mathrm{po}} = R_{\mathrm{po}} | R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*91·52} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·58 -->
+    <paragraphs xml:id="star-91-prop-91-58">
+        <title>*91·58</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P \mathrel{\dot\subset} R_* \qquad \text{[*91·55 . *41·13]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·581 -->
+    <paragraphs xml:id="star-91-prop-91-581">
+        <title>*91·581</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P \mathrel{\dot\subset} R_{\mathrm{po}} \qquad \text{[*41·13 . (*91·05)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·59 -->
+    <paragraphs xml:id="star-91-prop-91-59">
+        <title>*91·59</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} R_{\mathrm{po}} \mathrel{\dot\subset} S_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·18} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R_* \mathrel{\dot\subset} S_* \mathpunct{.}</mrow>
+                <mrow>\text{[*34·34]} \qquad \supset \mathpunct{.} R_* | R \mathrel{\dot\subset} S_* | S \mathpunct{.}</mrow>
+                <mrow>\text{[*91·52]} \qquad \supset \mathpunct{.} R_{\mathrm{po}} \mathrel{\dot\subset} S_{\mathrm{po}} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 570 (PDF 622) -->
+    <!-- Original: *91·6 -->
+    <!-- In line (2) of the demonstration the point after the second Pot'R is printed low, like a comma; read as a point. -->
+    <paragraphs xml:id="star-91-prop-91-6">
+        <title>*91·6</title>
+        <p>
+            <md>
+                <mrow>\vdash : Q \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{Pot}\text{‘}Q \subset \mathrm{Pot}\text{‘}R \mathpunct{.} Q_{\mathrm{po}} \mathrel{\dot\subset} R_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·171} \frac{Q,\; S \in \mathrm{Pot}\text{‘}R}{R,\; \phi S} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. P \in \mathrm{Pot}\text{‘}Q : S \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset_S \mathpunct{.} S | Q \in \mathrm{Pot}\text{‘}R : Q \in \mathrm{Pot}\text{‘}R : \supset \mathpunct{.} P \in \mathrm{Pot}\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·343} \mathpunct{.} \qquad \supset \vdash :. Q \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset : S \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset_S \mathpunct{.} S | Q \in \mathrm{Pot}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \qquad \supset \vdash : P \in \mathrm{Pot}\text{‘}Q \mathpunct{.} Q \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P \in \mathrm{Pot}\text{‘}R :</mrow>
+                <mrow>\text{[Exp . *10·11·21]} \supset \vdash : Q \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{Pot}\text{‘}Q \subset \mathrm{Pot}\text{‘}R \mathpunct{.} \tag{3}</mrow>
+                <mrow>\text{[*41·161]} \qquad \supset \mathpunct{.} Q_{\mathrm{po}} \mathrel{\dot\subset} R_{\mathrm{po}} \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·601 -->
+    <paragraphs xml:id="star-91-prop-91-601">
+        <title>*91·601</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R_{\mathrm{po}})_{\mathrm{po}} = R_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·502} \mathpunct{.} \supset \vdash \mathpunct{.} R_{\mathrm{po}} \mathrel{\dot\subset} (R_{\mathrm{po}})_{\mathrm{po}} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·171} \frac{R_{\mathrm{po}},\; S \mathrel{\dot\subset} R_{\mathrm{po}}}{R,\; \phi S} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. P \in \mathrm{Pot}\text{‘}R_{\mathrm{po}} : S \mathrel{\dot\subset} R_{\mathrm{po}} \mathpunct{.} \supset_S \mathpunct{.} S | R_{\mathrm{po}} \mathrel{\dot\subset} R_{\mathrm{po}} : R_{\mathrm{po}} \mathrel{\dot\subset} R_{\mathrm{po}} : \supset \mathpunct{.} P \mathrel{\dot\subset} R_{\mathrm{po}} \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*34·34} \mathpunct{.} \text{*91·56} \mathpunct{.} \supset \vdash : S \mathrel{\dot\subset} R_{\mathrm{po}} \mathpunct{.} \supset_S \mathpunct{.} S | R_{\mathrm{po}} \mathrel{\dot\subset} R_{\mathrm{po}} \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*23·42} \mathpunct{.} \supset \vdash : P \in \mathrm{Pot}\text{‘}R_{\mathrm{po}} \mathpunct{.} \supset \mathpunct{.} P \mathrel{\dot\subset} R_{\mathrm{po}} :</mrow>
+                <mrow>\text{[*41·151]} \qquad \supset \vdash \mathpunct{.} (R_{\mathrm{po}})_{\mathrm{po}} \mathrel{\dot\subset} R_{\mathrm{po}} \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·602 -->
+    <paragraphs xml:id="star-91-prop-91-602">
+        <title>*91·602</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R_{\mathrm{po}})_* = R_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·54} \mathpunct{.} \supset \vdash \mathpunct{.} (R_{\mathrm{po}})_* = I \upharpoonright C\text{‘}R_{\mathrm{po}} \mathbin{\dot\cup} (R_{\mathrm{po}})_{\mathrm{po}}</mrow>
+                <mrow>\text{[*91·504·601]} \qquad = I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_{\mathrm{po}}</mrow>
+                <mrow>\text{[*91·54]} \qquad = R_* \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·603 -->
+    <paragraphs xml:id="star-91-prop-91-603">
+        <title>*91·603</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R_*)_{\mathrm{po}} = R_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·52} \mathpunct{.} \supset \vdash \mathpunct{.} (R_*)_{\mathrm{po}} = (R_*)_* | R_*</mrow>
+                <mrow>\text{[*90·4]} \qquad = R_* | R_*</mrow>
+                <mrow>\text{[*90·17]} \qquad = R_* \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·62 -->
+    <paragraphs xml:id="star-91-prop-91-62">
+        <title>*91·62</title>
+        <p>
+            <md>
+                <mrow>\vdash :. xR_{\mathrm{po}}y \mathpunct{.} \equiv : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \overleftarrow{R}\text{‘}x \subset \mu \mathpunct{.} \supset_\mu \mathpunct{.} y \in \mu \qquad \text{[*91·52 . *90·36]}</mrow>
+            </md>
+        </p>
+        <p>
+            This formula should be compared with *90·1<!-- XREF: *90·1, in star-90 (star-90-prop-90-1) -->, in which an analogous
+            formula is given for <m>R_*</m>. It will be observed that here we do not require to
+            add <m>x \in C\text{‘}R</m>, for if <m>\overleftarrow{R}\text{‘}x = \Lambda</m>, the above formula leads to <m>xR_{\mathrm{po}}y \mathpunct{.} \supset \mathpunct{.} y \in \Lambda</m>, <em>i.e.</em> to
+            <m>\sim(xR_{\mathrm{po}}y)</m>. Hence <m>xR_{\mathrm{po}}y \mathpunct{.} \supset \mathpunct{.} \exists ! \overleftarrow{R}\text{‘}x</m>, <em>i.e.</em> <m>xR_{\mathrm{po}}y \mathpunct{.} \supset \mathpunct{.} x \in \mathrm{D}\text{‘}R</m>. It will be observed
+            that <m>xR_{\mathrm{po}}y</m> holds whenever <m>y</m> belongs to every hereditary class which
+            contains the immediate successors of <m>x</m>, whereas <m>xR_*y</m> holds whenever <m>y</m> belongs
+            to every hereditary class to which <m>x</m> itself belongs.
+        </p>
+    </paragraphs>
+    <!-- Original: *91·7 -->
+    <paragraphs xml:id="star-91-prop-91-7">
+        <title>*91·7</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_{\mathrm{po}}\text{“}\convdom\text{‘}R = \mathrm{D}\text{‘}R \mathpunct{.} \breve{R}_{\mathrm{po}}\text{“}\mathrm{D}\text{‘}R = \convdom\text{‘}R \qquad \text{[*91·504 . *37·25]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 571 (PDF 623) -->
+    <!-- Original: *91·71 -->
+    <paragraphs xml:id="star-91-prop-91-71">
+        <title>*91·71</title>
+        <p>
+            <md>
+                <mrow>\vdash : R\text{“}\mu \subset \mu \mathpunct{.} \equiv \mathpunct{.} R_{\mathrm{po}}\text{“}\mu \subset \mu \mathpunct{.} \equiv \mathpunct{.} R_*\text{“}\mu \subset \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·22·132} \mathpunct{.} \supset \vdash : R\text{“}\mu \subset \mu \mathpunct{.} \equiv \mathpunct{.} R_*\text{“}\mu \subset \mu \mathpunct{.} \tag{1}</mrow>
+                <mrow>\text{[*91·602]} \qquad \equiv \mathpunct{.} (R_{\mathrm{po}})_*\text{“}\mu \subset \mu \mathpunct{.}</mrow>
+                <mrow>\left[(1) \frac{R_{\mathrm{po}}}{R}\right] \qquad \equiv \mathpunct{.} R_{\mathrm{po}}\text{“}\mu \subset \mu \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·711 -->
+    <paragraphs xml:id="star-91-prop-91-711">
+        <title>*91·711</title>
+        <p>
+            <md>
+                <mrow>\vdash : R\text{“}\mu \subset \mu \mathpunct{.} \supset \mathpunct{.} R_{\mathrm{po}}\text{“}\mu = R\text{“}\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·71·52} \mathpunct{.} \text{*37·2} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R_{\mathrm{po}}\text{“}\mu \subset R\text{“}\mu \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·502} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} R\text{“}\mu \subset R_{\mathrm{po}}\text{“}\mu \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is used in the theory of minimum points in a
+            series (*205·68<!-- XREF: *205·68, in Volume II -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *91·72 -->
+    <paragraphs xml:id="star-91-prop-91-72">
+        <title>*91·72</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R\text{“}(\alpha \cup R_{\mathrm{po}}\text{“}\alpha) = R_{\mathrm{po}}\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·22·33} \mathpunct{.} \supset \vdash \mathpunct{.} R\text{“}(\alpha \cup R_{\mathrm{po}}\text{“}\alpha) = R\text{“}\alpha \cup (R | R_{\mathrm{po}})\text{“}\alpha</mrow>
+                <mrow>\text{[*37·221]} \qquad = (R \mathbin{\dot\cup} R | R_{\mathrm{po}})\text{“}\alpha</mrow>
+                <mrow>\text{[*91·57]} \qquad = R_{\mathrm{po}}\text{“}\alpha \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·721 -->
+    <paragraphs xml:id="star-91-prop-91-721">
+        <title>*91·721</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{R}\text{“}(\alpha \cup \breve{R}_{\mathrm{po}}\text{“}\alpha) = \breve{R}_{\mathrm{po}}\text{“}\alpha \qquad \left[\text{*91·72} \frac{\breve{R}}{R} \mathpunct{.} \text{*91·53}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·73 -->
+    <paragraphs xml:id="star-91-prop-91-73">
+        <title>*91·73</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} P \neq Q \mathpunct{.} \supset : (\exists T) : T \in \mathrm{Pot}\text{‘}R : Q = P | T \mathpunct{.} \vee \mathpunct{.} P = Q | T</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·45} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \supset : (\exists T) : T \in \mathrm{Potid}\text{‘}R : Q = P | T \mathpunct{.} P | T \neq P \mathpunct{.} \vee \mathpunct{.} P = Q | T \mathpunct{.} Q | T \neq Q \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·27} \mathpunct{.} \text{*50·62} \mathpunct{.} \supset \vdash : P \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | I \upharpoonright C\text{‘}R = P :</mrow>
+                <mrow>\text{[Transp]} \qquad \supset \vdash : P, T \in \mathrm{Potid}\text{‘}R \mathpunct{.} P | T \neq P \mathpunct{.} \supset \mathpunct{.} T \neq I \upharpoonright C\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \supset : (\exists T) : T \in \mathrm{Potid}\text{‘}R \mathpunct{.} T \neq I \upharpoonright C\text{‘}R : Q = P | T \mathpunct{.} \vee \mathpunct{.} P = Q | T \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·23} \mathpunct{.} \qquad \supset \vdash : T \in \mathrm{Potid}\text{‘}R \mathpunct{.} T \neq I \upharpoonright C\text{‘}R \mathpunct{.} \supset \mathpunct{.} T \in \mathrm{Pot}\text{‘}R \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·731 -->
+    <paragraphs xml:id="star-91-prop-91-731">
+        <title>*91·731</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} P \neq Q \mathpunct{.} \supset : (\exists T) : T \in \mathrm{Pot}\text{‘}R : Q = T | P \mathpunct{.} \vee \mathpunct{.} P = T | Q</mrow>
+                <mrow>\text{[*91·73·34]}</mrow>
+            </md>
+        </p>
+        <p>
+            By means of <xref ref="star-91-prop-91-73" text="custom">*91·73</xref> or <xref ref="star-91-prop-91-731" text="custom">*91·731</xref>, the powers of <m>R</m> can often be arranged in
+            a series, the rule of arrangement being that <m>P</m> comes earlier than <m>Q</m> if
+            <m>Q = P | T</m>, and later in the converse case. But we shall only get an open series
+            from this arrangement if <m>P \in \mathrm{Potid}\text{‘}R \mathpunct{.} T \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset_{P, T} \mathpunct{.} P | T \neq P</m>; otherwise
+            the powers from a certain point onwards form a cyclic series.
+        </p>
+    </paragraphs>
+    <!-- page 572 (PDF 624) -->
+    <!-- Original: *91·732 -->
+    <paragraphs xml:id="star-91-prop-91-732">
+        <title>*91·732</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} P \neq Q \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad (\exists S) : S \in \mathrm{Potid}\text{‘}R : Q = S | R | P \mathpunct{.} \vee \mathpunct{.} P = S | R | Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·731·24} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \supset : (\exists S, T) : S \in \mathrm{Potid}\text{‘}R \mathpunct{.} T = S | R : Q = T | P \mathpunct{.} \vee \mathpunct{.} P = T | Q :</mrow>
+                <mrow>\text{[*13·195]} \supset : (\exists S) : S \in \mathrm{Potid}\text{‘}R : Q = S | R | P \mathpunct{.} \vee \mathpunct{.} P = S | R | Q :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·74 -->
+    <paragraphs xml:id="star-91-prop-91-74">
+        <title>*91·74</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{R}\text{“}\overleftarrow{R}_*\text{‘}x = \overleftarrow{R}_{\mathrm{po}}\text{‘}x \mathpunct{.} R\text{“}\overrightarrow{R}_*\text{‘}x = \overrightarrow{R}_{\mathrm{po}}\text{‘}x \qquad \text{[*91·52 . *37·302]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *91·75 -->
+    <paragraphs xml:id="star-91-prop-91-75">
+        <title>*91·75</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* \mathbin{\dot\cup} \breve{R}_* = R_* \mathbin{\dot\cup} \breve{R}_{\mathrm{po}} = R_{\mathrm{po}} \mathbin{\dot\cup} \breve{R}_* = R_{\mathrm{po}} \mathbin{\dot\cup} I \upharpoonright C\text{‘}R \mathbin{\dot\cup} \breve{R}_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·5·51} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} \mathrm{Cnv}\text{‘}(I \upharpoonright C\text{‘}R) = I \upharpoonright C\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*91·54]} \qquad \supset \vdash \mathpunct{.} \breve{R}_* = I \upharpoonright C\text{‘}R \mathbin{\dot\cup} \breve{R}_{\mathrm{po}} \mathpunct{.} \tag{1}</mrow>
+                <mrow>\text{[*91·54 . *23·56]} \supset \vdash \mathpunct{.} R_* \mathbin{\dot\cup} \breve{R}_* = R_{\mathrm{po}} \mathbin{\dot\cup} I \upharpoonright C\text{‘}R \mathbin{\dot\cup} \breve{R}_{\mathrm{po}} \tag{2}</mrow>
+                <mrow>\text{[*91·54]} \qquad = R_* \mathbin{\dot\cup} \breve{R}_{\mathrm{po}} \tag{3}</mrow>
+                <mrow>\text{[(1)]} \qquad = R_{\mathrm{po}} \mathbin{\dot\cup} \breve{R}_* \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
 </chapter>
