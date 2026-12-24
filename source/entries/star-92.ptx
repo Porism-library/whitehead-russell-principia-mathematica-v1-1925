@@ -1,8 +1,659 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *92. Powers of One-Many and Many-One Relations -->
 <chapter xml:id="star-92" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*92. POWERS OF ONE-MANY AND MANY-ONE RELATIONS"; the star -->
+    <!-- number is the chapter's label. -->
     <title>Powers of One-Many and Many-One Relations</title>
-    <p>
-        Not yet transcribed (printed pages 573-578).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *90 and *91:       -->
+    <!-- R_* the ancestral relation, R_{\mathrm{po}}, \mathrm{Pot}, \mathrm{Potid}, \mathrm{Cnv};    -->
+    <!-- the dotted inclusion \mathrel{\dot\subset} and union \mathbin{\dot\cup} of relations, the -->
+    <!-- plain \cup between classes (Potid'R and Potid'R-breve); \dot{s} the sum of a class of     -->
+    <!-- relations; R \upharpoonright \beta and \alpha \upharpoonleft R the limited relations.     -->
+    <!-- Each numbered proposition is a titled paragraphs element with the printed star number as -->
+    <!-- its title and an xml:id star-92-prop-92-NNN; PreTeXt numbers none.  Propositions restated -->
+    <!-- in the Summary are plain paragraphs, their printed number an xref to the proposition.    -->
+    <!-- The labels (1), (2), ... of the demonstrations are hand tags; references in square       -->
+    <!-- brackets inside demonstrations are text.                                                -->
+
+    <!-- page 573 (PDF 625) -->
+    <!-- Original: unnumbered italic heading "Summary of *92.", running to the rule on page 573 -->
+    <paragraphs xml:id="star-92-summary">
+        <title>Summary of *92</title>
+        <p>
+            If <m>R \in \mathrm{Cls} \rightarrow 1</m>, it follows that, starting from a given term <m>x</m>, there is only
+            one series of terms <m>x_1, x_2, x_3, \ldots</m> such that
+            <md>
+                <mrow>xRx_1 \mathpunct{.} x_1Rx_2 \mathpunct{.} x_2Rx_3 \mathpunct{.} \ldots.</mrow>
+            </md>
+            Thus for example the relation of son to father is a <m>\mathrm{Cls} \rightarrow 1</m>; and starting
+            from a given man, the series of ancestors in the direct male line (which is the
+            above series <m>x_1, x_2, x_3, \ldots</m>) is unique and determinate. A result of this property
+            of many-one relations is that if, starting from a term <m>y</m>, we go backwards a
+            certain number of steps to a term <m>x</m>, and then forward a greater number of
+            steps to a term <m>z</m>, we must pass through <m>y</m> in going from <m>x</m> to <m>z</m>; while if the
+            number of steps from <m>x</m> to <m>z</m> is less than that from <m>x</m> to <m>y</m>, <m>z</m> must lie on the
+            road from <m>x</m> to <m>y</m>. These facts are expressed by the proposition:
+            <md>
+                <mrow>R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \breve{R}_* | R_* \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_*.</mrow>
+            </md>
+        </p>
+        <p>
+            In the present number, we have to establish various propositions of this
+            kind.
+        </p>
+        <p>
+            We prove in this number various propositions which are used in the discussion
+            of <q>families</q> in <xref ref="star-96" text="custom">*96</xref> and <xref ref="star-97" text="custom">*97</xref>, and some which are used in the theory
+            of finite and infinite. But on the whole the propositions of this number are
+            not much used. The most important of them are the following:
+        </p>
+        <!-- Original: *92·11, stated in the summary -->
+        <p>
+            <xref ref="star-92-prop-92-11" text="custom">*92·11</xref>.
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R_{\mathrm{po}} | \breve{R} \mathrel{\dot\subset} R_* \mathpunct{.} R_{\mathrm{po}} | \breve{R} = R_* \upharpoonright \mathrm{D}\text{‘}R</mrow>
+            </md>
+            with a similar proposition (<xref ref="star-92-prop-92-111" text="custom">*92·111</xref>) for <m>\mathrm{Cls} \rightarrow 1</m>.
+        </p>
+        <!-- Original: *92·132, stated in the summary -->
+        <p>
+            <xref ref="star-92-prop-92-132" text="custom">*92·132</xref>.
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} Q, T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} Q | T | \breve{Q} \mathrel{\dot\subset} T</mrow>
+            </md>
+            with a similar proposition (<xref ref="star-92-prop-92-133" text="custom">*92·133</xref>) for <m>\mathrm{Cls} \rightarrow 1</m>.
+        </p>
+        <!-- Original: *92·14, stated in the summary -->
+        <p>
+            <xref ref="star-92-prop-92-14" text="custom">*92·14</xref>.
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} Q \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}Q = \mathrm{D}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            On this proposition, compare the remarks on *91·271<!-- XREF: star-91-prop-91-271, as restated in the Summary of *91 (star-91-summary) --> in the introduction
+            to <xref ref="star-91" text="custom">*91</xref>. If <m>R</m> is a serial relation, <m>\convdom\text{‘}R \subset \mathrm{D}\text{‘}R</m> is the condition that the series
+            may have no last term.
+        </p>
+        <!-- Original: *92·31, stated in the summary -->
+        <p>
+            <xref ref="star-92-prop-92-31" text="custom">*92·31</xref>.
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R_* | \breve{R}_* = R_* \mathbin{\dot\cup} \breve{R}_*</mrow>
+            </md>
+        </p>
+        <!-- Original: *92·311, stated in the summary -->
+        <p>
+            <xref ref="star-92-prop-92-311" text="custom">*92·311</xref>.
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \breve{R}_* | R_* = R_* \mathbin{\dot\cup} \breve{R}_*</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule ending the summary -->
+    <!-- Original: *92·1 -->
+    <paragraphs xml:id="star-92-prop-92-1">
+        <title>*92·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \mathrm{Potid}\text{‘}R \subset 1 \rightarrow \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*72·17} \mathpunct{.} \text{*71·26} \mathpunct{.} \supset \vdash \mathpunct{.} I \upharpoonright C\text{‘}R \in 1 \rightarrow \mathrm{Cls} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*71·25} \mathpunct{.} \qquad \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} S | R \in 1 \rightarrow \mathrm{Cls} \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·17} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 574 (PDF 626) -->
+    <!-- Original: *92·101 -->
+    <paragraphs xml:id="star-92-prop-92-101">
+        <title>*92·101</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \mathrm{Potid}\text{‘}R \subset \mathrm{Cls} \rightarrow 1 \qquad \text{[Proof as in *92·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·102 -->
+    <paragraphs xml:id="star-92-prop-92-102">
+        <title>*92·102</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \mathrm{Potid}\text{‘}R \subset 1 \rightarrow 1 \qquad \text{[Proof as in *92·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·11 -->
+    <paragraphs xml:id="star-92-prop-92-11">
+        <title>*92·11</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R_{\mathrm{po}} | \breve{R} \mathrel{\dot\subset} R_* \mathpunct{.} R_{\mathrm{po}} | \breve{R} = R_* \upharpoonright \mathrm{D}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·52} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} R_{\mathrm{po}} | \breve{R} = R_* | R | \breve{R} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*71·19} \mathpunct{.} \qquad \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R | \breve{R} = I \upharpoonright \mathrm{D}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*50·6} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R_{\mathrm{po}} | \breve{R} = R_* \upharpoonright \mathrm{D}\text{‘}R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*35·441} \mathpunct{.} \quad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·111 -->
+    <paragraphs xml:id="star-92-prop-92-111">
+        <title>*92·111</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \breve{R} | R_{\mathrm{po}} \mathrel{\dot\subset} R_* \mathpunct{.} \breve{R} | R_{\mathrm{po}} = (\convdom\text{‘}R) \upharpoonleft R_*</mrow>
+            </md>
+            [Proof as in <xref ref="star-92-prop-92-11" text="custom">*92·11</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *92·112 -->
+    <paragraphs xml:id="star-92-prop-92-112">
+        <title>*92·112</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R | R_{\mathrm{po}} | \breve{R} = R_{\mathrm{po}} \upharpoonright \mathrm{D}\text{‘}R \qquad \text{[*92·11 . *91·52]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·113 -->
+    <paragraphs xml:id="star-92-prop-92-113">
+        <title>*92·113</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \breve{R} | R_{\mathrm{po}} | R = (\convdom\text{‘}R) \upharpoonleft R_{\mathrm{po}} \qquad \text{[*92·111 . *91·52]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·12 -->
+    <paragraphs xml:id="star-92-prop-92-12">
+        <title>*92·12</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} R_{\mathrm{po}} | \breve{R} = R_* \qquad \text{[*92·11 . *35·66]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·121 -->
+    <paragraphs xml:id="star-92-prop-92-121">
+        <title>*92·121</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \mathrm{D}\text{‘}R \subset \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{R} | R_{\mathrm{po}} = R_* \qquad \text{[*92·111 . *35·63]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·13 -->
+    <paragraphs xml:id="star-92-prop-92-13">
+        <title>*92·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} Q, T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} T | Q | \breve{Q} = T \upharpoonright \mathrm{D}\text{‘}Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*92·1} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} Q \in 1 \rightarrow \mathrm{Cls} \mathpunct{.}</mrow>
+                <mrow>\text{[*71·19]} \qquad \supset \mathpunct{.} Q | \breve{Q} = I \upharpoonright \mathrm{D}\text{‘}Q \mathpunct{.}</mrow>
+                <mrow>\text{[*50·6]} \qquad \supset \mathpunct{.} T | Q | \breve{Q} = T \upharpoonright \mathrm{D}\text{‘}Q : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·131 -->
+    <paragraphs xml:id="star-92-prop-92-131">
+        <title>*92·131</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} Q, T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{Q} | Q | T = (\convdom\text{‘}Q) \upharpoonleft T</mrow>
+            </md>
+        </p>
+        <p>
+            In this number, when proofs have been given for <m>R \in 1 \rightarrow \mathrm{Cls}</m>, we shall omit
+            the proofs of corresponding propositions for <m>R \in \mathrm{Cls} \rightarrow 1</m>, as these are always
+            exactly analogous to the proofs for <m>R \in 1 \rightarrow \mathrm{Cls}</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *92·132 -->
+    <paragraphs xml:id="star-92-prop-92-132">
+        <title>*92·132</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} Q, T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} Q | T | \breve{Q} \mathrel{\dot\subset} T \qquad \text{[*92·13 . *91·34]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·133 -->
+    <paragraphs xml:id="star-92-prop-92-133">
+        <title>*92·133</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} Q, T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{Q} | T | Q \mathrel{\dot\subset} T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·14 -->
+    <paragraphs xml:id="star-92-prop-92-14">
+        <title>*92·14</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} Q \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}Q = \mathrm{D}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·271} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \convdom\text{‘}Q \subset \mathrm{D}\text{‘}R :</mrow>
+                <mrow>\text{[*37·321]} \qquad \supset : \mathrm{D}\text{‘}(Q | R) = \mathrm{D}\text{‘}Q :</mrow>
+                <mrow>\text{[*13·182]} \qquad \supset : \mathrm{D}\text{‘}Q = \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}(Q | R) = \mathrm{D}\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*13·15} \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}R = \mathrm{D}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·171} \frac{\mathrm{D}\text{‘}S = \mathrm{D}\text{‘}R}{\phi S} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·141 -->
+    <paragraphs xml:id="star-92-prop-92-141">
+        <title>*92·141</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \subset \convdom\text{‘}R \mathpunct{.} Q \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}Q = \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 575 (PDF 627) -->
+    <!-- Original: *92·142 -->
+    <paragraphs xml:id="star-92-prop-92-142">
+        <title>*92·142</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}Q = \mathrm{D}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·5·52} \mathpunct{.} \supset \vdash : Q = I \upharpoonright C\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}Q = C\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*33·181} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} C\text{‘}R = \mathrm{D}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \quad \supset \vdash : \mathrm{Hp} \mathpunct{.} Q = I \upharpoonright C\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}Q = \mathrm{D}\text{‘}R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·23} \mathpunct{.} \quad \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : Q = I \upharpoonright C\text{‘}R \mathpunct{.} \vee \mathpunct{.} Q \in \mathrm{Pot}\text{‘}R \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \text{*92·14} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·143 -->
+    <paragraphs xml:id="star-92-prop-92-143">
+        <title>*92·143</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \subset \convdom\text{‘}R \mathpunct{.} Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}Q = \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·144 -->
+    <paragraphs xml:id="star-92-prop-92-144">
+        <title>*92·144</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}Q \subset \mathrm{D}\text{‘}R \mathpunct{.} \convdom\text{‘}Q \subset \mathrm{D}\text{‘}Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·271} \mathpunct{.} \qquad \supset \vdash : \mathrm{Hp} \mathpunct{.} Q \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}Q \subset \mathrm{D}\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*50·5·52} \mathpunct{.} \qquad \supset \vdash : Q = I \upharpoonright C\text{‘}R \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}Q = C\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*33·181} \mathpunct{.} \qquad \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} C\text{‘}R = \mathrm{D}\text{‘}R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*23·42} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} Q = I \upharpoonright C\text{‘}R \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}Q \subset \mathrm{D}\text{‘}R \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·23} \mathpunct{.} \qquad \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : Q = I \upharpoonright C\text{‘}R \mathpunct{.} \vee \mathpunct{.} Q \in \mathrm{Pot}\text{‘}R \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \text{*92·142} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·145 -->
+    <paragraphs xml:id="star-92-prop-92-145">
+        <title>*92·145</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \subset \convdom\text{‘}R \mathpunct{.} Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}Q \subset \convdom\text{‘}R \mathpunct{.} \mathrm{D}\text{‘}Q \subset \convdom\text{‘}Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·146 -->
+    <paragraphs xml:id="star-92-prop-92-146">
+        <title>*92·146</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} Q, T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} T \upharpoonright \mathrm{D}\text{‘}Q = T</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*92·142·144} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}Q = \mathrm{D}\text{‘}R \mathpunct{.} \convdom\text{‘}T \subset \mathrm{D}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*13·13]} \qquad \supset \mathpunct{.} \convdom\text{‘}T \subset \mathrm{D}\text{‘}Q \mathpunct{.}</mrow>
+                <mrow>\text{[*35·66]} \qquad \supset \mathpunct{.} T \upharpoonright \mathrm{D}\text{‘}Q = T : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·147 -->
+    <paragraphs xml:id="star-92-prop-92-147">
+        <title>*92·147</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \subset \convdom\text{‘}R \mathpunct{.} Q, T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} (\convdom\text{‘}Q) \upharpoonleft T = T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·15 -->
+    <paragraphs xml:id="star-92-prop-92-15">
+        <title>*92·15</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} Q, T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} T | Q | \breve{Q} = T</mrow>
+            </md>
+            [<xref ref="star-92-prop-92-13" text="custom">*92·13</xref><xref ref="star-92-prop-92-146" text="custom">·146</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *92·151 -->
+    <paragraphs xml:id="star-92-prop-92-151">
+        <title>*92·151</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \mathrm{D}\text{‘}R \subset \convdom\text{‘}R \mathpunct{.} Q, T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{Q} | Q | T = T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·152 -->
+    <paragraphs xml:id="star-92-prop-92-152">
+        <title>*92·152</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} Q, T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} Q | T | \breve{Q} = T</mrow>
+            </md>
+            [<xref ref="star-92-prop-92-15" text="custom">*92·15</xref> . *91·34<!-- XREF: star-91-prop-91-34 -->]
+        </p>
+    </paragraphs>
+    <!-- Original: *92·153 -->
+    <paragraphs xml:id="star-92-prop-92-153">
+        <title>*92·153</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \mathrm{D}\text{‘}R \subset \convdom\text{‘}R \mathpunct{.} Q, T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{Q} | T | Q = T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·16 -->
+    <paragraphs xml:id="star-92-prop-92-16">
+        <title>*92·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad (\exists T) : T \in \mathrm{Potid}\text{‘}R : P | \breve{Q} = T \upharpoonright \mathrm{D}\text{‘}Q \mathpunct{.} \vee \mathpunct{.} P | \breve{Q} = \mathrm{Cnv}\text{‘}(T \upharpoonright \mathrm{D}\text{‘}P)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·46} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : (\exists T) : T \in \mathrm{Potid}\text{‘}R : Q = T | P \mathpunct{.} \vee \mathpunct{.} P = T | Q \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*92·13} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} P = T | Q \mathpunct{.} \supset \mathpunct{.} P | \breve{Q} = T \upharpoonright \mathrm{D}\text{‘}Q \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*92·13} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} Q = T | P \mathpunct{.} \supset \mathpunct{.} Q | \breve{P} = T \upharpoonright \mathrm{D}\text{‘}P \mathpunct{.}</mrow>
+                <mrow>\text{[*34·2]} \qquad \supset \mathpunct{.} P | \breve{Q} = \mathrm{Cnv}\text{‘}(T \upharpoonright \mathrm{D}\text{‘}P) \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 576 (PDF 628) -->
+    <!-- Original: *92·161 -->
+    <!-- As printed (seen at 600 dpi): the breve stands over the R of "Potid'R" in the second line, -->
+    <!-- and none over the Q of "Q | P" that follows it. -->
+    <paragraphs xml:id="star-92-prop-92-161">
+        <title>*92·161</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad (\exists T) : T \in \mathrm{Potid}\text{‘}\breve{R} : Q | P = (\convdom\text{‘}Q) \upharpoonleft T \mathpunct{.} \vee \mathpunct{.} \breve{Q} | P = \mathrm{Cnv}\text{‘}\{(\convdom\text{‘}P) \upharpoonleft T\}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·17 -->
+    <paragraphs xml:id="star-92-prop-92-17">
+        <title>*92·17</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} P | \breve{Q} \mathrel{\dot\subset} T \mathbin{\dot\cup} \breve{T}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·441} \mathpunct{.} \quad \supset \vdash : P | \breve{Q} = T \upharpoonright \mathrm{D}\text{‘}Q \mathpunct{.} \supset \mathpunct{.} P | \breve{Q} \mathrel{\dot\subset} T \mathpunct{.}</mrow>
+                <mrow>\text{[*23·58]} \qquad \supset \mathpunct{.} P | \breve{Q} \mathrel{\dot\subset} T \mathbin{\dot\cup} \breve{T} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·52·44} \mathpunct{.} \supset \vdash : P | \breve{Q} = \mathrm{Cnv}\text{‘}(T \upharpoonright \mathrm{D}\text{‘}P) \mathpunct{.} \supset \mathpunct{.} P | \breve{Q} \mathrel{\dot\subset} \breve{T} \mathpunct{.}</mrow>
+                <mrow>\text{[*23·58]} \qquad \supset \mathpunct{.} P | \breve{Q} \mathrel{\dot\subset} T \mathbin{\dot\cup} \breve{T} \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*92·16} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·171 -->
+    <paragraphs xml:id="star-92-prop-92-171">
+        <title>*92·171</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \breve{Q} | P \mathrel{\dot\subset} T \mathbin{\dot\cup} \breve{T}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·18 -->
+    <paragraphs xml:id="star-92-prop-92-18">
+        <title>*92·18</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad P | \breve{Q} \in \mathrm{Potid}\text{‘}R \cup \mathrm{Potid}\text{‘}\breve{R}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*92·16·146} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \supset : (\exists T) : T \in \mathrm{Potid}\text{‘}R : P | \breve{Q} = T \mathpunct{.} \vee \mathpunct{.} P | \breve{Q} = \breve{T} :</mrow>
+                <mrow>\text{[*10·42]} \supset : (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} P | \breve{Q} = T \mathpunct{.} \vee \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} P | \breve{Q} = \breve{T} :</mrow>
+                <mrow>\text{[*91·521]} \supset : (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} P | \breve{Q} = T \mathpunct{.} \vee \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}\breve{R} \mathpunct{.} P | \breve{Q} = T :</mrow>
+                <mrow>\text{[*13·195]} \supset : P | \breve{Q} \in \mathrm{Potid}\text{‘}R \mathpunct{.} \vee \mathpunct{.} P | \breve{Q} \in \mathrm{Potid}\text{‘}\breve{R} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·181 -->
+    <paragraphs xml:id="star-92-prop-92-181">
+        <title>*92·181</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \mathrm{D}\text{‘}R \subset \convdom\text{‘}R \mathpunct{.} P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad \breve{Q} | P \in \mathrm{Potid}\text{‘}R \cup \mathrm{Potid}\text{‘}\breve{R}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·19 -->
+    <paragraphs xml:id="star-92-prop-92-19">
+        <title>*92·19</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad\qquad P | \breve{Q} \in \mathrm{Potid}\text{‘}R \mathpunct{.} \vee \mathpunct{.} Q | \breve{P} \in \mathrm{Potid}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*92·18} \mathpunct{.} \qquad \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : P | \breve{Q} \in \mathrm{Potid}\text{‘}R \mathpunct{.} \vee \mathpunct{.} P | \breve{Q} \in \mathrm{Potid}\text{‘}\breve{R} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·521} \mathpunct{.} \text{*34·2} \mathpunct{.} \supset \vdash : P | \breve{Q} \in \mathrm{Potid}\text{‘}\breve{R} \mathpunct{.} \equiv \mathpunct{.} Q | \breve{P} \in \mathrm{Potid}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·191 -->
+    <paragraphs xml:id="star-92-prop-92-191">
+        <title>*92·191</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \mathrm{D}\text{‘}R \subset \convdom\text{‘}R \mathpunct{.} P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad\qquad \breve{P} | Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \vee \mathpunct{.} \breve{Q} | P \in \mathrm{Potid}\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·3 -->
+    <paragraphs xml:id="star-92-prop-92-3">
+        <title>*92·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} P | \breve{Q} \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·58} \mathpunct{.} \supset \vdash : T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} T \mathbin{\dot\cup} \breve{T} \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* :</mrow>
+                <mrow>\text{[*23·44]} \qquad \supset \vdash : T \in \mathrm{Potid}\text{‘}R \mathpunct{.} P | \breve{Q} \mathrel{\dot\subset} T \mathbin{\dot\cup} \breve{T} \mathpunct{.} \supset \mathpunct{.} P | \breve{Q} \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* :</mrow>
+                <mrow>\text{[*10·11·23]} \supset \vdash : (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} P | \breve{Q} \mathrel{\dot\subset} T \mathbin{\dot\cup} \breve{T} \mathpunct{.} \supset \mathpunct{.} P | \breve{Q} \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*92·17} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 577 (PDF 629) -->
+    <!-- Original: *92·301 -->
+    <paragraphs xml:id="star-92-prop-92-301">
+        <title>*92·301</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{P} | Q \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_*</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·31 -->
+    <paragraphs xml:id="star-92-prop-92-31">
+        <title>*92·31</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R_* | \breve{R}_* = R_* \mathbin{\dot\cup} \breve{R}_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·14} \mathpunct{.} \text{*50·64} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} R_* = R_* | I \upharpoonright C\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·15·132} \mathpunct{.} \text{*33·22} \mathpunct{.} \supset \vdash \mathpunct{.} I \upharpoonright C\text{‘}R \mathrel{\dot\subset} \breve{R}_* \mathpunct{.}</mrow>
+                <mrow>\text{[*34·34]} \qquad \supset \vdash \mathpunct{.} R_* | I \upharpoonright C\text{‘}R \mathrel{\dot\subset} R_* | \breve{R}_* \mathpunct{.}</mrow>
+                <mrow>\text{[(1)]} \qquad \supset \vdash \mathpunct{.} R_* \mathrel{\dot\subset} R_* | \breve{R}_* \tag{2}</mrow>
+                <mrow>\text{Similarly} \qquad \vdash \mathpunct{.} \breve{R}_* \mathrel{\dot\subset} R_* | \breve{R}_* \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·55} \mathpunct{.} \text{*90·132} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} R_* | \breve{R}_* = \dot{s}\text{‘}\mathrm{Potid}\text{‘}R | \dot{s}\text{‘}\mathrm{Potid}\text{‘}\breve{R}</mrow>
+                <mrow>\text{[*41·51]} \qquad = \dot{s}\text{‘}\hat{T}\{(\exists P, Q) \mathpunct{.} P \in \mathrm{Potid}\text{‘}R \mathpunct{.} Q \in \mathrm{Potid}\text{‘}\breve{R} \mathpunct{.} T = P | Q\}</mrow>
+                <mrow>\text{[*91·521]} \qquad = \dot{s}\text{‘}\hat{T}\{(\exists P, Q) \mathpunct{.} P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} T = P | \breve{Q}\} \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*92·3} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : (\exists P, Q) \mathpunct{.} P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} T = P | \breve{Q} \mathpunct{.} \supset_T \mathpunct{.} T \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* :</mrow>
+                <mrow>\text{[*41·151]} \qquad \supset : \dot{s}\text{‘}\hat{T}\{(\exists P, Q) \mathpunct{.} P, Q \in \mathrm{Potid}\text{‘}R \mathpunct{.} T = P | \breve{Q}\} \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R_* | \breve{R}_* \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (6) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·311 -->
+    <paragraphs xml:id="star-92-prop-92-311">
+        <title>*92·311</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \breve{R}_* | R_* = R_* \mathbin{\dot\cup} \breve{R}_*</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·312 -->
+    <paragraphs xml:id="star-92-prop-92-312">
+        <title>*92·312</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} R_* | \breve{R}_* = \breve{R}_* | R_* = R_* \mathbin{\dot\cup} \breve{R}_* \qquad \text{[*92·31·311]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·32 -->
+    <paragraphs xml:id="star-92-prop-92-32">
+        <title>*92·32</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} (R_* \mathbin{\dot\cup} \breve{R}_*) | (R \mathbin{\dot\cup} \breve{R}) \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·25·26} \mathpunct{.} \quad \supset \vdash \mathpunct{.} (R_* \mathbin{\dot\cup} \breve{R}_*) | (R \mathbin{\dot\cup} \breve{R}) = R_* | R \mathbin{\dot\cup} R_* | \breve{R} \mathbin{\dot\cup} \breve{R}_* | R \mathbin{\dot\cup} \breve{R}_* | \breve{R} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·16·132} \mathpunct{.} \quad \supset \vdash \mathpunct{.} R_* | R \mathrel{\dot\subset} R_* \mathpunct{.} \breve{R}_* | \breve{R} \mathrel{\dot\subset} \breve{R}_* \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·151} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} R_* | \breve{R} \mathrel{\dot\subset} R_* | \breve{R}_* \mathpunct{.} \breve{R}_* | R \mathrel{\dot\subset} \breve{R}_* | R_* \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*92·312} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R_* | \breve{R} \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* \mathpunct{.} \breve{R}_* | R \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·33 -->
+    <paragraphs xml:id="star-92-prop-92-33">
+        <title>*92·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} (R \mathbin{\dot\cup} \breve{R})_* = R_* \mathbin{\dot\cup} \breve{R}_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·18} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} R_* \mathrel{\dot\subset} (R \mathbin{\dot\cup} \breve{R})_* \mathpunct{.} \breve{R}_* \mathrel{\dot\subset} (R \mathbin{\dot\cup} \breve{R})_* \mathpunct{.}</mrow>
+                <mrow>\text{[*23·59]} \qquad \supset \vdash \mathpunct{.} R_* \mathbin{\dot\cup} \breve{R}_* \mathrel{\dot\subset} (R \mathbin{\dot\cup} \breve{R})_* \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*33·272} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} I \upharpoonright C\text{‘}(R \mathbin{\dot\cup} \breve{R}) = I \upharpoonright C\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*90·15 . *23·58]} \qquad \supset \vdash \mathpunct{.} I \upharpoonright C\text{‘}(R \mathbin{\dot\cup} \breve{R}) \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*92·32} \mathpunct{.} \text{*34·34} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : S \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* \mathpunct{.} \supset \mathpunct{.} S | (R \mathbin{\dot\cup} \breve{R}) \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* \tag{3}</mrow>
+                <!-- page 578 (PDF 630) -->
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*91·17} \frac{R \mathbin{\dot\cup} \breve{R},\; S \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_*}{R, \qquad\quad \phi S} \mathpunct{.} \supset</mrow>
+                <mrow>\qquad\qquad \vdash :. \mathrm{Hp} \mathpunct{.} \supset : P \in \mathrm{Potid}\text{‘}(R \mathbin{\dot\cup} \breve{R}) \mathpunct{.} \supset_P \mathpunct{.} P \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* :</mrow>
+                <mrow>\text{[*41·151]} \qquad \supset : \dot{s}\text{‘}\mathrm{Potid}\text{‘}(R \mathbin{\dot\cup} \breve{R}) \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* :</mrow>
+                <mrow>\text{[*91·55]} \qquad \supset : (R \mathbin{\dot\cup} \breve{R})_* \mathrel{\dot\subset} R_* \mathbin{\dot\cup} \breve{R}_* \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *92·34 -->
+    <paragraphs xml:id="star-92-prop-92-34">
+        <title>*92·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} (R \mathbin{\dot\cup} \breve{R})_{\mathrm{po}} = R_* \mathbin{\dot\cup} \breve{R}_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*92·33} \mathpunct{.} \text{*91·52} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad (R \mathbin{\dot\cup} \breve{R})_{\mathrm{po}} = (R_* \mathbin{\dot\cup} \breve{R}_*) | (R \mathbin{\dot\cup} \breve{R})</mrow>
+                <mrow>\text{[*34·25·26]} \qquad = R_* | R \mathbin{\dot\cup} \breve{R}_* | R \mathbin{\dot\cup} R_* | \breve{R} \mathbin{\dot\cup} \breve{R}_* | \breve{R}</mrow>
+                <mrow>\text{[*91·52·54·57]} \qquad = R_{\mathrm{po}} \mathbin{\dot\cup} (I \upharpoonright C\text{‘}R \mathbin{\dot\cup} \breve{R} \mathbin{\dot\cup} \breve{R}_* | \breve{R}) | R \mathbin{\dot\cup} (I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R \mathbin{\dot\cup} R_* | R) | \breve{R} \mathbin{\dot\cup} \breve{R}_{\mathrm{po}}</mrow>
+                <mrow>\text{[*50·65 . *71·192 . *72·59·591]}</mrow>
+                <mrow>\qquad = R_{\mathrm{po}} \mathbin{\dot\cup} R \mathbin{\dot\cup} I \upharpoonright \convdom\text{‘}R \mathbin{\dot\cup} \breve{R}_* \upharpoonright \convdom\text{‘}R \mathbin{\dot\cup} \breve{R} \mathbin{\dot\cup} I \upharpoonright \mathrm{D}\text{‘}R \mathbin{\dot\cup} R_* \upharpoonright \mathrm{D}\text{‘}R \mathbin{\dot\cup} \breve{R}_{\mathrm{po}}</mrow>
+                <mrow>\text{[*35·412 . *91·502]}</mrow>
+                <mrow>\qquad = R_{\mathrm{po}} \mathbin{\dot\cup} I \upharpoonright C\text{‘}R \mathbin{\dot\cup} \breve{R}_* \upharpoonright \convdom\text{‘}R \mathbin{\dot\cup} R_* \upharpoonright \mathrm{D}\text{‘}R \mathbin{\dot\cup} \breve{R}_{\mathrm{po}}</mrow>
+                <mrow>\text{[*91·75]} \qquad = R_* \mathbin{\dot\cup} \breve{R}_* \mathbin{\dot\cup} \breve{R}_* \upharpoonright \convdom\text{‘}R \mathbin{\dot\cup} R_* \upharpoonright \mathrm{D}\text{‘}R</mrow>
+                <mrow>\text{[*35·441]} \qquad = R_* \mathbin{\dot\cup} \breve{R}_* : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
 </chapter>
