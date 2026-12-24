@@ -1,8 +1,600 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *62. The Relation of Membership of a Class -->
 <chapter xml:id="star-62" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*62. THE RELATION OF MEMBERSHIP OF A CLASS"; the star number is the chapter's label. -->
     <title>The Relation of Membership of a Class</title>
-    <p>
-        Not yet transcribed (printed pages 395-399).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *60 and *61: membership -->
+    <!-- \in; where the page uses ε as the name of a relation (an operand: ε‘α, D‘ε, ε|ε, ε↾κ, ε“κ,  -->
+    <!-- P_ε) it is written {\in}, the same sign set as an ordinary symbol so that it does not take   -->
+    <!-- a relation's spacing; its converse \breve{\in}, its referents \overrightarrow{\in}, its       -->
+    <!-- relata \overleftarrow{\in}, its square {\in}^2.  The negation ~ε is \sim\in (as in *60); the -->
+    <!-- dotted inclusion of relations \mathrel{\dot\subset}; the limited converse domain             -->
+    <!-- \upharpoonright and the limited domain \upharpoonleft; the converse of the unit-class        -->
+    <!-- relation \breve{\iota}; V, Cls, Hp, D, sg upright; \dot{V} for the dotted V; E! and E!!      -->
+    <!-- for "exists".  Each numbered definition or proposition after the rule on page 395 is a       -->
+    <!-- titled paragraphs element with the printed star number as its title and an xml:id            -->
+    <!-- star-62-prop-62-NNN; PreTeXt numbers none.  The propositions restated in the Summary are      -->
+    <!-- plain paragraphs.  The labels (1), (2) of the demonstrations are hand tags.  Continuation     -->
+    <!-- lines of a demonstration are aligned on the sign under which the page sets them as nearly as  -->
+    <!-- one alignment column allows; the indents are typographic.                                     -->
+
+    <!-- page 395 (PDF 447) -->
+    <!-- Original: unnumbered italic heading "Summary of *62.", running to the rule on page 395 -->
+    <paragraphs xml:id="star-62-summary">
+        <title>Summary of *62</title>
+        <p>
+            When <q><m>x \in \alpha</m></q> was defined, in <xref ref="star-20" text="custom">*20</xref>, it was defined as a propositional
+            function; and this mode of definition was necessary, because we had to treat
+            of this function before treating of relations. But for many purposes it is
+            desirable to regard <m>{\in}</m> as a relation, so that <q><m>x \in \alpha</m></q> becomes an instance of the
+            notation <q><m>uRv</m>.</q> This requires, strictly speaking, a change in the meaning of
+            <q><m>x \in \alpha</m>,</q> but it is a change which does not falsify any of the previous propositions
+            in which <q><m>x \in \alpha</m></q> occurs; for if we call the new meaning <q><m>x \in' \alpha</m>,</q> <em>i.e.</em> if we put
+            <md>
+                <mrow>{\in}' = \hat{x}\hat{\alpha} (x \in \alpha) \qquad \text{Df,}</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\vdash : x \in' \alpha \mathpunct{.} \equiv \mathpunct{.} x \in \alpha \text{.}</mrow>
+            </md>
+        </p>
+        <p>
+            Hence it is unnecessary in practice to have a new notation for the new
+            meaning, and we put simply
+            <md>
+                <mrow>{\in} = \hat{x}\hat{\alpha} (x \in \alpha) \qquad \text{Df.}</mrow>
+            </md>
+            This definition, though strictly incorrect, is recommended by its convenience,
+            and by the fact that it cannot lead to any harmful confusions. The new
+            meaning of <m>{\in}</m> may be taken as replacing the old throughout the remainder of
+            this work.
+        </p>
+        <p>
+            The uses of the propositions of the present number occur almost exclusively
+            in the theory of selections from a class of classes (<xref ref="star-83" text="custom">*83</xref>, <xref ref="star-84" text="custom">*84</xref>, <xref ref="star-85" text="custom">*85</xref> and
+            <xref ref="star-88" text="custom">*88</xref>). Such selections are effected by means of selective relations, part of
+            whose definition is that they are contained in <m>{\in}</m>. Hence the uses of the present
+            number. If <m>\kappa</m> is the class of classes from which a selection is to be made, a
+            selective relation will in fact be contained in <m>{\in} \upharpoonright \kappa</m>; hence the properties of <m>{\in} \upharpoonright \kappa</m>
+            become important. Some of these properties are given in <xref ref="star-62-prop-62-4" text="custom">*62·4</xref> ff.
+        </p>
+        <p>
+            The most important propositions of the present number are the following:
+        </p>
+        <!-- Original: *62·2, stated in the summary -->
+        <p>
+            *62·2.
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{\in}\text{‘}\alpha = \alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *62·231, stated in the summary -->
+        <p>
+            *62·231.
+            <md>
+                <mrow>\vdash : \kappa \subset \convdom\text{‘}{\in} \mathpunct{.} \equiv \mathpunct{.} \Lambda \sim\in \kappa</mrow>
+            </md>
+        </p>
+        <!-- Original: *62·26, stated in the summary -->
+        <p>
+            *62·26.
+            <md>
+                <mrow>\vdash \mathpunct{.} R = {\in} | \overrightarrow{R}</mrow>
+            </md>
+        </p>
+        <!-- Original: *62·3, stated in the summary -->
+        <p>
+            *62·3.
+            <md>
+                <mrow>\vdash \mathpunct{.} {\in}\text{“}\kappa = s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <!-- Original: *62·42, stated in the summary -->
+        <p>
+            *62·42.
+            <md>
+                <mrow>\vdash : \Lambda \sim\in \kappa \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}{\in} \upharpoonright \kappa = \kappa</mrow>
+            </md>
+        </p>
+        <!-- Original: *62·43, stated in the summary -->
+        <p>
+            *62·43.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}{\in} \upharpoonright \kappa = s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <!-- Original: *62·55, stated in the summary -->
+        <p>
+            *62·55.
+            <md>
+                <mrow>\vdash : \kappa \subset 1 \mathpunct{.} \supset \mathpunct{.} {\in} \upharpoonright \kappa = \breve{\iota} \upharpoonright \kappa</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+
+    <!-- page 396 (PDF 448) -->
+    <!-- Original: *62·01 (definition) -->
+    <paragraphs xml:id="star-62-prop-62-01">
+        <title>*62·01</title>
+        <p>
+            <md>
+                <mrow>{\in} = \hat{x}\hat{\alpha} (x \in \alpha) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·1 -->
+    <paragraphs xml:id="star-62-prop-62-1">
+        <title>*62·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in \alpha \mathpunct{.} \equiv \mathpunct{.} x \in \alpha \qquad \text{[*21·3 . (*62·01)]}</mrow>
+            </md>
+        </p>
+        <p>
+            In the above proposition, the first <m>{\in}</m> has the newly-defined meaning, while
+            the second has the old meaning. In virtue of the above proposition, the new
+            meaning may be substituted for the old in all propositions hitherto proved
+            concerning <m>{\in}</m>, and may take the place of the old meaning in all that follows.
+        </p>
+    </paragraphs>
+    <!-- Original: *62·2 -->
+    <paragraphs xml:id="star-62-prop-62-2">
+        <title>*62·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{\in}\text{‘}\alpha = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·13} \mathpunct{.} \supset \vdash \mathpunct{.} \overrightarrow{\in}\text{‘}\alpha \amp = \hat{x} (x \in \alpha)</mrow>
+                <mrow>\text{[*20·42]} \amp = \alpha \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·21 -->
+    <paragraphs xml:id="star-62-prop-62-21">
+        <title>*62·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overleftarrow{\in}\text{‘}x = \hat{\alpha} (x \in \alpha) \qquad \text{[*32·131]}</mrow>
+            </md>
+        </p>
+        <p>
+            Thus <m>\overleftarrow{\in}\text{‘}x</m> consists of the classes of which <m>x</m> is a member.
+        </p>
+    </paragraphs>
+    <!-- Original: *62·22 -->
+    <paragraphs xml:id="star-62-prop-62-22">
+        <title>*62·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}{\in} = \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·104} \mathpunct{.} \amp \supset \vdash \mathpunct{.} (x) \mathpunct{.} x \in \mathrm{V} \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \amp \supset \vdash : (x) : (\exists \alpha) \mathpunct{.} x \in \alpha :</mrow>
+                <mrow>\text{[*33·13]} \amp \supset \vdash \mathpunct{.} (x) \mathpunct{.} x \in \mathrm{D}\text{‘}{\in} :</mrow>
+                <mrow>\text{[*24·14]} \amp \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}{\in} = \mathrm{V}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·23 -->
+    <paragraphs xml:id="star-62-prop-62-23">
+        <title>*62·23</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom\text{‘}{\in} = \mathrm{Cls} - \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*53·5} \mathpunct{.} \supset \vdash : \alpha \in \mathrm{Cls} - \iota\text{‘}\Lambda \mathpunct{.} \amp \equiv \mathpunct{.} \exists ! \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*33·131]} \amp \equiv \mathpunct{.} \alpha \in \convdom\text{‘}{\in} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·231 -->
+    <paragraphs xml:id="star-62-prop-62-231">
+        <title>*62·231</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \subset \convdom\text{‘}{\in} \mathpunct{.} \equiv \mathpunct{.} \Lambda \sim\in \kappa \qquad \text{[*24·63 . *33·131]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·24 -->
+    <paragraphs xml:id="star-62-prop-62-24">
+        <title>*62·24</title>
+        <p>
+            <!-- The breve stands over the second ε, here and in the last two lines of the demonstration (checked at 600 dpi). -->
+            <md>
+                <mrow>\vdash \mathpunct{.} {\in} | \breve{\in} = \dot{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·104} \mathpunct{.} \text{*11·57} \mathpunct{.} \amp \supset \vdash \mathpunct{.} (x, y) \mathpunct{.} x \in \mathrm{V} \mathpunct{.} y \in \mathrm{V} \mathpunct{.}</mrow>
+                <mrow>\text{[*31·11]} \amp \supset \vdash \mathpunct{.} (x, y) \mathpunct{.} x \in \mathrm{V} \mathpunct{.} \mathrm{V} \mathrel{\breve{\in}} y \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \amp \supset \vdash : (x, y) : (\exists \alpha) \mathpunct{.} x \in \alpha \mathpunct{.} \alpha \mathrel{\breve{\in}} y :</mrow>
+                <mrow>\text{[*34·1]} \amp \supset \vdash : (x, y) : x \mathrel{({\in} | \breve{\in})} y :</mrow>
+                <mrow>\text{[*25·14]} \amp \supset \vdash \mathpunct{.} {\in} | \breve{\in} = \dot{V}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·25 -->
+    <paragraphs xml:id="star-62-prop-62-25">
+        <title>*62·25</title>
+        <p>
+            <!-- The breve stands over the first ε, here and in the demonstration (checked at 600 dpi). -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{\in} | {\in} = \hat{\alpha}\hat{\beta} \{\exists ! (\alpha \cap \beta)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·1} \mathpunct{.} \text{*31·11} \mathpunct{.} \supset \vdash : \alpha (\breve{\in} | {\in}) \beta \mathpunct{.} \amp \equiv \mathpunct{.} (\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} x \in \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*22·33]} \amp \equiv \mathpunct{.} \exists ! (\alpha \cap \beta) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 397 (PDF 449) -->
+    <!-- Original: *62·26 -->
+    <paragraphs xml:id="star-62-prop-62-26">
+        <title>*62·26</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R = {\in} | \overrightarrow{R}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·18} \mathpunct{.} \supset \vdash : xRy \mathpunct{.} \amp \equiv \mathpunct{.} x \in \overrightarrow{R}\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*30·33.*32·12]} \amp \equiv \mathpunct{.} (\exists \alpha) \mathpunct{.} x \in \alpha \mathpunct{.} \alpha \overrightarrow{R} y \mathpunct{.}</mrow>
+                <mrow>\text{[*34·1]} \amp \equiv \mathpunct{.} x ({\in} | \overrightarrow{R}) y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·3 -->
+    <paragraphs xml:id="star-62-prop-62-3">
+        <title>*62·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} {\in}\text{“}\kappa = s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·1} \mathpunct{.} \supset \vdash \mathpunct{.} {\in}\text{“}\kappa \amp = \hat{x} \{(\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} x \in \alpha\}</mrow>
+                <mrow>\text{[(*40·02)]} \amp = s\text{‘}\kappa \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·31 -->
+    <paragraphs xml:id="star-62-prop-62-31">
+        <title>*62·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{{\in}^2}\text{‘}\kappa = s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            Note that, since <m>{\in}</m> is not a homogeneous relation, <em>i.e.</em> not one in which
+            referent and relatum belong to the same type, <m>{\in}^2</m> is strictly meaningless.
+            For if we have <m>x \in \alpha \mathpunct{.} \alpha \in \kappa</m>, the two <m>{\in}</m>'s have different meanings, and do not
+            therefore properly give <m>x \mathrel{{\in}^2} \kappa</m>. But it is convenient to allow <m>{\in}^2</m>, on the understanding
+            that the ambiguity of <m>{\in}</m> is to be differently determined for the two
+            factors in the product <m>{\in} | {\in}</m>, namely the second <m>{\in}</m> must make both referent and
+            relatum belong to the next type above that to which they respectively belong
+            for the first <m>{\in}</m>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·13} \mathpunct{.} \supset \vdash \mathpunct{.} \overrightarrow{{\in}^2}\text{‘}\kappa \amp = \hat{x} (x \mathrel{{\in}^2} \kappa)</mrow>
+                <mrow>\text{[*34·5]} \amp = \hat{x} \{(\exists \alpha) \mathpunct{.} x \in \alpha \mathpunct{.} \alpha \in \kappa\}</mrow>
+                <mrow>\text{[(*40·02)]} \amp = s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·32 -->
+    <paragraphs xml:id="star-62-prop-62-32">
+        <title>*62·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s = {\in}_{\in} = \overrightarrow{{\in}^2} \qquad \text{[*30·41 . *62·3·31 . *37·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·33 -->
+    <paragraphs xml:id="star-62-prop-62-33">
+        <title>*62·33</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{\in} = I \upharpoonright \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*62·2} \mathpunct{.} \text{*30·3} \mathpunct{.} \supset \vdash : \beta \mathrel{\overrightarrow{\in}} \alpha \mathpunct{.} \amp \equiv_{\beta} \mathpunct{.} \beta = \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*20·41]} \amp \equiv_{\beta} \mathpunct{.} \beta = \alpha \mathpunct{.} \alpha \in \mathrm{Cls} \mathpunct{.}</mrow>
+                <mrow>\text{[*50·1.*35·101]} \amp \equiv_{\beta} \mathpunct{.} \beta (I \upharpoonright \mathrm{Cls}) \alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The use of <xref ref="star-20-prop-20-41" text="custom">*20·41</xref> in the above proof depends upon the fact that <m>\alpha</m> is
+            merely an abbreviation for an expression of the form <m>\hat{z} (\psi z)</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *62·34 -->
+    <paragraphs xml:id="star-62-prop-62-34">
+        <title>*62·34</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} P_{\in} = \mathrm{sg}\text{‘}(P | {\in})</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·101} \mathpunct{.} \text{(*37·01)} \mathpunct{.} \supset \vdash :. \alpha P_{\in} \beta \mathpunct{.} \amp \equiv : \alpha = \hat{x} \{(\exists y) \mathpunct{.} y \in \beta \mathpunct{.} xPy\}</mrow>
+                <mrow>\text{[*34·1]} \amp \phantom{\equiv : \alpha} = \hat{x} \{x (P | {\in}) \beta\} :</mrow>
+                <mrow>\text{[*32·1·23]} \amp \equiv : \alpha \{\mathrm{sg}\text{‘}(P | {\in})\} \beta :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 398 (PDF 450) -->
+    <!-- Original: *62·4 -->
+    <paragraphs xml:id="star-62-prop-62-4">
+        <title>*62·4</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} {\in} \upharpoonright \kappa = \hat{x}\hat{\alpha} (x \in \alpha \mathpunct{.} \alpha \in \kappa) \qquad \text{[*21·2 . (*35·02)]}</mrow>
+            </md>
+        </p>
+        <p>
+            The relation <m>{\in} \upharpoonright \kappa</m> is very important in cardinal arithmetic, in connection
+            with the problem of selection from the members of <m>\kappa</m>, <em>i.e.</em> of extracting one
+            term out of each of the members of <m>\kappa</m>. A relation which is to effect this
+            selection must be contained in <m>{\in} \upharpoonright \kappa</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *62·41 -->
+    <paragraphs xml:id="star-62-prop-62-41">
+        <title>*62·41</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom\text{‘}{\in} \upharpoonright \kappa = \kappa - \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·101} \mathpunct{.} \supset \vdash : x ({\in} \upharpoonright \kappa) \alpha \mathpunct{.} \equiv \mathpunct{.} x \in \alpha \mathpunct{.} \alpha \in \kappa : \amp</mrow>
+                <mrow>\text{[*10·11·281]} \supset \vdash :. (\exists x) \mathpunct{.} x ({\in} \upharpoonright \kappa) \alpha \mathpunct{.} \amp \equiv : (\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} \alpha \in \kappa :</mrow>
+                <mrow>\text{[*10·35]} \amp \equiv : (\exists x) \mathpunct{.} x \in \alpha : \alpha \in \kappa :</mrow>
+                <mrow>\text{[*24·5]} \amp \equiv : \exists ! \alpha \mathpunct{.} \alpha \in \kappa :</mrow>
+                <mrow>\text{[*53·52]} \amp \equiv : \alpha \in \kappa - \iota\text{‘}\Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*33·131} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·42 -->
+    <paragraphs xml:id="star-62-prop-62-42">
+        <title>*62·42</title>
+        <p>
+            <md>
+                <mrow>\vdash : \Lambda \sim\in \kappa \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}{\in} \upharpoonright \kappa = \kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·36} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \kappa \subset - \iota\text{‘}\Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*22·621]} \amp \supset \mathpunct{.} \kappa = \kappa - \iota\text{‘}\Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*62·41]} \amp \supset \mathpunct{.} \convdom\text{‘}{\in} \upharpoonright \kappa = \kappa : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·43 -->
+    <paragraphs xml:id="star-62-prop-62-43">
+        <title>*62·43</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}{\in} \upharpoonright \kappa = s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·11} \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}{\in} \upharpoonright \kappa \amp = \hat{x} \{(\exists \alpha) \mathpunct{.} x ({\in} \upharpoonright \kappa) \alpha\}</mrow>
+                <mrow>\text{[*35·101]} \amp = \hat{x} \{(\exists \alpha) \mathpunct{.} x \in \alpha \mathpunct{.} \alpha \in \kappa\}</mrow>
+                <mrow>\text{[(*40·02)]} \amp = s\text{‘}\kappa \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·44 -->
+    <paragraphs xml:id="star-62-prop-62-44">
+        <title>*62·44</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} {\in} \mathpunct{.} \equiv \mathpunct{.} (\alpha) \mathpunct{.} \overrightarrow{R}\text{‘}\alpha \subset \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*23·1} \mathpunct{.} \supset \vdash :. R \mathrel{\dot\subset} {\in} \mathpunct{.} \amp \equiv : xR\alpha \mathpunct{.} \supset_{x, \alpha} \mathpunct{.} x \in \alpha :</mrow>
+                <mrow>\text{[*32·18]} \amp \equiv : x \in \overrightarrow{R}\text{‘}\alpha \mathpunct{.} \supset_{x, \alpha} \mathpunct{.} x \in \alpha :</mrow>
+                <mrow>\text{[*11·2.*22·1]} \amp \equiv : (\alpha) \mathpunct{.} \overrightarrow{R}\text{‘}\alpha \subset \alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·45 -->
+    <paragraphs xml:id="star-62-prop-62-45">
+        <title>*62·45</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \mathrel{\dot\subset} {\in} \mathpunct{.} E!!\, R\text{“}\convdom\text{‘}R \mathpunct{.} \equiv : \alpha \in \convdom\text{‘}R \mathpunct{.} \supset_{\alpha} \mathpunct{.} R\text{‘}\alpha \in \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \text{*4·71} \mathpunct{.} \supset \vdash :. R\text{‘}\alpha \in \alpha \mathpunct{.} \amp \equiv : E!\, R\text{‘}\alpha \mathpunct{.} R\text{‘}\alpha \in \alpha :</mrow>
+                <mrow>\text{[*30·33.*5·32]} \amp \equiv : E!\, R\text{‘}\alpha : xR\alpha \mathpunct{.} \supset_{x} \mathpunct{.} x \in \alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·413} \mathpunct{.} \supset \vdash :: \alpha \in \convdom\text{‘}R \mathpunct{.} \supset_{\alpha} \mathpunct{.} R\text{‘}\alpha \in \alpha : \amp \equiv :.</mrow>
+                <mrow>\amp \phantom{\equiv :.} \alpha \in \convdom\text{‘}R \mathpunct{.} \supset_{\alpha} : E!\, R\text{‘}\alpha : xR\alpha \mathpunct{.} \supset_{x} \mathpunct{.} x \in \alpha :.</mrow>
+                <mrow>\text{[*10·29.*11·62]} \amp \equiv :. \alpha \in \convdom\text{‘}R \mathpunct{.} \supset_{\alpha} \mathpunct{.} E!\, R\text{‘}\alpha : \alpha \in \convdom\text{‘}R \mathpunct{.} xR\alpha \mathpunct{.} \supset_{\alpha, x} \mathpunct{.} x \in \alpha :.</mrow>
+                <mrow>\text{[*33·14.*4·71]} \amp \equiv :. \alpha \in \convdom\text{‘}R \mathpunct{.} \supset_{\alpha} \mathpunct{.} E!\, R\text{‘}\alpha : xR\alpha \mathpunct{.} \supset_{\alpha, x} \mathpunct{.} x \in \alpha :.</mrow>
+                <mrow>\text{[*37·104.*11·2]} \amp \equiv :. E!!\, R\text{“}\convdom\text{‘}R \mathpunct{.} R \mathrel{\dot\subset} {\in} :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is useful in the theory of selections. It is used in the
+            proof of *83·27<!-- XREF: *83·27 in star-83 (not yet transcribed) -->, and thence of *83·28<!-- XREF: *83·28 in star-83 -->.
+        </p>
+    </paragraphs>
+
+    <!-- page 399 (PDF 451) -->
+    <!-- Original: *62·5 -->
+    <paragraphs xml:id="star-62-prop-62-5">
+        <title>*62·5</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{\iota} \mathrel{\dot\subset} {\in}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·21} \mathpunct{.} \text{*52·13} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \convdom\text{‘}\breve{\iota} = 1 \mathpunct{.}</mrow>
+                <mrow>\text{[*52·173]} \amp \supset \vdash : \alpha \in \convdom\text{‘}\breve{\iota} \mathpunct{.} \supset_{\alpha} \mathpunct{.} \breve{\iota}\text{‘}\alpha \in \alpha :</mrow>
+                <mrow>\text{[*62·45]} \amp \supset \vdash \mathpunct{.} \breve{\iota} \mathrel{\dot\subset} {\in}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·51 -->
+    <paragraphs xml:id="star-62-prop-62-51">
+        <title>*62·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!\, \breve{\iota}\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} \breve{\iota}\text{‘}\alpha = {\in}\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*52·15·172} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : \iota\text{‘}\breve{\iota}\text{‘}\alpha = \alpha :</mrow>
+                <mrow>\text{[*51·15]} \amp \supset : x = \breve{\iota}\text{‘}\alpha \mathpunct{.} \equiv_{x} \mathpunct{.} x \in \alpha :</mrow>
+                <mrow>\text{[*30·3]} \amp \supset : \breve{\iota}\text{‘}\alpha = {\in}\text{‘}\alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·52 -->
+    <paragraphs xml:id="star-62-prop-62-52">
+        <title>*62·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!\, {\in}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \alpha \in 1 \mathpunct{.} \equiv \mathpunct{.} E!\, \breve{\iota}\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*30·2} \mathpunct{.} \supset \vdash :. E!\, {\in}\text{‘}\alpha \mathpunct{.} \amp \equiv : (\exists b) : x \in \alpha \mathpunct{.} \equiv_{x} \mathpunct{.} x = b :</mrow>
+                <mrow>\text{[*52·11]} \amp \equiv : \alpha \in 1 :</mrow>
+                <mrow>\text{[*52·15]} \amp \equiv : E!\, \breve{\iota}\text{‘}\alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·53 -->
+    <paragraphs xml:id="star-62-prop-62-53">
+        <title>*62·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!\, {\in}\text{‘}\alpha \mathpunct{.} \supset \mathpunct{.} {\in}\text{‘}\alpha = \breve{\iota}\text{‘}\alpha \qquad \text{[*62·51·52]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·54 -->
+    <paragraphs xml:id="star-62-prop-62-54">
+        <title>*62·54</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in 1 \mathpunct{.} \supset \mathpunct{.} {\in}\text{‘}\alpha = \breve{\iota}\text{‘}\alpha \qquad \text{[*62·51·52]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·55 -->
+    <paragraphs xml:id="star-62-prop-62-55">
+        <title>*62·55</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \subset 1 \mathpunct{.} \supset \mathpunct{.} {\in} \upharpoonright \kappa = \breve{\iota} \upharpoonright \kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*62·54} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : \alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} {\in}\text{‘}\alpha = \breve{\iota}\text{‘}\alpha :</mrow>
+                <mrow>\text{[*35·71]} \amp \supset : {\in} \upharpoonright \kappa = \breve{\iota} \upharpoonright \kappa : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·56 -->
+    <paragraphs xml:id="star-62-prop-62-56">
+        <title>*62·56</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} {\in} \upharpoonright \iota\text{“}\alpha = \breve{\iota} \upharpoonright \iota\text{“}\alpha = \alpha \upharpoonleft \breve{\iota}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*52·3} \mathpunct{.} \text{*62·55} \mathpunct{.} \supset \vdash \mathpunct{.} {\in} \upharpoonright \iota\text{“}\alpha = \breve{\iota} \upharpoonright \iota\text{“}\alpha \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·101} \mathpunct{.} \text{*37·6} \mathpunct{.} \supset \vdash :. x (\breve{\iota} \upharpoonright \iota\text{“}\alpha) \beta \mathpunct{.} \amp \equiv : x \breve{\iota} \beta : (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} \beta = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*51·51]} \amp \equiv : \beta = \iota\text{‘}x : (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} \beta = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*10·35]} \amp \equiv : (\exists y) \mathpunct{.} \beta = \iota\text{‘}x \mathpunct{.} y \in \alpha \mathpunct{.} \beta = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*13·193]} \amp \equiv : (\exists y) \mathpunct{.} \beta = \iota\text{‘}x \mathpunct{.} y \in \alpha \mathpunct{.} \iota\text{‘}x = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*51·23]} \amp \equiv : (\exists y) \mathpunct{.} \beta = \iota\text{‘}x \mathpunct{.} y \in \alpha \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv : \beta = \iota\text{‘}x \mathpunct{.} x \in \alpha :</mrow>
+                <mrow>\text{[*51·51]} \amp \equiv : x \breve{\iota} \beta \mathpunct{.} x \in \alpha :</mrow>
+                <mrow>\text{[*35·1]} \amp \equiv : x (\alpha \upharpoonleft \breve{\iota}) \beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *62·57 -->
+    <paragraphs xml:id="star-62-prop-62-57">
+        <title>*62·57</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{\iota} = {\in} \upharpoonright 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*62·55} \mathpunct{.} \supset \vdash \mathpunct{.} {\in} \upharpoonright 1 \amp = \breve{\iota} \upharpoonright 1</mrow>
+                <mrow>\text{[*52·13]} \amp = \breve{\iota} \upharpoonright \convdom\text{‘}\breve{\iota}</mrow>
+                <mrow>\text{[*35·452]} \amp = \breve{\iota} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
