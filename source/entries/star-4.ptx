@@ -1,8 +1,799 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *4. Equivalence and Formal Rules -->
 <chapter xml:id="star-4" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*4. EQUIVALENCE AND FORMAL RULES";                     -->
+    <!-- the star number is the chapter's label.                                             -->
     <title>Equivalence and Formal Rules</title>
+    <!-- As in star-2 and star-3: the printed propositions keep their printed numbers         -->
+    <!-- (*4·01, *4·1, ...), written by hand at the head of each display, as                  -->
+    <!-- transcription/conventions.md asks; PreTeXt numbers none of them.  Each proposition   -->
+    <!-- of the body of the number has an xml:id star-4-prop-4-NNN; the restatements in the   -->
+    <!-- Summary have none.  References inside a display (the hints in square brackets) are   -->
+    <!-- written as printed.  The italic "Dem." that opens a proof is a word, not a PreTeXt   -->
+    <!-- proof.  Proof-line labels (1), (2), ... restart in each proof.                       -->
+
+    <!-- page 115 (PDF 167) -->
+    <!-- Original: unnumbered italic heading "Summary of *4." -->
+    <paragraphs xml:id="star-4-summary">
+        <title>Summary of *4</title>
+        <p>
+            In this number, we shall be concerned with rules analogous, more or less,
+            to those of ordinary algebra. It is from these rules that the usual <q>calculus
+            of formal logic</q> starts. Treated as a <q>calculus,</q> the rules of deduction are
+            capable of many other interpretations. But all other interpretations depend
+            upon the one here considered, since in all of them we deduce consequences
+            from our rules, and thus presuppose the theory of deduction. One very
+            simple interpretation of the <q>calculus</q> is as follows: The entities considered
+            are to be numbers which are all either 0 or 1; <q><m>p \supset q</m></q> is to have the value 0
+            if <m>p</m> is 1 and <m>q</m> is 0; otherwise it is to have the value 1; <m>{\sim}p</m> is to be 1 if <m>p</m>
+            is 0, and 0 if <m>p</m> is 1; <m>p \mathpunct{.} q</m> is to be 1 if <m>p</m> and <m>q</m> are both 1, and is to be 0 in
+            any other case; <m>p \vee q</m> is to be 0 if <m>p</m> and <m>q</m> are both 0, and is to be 1 in any
+            other case; and the assertion-sign is to mean that what follows has the
+            value 1. Symbolic logic considered as a calculus has undoubtedly much
+            interest on its own account; but in our opinion this aspect has hitherto been
+            too much emphasized, at the expense of the aspect in which symbolic logic
+            is merely the most elementary part of mathematics, and the logical <!-- "pre-" / "requisite" at a line end (PDF 167) -->prerequisite
+            of all the rest. For this reason, we shall only deal briefly with what
+            is required for the algebra of symbolic logic.
+        </p>
+        <p>
+            When each of two propositions implies the other, we say that the two are
+            <em>equivalent</em>, which we write <q><m>p \equiv q</m>.</q> We put
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*4·01.}\quad p \equiv q \mathpunct{.} = \mathpunct{.} p \supset q \mathpunct{.} q \supset p \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            It is obvious that two propositions are equivalent when, and only when,
+            both are true or both are false. Following Frege, we shall call the <em>truth-value
+            of a proposition</em> truth if it is true, and falsehood if it is false. Thus two
+            propositions are equivalent when they have the same truth-value.
+        </p>
+        <p>
+            It should be observed that, if <m>p \equiv q</m>, <m>q</m> may be substituted for <m>p</m> without
+            altering the truth-value of any function of <m>p</m> which involves no primitive
+            ideas except those enumerated in <xref ref="star-1"/>. This can be proved in each separate
+            case, but not generally, because we have no means of specifying (with our
+            apparatus of primitive ideas) that a function is one which can be built up out
+            of these ideas alone. We shall give the name of a <em>truth-function</em> to a function
+            <m>f(p)</m> whose argument is a proposition, and whose truth-value depends only
+            upon the truth-value of its argument. All the functions of propositions with
+            which we shall be specially concerned will be truth-functions, <em>i.e.</em> we shall
+            have
+            <md>
+                <mrow>p \equiv q \mathpunct{.} \supset \mathpunct{.} f(p) \equiv f(q).</mrow>
+            </md>
+            <!-- page 116 (PDF 168) -->
+            The reason of this is, that the functions of propositions with which we deal
+            are all built up by means of the primitive ideas of <xref ref="star-1"/>. But it is not a universal
+            characteristic of functions of propositions to be truth-functions. For example,
+            <q><m>A</m> believes <m>p</m></q> may be true for one true value of <m>p</m> and false for another.
+        </p>
+        <p>
+            The principal propositions of this number are the following:
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*4·1.}\quad \vdash : p \supset q \mathpunct{.} \equiv \mathpunct{.} {\sim}q \supset {\sim}p</mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*4·11.}\quad \vdash : p \equiv q \mathpunct{.} \equiv \mathpunct{.} {\sim}p \equiv {\sim}q</mrow>
+            </md>
+        </p>
+        <p>
+            These are both forms of the <q>principle of transposition.</q>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*4·13.}\quad \vdash \mathpunct{.} p \equiv {\sim}({\sim}p)</mrow>
+            </md>
+        </p>
+        <p>
+            This is the principle of double negation, <em>i.e.</em> a proposition is equivalent to
+            the falsehood of its negation.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*4·2.}\quad \vdash \mathpunct{.} p \equiv p</mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*4·21.}\quad \vdash : p \equiv q \mathpunct{.} \equiv \mathpunct{.} q \equiv p</mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*4·22.}\quad \vdash : p \equiv q \mathpunct{.} q \equiv r \mathpunct{.} \supset \mathpunct{.} p \equiv r</mrow>
+            </md>
+        </p>
+        <p>
+            These propositions assert that equivalence is <em>reflexive</em>, <em>symmetrical</em> and
+            <em>transitive.</em>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*4·24.}\quad \vdash : p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} p</mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*4·25.}\quad \vdash : p \mathpunct{.} \equiv \mathpunct{.} p \vee p</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <m>p</m> is equivalent to <q><m>p</m> and <m>p</m></q> and to <q><m>p</m> or <m>p</m>,</q> which are two forms of
+            the <em>law of tautology,</em> and are the source of the principal differences between
+            the algebra of symbolic logic and ordinary algebra.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*4·3.}\quad \vdash : p \mathpunct{.} q \mathpunct{.} \equiv \mathpunct{.} q \mathpunct{.} p</mrow>
+            </md>
+        </p>
+        <p>
+            This is the commutative law for the product of propositions.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*4·31.}\quad \vdash : p \vee q \mathpunct{.} \equiv \mathpunct{.} q \vee p</mrow>
+            </md>
+        </p>
+        <p>
+            This is the commutative law for the sum of propositions.
+        </p>
+        <p>
+            The associative laws for multiplication and addition of propositions, namely
+            <md>
+                <mrow>\text{*4·32.}\quad \vdash : (p \mathpunct{.} q) \mathpunct{.} r \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} (q \mathpunct{.} r)</mrow>
+            </md>
+            <md>
+                <mrow>\text{*4·33.}\quad \vdash : (p \vee q) \vee r \mathpunct{.} \equiv \mathpunct{.} p \vee (q \vee r)</mrow>
+            </md>
+        </p>
+        <p>
+            The distributive law in the two forms
+            <md>
+                <mrow>\text{*4·4.}\quad \vdash :. p \mathpunct{.} q \vee r \mathpunct{.} \equiv : p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} r</mrow>
+            </md>
+            <md>
+                <mrow>\text{*4·41.}\quad \vdash :. p \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} r : \equiv \mathpunct{.} p \vee q \mathpunct{.} p \vee r</mrow>
+            </md>
+        </p>
+        <p>
+            The second of these forms has no analogue in ordinary algebra.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*4·71.}\quad \vdash :. p \supset q \mathpunct{.} \equiv : p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <m>p</m> implies <m>q</m> when, and only when, <m>p</m> is equivalent to <m>p \mathpunct{.} q</m>. This proposition
+            is used constantly; it enables us to replace any implication by an
+            equivalence.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*4·73.}\quad \vdash :. q \mathpunct{.} \supset : p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> a true factor may be dropped from or added to a proposition without
+            altering the truth-value of the proposition.
+        </p>
+    </paragraphs>
+    <!-- A short horizontal rule closes the Summary (PDF 168). -->
+
+    <!-- page 117 (PDF 169) -->
+    <!-- Original: *4·01 -->
+    <p xml:id="star-4-prop-4-01">
+        <md>
+            <mrow>\text{*4·01.}\quad p \equiv q \mathpunct{.} = \mathpunct{.} p \supset q \mathpunct{.} q \supset p \qquad \text{Df}</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·02 -->
+    <p xml:id="star-4-prop-4-02">
+        <md>
+            <mrow>\text{*4·02.}\quad p \equiv q \equiv r \mathpunct{.} = \mathpunct{.} p \equiv q \mathpunct{.} q \equiv r \qquad \text{Df}</mrow>
+        </md>
+    </p>
     <p>
-        Not yet transcribed (printed pages 115-122).
+        This definition serves merely to provide a convenient abbreviation.
+    </p>
+    <!-- Original: *4·1 -->
+    <p xml:id="star-4-prop-4-1">
+        <md>
+            <mrow>\text{*4·1.}\quad \vdash : p \supset q \mathpunct{.} \equiv \mathpunct{.} {\sim}q \supset {\sim}p \qquad [\text{*2·16·17}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·11 -->
+    <p xml:id="star-4-prop-4-11">
+        <md>
+            <mrow>\text{*4·11.}\quad \vdash : p \equiv q \mathpunct{.} \equiv \mathpunct{.} {\sim}p \equiv {\sim}q \qquad [\text{*2·16·17} \mathpunct{.} \text{*3·47·22}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·12 -->
+    <p xml:id="star-4-prop-4-12">
+        <md>
+            <mrow>\text{*4·12.}\quad \vdash : p \equiv {\sim}q \mathpunct{.} \equiv \mathpunct{.} q \equiv {\sim}p \qquad [\text{*2·03·15}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·13 -->
+    <p xml:id="star-4-prop-4-13">
+        <md>
+            <mrow>\text{*4·13.}\quad \vdash \mathpunct{.} p \equiv {\sim}({\sim}p) \qquad [\text{*2·12·14}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·14 -->
+    <p xml:id="star-4-prop-4-14">
+        <md>
+            <mrow>\text{*4·14.}\quad \vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r : \equiv : p \mathpunct{.} {\sim}r \mathpunct{.} \supset \mathpunct{.} {\sim}q \qquad [\text{*3·37} \mathpunct{.} \text{*4·13}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·15 -->
+    <p xml:id="star-4-prop-4-15">
+        <md>
+            <mrow>\text{*4·15.}\quad \vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} {\sim}r : \equiv : q \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} {\sim}p \qquad [\text{*3·22} \mathpunct{.} \text{*4·13·14}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·2 -->
+    <p xml:id="star-4-prop-4-2">
+        <md>
+            <mrow>\text{*4·2.}\quad \vdash \mathpunct{.} p \equiv p \qquad [\text{Id} \mathpunct{.} \text{*3·2}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·21 -->
+    <p xml:id="star-4-prop-4-21">
+        <md>
+            <mrow>\text{*4·21.}\quad \vdash : p \equiv q \mathpunct{.} \equiv \mathpunct{.} q \equiv p \qquad [\text{*3·22}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·22 -->
+    <p xml:id="star-4-prop-4-22">
+        <md>
+            <mrow>\text{*4·22.}\quad \vdash : p \equiv q \mathpunct{.} q \equiv r \mathpunct{.} \supset \mathpunct{.} p \equiv r</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·26} \mathpunct{.} \amp\amp \supset \vdash : p \equiv q \mathpunct{.} q \equiv r \mathpunct{.} \supset \mathpunct{.} p \equiv q \mathpunct{.}</mrow>
+            <mrow>\amp [\text{*3·26}] \amp\amp \qquad \supset \mathpunct{.} p \supset q \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·27} \mathpunct{.} \amp\amp \supset \vdash : p \equiv q \mathpunct{.} q \equiv r \mathpunct{.} \supset \mathpunct{.} q \equiv r \mathpunct{.}</mrow>
+            <mrow>\amp [\text{*3·26}] \amp\amp \qquad \supset \mathpunct{.} q \supset r \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*2·83} \mathpunct{.} \amp\amp \supset \vdash : p \equiv q \mathpunct{.} q \equiv r \mathpunct{.} \supset \mathpunct{.} p \supset r \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·27} \mathpunct{.} \amp\amp \supset \vdash : p \equiv q \mathpunct{.} q \equiv r \mathpunct{.} \supset \mathpunct{.} q \equiv r \mathpunct{.}</mrow>
+            <mrow>\amp [\text{*3·27}] \amp\amp \qquad \supset \mathpunct{.} r \supset q \tag{4}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·26} \mathpunct{.} \amp\amp \supset \vdash : p \equiv q \mathpunct{.} q \equiv r \mathpunct{.} \supset \mathpunct{.} p \equiv q \mathpunct{.}</mrow>
+            <mrow>\amp [\text{*3·27}] \amp\amp \qquad \supset \mathpunct{.} q \supset p \tag{5}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \text{*2·83} \mathpunct{.} \amp\amp \supset \vdash : p \equiv q \mathpunct{.} q \equiv r \mathpunct{.} \supset \mathpunct{.} r \supset p \tag{6}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} (6) \mathpunct{.} \text{Comp} \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Note.</em> The above three propositions show that the relation of equivalence
+        is reflexive (<xref ref="star-4-prop-4-2" text="custom">*4·2</xref>), symmetrical (<xref ref="star-4-prop-4-21" text="custom">*4·21</xref>), and transitive (<xref ref="star-4-prop-4-22" text="custom">*4·22</xref>). Implication
+        is reflexive and transitive, but not symmetrical. The properties of being
+        symmetrical, transitive, and (at least within a certain field) reflexive are
+        essential to any relation which is to have the formal characters of equality.
+    </p>
+    <!-- Original: *4·24 -->
+    <p xml:id="star-4-prop-4-24">
+        <md>
+            <mrow>\text{*4·24.}\quad \vdash : p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} p</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·26} \mathpunct{.} \amp\amp \supset \vdash : p \mathpunct{.} p \mathpunct{.} \supset \mathpunct{.} p \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·2} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} p :.</mrow>
+            <mrow>\amp [\text{*2·43}] \amp\amp \supset \vdash : p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} p \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*3·2} \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·25 -->
+    <p xml:id="star-4-prop-4-25">
+        <md>
+            <mrow>\text{*4·25.}\quad \vdash : p \mathpunct{.} \equiv \mathpunct{.} p \vee p \qquad \left[\text{Taut} \mathpunct{.} \text{Add}\,\frac{p}{q}\right]</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Note.</em> <xref ref="star-4-prop-4-24" text="custom">*4·24</xref>·<xref ref="star-4-prop-4-25" text="custom">25</xref> are two forms of the <em>law of tautology,</em> which is what chiefly
+        distinguishes the algebra of symbolic logic from ordinary algebra.
+    </p>
+    <!-- page 118 (PDF 170) -->
+    <!-- Original: *4·3 -->
+    <p xml:id="star-4-prop-4-3">
+        <md>
+            <mrow>\text{*4·3.}\quad \vdash : p \mathpunct{.} q \mathpunct{.} \equiv \mathpunct{.} q \mathpunct{.} p \qquad [\text{*3·22}]</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Note.</em> Whenever we have, whatever values <m>p</m> and <m>q</m> may have,
+        <md>
+            <mrow>\phi(p, q) \mathpunct{.} \supset \mathpunct{.} \phi(q, p),</mrow>
+        </md>
+        we have also
+        <md>
+            <mrow>\phi(p, q) \mathpunct{.} \equiv \mathpunct{.} \phi(q, p).</mrow>
+        </md>
+        <!-- "For" is printed at the left margin, on the line of the display. -->
+        For
+        <md>
+            <mrow>\{\phi(p, q) \mathpunct{.} \supset \mathpunct{.} \phi(q, p)\}\,\frac{q, p}{p, q} \mathpunct{.} \supset : \phi(q, p) \mathpunct{.} \supset \mathpunct{.} \phi(p, q).</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·31 -->
+    <p xml:id="star-4-prop-4-31">
+        <md>
+            <mrow>\text{*4·31.}\quad \vdash : p \vee q \mathpunct{.} \equiv \mathpunct{.} q \vee p \qquad [\text{Perm}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·32 -->
+    <p xml:id="star-4-prop-4-32">
+        <md>
+            <mrow>\text{*4·32.}\quad \vdash : (p \mathpunct{.} q) \mathpunct{.} r \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} (q \mathpunct{.} r)</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*4·15} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} {\sim}r : \equiv : q \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} {\sim}p :</mrow>
+            <mrow>\amp [\text{*4·12}] \amp\amp \qquad \equiv : p \mathpunct{.} \supset \mathpunct{.} {\sim}(q \mathpunct{.} r) \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*4·11} \mathpunct{.} \amp\amp \supset \vdash : {\sim}(p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} {\sim}r) \mathpunct{.} \equiv \mathpunct{.} {\sim}\{p \mathpunct{.} \supset \mathpunct{.} {\sim}(q \mathpunct{.} r)\} :</mrow>
+            <mrow>\amp [(\text{*1·01} \mathpunct{.} \text{*3·01})] \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Note.</em> Here <q>(1)</q> stands for <q><m>\vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} {\sim}r : \equiv : p \mathpunct{.} \supset \mathpunct{.} {\sim}(q \mathpunct{.} r)</m>,</q> which
+        is obtained from the above steps by <xref ref="star-4-prop-4-22" text="custom">*4·22</xref>. The use of <xref ref="star-4-prop-4-22" text="custom">*4·22</xref> will often be
+        tacit, as above. The principle is the same as that explained in respect of
+        implication in <xref ref="star-2-prop-2-31" text="custom">*2·31</xref>.
+    </p>
+    <!-- Original: *4·33 -->
+    <p xml:id="star-4-prop-4-33">
+        <md>
+            <mrow>\text{*4·33.}\quad \vdash : (p \vee q) \vee r \mathpunct{.} \equiv \mathpunct{.} p \vee (q \vee r) \qquad [\text{*2·31·32}]</mrow>
+        </md>
+    </p>
+    <p>
+        The above are the associative laws for multiplication and addition. To
+        avoid brackets, we introduce the following definition:
+    </p>
+    <!-- Original: *4·34 -->
+    <p xml:id="star-4-prop-4-34">
+        <md>
+            <mrow>\text{*4·34.}\quad p \mathpunct{.} q \mathpunct{.} r \mathpunct{.} = \mathpunct{.} (p \mathpunct{.} q) \mathpunct{.} r \qquad \text{Df}</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·36 -->
+    <p xml:id="star-4-prop-4-36">
+        <md>
+            <mrow>\text{*4·36.}\quad \vdash :. p \equiv q \mathpunct{.} \supset : p \mathpunct{.} r \mathpunct{.} \equiv \mathpunct{.} q \mathpunct{.} r \qquad [\text{Fact} \mathpunct{.} \text{*3·47}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·37 -->
+    <p xml:id="star-4-prop-4-37">
+        <md>
+            <mrow>\text{*4·37.}\quad \vdash :. p \equiv q \mathpunct{.} \supset : p \vee r \mathpunct{.} \equiv \mathpunct{.} q \vee r \qquad [\text{Sum} \mathpunct{.} \text{*3·47}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·38 -->
+    <p xml:id="star-4-prop-4-38">
+        <md>
+            <mrow>\text{*4·38.}\quad \vdash :. p \equiv r \mathpunct{.} q \equiv s \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \equiv \mathpunct{.} r \mathpunct{.} s \qquad [\text{*3·47} \mathpunct{.} \text{*4·32} \mathpunct{.} \text{*3·22}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·39 -->
+    <p xml:id="star-4-prop-4-39">
+        <md>
+            <mrow>\text{*4·39.}\quad \vdash :. p \equiv r \mathpunct{.} q \equiv s \mathpunct{.} \supset : p \vee q \mathpunct{.} \equiv \mathpunct{.} r \vee s \qquad [\text{*3·48·47} \mathpunct{.} \text{*4·32} \mathpunct{.} \text{*3·22}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·4 -->
+    <p xml:id="star-4-prop-4-4">
+        <md>
+            <mrow>\text{*4·4.}\quad \vdash :. p \mathpunct{.} q \vee r \mathpunct{.} \equiv : p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} r</mrow>
+        </md>
+    </p>
+    <p>
+        This is the first form of the distributive law.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·2} \mathpunct{.} \amp\amp \supset \vdash :: p \mathpunct{.} \supset : q \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q :. p \mathpunct{.} \supset : r \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} r ::</mrow>
+            <mrow>\amp [\text{Comp}] \amp\amp \supset \vdash :: p \mathpunct{.} \supset :. q \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q : r \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} r :.</mrow>
+            <mrow>\amp [\text{*3·48}] \amp\amp \qquad \supset :. q \vee r \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} r \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{Imp} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} q \vee r \mathpunct{.} \supset : p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} r \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·26} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} p : p \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} p :.</mrow>
+            <mrow>\amp [\text{*3·44}] \amp\amp \supset \vdash :. p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} r : \supset \mathpunct{.} p \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·27} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} q : p \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} r :.</mrow>
+            <mrow>\amp [\text{*3·48}] \amp\amp \supset \vdash :. p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} r : \supset \mathpunct{.} q \vee r \tag{4}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \text{Comp} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} r : \supset \mathpunct{.} p \mathpunct{.} q \vee r \tag{5}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (5) \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- page 119 (PDF 171) -->
+    <!-- Original: *4·41 -->
+    <p xml:id="star-4-prop-4-41">
+        <md>
+            <mrow>\text{*4·41.}\quad \vdash :. p \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} r : \equiv \mathpunct{.} p \vee q \mathpunct{.} p \vee r</mrow>
+        </md>
+    </p>
+    <p>
+        This is the second form of the distributive law<mdash/>a form to which there
+        is nothing analogous in ordinary algebra. By the conventions as to dots,
+        <q><m>p \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} r</m></q> means <q><m>p \vee (q \mathpunct{.} r)</m>.</q>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·26} \mathpunct{.} \text{Sum} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} r : \supset \mathpunct{.} p \vee q \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·27} \mathpunct{.} \text{Sum} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} r : \supset \mathpunct{.} p \vee r \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{Comp} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} r : \supset \mathpunct{.} p \vee q \mathpunct{.} p \vee r \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*2·53} \mathpunct{.} \text{*3·47} \mathpunct{.} \amp\amp \supset \vdash :. p \vee q \mathpunct{.} p \vee r \mathpunct{.} \supset : {\sim}p \supset q \mathpunct{.} {\sim}p \supset r :</mrow>
+            <mrow>\amp [\text{Comp}] \amp\amp \qquad \supset : {\sim}p \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r :</mrow>
+            <mrow>\amp [\text{*2·54}] \amp\amp \qquad \supset : p \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} r \tag{4}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·42 -->
+    <p xml:id="star-4-prop-4-42">
+        <md>
+            <mrow>\text{*4·42.}\quad \vdash :. p \mathpunct{.} \equiv : p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} {\sim}q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·21} \mathpunct{.} \amp\amp \supset \vdash :. q \vee {\sim}q \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q \vee {\sim}q :.</mrow>
+            <mrow>\amp [\text{*2·11}] \amp\amp \supset \vdash : p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q \vee {\sim}q \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·26} \mathpunct{.} \amp\amp \supset \vdash : p \mathpunct{.} q \vee {\sim}q \mathpunct{.} \supset \mathpunct{.} p \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} \equiv : p \mathpunct{.} q \vee {\sim}q :</mrow>
+            <mrow>\amp [\text{*4·4}] \amp\amp \qquad \equiv : p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} {\sim}q :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·43 -->
+    <p xml:id="star-4-prop-4-43">
+        <md>
+            <mrow>\text{*4·43.}\quad \vdash :. p \mathpunct{.} \equiv : p \vee q \mathpunct{.} p \vee {\sim}q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*2·2} \mathpunct{.} \amp\amp \supset \vdash : p \mathpunct{.} \supset \mathpunct{.} p \vee q : p \mathpunct{.} \supset \mathpunct{.} p \vee {\sim}q :</mrow>
+            <mrow>\amp [\text{Comp}] \amp\amp \supset \vdash : p \mathpunct{.} \supset \mathpunct{.} p \vee q \mathpunct{.} p \vee {\sim}q \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*2·65}\,\frac{{\sim}p}{p} \mathpunct{.} \amp\amp \supset \vdash :. {\sim}p \supset q \mathpunct{.} \supset : {\sim}p \supset {\sim}q \mathpunct{.} \supset \mathpunct{.} p :.</mrow>
+            <mrow>\amp [\text{Imp}] \amp\amp \supset \vdash :. {\sim}p \supset q \mathpunct{.} {\sim}p \supset {\sim}q \mathpunct{.} \supset \mathpunct{.} p :.</mrow>
+            <mrow>\amp [\text{*2·53} \mathpunct{.} \text{*3·47}] \amp\amp \supset \vdash :. p \vee q \mathpunct{.} p \vee {\sim}q \mathpunct{.} \supset \mathpunct{.} p \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·44 -->
+    <p xml:id="star-4-prop-4-44">
+        <md>
+            <mrow>\text{*4·44.}\quad \vdash :. p \mathpunct{.} \equiv : p \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- Line (1): the assertion sign after the first horseshoe is damaged in the print -->
+        <!-- (its bar sits high, like a +); read as the assertion sign. -->
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*2·2} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} \supset : p \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} q \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{Id} \mathpunct{.} \text{*3·26} \mathpunct{.} \amp\amp \supset \vdash :. p \supset p : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} p :.</mrow>
+            <mrow>\amp [\text{*3·44}] \amp\amp \supset \vdash :. p \mathpunct{.} \vee \mathpunct{.} p \mathpunct{.} q : \supset \mathpunct{.} p \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·45 -->
+    <p xml:id="star-4-prop-4-45">
+        <md>
+            <mrow>\text{*4·45.}\quad \vdash : p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} p \vee q \qquad [\text{*3·26} \mathpunct{.} \text{*2·2}]</mrow>
+        </md>
+    </p>
+    <p>
+        The following formulae are due to De Morgan, or rather, are the propositional
+        analogues of formulae given by De Morgan for classes. The first
+        of them, it will be observed, merely embodies our definition of the logical
+        product.
+    </p>
+    <!-- page 120 (PDF 172) -->
+    <!-- The page sets the assertion signs of *4·5 to *4·67 in a column, apart from their     -->
+    <!-- formulae, which are centred; typography.                                            -->
+    <!-- Original: *4·5 -->
+    <p xml:id="star-4-prop-4-5">
+        <md>
+            <mrow>\text{*4·5.}\quad \vdash : p \mathpunct{.} q \mathpunct{.} \equiv \mathpunct{.} {\sim}({\sim}p \vee {\sim}q) \qquad [\text{*4·2} \mathpunct{.} (\text{*3·01})]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·51 -->
+    <p xml:id="star-4-prop-4-51">
+        <md>
+            <mrow>\text{*4·51.}\quad \vdash : {\sim}(p \mathpunct{.} q) \mathpunct{.} \equiv \mathpunct{.} {\sim}p \vee {\sim}q \qquad [\text{*4·5·12}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·52 -->
+    <p xml:id="star-4-prop-4-52">
+        <md>
+            <mrow>\text{*4·52.}\quad \vdash : p \mathpunct{.} {\sim}q \mathpunct{.} \equiv \mathpunct{.} {\sim}({\sim}p \vee q) \qquad \left[\text{*4·5}\,\frac{{\sim}q}{q} \mathpunct{.} \text{*4·13}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·53 -->
+    <p xml:id="star-4-prop-4-53">
+        <md>
+            <mrow>\text{*4·53.}\quad \vdash : {\sim}(p \mathpunct{.} {\sim}q) \mathpunct{.} \equiv \mathpunct{.} {\sim}p \vee q \qquad [\text{*4·52·12}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·54 -->
+    <p xml:id="star-4-prop-4-54">
+        <md>
+            <mrow>\text{*4·54.}\quad \vdash : {\sim}p \mathpunct{.} q \mathpunct{.} \equiv \mathpunct{.} {\sim}(p \vee {\sim}q) \qquad \left[\text{*4·5}\,\frac{{\sim}p}{p} \mathpunct{.} \text{*4·13}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·55 -->
+    <p xml:id="star-4-prop-4-55">
+        <md>
+            <mrow>\text{*4·55.}\quad \vdash : {\sim}({\sim}p \mathpunct{.} q) \mathpunct{.} \equiv \mathpunct{.} p \vee {\sim}q \qquad [\text{*4·54·12}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·56 -->
+    <p xml:id="star-4-prop-4-56">
+        <md>
+            <mrow>\text{*4·56.}\quad \vdash : {\sim}p \mathpunct{.} {\sim}q \mathpunct{.} \equiv \mathpunct{.} {\sim}(p \vee q) \qquad \left[\text{*4·54}\,\frac{{\sim}q}{q} \mathpunct{.} \text{*4·13}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·57 -->
+    <p xml:id="star-4-prop-4-57">
+        <md>
+            <mrow>\text{*4·57.}\quad \vdash : {\sim}({\sim}p \mathpunct{.} {\sim}q) \mathpunct{.} \equiv \mathpunct{.} p \vee q \qquad [\text{*4·56·12}]</mrow>
+        </md>
+    </p>
+    <p>
+        The following formulae are obtained immediately from the above. They
+        are important as showing how to transform implications into sums or into
+        denials of products, and vice versa. It will be observed that the first of them
+        merely embodies the definition <xref ref="star-1-prop-1-01" text="custom">*1·01</xref>.
+    </p>
+    <!-- Original: *4·6 -->
+    <p xml:id="star-4-prop-4-6">
+        <md>
+            <mrow>\text{*4·6.}\quad \vdash : p \supset q \mathpunct{.} \equiv \mathpunct{.} {\sim}p \vee q \qquad [\text{*4·2} \mathpunct{.} (\text{*1·01})]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·61 -->
+    <p xml:id="star-4-prop-4-61">
+        <md>
+            <mrow>\text{*4·61.}\quad \vdash : {\sim}(p \supset q) \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} {\sim}q \qquad [\text{*4·6·11·52}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·62 -->
+    <p xml:id="star-4-prop-4-62">
+        <md>
+            <mrow>\text{*4·62.}\quad \vdash : p \supset {\sim}q \mathpunct{.} \equiv \mathpunct{.} {\sim}p \vee {\sim}q \qquad \left[\text{*4·6}\,\frac{{\sim}q}{q}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·63 -->
+    <p xml:id="star-4-prop-4-63">
+        <md>
+            <mrow>\text{*4·63.}\quad \vdash : {\sim}(p \supset {\sim}q) \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} q \qquad [\text{*4·62·11·5}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·64 -->
+    <p xml:id="star-4-prop-4-64">
+        <md>
+            <mrow>\text{*4·64.}\quad \vdash : {\sim}p \supset q \mathpunct{.} \equiv \mathpunct{.} p \vee q \qquad [\text{*2·53·54}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·65 -->
+    <!-- A small raised dot is printed after the formula, before the hint (zoomed at 600 dpi); kept. -->
+    <p xml:id="star-4-prop-4-65">
+        <md>
+            <mrow>\text{*4·65.}\quad \vdash : {\sim}({\sim}p \supset q) \mathpunct{.} \equiv \mathpunct{.} {\sim}p \mathpunct{.} {\sim}q\,{\cdot} \qquad [\text{*4·64·11·56}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·66 -->
+    <p xml:id="star-4-prop-4-66">
+        <md>
+            <mrow>\text{*4·66.}\quad \vdash : {\sim}p \supset {\sim}q \mathpunct{.} \equiv \mathpunct{.} p \vee {\sim}q \qquad \left[\text{*4·64}\,\frac{{\sim}q}{q}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·67 -->
+    <p xml:id="star-4-prop-4-67">
+        <md>
+            <mrow>\text{*4·67.}\quad \vdash : {\sim}({\sim}p \supset {\sim}q) \mathpunct{.} \equiv \mathpunct{.} {\sim}p \mathpunct{.} q \qquad [\text{*4·66·11·54}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·7 -->
+    <p xml:id="star-4-prop-4-7">
+        <md>
+            <mrow>\text{*4·7.}\quad \vdash :. p \supset q \mathpunct{.} \equiv : p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·27} \mathpunct{.} \text{Syll} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q : \supset \mathpunct{.} p \supset q \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{Comp} \mathpunct{.} \amp\amp \supset \vdash :. p \supset p \mathpunct{.} p \supset q \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q :.</mrow>
+            <mrow>\amp [\text{Exp}] \amp\amp \supset \vdash :: p \supset p \mathpunct{.} \supset :. p \supset q \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q ::</mrow>
+            <mrow>\amp [\text{Id}] \amp\amp \supset \vdash :. p \supset q \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·71 -->
+    <p xml:id="star-4-prop-4-71">
+        <md>
+            <mrow>\text{*4·71.}\quad \vdash :. p \supset q \mathpunct{.} \equiv : p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·21} \mathpunct{.} \amp\amp \supset \vdash :: p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} p : \supset :. p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q : \supset : p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} q ::</mrow>
+            <mrow>\amp [\text{*3·26}] \amp\amp \supset \vdash :. p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q : \supset : p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} q \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·26} \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} q : \supset : p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp\amp \supset \vdash :. p \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} q : \equiv : p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} q \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \text{*4·7·22} \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- page 121 (PDF 173) -->
+    <p>
+        The above proposition is constantly used. It enables us to transform
+        every implication into an equivalence, which is an advantage if we wish to
+        assimilate symbolic logic as far as possible to ordinary algebra. But when
+        symbolic logic is regarded as an instrument of proof, we need implications,
+        and it is usually inconvenient to substitute equivalences. Similar remarks
+        apply to the following proposition.
+    </p>
+    <!-- Original: *4·72 -->
+    <p xml:id="star-4-prop-4-72">
+        <md>
+            <mrow>\text{*4·72.}\quad \vdash :. p \supset q \mathpunct{.} \equiv : q \mathpunct{.} \equiv \mathpunct{.} p \vee q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*4·1} \mathpunct{.} \amp\amp \supset \vdash :. p \supset q \mathpunct{.} \equiv : {\sim}q \supset {\sim}p :</mrow>
+            <mrow>\amp \left[\text{*4·71}\,\frac{{\sim}q,\ {\sim}p}{p,\qquad q}\right] \amp\amp \qquad \equiv : {\sim}q \mathpunct{.} \equiv \mathpunct{.} {\sim}q \mathpunct{.} {\sim}p :</mrow>
+            <mrow>\amp [\text{*4·12}] \amp\amp \qquad \equiv : q \mathpunct{.} \equiv \mathpunct{.} {\sim}({\sim}q \mathpunct{.} {\sim}p) :</mrow>
+            <mrow>\amp [\text{*4·57}] \amp\amp \qquad \equiv : q \mathpunct{.} \equiv \mathpunct{.} q \vee p :</mrow>
+            <mrow>\amp [\text{*4·31}] \amp\amp \qquad \equiv : q \mathpunct{.} \equiv \mathpunct{.} p \vee q :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·73 -->
+    <p xml:id="star-4-prop-4-73">
+        <md>
+            <mrow>\text{*4·73.}\quad \vdash :. q \mathpunct{.} \supset : p \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} q \qquad [\text{Simp} \mathpunct{.} \text{*4·71}]</mrow>
+        </md>
+    </p>
+    <p>
+        This proposition is very useful, since it shows that a true factor may be
+        omitted from a product without altering its truth or falsehood, just as a true
+        hypothesis may be omitted from an implication.
+    </p>
+    <!-- Original: *4·74 -->
+    <p xml:id="star-4-prop-4-74">
+        <md>
+            <mrow>\text{*4·74.}\quad \vdash :. {\sim}p \mathpunct{.} \supset : q \mathpunct{.} \equiv \mathpunct{.} p \vee q \qquad [\text{*2·21} \mathpunct{.} \text{*4·72}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·76 -->
+    <!-- A speck below the hint's "41" is not a sign. -->
+    <p xml:id="star-4-prop-4-76">
+        <md>
+            <mrow>\text{*4·76.}\quad \vdash :. p \supset q \mathpunct{.} p \supset r \mathpunct{.} \equiv : p \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r \qquad \left[\text{*4·41}\,\frac{{\sim}p}{p} \mathpunct{.} (\text{*1·01})\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·77 -->
+    <p xml:id="star-4-prop-4-77">
+        <md>
+            <mrow>\text{*4·77.}\quad \vdash :. q \supset p \mathpunct{.} r \supset p \mathpunct{.} \equiv : q \vee r \mathpunct{.} \supset \mathpunct{.} p \qquad [\text{*3·44} \mathpunct{.} \text{Add} \mathpunct{.} \text{*2·2}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·78 -->
+    <p xml:id="star-4-prop-4-78">
+        <md>
+            <mrow>\text{*4·78.}\quad \vdash :. p \supset q \mathpunct{.} \vee \mathpunct{.} p \supset r : \equiv : p \mathpunct{.} \supset \mathpunct{.} q \vee r</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- Line 2 prints "≡." with one dot where the other lines have "≡:" (zoomed at 600 dpi); kept. -->
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*4·2} \mathpunct{.} (\text{*1·01}) \mathpunct{.} \amp\amp \supset \vdash :. p \supset q \mathpunct{.} \vee \mathpunct{.} p \supset r : \equiv : {\sim}p \vee q \mathpunct{.} \vee \mathpunct{.} {\sim}p \vee r :</mrow>
+            <mrow>\amp [\text{*4·33}] \amp\amp \qquad \equiv \mathpunct{.} {\sim}p \mathpunct{.} \vee \mathpunct{.} q \vee {\sim}p \vee r :</mrow>
+            <mrow>\amp [\text{*4·31·37}] \amp\amp \qquad \equiv : {\sim}p \mathpunct{.} \vee \mathpunct{.} {\sim}p \vee q \vee r :</mrow>
+            <mrow>\amp [\text{*4·33}] \amp\amp \qquad \equiv : {\sim}p \vee {\sim}p \mathpunct{.} \vee \mathpunct{.} q \vee r :</mrow>
+            <mrow>\amp [\text{*4·25·37}] \amp\amp \qquad \equiv : {\sim}p \mathpunct{.} \vee \mathpunct{.} q \vee r :</mrow>
+            <mrow>\amp [\text{*4·2} \mathpunct{.} (\text{*1·01})] \amp\amp \qquad \equiv : p \mathpunct{.} \supset \mathpunct{.} q \vee r :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·79 -->
+    <p xml:id="star-4-prop-4-79">
+        <md>
+            <mrow>\text{*4·79.}\quad \vdash :. q \supset p \mathpunct{.} \vee \mathpunct{.} r \supset p : \equiv : q \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} p</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*4·1·39} \mathpunct{.} \amp\amp \supset \vdash :. q \supset p \mathpunct{.} \vee \mathpunct{.} r \supset p : \equiv : {\sim}p \supset {\sim}q \mathpunct{.} \vee \mathpunct{.} {\sim}p \supset {\sim}r :</mrow>
+            <mrow>\amp [\text{*4·78}] \amp\amp \qquad \equiv : {\sim}p \mathpunct{.} \supset \mathpunct{.} {\sim}q \vee {\sim}r :</mrow>
+            <mrow>\amp [\text{*2·15}] \amp\amp \qquad \equiv : {\sim}({\sim}q \vee {\sim}r) \mathpunct{.} \supset \mathpunct{.} p :</mrow>
+            <mrow>\amp [\text{*4·2} \mathpunct{.} (\text{*3·01})] \amp\amp \qquad \equiv : q \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} p :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Note.</em> The analogues, for classes, of <xref ref="star-4-prop-4-78" text="custom">*4·78</xref>·<xref ref="star-4-prop-4-79" text="custom">79</xref> are false. Take, <em>e.g.</em> <xref ref="star-4-prop-4-78" text="custom">*4·78</xref>,
+        and put <m>p = \text{English people}</m>, <m>q = \text{men}</m>, <m>r = \text{women}</m>. Then <m>p</m> is contained in <m>q</m>
+        or <m>r</m>, but is not contained in <m>q</m> and is not contained in <m>r</m>.
+    </p>
+    <!-- page 122 (PDF 174) -->
+    <!-- Original: *4·8 -->
+    <p xml:id="star-4-prop-4-8">
+        <md>
+            <mrow>\text{*4·8.}\quad \vdash : p \supset {\sim}p \mathpunct{.} \equiv \mathpunct{.} {\sim}p \qquad [\text{*2·01} \mathpunct{.} \text{Simp}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·81 -->
+    <p xml:id="star-4-prop-4-81">
+        <md>
+            <mrow>\text{*4·81.}\quad \vdash : {\sim}p \supset p \mathpunct{.} \equiv \mathpunct{.} p \qquad [\text{*2·18} \mathpunct{.} \text{Simp}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·82 -->
+    <p xml:id="star-4-prop-4-82">
+        <md>
+            <mrow>\text{*4·82.}\quad \vdash : p \supset q \mathpunct{.} p \supset {\sim}q \mathpunct{.} \equiv \mathpunct{.} {\sim}p \qquad [\text{*2·65} \mathpunct{.} \text{Imp} \mathpunct{.} \text{*2·21} \mathpunct{.} \text{Comp}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·83 -->
+    <p xml:id="star-4-prop-4-83">
+        <md>
+            <mrow>\text{*4·83.}\quad \vdash : p \supset q \mathpunct{.} {\sim}p \supset q \mathpunct{.} \equiv \mathpunct{.} q \qquad [\text{*2·61} \mathpunct{.} \text{Imp} \mathpunct{.} \text{Simp} \mathpunct{.} \text{Comp}]</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Note.</em> <xref ref="star-4-prop-4-82" text="custom">*4·82</xref>·<xref ref="star-4-prop-4-83" text="custom">83</xref> may also be obtained from <xref ref="star-4-prop-4-43" text="custom">*4·43</xref>, of which they are virtually
+        other forms.
+    </p>
+    <!-- Original: *4·84 -->
+    <p xml:id="star-4-prop-4-84">
+        <md>
+            <mrow>\text{*4·84.}\quad \vdash :. p \equiv q \mathpunct{.} \supset : p \supset r \mathpunct{.} \equiv \mathpunct{.} q \supset r \qquad [\text{*2·06} \mathpunct{.} \text{*3·47}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·85 -->
+    <p xml:id="star-4-prop-4-85">
+        <md>
+            <mrow>\text{*4·85.}\quad \vdash :. p \equiv q \mathpunct{.} \supset : r \supset p \mathpunct{.} \equiv \mathpunct{.} r \supset q \qquad [\text{*2·05} \mathpunct{.} \text{*3·47}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·86 -->
+    <p xml:id="star-4-prop-4-86">
+        <md>
+            <mrow>\text{*4·86.}\quad \vdash :. p \equiv q \mathpunct{.} \supset : p \equiv r \mathpunct{.} \equiv \mathpunct{.} q \equiv r \qquad [\text{*4·21·22}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *4·87 -->
+    <!-- The hint is printed on a line of its own, at the right. -->
+    <p xml:id="star-4-prop-4-87">
+        <md>
+            <mrow>\text{*4·87.}\quad \vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r : \equiv : p \mathpunct{.} \supset \mathpunct{.} q \supset r : \equiv : q \mathpunct{.} \supset \mathpunct{.} p \supset r : \equiv : q \mathpunct{.} p \mathpunct{.} \supset \mathpunct{.} r</mrow>
+            <mrow>\qquad\qquad\qquad [\text{Exp} \mathpunct{.} \text{Comm} \mathpunct{.} \text{Imp}]</mrow>
+        </md>
+    </p>
+    <p>
+        <xref ref="star-4-prop-4-87" text="custom">*4·87</xref> embodies in one proposition the principles of exportation and importation
+        and the commutative principle.
     </p>
 </chapter>
