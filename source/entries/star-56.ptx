@@ -1,8 +1,946 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *56. The Ordinal Number 2r -->
 <chapter xml:id="star-56" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>The Ordinal Number 2r</title>
-    <p>
-        Not yet transcribed (printed pages 377-385).
-    </p>
+    <!-- The page prints the heading "*56. THE ORDINAL NUMBER 2_r."; the star number is the chapter's label. -->
+    <title>The Ordinal Number <m>2_r</m></title>
+    <!-- A short title without mathematics, for running heads and tables of contents (PreTeXt asks for one when a title holds m). -->
+    <shorttitle>The Ordinal Number 2r</shorttitle>
+    <!-- Notation, after transcription/conventions.md and the house style of *55: the dotted 2      -->
+    <!-- (\dot{2}) and the suffixed 2_r, 0_r; the ordinal couple x \downarrow y; the converse field   -->
+    <!-- \breve{C}, and the converse domains \breve{\mathrm{D}}, \breve{\convdom}; membership \in;     -->
+    <!-- \neq for the old not-equal sign (= with a vertical stroke); the dotted signs for relations    -->
+    <!-- \mathrel{\dot\subset}, \mathbin{\dot\cap}, \mathbin{\dot\cup}, \dot\Lambda, \dot\exists;       -->
+    <!-- Hp as \mathrm{Hp}.  Each numbered proposition after the Summary is a titled paragraphs        -->
+    <!-- element with the printed star number as its title and an xml:id star-56-prop-56-NNN;          -->
+    <!-- PreTeXt numbers none.  The propositions restated in the Summary are plain paragraphs.         -->
+    <!-- The labels (1), (2), ... of the demonstrations are hand tags.                                 -->
+
+    <!-- page 377 (PDF 429) -->
+    <!-- Original: unnumbered italic heading "Summary of *56.", running to the rule on page 377 -->
+    <paragraphs xml:id="star-56-summary">
+        <title>Summary of *56</title>
+        <p>
+            In this number, we have to consider the class of those relations which are
+            each constituted by a single couple. In case the two members of this couple
+            are not identical, the class of such relations is (as will be shown later) the
+            ordinal number 2, which, to distinguish it from the cardinal number 2, we
+            denote by <q><m>2_r</m>.</q> (Here the suffix is intended to suggest <q>relational.</q>) The
+            class of all relations consisting of a single couple, without the restriction that
+            the two members of the couple are to be distinct, will be denoted by <q><m>\dot{2}</m>.</q>
+            This is not an ordinal number. It will be observed that there is no ordinal
+            number 1, because ordinal numbers apply to series, and series must have
+            more than one member if they have any members. This will appear more
+            fully when we come to deal with series.
+        </p>
+        <p>
+            The properties of <m>\dot{2}</m> are largely analogous to those of 1, while the properties
+            of <m>2_r</m> are more analogous to those of 2.
+        </p>
+        <p>
+            Most of the propositions of the present number are seldom referred to
+            in the sequel, but such references as occur are important. The most useful
+            propositions in the present number are the following:
+        </p>
+        <!-- Original: *56·111, stated in the summary -->
+        <p>
+            *56·111.
+            <md>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}R, \convdom\text{‘}R \in 1 \mathpunct{.} \mathrm{D}\text{‘}R \cap \convdom\text{‘}R = \Lambda</mrow>
+            </md>
+        </p>
+        <!-- Original: *56·112, stated in the summary -->
+        <p>
+            *56·112.
+            <md>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}R, \convdom\text{‘}R \in 1 \mathpunct{.} C\text{‘}R \in 2</mrow>
+            </md>
+        </p>
+        <!-- Original: *56·113, stated in the summary -->
+        <p>
+            *56·113.
+            <md>
+                <mrow>\vdash \mathpunct{.} 2_r = \dot{2} \cap \breve{C}\text{“}2</mrow>
+            </md>
+        </p>
+        <p>
+            Observe that <q><m>\breve{C}\text{“}2</m></q> means <q>relations whose fields have two terms.</q>
+        </p>
+        <!-- Original: *56·13, stated in the summary -->
+        <p>
+            *56·13.
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{2} - 2_r = \hat{R} \{(\exists a) \mathpunct{.} R = a \downarrow a\}</mrow>
+            </md>
+        </p>
+        <!-- Original: *56·37, stated in the summary -->
+        <p>
+            *56·37.
+            <md>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} \equiv \mathpunct{.} C\text{‘}R \in 2 \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <m>2_r</m> is the class of asymmetrical relations whose fields have two terms.
+        </p>
+        <!-- Original: *56·381, stated in the summary -->
+        <p>
+            *56·381.
+            <md>
+                <mrow>\vdash : C\text{‘}R = \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} R = x \downarrow x</mrow>
+            </md>
+        </p>
+        <!-- Original: *56·39, stated in the summary -->
+        <p>
+            *56·39.
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{2} - 2_r = \breve{C}\text{“}1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> the relations which are couples whose referent and relatum are
+            identical are the relations whose fields consist of a single term.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+
+    <!-- Original: *56·01 (definition) -->
+    <paragraphs xml:id="star-56-prop-56-01">
+        <title>*56·01</title>
+        <p>
+            <md>
+                <mrow>\dot{2} = \hat{R} \{(\exists x, y) \mathpunct{.} R = x \downarrow y\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·02 (definition) -->
+    <paragraphs xml:id="star-56-prop-56-02">
+        <title>*56·02</title>
+        <p>
+            <md>
+                <mrow>2_r = \hat{R} \{(\exists x, y) \mathpunct{.} x \neq y \mathpunct{.} R = x \downarrow y\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·03 (definition) -->
+    <paragraphs xml:id="star-56-prop-56-03">
+        <title>*56·03</title>
+        <p>
+            <md>
+                <mrow>0_r = \iota\text{‘}\dot\Lambda \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·1 -->
+    <paragraphs xml:id="star-56-prop-56-1">
+        <title>*56·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \dot{2} \mathpunct{.} \equiv \mathpunct{.} (\exists x, y) \mathpunct{.} R = x \downarrow y \qquad \text{[*20·3 . (*56·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 378 (PDF 430) -->
+    <!-- Original: *56·101 -->
+    <paragraphs xml:id="star-56-prop-56-101">
+        <title>*56·101</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \dot{2} \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}R, \convdom\text{‘}R \in 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·16} \mathpunct{.} \text{*11·11·341} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. (\exists x, y) \mathpunct{.} R = x \downarrow y \mathpunct{.} \amp \equiv : (\exists x, y) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*11·54]} \amp \equiv : (\exists x) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x : (\exists y) \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*52·1]} \amp \equiv : \mathrm{D}\text{‘}R, \convdom\text{‘}R \in 1 \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*56·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·102 -->
+    <paragraphs xml:id="star-56-prop-56-102">
+        <title>*56·102</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{2} = \breve{\mathrm{D}}\text{“}1 \cap \breve{\convdom}\text{“}1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*56·101} \mathpunct{.} \text{*37·106} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : R \in \dot{2} \mathpunct{.} \amp \equiv \mathpunct{.} R \in \breve{\mathrm{D}}\text{“}1 \mathpunct{.} R \in \breve{\convdom}\text{“}1 \mathpunct{.}</mrow>
+                <mrow>\text{[*22·33]} \amp \equiv \mathpunct{.} R \in \breve{\mathrm{D}}\text{“}1 \cap \breve{\convdom}\text{“}1 : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·103 -->
+    <paragraphs xml:id="star-56-prop-56-103">
+        <title>*56·103</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \dot{2} \mathpunct{.} \supset \mathpunct{.} \dot\exists ! R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*56·101} \mathpunct{.} \supset \vdash : R \in \dot{2} \mathpunct{.} \amp \supset \mathpunct{.} \mathrm{D}\text{‘}R \in 1 \mathpunct{.}</mrow>
+                <mrow>\text{[*52·16]} \amp \supset \mathpunct{.} \exists ! \mathrm{D}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*33·24]} \amp \supset \mathpunct{.} \dot\exists ! R : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·104 -->
+    <paragraphs xml:id="star-56-prop-56-104">
+        <title>*56·104</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 0_r \mathpunct{.} \equiv \mathpunct{.} R = \dot\Lambda \qquad \text{[(*56·03)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·11 -->
+    <paragraphs xml:id="star-56-prop-56-11">
+        <title>*56·11</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} \equiv \mathpunct{.} (\exists x, y) \mathpunct{.} x \neq y \mathpunct{.} R = x \downarrow y \qquad \text{[*20·3 . (*56·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·111 -->
+    <paragraphs xml:id="star-56-prop-56-111">
+        <title>*56·111</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}R, \convdom\text{‘}R \in 1 \mathpunct{.} \mathrm{D}\text{‘}R \cap \convdom\text{‘}R = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·231} \mathpunct{.} \text{*55·16} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : x \neq y \mathpunct{.} R = x \downarrow y \mathpunct{.} \amp \equiv \mathpunct{.} \iota\text{‘}x \cap \iota\text{‘}y = \Lambda \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*13·193]} \amp \equiv \mathpunct{.} \mathrm{D}\text{‘}R \cap \convdom\text{‘}R = \Lambda \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*56·11} \mathpunct{.} \text{*11·11·341} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. R \in 2_r \mathpunct{.} \amp \equiv : (\exists x, y) \mathpunct{.} \mathrm{D}\text{‘}R \cap \convdom\text{‘}R = \Lambda \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*11·45]} \amp \equiv : \mathrm{D}\text{‘}R \cap \convdom\text{‘}R = \Lambda : (\exists x, y) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*11·54]} \amp \equiv : \mathrm{D}\text{‘}R \cap \convdom\text{‘}R = \Lambda : (\exists x) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x : (\exists y) \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*52·1]} \amp \equiv : \mathrm{D}\text{‘}R \cap \convdom\text{‘}R = \Lambda \mathpunct{.} \mathrm{D}\text{‘}R, \convdom\text{‘}R \in 1 :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·112 -->
+    <paragraphs xml:id="star-56-prop-56-112">
+        <title>*56·112</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}R, \convdom\text{‘}R \in 1 \mathpunct{.} C\text{‘}R \in 2</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*56·111} \mathpunct{.} \text{*54·43} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} \amp \equiv \mathpunct{.} \mathrm{D}\text{‘}R, \convdom\text{‘}R \in 1 \mathpunct{.} \mathrm{D}\text{‘}R \cup \convdom\text{‘}R \in 2 \mathpunct{.}</mrow>
+                <mrow>\text{[*33·16]} \amp \equiv \mathpunct{.} \mathrm{D}\text{‘}R, \convdom\text{‘}R \in 1 \mathpunct{.} C\text{‘}R \in 2 : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·113 -->
+    <paragraphs xml:id="star-56-prop-56-113">
+        <title>*56·113</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} 2_r = \dot{2} \cap \breve{C}\text{“}2</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*56·112·101} \mathpunct{.} \supset \vdash : R \in 2_r \mathpunct{.} \amp \equiv \mathpunct{.} R \in \dot{2} \mathpunct{.} C\text{‘}R \in 2 \mathpunct{.}</mrow>
+                <mrow>\text{[*37·106.*33·122]} \amp \equiv \mathpunct{.} R \in \dot{2} \mathpunct{.} R \in \breve{C}\text{“}2 \mathpunct{.}</mrow>
+                <mrow>\text{[*22·33]} \amp \equiv \mathpunct{.} R \in \dot{2} \cap \breve{C}\text{“}2 : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 379 (PDF 431) -->
+    <!-- Original: *56·114 -->
+    <paragraphs xml:id="star-56-prop-56-114">
+        <title>*56·114</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} 2_r = \breve{\mathrm{D}}\text{“}1 \cap \breve{\convdom}\text{“}1 \cap \breve{C}\text{“}2 \qquad \text{[*56·113·102]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·12 -->
+    <paragraphs xml:id="star-56-prop-56-12">
+        <title>*56·12</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} \equiv \mathpunct{.} R \in \dot{2} \mathpunct{.} R \mathrel{\dot\subset} J</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·3} \mathpunct{.} \text{*50·11} \mathpunct{.} \amp \supset \vdash : x \neq y \mathpunct{.} \equiv \mathpunct{.} x \downarrow y \mathrel{\dot\subset} J :</mrow>
+                <mrow>\text{[Fact]} \amp \supset \vdash : R = x \downarrow y \mathpunct{.} x \neq y \mathpunct{.} \equiv \mathpunct{.} R = x \downarrow y \mathpunct{.} x \downarrow y \mathrel{\dot\subset} J \mathpunct{.}</mrow>
+                <mrow>\text{[*13·193]} \amp \qquad\qquad\qquad\qquad \equiv \mathpunct{.} R = x \downarrow y \mathpunct{.} R \mathrel{\dot\subset} J \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·341} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. (\exists x, y) \mathpunct{.} R = x \downarrow y \mathpunct{.} x \neq y \mathpunct{.} \amp \equiv : (\exists x, y) \mathpunct{.} R = x \downarrow y \mathpunct{.} R \mathrel{\dot\subset} J :</mrow>
+                <mrow>\text{[*11·45]} \amp \equiv : (\exists x, y) \mathpunct{.} R = x \downarrow y : R \mathrel{\dot\subset} J :</mrow>
+                <mrow>\text{[*56·1]} \amp \equiv : R \in \dot{2} \mathpunct{.} R \mathrel{\dot\subset} J \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*56·11} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·121 -->
+    <paragraphs xml:id="star-56-prop-56-121">
+        <title>*56·121</title>
+        <p>
+            <!-- As printed: the inclusion sign has the dot inside (the sign for relations), between two classes of relations; read at 900 dpi. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} 2_r \mathrel{\dot\subset} \dot{2} \qquad \text{[*56·113]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·122 -->
+    <paragraphs xml:id="star-56-prop-56-122">
+        <title>*56·122</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} \supset \mathpunct{.} \dot\exists ! R \qquad \text{[*56·121·103]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·13 -->
+    <paragraphs xml:id="star-56-prop-56-13">
+        <title>*56·13</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{2} - 2_r = \hat{R} \{(\exists a) \mathpunct{.} R = a \downarrow a\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*56·11} \mathpunct{.} \text{*11·52} \mathpunct{.} \text{Transp} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : R \sim\in 2_r \mathpunct{.} \amp \equiv : R = x \downarrow y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*56·1} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. R \in \dot{2} - 2_r \mathpunct{.} \amp \equiv : (\exists a, b) \mathpunct{.} R = a \downarrow b : R = x \downarrow y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*11·45]} \amp \equiv : (\exists a, b) : R = a \downarrow b : R = x \downarrow y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*13·193]} \amp \equiv : (\exists a, b) : R = a \downarrow b : a \downarrow b = x \downarrow y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*55·202]} \amp \equiv : (\exists a, b) : R = a \downarrow b : a = x \mathpunct{.} b = y \mathpunct{.} \supset_{x,y} \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*13·21]} \amp \equiv : (\exists a, b) \mathpunct{.} R = a \downarrow b \mathpunct{.} a = b :</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv : (\exists a) \mathpunct{.} R = a \downarrow a :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            <m>\dot{2} - 2_r</m> might be defined as the ordinal number 1, since it is what we shall
+            call a relation number (cf. *153<!-- XREF: *153, in Volume II, not in this book -->). But we wish our ordinal numbers to be
+            classes of <em>serial</em> relations, and such relations have the property of being
+            contained in diversity. Hence if we were to define <m>\dot{2} - 2_r</m> as the ordinal number
+            1, we should introduce a tiresome exception, from which trivial complications
+            would be introduced into ordinal arithmetic. We have, therefore, not adopted
+            this course.
+        </p>
+    </paragraphs>
+    <!-- Original: *56·14 -->
+    <paragraphs xml:id="star-56-prop-56-14">
+        <title>*56·14</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}(x \downarrow) = \dot{2} \cap \overleftarrow{\mathrm{D}}\text{‘}\iota\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·6} \mathpunct{.} \supset \vdash : \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} R \in \overleftarrow{\mathrm{D}}\text{‘}\iota\text{‘}x \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*56·1} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. R \in \dot{2} \cap \overleftarrow{\mathrm{D}}\text{‘}\iota\text{‘}x \mathpunct{.} \amp \equiv : (\exists z, y) \mathpunct{.} R = z \downarrow y : \mathrm{D}\text{‘}R = \iota\text{‘}x :</mrow>
+                <mrow>\text{[*55·16]} \amp \equiv : (\exists z, y) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}z \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y : \mathrm{D}\text{‘}R = \iota\text{‘}x :</mrow>
+                <mrow>\text{[*11·45]} \amp \equiv : (\exists z, y) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}z \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x :</mrow>
+                <!-- page 380 (PDF 432): the demonstration continues -->
+                <!-- The first line on page 380 shows "\iota‘z·." : a speck beside the full stop, read as the full stop alone. -->
+                <mrow>\text{[*13·193]} \amp \equiv : (\exists z, y) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}z \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.} \iota\text{‘}z = \iota\text{‘}x :</mrow>
+                <mrow>\text{[*51·23]} \amp \equiv : (\exists z, y) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}z \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.} z = x :</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv : (\exists y) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*55·16]} \amp \equiv : (\exists y) \mathpunct{.} R = x \downarrow y :</mrow>
+                <mrow>\text{[*55·22]} \amp \equiv : R \in \mathrm{D}\text{‘}(x \downarrow) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·141 -->
+    <paragraphs xml:id="star-56-prop-56-141">
+        <title>*56·141</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}{\downarrow} x = \dot{2} \cap \overleftarrow{\convdom}\text{‘}\iota\text{‘}x \qquad \text{[Proof as in *56·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·15 -->
+    <paragraphs xml:id="star-56-prop-56-15">
+        <title>*56·15</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}(x \downarrow) - \iota\text{‘}(x \downarrow x) = 2_r \cap \overleftarrow{\mathrm{D}}\text{‘}\iota\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·22·16} \mathpunct{.} \supset \vdash :. R \in \{\mathrm{D}\text{‘}(x \downarrow)\} - \iota\text{‘}(x \downarrow x) \mathpunct{.} \amp</mrow>
+                <mrow>\amp \equiv : (\exists y) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y : \sim (\mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}x) :</mrow>
+                <mrow>\text{[*10·35.*4·51.*5·61]} \amp \equiv : (\exists y) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.} \sim (\convdom\text{‘}R = \iota\text{‘}x) :</mrow>
+                <mrow>\text{[*13·193]} \amp \equiv : (\exists y) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.} \sim (\iota\text{‘}y = \iota\text{‘}x) :</mrow>
+                <mrow>\text{[*51·23]} \amp \equiv : (\exists y) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.} x \neq y :</mrow>
+                <mrow>\text{[*13·195.*51·23]} \amp \equiv : (\exists z, y) \mathpunct{.} z \neq y \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}z \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.} \iota\text{‘}z = \iota\text{‘}x :</mrow>
+                <mrow>\text{[*13·193]} \amp \equiv : (\exists z, y) \mathpunct{.} z \neq y \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}z \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x :</mrow>
+                <mrow>\text{[*11·45]} \amp \equiv : (\exists z, y) \mathpunct{.} z \neq y \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}z \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y : \mathrm{D}\text{‘}R = \iota\text{‘}x :</mrow>
+                <mrow>\text{[*55·16.*33·6]} \amp \equiv : (\exists z, y) \mathpunct{.} z \neq y \mathpunct{.} R = z \downarrow y : R \in \overleftarrow{\mathrm{D}}\text{‘}\iota\text{‘}x :</mrow>
+                <mrow>\text{[*56·11.*22·33]} \amp \equiv : R \in 2_r \cap \overleftarrow{\mathrm{D}}\text{‘}\iota\text{‘}x :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·151 -->
+    <paragraphs xml:id="star-56-prop-56-151">
+        <title>*56·151</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}({\downarrow} x) - \iota\text{‘}(x \downarrow x) = 2_r \cap \overleftarrow{\convdom}\text{‘}\iota\text{‘}x \qquad \text{[Proof as in *56·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·16 -->
+    <paragraphs xml:id="star-56-prop-56-16">
+        <title>*56·16</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x \downarrow y \in \dot{2}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*21·2} \mathpunct{.} \amp \supset \vdash \mathpunct{.} x \downarrow y = x \downarrow y \mathpunct{.}</mrow>
+                <mrow>\text{[*11·36]} \amp \supset \vdash \mathpunct{.} (\exists z, w) \mathpunct{.} x \downarrow y = z \downarrow w \mathpunct{.}</mrow>
+                <mrow>\text{[*56·1]} \amp \supset \vdash \mathpunct{.} x \downarrow y \in \dot{2} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·17 -->
+    <paragraphs xml:id="star-56-prop-56-17">
+        <title>*56·17</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \downarrow y \in 2_r \mathpunct{.} \equiv \mathpunct{.} y \downarrow x \in 2_r \mathpunct{.} \equiv \mathpunct{.} x \neq y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*56·11} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. x \downarrow y \in 2_r \mathpunct{.} \amp \equiv : (\exists z, w) \mathpunct{.} z \neq w \mathpunct{.} x \downarrow y = z \downarrow w :</mrow>
+                <mrow>\text{[*55·202]} \amp \equiv : (\exists z, w) \mathpunct{.} z \neq w \mathpunct{.} x = z \mathpunct{.} y = w :</mrow>
+                <mrow>\text{[*13·22]} \amp \equiv : x \neq y \tag{1}</mrow>
+                <mrow>\text{Similarly} \amp</mrow>
+                <mrow>\vdash : y \downarrow x \in 2_r \mathpunct{.} \equiv \mathpunct{.} x \neq y \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·18 -->
+    <paragraphs xml:id="star-56-prop-56-18">
+        <title>*56·18</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \sim\in \alpha \mathpunct{.} \equiv \mathpunct{.} x \downarrow\text{“}\alpha \subset 2_r \mathpunct{.} \equiv \mathpunct{.} {\downarrow} x\text{“}\alpha \subset 2_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*13·196} \mathpunct{.} \supset \vdash :. x \sim\in \alpha \mathpunct{.} \amp \equiv : y \in \alpha \mathpunct{.} \supset_y \mathpunct{.} y \neq x :</mrow>
+                <mrow>\text{[*56·17]} \amp \equiv : y \in \alpha \mathpunct{.} \supset_y \mathpunct{.} x \downarrow y \in 2_r :</mrow>
+                <mrow>\text{[*37·61.*38·12·11]} \amp \equiv : x \downarrow \text{“}\alpha \subset 2_r \tag{1}</mrow>
+                <mrow>\text{Similarly} \qquad \vdash : x \sim\in \alpha \mathpunct{.} \amp \equiv \mathpunct{.} {\downarrow} x\text{“}\alpha \subset 2_r \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 381 (PDF 433) -->
+    <!-- Original: *56·19 -->
+    <paragraphs xml:id="star-56-prop-56-19">
+        <title>*56·19</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} (\exists y) \mathpunct{.} x \neq y \mathpunct{.} R = x \downarrow y \mathpunct{.} \equiv \mathpunct{.} R \in x \downarrow \text{“} - \iota\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*56·11} \mathpunct{.} \text{*11·45} \mathpunct{.} \supset \vdash :. R \in 2_r \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \amp \equiv : (\exists y, z) \mathpunct{.} y \neq z \mathpunct{.} R = y \downarrow z \mathpunct{.} x \in \mathrm{D}\text{‘}R :</mrow>
+                <mrow>\text{[*55·15]} \amp \equiv : (\exists y, z) \mathpunct{.} y \neq z \mathpunct{.} R = y \downarrow z \mathpunct{.} x \in \iota\text{‘}y :</mrow>
+                <mrow>\text{[*51·23]} \amp \equiv : (\exists y, z) \mathpunct{.} y \neq z \mathpunct{.} R = y \downarrow z \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv : (\exists z) \mathpunct{.} x \neq z \mathpunct{.} R = x \downarrow z : \tag{1}</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv : (\exists z) \mathpunct{.} z \in - \iota\text{‘}x \mathpunct{.} R = x \downarrow z :</mrow>
+                <mrow>\text{[*38·13]} \amp \equiv : R \in x \downarrow \text{“} - \iota\text{‘}x \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·191 -->
+    <paragraphs xml:id="star-56-prop-56-191">
+        <title>*56·191</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} x \in \convdom\text{‘}R \mathpunct{.} \equiv \mathpunct{.} (\exists y) \mathpunct{.} x \neq y \mathpunct{.} R = y \downarrow x \mathpunct{.} \equiv \mathpunct{.} R \in {\downarrow} x\text{“} - \iota\text{‘}x</mrow>
+                <mrow>\text{[Proof as in *56·19]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·2 -->
+    <paragraphs xml:id="star-56-prop-56-2">
+        <title>*56·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \dot{2} \mathpunct{.} \equiv : (\exists x, y) : zRw \mathpunct{.} \equiv_{z, w} \mathpunct{.} z = x \mathpunct{.} w = y \qquad \text{[*55·13 . *56·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·21, printed "*56.21" with a full stop on the line in place of the raised point (read at 600 dpi); kept as printed -->
+    <paragraphs xml:id="star-56-prop-56-21">
+        <title>*56.21</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \dot{2} \mathpunct{.} \equiv : \dot\exists ! R : xRy \mathpunct{.} zRw \mathpunct{.} \supset_{x, y, z, w} \mathpunct{.} x = z \mathpunct{.} y = w \qquad \text{[*56·2.*14·124]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·22 -->
+    <paragraphs xml:id="star-56-prop-56-22">
+        <title>*56·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot\Lambda \sim\in \dot{2} \qquad \text{[*56·103 . *25·53]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·24 -->
+    <paragraphs xml:id="star-56-prop-56-24">
+        <title>*56·24</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \exists ! \dot{2} \mathpunct{.} \exists ! - \dot{2} \qquad \text{[*56·22·16 . *10·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·25 -->
+    <paragraphs xml:id="star-56-prop-56-25">
+        <title>*56·25</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{2} \neq \Lambda \cap \mathrm{Rel} \mathpunct{.} \dot{2} \neq V \cap \mathrm{Rel} \qquad \text{[*56·24 . *24·54·17]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·26 -->
+    <paragraphs xml:id="star-56-prop-56-26">
+        <title>*56·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \dot{2} \cup \iota\text{‘}\dot\Lambda \mathpunct{.} \equiv : xRy \mathpunct{.} zRw \mathpunct{.} \supset_{x, y, z, w} \mathpunct{.} x = z \mathpunct{.} y = w</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is the analogue of <xref ref="star-52-prop-52-4" text="custom">*52·4</xref>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·236} \mathpunct{.} \supset \vdash :: R \in \dot{2} \cup \iota\text{‘}\dot\Lambda \mathpunct{.} \amp</mrow>
+                <mrow>\amp \equiv :. R \in \dot{2} \mathpunct{.} \vee \mathpunct{.} R = \dot\Lambda :.</mrow>
+                <mrow>\text{[*25·51]} \amp \equiv :. R \in \dot{2} \mathpunct{.} \vee \mathpunct{.} \sim \dot\exists ! R :.</mrow>
+                <mrow>\text{[*56·21]} \amp \equiv :. \dot\exists ! R : xRy \mathpunct{.} zRw \mathpunct{.} \supset_{x, y, z, w} \mathpunct{.} x = z \mathpunct{.} y = w :. \vee :. \sim \dot\exists ! R :.</mrow>
+                <mrow>\text{[*5·62]} \amp \equiv :. xRy \mathpunct{.} zRw \mathpunct{.} \supset_{x, y, z, w} \mathpunct{.} x = z \mathpunct{.} y = w \mathpunct{.} \vee \mathpunct{.} \sim \dot\exists ! R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*11·36} \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash :. \sim \dot\exists ! R \mathpunct{.} \amp \supset : \sim (xRy) \mathpunct{.} \sim (zRw) :</mrow>
+                <mrow>\text{[*2·21]} \amp \supset : xRy \mathpunct{.} \supset \mathpunct{.} x = z : zRw \mathpunct{.} \supset \mathpunct{.} y = w :</mrow>
+                <mrow>\text{[*3·47]} \amp \supset : xRy \mathpunct{.} zRw \mathpunct{.} \supset \mathpunct{.} x = z \mathpunct{.} y = w \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*11·11·3} \mathpunct{.} \quad \supset \vdash :. \sim \dot\exists ! R \mathpunct{.} \amp \supset : xRy \mathpunct{.} zRw \mathpunct{.} \supset_{x, y, z, w} \mathpunct{.} x = z \mathpunct{.} y = w \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \text{*4·72} \mathpunct{.} \quad \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·261 -->
+    <paragraphs xml:id="star-56-prop-56-261">
+        <title>*56·261</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in \dot{2} \mathpunct{.} \supset :. S \mathrel{\dot\subset} R \mathpunct{.} \equiv : S = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} S = R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: no dot between "x \downarrow y" and the following \supset. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·341} \mathpunct{.} \supset \vdash :: R = x \downarrow y \supset :. S \mathrel{\dot\subset} R \mathpunct{.} \equiv : S = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} S = R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·35} \mathpunct{.} \text{*56·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·262 -->
+    <paragraphs xml:id="star-56-prop-56-262">
+        <title>*56·262</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \dot{2} \mathpunct{.} \supset : S \mathrel{\dot\subset} R \mathpunct{.} \dot\exists ! S \mathpunct{.} \equiv \mathpunct{.} S = R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*56·22} \mathpunct{.} \supset \vdash :. R \in \dot{2} \mathpunct{.} \supset : S = R \mathpunct{.} \supset \mathpunct{.} S \neq \dot\Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*5·75} \mathpunct{.} \text{*56·261} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. R \in \dot{2} \mathpunct{.} \supset : S \mathrel{\dot\subset} R \mathpunct{.} S \neq \dot\Lambda \mathpunct{.} \equiv \mathpunct{.} S = R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*25·54} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 382 (PDF 434) -->
+    <!-- Original: *56·27 -->
+    <paragraphs xml:id="star-56-prop-56-27">
+        <title>*56·27</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \dot{2} \mathpunct{.} \supset : \dot\exists ! R \mathbin{\dot\cap} S \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} S \in \dot{2}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·34} \mathpunct{.} \text{*23·43} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. R = x \downarrow y \mathpunct{.} \supset : \dot\exists ! R \mathbin{\dot\cap} S \mathpunct{.} \amp \equiv \mathpunct{.} R \mathbin{\dot\cap} S = R \mathpunct{.}</mrow>
+                <mrow>\text{[*56·16]} \amp \supset \mathpunct{.} R \mathbin{\dot\cap} S \in \dot{2} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*56·103} \mathpunct{.} \quad \supset \vdash : R \mathbin{\dot\cap} S \in \dot{2} \mathpunct{.} \quad \supset \mathpunct{.} \dot\exists ! R \mathbin{\dot\cap} S \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \quad \supset \vdash :. R = x \downarrow y \mathpunct{.} \supset : \dot\exists ! R \mathbin{\dot\cap} S \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} S \in \dot{2} \amp \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*11·11·35} \mathpunct{.} \text{*56·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·28 -->
+    <paragraphs xml:id="star-56-prop-56-28">
+        <title>*56·28</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \dot{2} \mathpunct{.} \supset : \dot\exists ! R \mathbin{\dot\cap} S \mathpunct{.} \equiv \mathpunct{.} R \mathrel{\dot\subset} S \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} S = R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·3} \mathpunct{.} \supset \vdash :. R = x \downarrow y \mathpunct{.} \supset : \dot\exists ! R \mathbin{\dot\cap} S \mathpunct{.} \amp \equiv \mathpunct{.} R \mathrel{\dot\subset} S \mathpunct{.} \tag{1}</mrow>
+                <mrow>\text{[*23·621]} \qquad \amp \equiv \mathpunct{.} R \mathbin{\dot\cap} S = R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*11·11·35} \mathpunct{.} \text{*56·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·281 -->
+    <paragraphs xml:id="star-56-prop-56-281">
+        <title>*56·281</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 2_r \mathpunct{.} \supset : \dot\exists ! R \mathbin{\dot\cap} S \mathpunct{.} \equiv \mathpunct{.} R \mathrel{\dot\subset} S \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} S = R \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} S \in 2_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*56·121} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : R \in \dot{2} : \amp</mrow>
+                <mrow>\text{[*56·28]} \amp \supset : \dot\exists ! R \mathbin{\dot\cap} S \mathpunct{.} \equiv \mathpunct{.} R \mathrel{\dot\subset} S \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} S = R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*13·13} \mathpunct{.} \quad \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : R \mathbin{\dot\cap} S = R \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S \in 2_r : \amp</mrow>
+                <mrow>\text{[(1)]} \amp \supset : \dot\exists ! R \mathbin{\dot\cap} S \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S \in 2_r \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*56·122} \mathpunct{.} \supset \vdash : R \mathbin{\dot\cap} S \in 2_r \mathpunct{.} \supset \mathpunct{.} \dot\exists ! R \mathbin{\dot\cap} S \amp \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \dot\exists ! R \mathbin{\dot\cap} S \mathpunct{.} \equiv \mathpunct{.} R \mathbin{\dot\cap} S \in 2_r \amp \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·29 -->
+    <paragraphs xml:id="star-56-prop-56-29">
+        <title>*56·29</title>
+        <p>
+            <md>
+                <mrow>\vdash :: P, Q \in \dot{2} \mathpunct{.} \supset :. P \mathrel{\dot\subset} Q \mathbin{\dot\cup} R \mathpunct{.} \equiv : P = Q \mathpunct{.} \vee \mathpunct{.} P \mathrel{\dot\subset} R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·51} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. x \downarrow y \mathrel{\dot\subset} z \downarrow w \mathbin{\dot\cup} R \mathpunct{.} \amp \supset : x (z \downarrow w) y \mathpunct{.} \vee \mathpunct{.} x \downarrow y \mathrel{\dot\subset} R :</mrow>
+                <mrow>\text{[*55·31]} \amp \supset : x \downarrow y = z \downarrow w \mathpunct{.} \vee \mathpunct{.} x \downarrow y \mathrel{\dot\subset} R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*13·12} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash ::. P = x \downarrow y \mathpunct{.} \supset :: Q = z \downarrow w \mathpunct{.} \supset :. P \mathrel{\dot\subset} Q \mathbin{\dot\cup} R \mathpunct{.} \supset : P = Q \mathpunct{.} \vee \mathpunct{.} P \mathrel{\dot\subset} R \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*11·11·35} \mathpunct{.} \text{*56·1} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash ::. P \in \dot{2} \mathpunct{.} \supset :: Q = z \downarrow w \mathpunct{.} \supset :. P \mathrel{\dot\subset} Q \mathbin{\dot\cup} R \mathpunct{.} \supset : P = Q \mathpunct{.} \vee \mathpunct{.} P \mathrel{\dot\subset} R \amp \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*11·11·3·35} \mathpunct{.} \text{*56·1} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash ::. P \in \dot{2} \mathpunct{.} \supset :: Q \in \dot{2} \mathpunct{.} \supset :. P \mathrel{\dot\subset} Q \mathbin{\dot\cup} R \mathpunct{.} \supset : P = Q \mathpunct{.} \vee \mathpunct{.} P \mathrel{\dot\subset} R \amp \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*23·58·61} \mathpunct{.} \supset \vdash :. P = Q \mathpunct{.} \vee \mathpunct{.} P \mathrel{\dot\subset} R : \supset \mathpunct{.} P \mathrel{\dot\subset} Q \mathbin{\dot\cup} R \amp \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} \text{Imp} \mathpunct{.} (5) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·3 -->
+    <paragraphs xml:id="star-56-prop-56-3">
+        <title>*56·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P, Q \in \dot{2} \mathpunct{.} \supset : P \mathrel{\dot\subset} Q \mathpunct{.} \equiv \mathpunct{.} P = Q \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! P \mathbin{\dot\cap} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·3·31} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : x \downarrow y \mathrel{\dot\subset} z \downarrow w \mathpunct{.} \equiv \mathpunct{.} x \downarrow y = z \downarrow w \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! (x \downarrow y) \mathbin{\dot\cap} (z \downarrow w) \tag{1}</mrow>
+                <!-- page 383 (PDF 435): the demonstration continues -->
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*13·12} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. P = x \downarrow y \mathpunct{.} Q = z \downarrow w \mathpunct{.} \supset : P \mathrel{\dot\subset} Q \mathpunct{.} \equiv \mathpunct{.} P = Q \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! P \mathbin{\dot\cap} Q \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*11·11·35} \mathpunct{.} \text{*56·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The steps from (2) to the conclusion are analogous to those from (2) of
+            <xref ref="star-56-prop-56-29" text="custom">*56·29</xref> to the conclusion of <xref ref="star-56-prop-56-29" text="custom">*56·29</xref>. Analogous steps in succeeding proofs
+            will be merely indicated as above.
+        </p>
+    </paragraphs>
+    <!-- Original: *56·31 -->
+    <paragraphs xml:id="star-56-prop-56-31">
+        <title>*56·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P, Q \in \dot{2} \mathpunct{.} \supset : P \neq Q \mathpunct{.} \equiv \mathpunct{.} P \mathbin{\dot\cap} Q = \dot\Lambda \qquad \text{[*56·3 . Transp]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·32 -->
+    <paragraphs xml:id="star-56-prop-56-32">
+        <title>*56·32</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \dot{2} \mathpunct{.} \supset \mathpunct{.} P \mathbin{\dot\cap} Q \in \dot{2} \cup \iota\text{‘}\dot\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*56·27} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : \dot\exists ! P \mathbin{\dot\cap} Q \mathpunct{.} \supset \mathpunct{.} P \mathbin{\dot\cap} Q \in \dot{2} :</mrow>
+                <mrow>\text{[*2·54.*25·54]} \amp \supset : P \mathbin{\dot\cap} Q = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} P \mathbin{\dot\cap} Q \in \dot{2} :</mrow>
+                <mrow>\text{[*51·236]} \amp \supset : P \mathbin{\dot\cap} Q \in \dot{2} \cup \iota\text{‘}\dot\Lambda :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·33 -->
+    <paragraphs xml:id="star-56-prop-56-33">
+        <title>*56·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :: P, Q \in \dot{2} \mathpunct{.} \supset :. R \mathrel{\dot\subset} P \mathbin{\dot\cup} Q \mathpunct{.} \equiv : R = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} R = P \mathpunct{.} \vee \mathpunct{.} R = Q \mathpunct{.} \vee \mathpunct{.} R = P \mathbin{\dot\cup} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·5} \mathpunct{.} \text{*13·12} \mathpunct{.} \supset \vdash :: P = x \downarrow y \mathpunct{.} Q = z \downarrow w \mathpunct{.} \supset :.</mrow>
+                <mrow>\qquad R \mathrel{\dot\subset} P \mathbin{\dot\cup} Q \mathpunct{.} \equiv : R = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} R = P \mathpunct{.} \vee \mathpunct{.} R = Q \mathpunct{.} \vee \mathpunct{.} R = P \mathbin{\dot\cup} Q \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·35} \mathpunct{.} \text{*56·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·34 -->
+    <paragraphs xml:id="star-56-prop-56-34">
+        <title>*56·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :: P, Q \in \dot{2} \mathpunct{.} P \neq Q \mathpunct{.} \supset :. R \mathrel{\dot\subset} P \mathbin{\dot\cup} Q \mathpunct{.} \dot\exists ! R \mathpunct{.} R \neq P \mathbin{\dot\cup} Q \mathpunct{.} \equiv : R = P \mathpunct{.} \vee \mathpunct{.} R = Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*56·33·103} \mathpunct{.} \text{*5·75} \mathpunct{.} \text{*25·54} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: P, Q \in \dot{2} \mathpunct{.} \supset :. R \mathrel{\dot\subset} P \mathbin{\dot\cup} Q \mathpunct{.} \dot\exists ! R \mathpunct{.} \equiv : R = P \mathpunct{.} \vee \mathpunct{.} R = Q \mathpunct{.} \vee \mathpunct{.} R = P \mathbin{\dot\cup} Q \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*23·62} \mathpunct{.} \amp \supset \vdash : P = P \mathbin{\dot\cup} Q \mathpunct{.} \equiv \mathpunct{.} Q \mathrel{\dot\subset} P :</mrow>
+                <mrow>\text{[*56·3]} \amp \supset \vdash :. P, Q \in \dot{2} \mathpunct{.} \supset : P = P \mathbin{\dot\cup} Q \mathpunct{.} \equiv \mathpunct{.} P = Q :</mrow>
+                <mrow>\text{[Transp]} \amp \qquad\qquad\qquad \supset : P \neq Q \mathpunct{.} \supset \mathpunct{.} P \neq P \mathbin{\dot\cup} Q :.</mrow>
+                <mrow>\text{[*13·181]} \amp \supset \vdash :. P, Q \in \dot{2} \mathpunct{.} P \neq Q \mathpunct{.} \supset : R = P \mathpunct{.} \supset \mathpunct{.} R \neq P \mathbin{\dot\cup} Q \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \frac{Q, P}{P, Q} \mathpunct{.} \amp \supset \vdash :. P, Q \in \dot{2} \mathpunct{.} P \neq Q \mathpunct{.} \supset : R = Q \mathpunct{.} \supset \mathpunct{.} R \neq P \mathbin{\dot\cup} Q \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash :: P, Q \in \dot{2} \mathpunct{.} P \neq Q \mathpunct{.} \supset :. R = P \mathpunct{.} \vee \mathpunct{.} R = Q : \supset \mathpunct{.} R \neq P \mathbin{\dot\cup} Q \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \text{*5·75} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·35 -->
+    <paragraphs xml:id="star-56-prop-56-35">
+        <title>*56·35</title>
+        <p>
+            <md>
+                <mrow>\vdash : C\text{‘}R \in 2 \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \mathpunct{.} \supset \mathpunct{.} R \in 2_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·54} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. x \neq y \mathpunct{.} C\text{‘}R = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \mathpunct{.} \amp \supset : R = x \downarrow y \mathpunct{.} \vee \mathpunct{.} R = y \downarrow x :</mrow>
+                <mrow>\text{[*56·17]} \amp \supset : R \in 2_r \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·35} \mathpunct{.} \text{*54·101} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 384 (PDF 436) -->
+    <!-- Original: *56·36 -->
+    <paragraphs xml:id="star-56-prop-56-36">
+        <title>*56·36</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} \supset \mathpunct{.} C\text{‘}R \in 2 \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·54} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : x \neq y \mathpunct{.} R = x \downarrow y \mathpunct{.} \supset \mathpunct{.} x \neq y \mathpunct{.} C\text{‘}R = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·34} \mathpunct{.} \text{*56·11} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. R \in 2_r \mathpunct{.} \amp \supset : (\exists x, y) \mathpunct{.} x \neq y \mathpunct{.} C\text{‘}R = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda :</mrow>
+                <mrow>\text{[*54·101.*11·45]} \amp \supset : C\text{‘}R \in 2 \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The following proposition, in addition to being used in <xref ref="star-56-prop-56-38" text="custom">*56·38</xref>, is used in
+            the elementary theory of series (*204·463<!-- XREF: *204·463, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *56·37 -->
+    <paragraphs xml:id="star-56-prop-56-37">
+        <title>*56·37</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 2_r \mathpunct{.} \equiv \mathpunct{.} C\text{‘}R \in 2 \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \qquad \text{[*56·35·36]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·38 -->
+    <paragraphs xml:id="star-56-prop-56-38">
+        <title>*56·38</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} 2_r = \breve{C}\text{“}2 \cap \hat{R} (R \mathbin{\dot\cap} \breve{R} = \dot\Lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·106} \mathpunct{.} \text{*33·122} \mathpunct{.} \supset \vdash : C\text{‘}R \in 2 \mathpunct{.} \amp \equiv \mathpunct{.} R \in \breve{C}\text{“}2 \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*20·3} \mathpunct{.} \qquad \supset \vdash : R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \mathpunct{.} \amp \equiv \mathpunct{.} R \in \hat{R} (R \mathbin{\dot\cap} \breve{R} = \dot\Lambda) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*56·37} \mathpunct{.} \quad \supset \vdash : R \in 2_r \mathpunct{.} \amp \equiv \mathpunct{.} R \in \breve{C}\text{“}2 \mathpunct{.} R \in \hat{R} (R \mathbin{\dot\cap} \breve{R} = \dot\Lambda) \mathpunct{.}</mrow>
+                <mrow>\text{[*22·33]} \amp \equiv \mathpunct{.} R \in \breve{C}\text{“}2 \cap \hat{R} (R \mathbin{\dot\cap} \breve{R} = \dot\Lambda) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is important as establishing the connection between the
+            cardinal and ordinal 2. It shows that the ordinal 2 consists of those
+            asymmetrical relations whose fields have (cardinal) 2 terms. It is used in the
+            theory of well-ordered series (*250·44<!-- XREF: *250·44, in Volume II, not in this book -->).
+        </p>
+        <p>
+            The following proposition, in addition to being used in <xref ref="star-56-prop-56-39" text="custom">*56·39</xref>, is used in
+            relation-arithmetic (*165·38<!-- XREF: *165·38, in Volume II, not in this book -->) and in the theory of series (*205·4<!-- XREF: *205·4, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *56·381 -->
+    <paragraphs xml:id="star-56-prop-56-381">
+        <title>*56·381</title>
+        <p>
+            <!-- The sign of equality after the second R is worn in the print; read as "=". -->
+            <md>
+                <mrow>\vdash : C\text{‘}R = \iota\text{‘}x \mathpunct{.} \equiv \mathpunct{.} R = x \downarrow x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·24·161} \mathpunct{.} \text{*51·161} \mathpunct{.} \supset \vdash : C\text{‘}R = \iota\text{‘}x \mathpunct{.} \amp \supset \mathpunct{.} \exists ! \mathrm{D}\text{‘}R \mathpunct{.} \mathrm{D}\text{‘}R \subset \iota\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*51·4]} \amp \supset \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \tag{1}</mrow>
+                <mrow>\text{Similarly} \qquad \vdash : C\text{‘}R = \iota\text{‘}x \mathpunct{.} \amp \supset \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}x \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*55·16} \mathpunct{.} \quad \supset \vdash : C\text{‘}R = \iota\text{‘}x \mathpunct{.} \amp \supset \mathpunct{.} R = x \downarrow x \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*55·15} \mathpunct{.} \quad \supset \vdash : R = x \downarrow x \mathpunct{.} \amp \supset \mathpunct{.} C\text{‘}R = \iota\text{‘}x \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *56·39 -->
+    <paragraphs xml:id="star-56-prop-56-39">
+        <title>*56·39</title>
+        <p>
+            <!-- The assertion sign is broken in the print (it looks like an F); read as \vdash. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{2} - 2_r = \breve{C}\text{“}1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*56·381} \mathpunct{.} \supset \vdash : C\text{‘}R \in 1 \mathpunct{.} \amp \equiv \mathpunct{.} (\exists x) \mathpunct{.} R = x \downarrow x \mathpunct{.}</mrow>
+                <mrow>\text{[*56·13]} \amp \equiv \mathpunct{.} R \in \dot{2} - 2_r \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*37·106} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+        <!-- page 385 (PDF 437) -->
+        <p>
+            This proposition establishes the connection between <m>\dot{2} - 2_r</m> and 1, showing
+            that <m>\dot{2} - 2_r</m> is the class of those relations whose fields consist of a single term.
+            It is used in the discussion of <m>0_r</m> and <m>2_r</m> and <m>\dot{2} - 2_r</m> as relation-numbers
+            (*153·301<!-- XREF: *153·301, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *56·4 -->
+    <paragraphs xml:id="star-56-prop-56-4">
+        <title>*56·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \mu \subset \dot{2} \mathpunct{.} \supset : x \downarrow y \in \mu \mathpunct{.} \equiv \mathpunct{.} x (\dot{s}\text{‘}\mu) y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*41·11} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : x (\dot{s}\text{‘}\mu) y \mathpunct{.} \amp \equiv \mathpunct{.} (\exists R) \mathpunct{.} R \in \dot{2} \mathpunct{.} R \in \mu \mathpunct{.} xRy \mathpunct{.}</mrow>
+                <mrow>\text{[*56·1]} \amp \equiv \mathpunct{.} (\exists z, w) \mathpunct{.} z \downarrow w \in \mu \mathpunct{.} x (z \downarrow w) y \mathpunct{.}</mrow>
+                <mrow>\text{[*55·13]} \amp \equiv \mathpunct{.} (\exists z, w) \mathpunct{.} z \downarrow w \in \mu \mathpunct{.} z = x \mathpunct{.} w = y \mathpunct{.}</mrow>
+                <mrow>\text{[*13·22]} \amp \equiv \mathpunct{.} x \downarrow y \in \mu :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is the analogue of <xref ref="star-53-prop-53-23" text="custom">*53·23</xref>. It is used in the number on
+            exponentiation in relation-arithmetic (*176·19<!-- XREF: *176·19, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+
 </chapter>
