@@ -1,0 +1,10 @@
+entry: star-96
+decisions:
+  - pdf_page: 663
+    where: "*96·144, the proposition (the line before Dem.)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi, the page clearly prints a breve over both R_* in the statement of *96·144. The transcription's \\breve{R}_* matches the page."
+summary: "The single finding (breves supposedly missing from *96·144) is a misread: the zoomed scan shows both breves printed. Nothing in the transcription was changed."
