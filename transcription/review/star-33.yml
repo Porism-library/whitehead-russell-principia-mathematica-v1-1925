@@ -1,0 +1,17 @@
+entry: star-33
+decisions:
+  - pdf_page: 300
+    where: "Summary, paragraph 'We shall have occasion to deal with many relations…', '(Part II, Section E)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "part-2-section-e is still a placeholder; the live xref is now the printed words 'Part II, Section E' with an XREF comment, as Part IV in the same sentence already is"
+  - pdf_page: 304
+    where: "Paragraph before *33·32, '(*80, *83 and *85)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-80, star-83 and star-85 are still placeholders; the live xrefs are now the printed words with XREF comments, as *117 and *201 in the next sentence already are"
+summary: "Both findings were real but minor: live xrefs pointed into entries not yet transcribed (Part II Section E, *80, *83, *85). Each is now the printed words with an XREF comment. The page text matches the scan, and no other changes were made."

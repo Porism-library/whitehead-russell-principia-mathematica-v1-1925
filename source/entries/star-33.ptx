@@ -1,8 +1,1173 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *33. Domains, Converse Domains, and Fields of Relations -->
 <chapter xml:id="star-33" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*33. DOMAINS, CONVERSE DOMAINS, AND FIELDS OF RELATIONS"; -->
+    <!-- the star number is the chapter's label. -->
     <title>Domains, Converse Domains, and Fields of Relations</title>
+    <!-- Notation, after transcription/conventions.md and the house style of *30 to *32: domain     -->
+    <!-- \mathrm{D}, converse domain \convdom (the reversed D), field C and F italic; the inverted     -->
+    <!-- comma \text{‘}; arrows over letters \overrightarrow, \overleftarrow; converse \breve;        -->
+    <!-- dotted signs \mathbin{\dot\cap}, \mathbin{\dot\cup}, \mathrel{\dot\subset}, \dot\exists,   -->
+    <!-- \dot\Lambda, \dot{V}; membership \in; dot groups \mathpunct{.}, :, :., ::.  Each numbered   -->
+    <!-- definition or proposition after the rule on page 249 is a titled paragraphs element with    -->
+    <!-- the printed star number as its title and an xml:id star-33-prop-33-NNN; PreTeXt numbers     -->
+    <!-- none.  The propositions restated in the Summary are plain paragraphs.  Every formula the    -->
+    <!-- page sets on a line of its own is an md; the labels (1), (2), (3) of the demonstrations are  -->
+    <!-- hand tags.                                                                                   -->
+
+    <!-- page 247 (PDF 299) -->
+    <!-- Original: unnumbered italic heading "Summary of *33.", running to the rule on page 249 -->
+    <paragraphs xml:id="star-33-summary">
+        <title>Summary of *33</title>
+        <p>
+            If <m>R</m> is any relation, the <em>domain</em> of <m>R</m>, which we denote by <m>\mathrm{D}\text{‘}R</m>, is the
+            class of terms which have the relation <m>R</m> to something or other; the <em>converse
+            domain</em>, <m>\convdom\text{‘}R</m>, is the class of terms to which something or other has the
+            relation <m>R</m>; and the <em>field</em>, <m>C\text{‘}R</m>, is the sum of the domain and the converse
+            domain. (Note that the field is only significant when <m>R</m> is a <em>homogeneous</em>
+            relation.)
+        </p>
+        <p>
+            The above notations <m>\mathrm{D}\text{‘}R</m>, <m>\convdom\text{‘}R</m>, <m>C\text{‘}R</m> are derivative from the notations
+            <m>\mathrm{D}</m>, <m>\convdom</m>, <m>C</m> for the relations, to a relation, of its domain, converse domain, and
+            field respectively. We are to have
+            <md>
+                <mrow>\mathrm{D}\text{‘}R = \hat{x} \{(\exists y) \mathpunct{.} xRy\}</mrow>
+                <mrow>\convdom\text{‘}R = \hat{y} \{(\exists x) \mathpunct{.} xRy\}</mrow>
+                <mrow>C\text{‘}R = \hat{x} \{(\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} yRx\};</mrow>
+            </md>
+            hence we define <m>\mathrm{D}</m>, <m>\convdom</m>, <m>C</m> as follows:
+        </p>
+        <!-- Original: *33·01, stated in the summary -->
+        <p>
+            *33·01.
+            <md>
+                <mrow>\mathrm{D} = \hat{\alpha} \hat{R} [\alpha = \hat{x} \{(\exists y) \mathpunct{.} xRy\}] \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <!-- Original: *33·02, stated in the summary -->
+        <p>
+            *33·02.
+            <md>
+                <mrow>\convdom = \hat{\beta} \hat{R} [\beta = \hat{y} \{(\exists x) \mathpunct{.} xRy\}] \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <!-- Original: *33·03, stated in the summary -->
+        <p>
+            *33·03.
+            <md>
+                <mrow>C = \hat{\gamma} \hat{R} [\gamma = \hat{x} \{(\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} yRx\}] \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            The letter <m>C</m> is chosen as the initial of the word <q>campus.</q> We require
+            one other definition, namely of the relation of <m>x</m> to <m>R</m> when <m>x</m> is a member of
+            the field of <m>R</m>. This relation, which we will call <m>F</m>, is defined as follows:
+        </p>
+        <!-- Original: *33·04, stated in the summary -->
+        <p>
+            *33·04.
+            <md>
+                <mrow>F = \hat{x} \hat{R} \{(\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} yRx\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            We shall find that <m>C = \overrightarrow{F}</m>. <m>\breve{\mathrm{D}}</m> will be the relation of a relation to its domain,
+            <m>\overleftarrow{\mathrm{D}}\text{‘}\alpha</m> will be the class of relations having <m>\alpha</m> for their domain. Similar remarks
+            apply to <m>\convdom</m> and <m>C</m>. The <em>field</em> of a relation is specially important in connection
+            with series.
+        </p>
+        <p>
+            The propositions of this number are constantly used throughout the
+            remainder of the work. The ideas of the domain, converse domain, and field
+            are very general, and have somewhat different uses for relations of different
+            kinds. Consider first the sort of relation that gives rise to a descriptive
+            function <m>R\text{‘}y</m>. For this we require that <m>R\text{‘}y</m> should exist whenever there is
+            anything having the relation <m>R</m> to <m>y</m>, <em>i.e.</em> that there should never be more
+            than one term having the relation <m>R</m> to a given term <m>y</m>. In this case, the
+            values of <m>y</m> for which <m>R\text{‘}y</m> exists will constitute the <q>converse domain</q> of <m>R</m>,
+            <em>i.e.</em> <m>\convdom\text{‘}R</m>, and the values which <m>R\text{‘}y</m> assumes for various values of <m>y</m> will
+            <!-- page 248 (PDF 300) -->
+            constitute the <q>domain</q> of <m>R</m>, <em>i.e.</em> <m>\mathrm{D}\text{‘}R</m>. Thus the converse domain is the
+            class of possible arguments for the descriptive function <m>R\text{‘}y</m>, and the domain
+            is the class of all values of the function. Thus, for example, if <m>R</m> is the relation
+            of the square of an integer <m>y</m> to <m>y</m>, then <m>R\text{‘}y =</m> the square of <m>y</m>, provided <m>y</m> is an
+            integer. In this case, <m>\convdom\text{‘}R</m> is the class of integers, and <m>\mathrm{D}\text{‘}R</m> is the class of
+            perfect squares. Or again, suppose <m>R</m> is the relation of wife to husband; then
+            <m>R\text{‘}y =</m> the wife of <m>y</m>, <m>\convdom\text{‘}R =</m> married men, <m>\mathrm{D}\text{‘}R =</m> married women. In such
+            cases, the <em>field</em> usually has little importance; and if the values of the function
+            <m>R\text{‘}y</m> are not of the same type as its arguments, <em>i.e.</em> if the relation <m>R</m> is not
+            <em>homogeneous</em>, the field is meaningless. Thus, for example, if <m>R</m> is a homogeneous
+            relation, <m>\overrightarrow{R}</m> and <m>\overleftarrow{R}</m> are not homogeneous, and therefore <q><m>C\text{‘}\overrightarrow{R}</m></q> and <q><m>C\text{‘}\overleftarrow{R}</m></q>
+            are meaningless.
+        </p>
+        <p>
+            Let us next suppose that <m>R</m> is the sort of relation that generates a series,
+            say the relation of less to greater among integers. Then <m>\mathrm{D}\text{‘}R =</m> all integers
+            that are less than some other integer <m>=</m> all integers, <m>\convdom\text{‘}R =</m> all integers that
+            are greater than some other integer <m>=</m> all integers except 0. In this case,
+            <m>C\text{‘}R =</m> all integers that are either greater or less than some other integer
+            <m>=</m> all integers. Generally, if <m>R</m> generates a series, <m>\mathrm{D}\text{‘}R =</m> all members of the
+            series except the last (if any), <m>\convdom\text{‘}R =</m> all members of the series except the first
+            (if any), and <m>C\text{‘}R =</m> all members of the series. In this case, <q><m>xFR</m></q> expresses
+            the fact that <m>x</m> is a member of the series. Thus when <m>R</m> generates a series,
+            <m>C\text{‘}R</m> becomes important, and the relation <m>F</m> is likely to be useful.
+        </p>
+        <p>
+            We shall have occasion to deal with many relations having some of the
+            properties of series, and with many propositions which, though only important
+            in connection with serial relations, hold much more generally. In such cases,
+            the field of a relation is likely to be important. Thus in the section on
+            Induction (Part II, Section E<!-- XREF: part-2-section-e, not yet transcribed -->), where we are preparing the way for the construction
+            of serial relations by means of a certain kind of non-serial relation,
+            and throughout relation-arithmetic (Part IV)<!-- XREF: Part IV (Volume II) -->, the fields of relations will occur
+            constantly. But in the earlier parts of the work, it is chiefly domains and
+            converse domains that occur.
+        </p>
+        <p>
+            Among the more important properties of domains, converse domains and
+            fields, which are proved in the present number, are the following.
+        </p>
+        <p>
+            We have always <m>E! \mathrm{D}\text{‘}R</m>, <m>E! \convdom\text{‘}R</m>, <m>E! C\text{‘}R</m> (<xref ref="star-33-prop-33-12" text="custom">*33·12</xref><xref ref="star-33-prop-33-121" text="custom">·121</xref><xref ref="star-33-prop-33-122" text="custom">·122</xref>). (The last of
+            these, however, is only significant when <m>R</m> is homogeneous.)
+        </p>
+        <!-- Original: *33·13, stated in the summary -->
+        <p>
+            *33·13.
+            <md>
+                <mrow>\vdash : x \in \mathrm{D}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} (\exists y) \mathpunct{.} xRy</mrow>
+            </md>
+        </p>
+        <!-- Original: *33·131, stated in the summary -->
+        <p>
+            *33·131.
+            <md>
+                <mrow>\vdash : y \in \convdom\text{‘}R \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} xRy</mrow>
+            </md>
+        </p>
+        <!-- Original: *33·132, stated in the summary -->
+        <p>
+            *33·132.
+            <md>
+                <mrow>\vdash :. x \in C\text{‘}R \mathpunct{.} \equiv : (\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} yRx</mrow>
+            </md>
+        </p>
+        <!-- Original: *33·14, stated in the summary -->
+        <p>
+            *33·14.
+            <md>
+                <mrow>\vdash : xRy \mathpunct{.} \supset \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} y \in \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <!-- Original: *33·16, stated in the summary -->
+        <p>
+            *33·16.
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}R = \mathrm{D}\text{‘}R \cup \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <!-- page 249 (PDF 301) -->
+        <p>
+            <xref ref="star-33-prop-33-2" text="custom">*33·2</xref><xref ref="star-33-prop-33-21" text="custom">·21</xref><xref ref="star-33-prop-33-22" text="custom">·22</xref>.
+            The converse domain of a relation is the domain of its converse,
+            the domain of a relation is the converse domain of its converse, and the field
+            of a relation is the field of its converse.
+        </p>
+        <!-- Original: *33·24, stated in the summary -->
+        <p>
+            *33·24.
+            <md>
+                <mrow>\vdash : \exists ! \mathrm{D}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} \exists ! \convdom\text{‘}R \mathpunct{.} \equiv \mathpunct{.} \exists ! C\text{‘}R \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! R</mrow>
+            </md>
+        </p>
+        <!-- Original: *33·4, stated in the summary -->
+        <p>
+            *33·4.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}R = \hat{x} \{\exists ! \overleftarrow{R}\text{‘}x\}</mrow>
+            </md>
+            with corresponding propositions (<xref ref="star-33-prop-33-41" text="custom">*33·41</xref><xref ref="star-33-prop-33-42" text="custom">·42</xref>) for <m>\convdom\text{‘}R</m> and <m>C\text{‘}R</m>.
+        </p>
+        <!-- Original: *33·43, stated in the summary -->
+        <p>
+            *33·43.
+            <md>
+                <mrow>\vdash : E! R\text{‘}y \mathpunct{.} \supset \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} R\text{‘}y \in \mathrm{D}\text{‘}R</mrow>
+            </md>
+        </p>
+        <!-- Original: *33·431, stated in the summary -->
+        <p>
+            *33·431.
+            <md>
+                <mrow>\vdash : (y) \mathpunct{.} E! R\text{‘}y \mathpunct{.} \supset \mathpunct{.} (\beta) \mathpunct{.} \beta \subset \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <!-- Original: *33·5, stated in the summary -->
+        <p>
+            *33·5.
+            <md>
+                <mrow>\vdash \mathpunct{.} C = \overrightarrow{F}</mrow>
+            </md>
+        </p>
+        <!-- Original: *33·51, stated in the summary -->
+        <p>
+            *33·51.
+            <md>
+                <mrow>\vdash : x \in C\text{‘}R \mathpunct{.} \equiv \mathpunct{.} xFR</mrow>
+            </md>
+        </p>
+        <p>
+            The proofs of propositions concerning <m>\convdom</m> and <m>C</m> are usually similar to those
+            for <m>\mathrm{D}</m>, and are therefore often omitted.
+        </p>
+    </paragraphs>
+
+    <!-- Original: a short rule on page 249 ends the summary; the numbered definitions and propositions follow -->
+    <!-- Original: *33·01 (definition) -->
+    <paragraphs xml:id="star-33-prop-33-01">
+        <title>*33·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{D} = \hat{\alpha} \hat{R} [\alpha = \hat{x} \{(\exists y) \mathpunct{.} xRy\}] \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·02 (definition) -->
+    <paragraphs xml:id="star-33-prop-33-02">
+        <title>*33·02</title>
+        <p>
+            <md>
+                <mrow>\convdom = \hat{\beta} \hat{R} [\beta = \hat{y} \{(\exists x) \mathpunct{.} xRy\}] \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·03 (definition) -->
+    <paragraphs xml:id="star-33-prop-33-03">
+        <title>*33·03</title>
+        <p>
+            <md>
+                <mrow>C = \hat{\gamma} \hat{R} [\gamma = \hat{x} \{(\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} yRx\}] \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·04 (definition) -->
+    <paragraphs xml:id="star-33-prop-33-04">
+        <title>*33·04</title>
+        <p>
+            <md>
+                <mrow>F = \hat{x} \hat{R} \{(\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} yRx\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·1 -->
+    <paragraphs xml:id="star-33-prop-33-1">
+        <title>*33·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \mathrm{D} R \mathpunct{.} \equiv \mathpunct{.} \alpha = \hat{x} \{(\exists y) \mathpunct{.} xRy\} \qquad \text{[*21·3 . (*33·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·101 -->
+    <paragraphs xml:id="star-33-prop-33-101">
+        <title>*33·101</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \convdom R \mathpunct{.} \equiv \mathpunct{.} \beta = \hat{y} \{(\exists x) \mathpunct{.} xRy\}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·102 -->
+    <paragraphs xml:id="star-33-prop-33-102">
+        <title>*33·102</title>
+        <p>
+            <md>
+                <mrow>\vdash : \gamma C R \mathpunct{.} \equiv \mathpunct{.} \gamma = \hat{x} \{(\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} yRx\}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·103 -->
+    <paragraphs xml:id="star-33-prop-33-103">
+        <title>*33·103</title>
+        <p>
+            <md>
+                <mrow>\vdash :. xFR \mathpunct{.} \equiv : (\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} yRx</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·11 -->
+    <paragraphs xml:id="star-33-prop-33-11">
+        <title>*33·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}R = \hat{x} \{(\exists y) \mathpunct{.} xRy\} \qquad \text{[*33·1 . *30·3 . *20·59]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·111 -->
+    <paragraphs xml:id="star-33-prop-33-111">
+        <title>*33·111</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom\text{‘}R = \hat{y} \{(\exists x) \mathpunct{.} xRy\}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·112 -->
+    <paragraphs xml:id="star-33-prop-33-112">
+        <title>*33·112</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}R = \hat{x} \{(\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} yRx\}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·12 -->
+    <paragraphs xml:id="star-33-prop-33-12">
+        <title>*33·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! \mathrm{D}\text{‘}R \qquad \text{[*33·11 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·121 -->
+    <paragraphs xml:id="star-33-prop-33-121">
+        <title>*33·121</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·122 -->
+    <paragraphs xml:id="star-33-prop-33-122">
+        <title>*33·122</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! C\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·123 -->
+    <paragraphs xml:id="star-33-prop-33-123">
+        <title>*33·123</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \mathrm{D} R \mathpunct{.} \equiv \mathpunct{.} \alpha = \mathrm{D}\text{‘}R \qquad \text{[*30·4 . *33·12]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·124 -->
+    <paragraphs xml:id="star-33-prop-33-124">
+        <title>*33·124</title>
+        <p>
+            <md>
+                <mrow>\vdash : \beta \convdom R \mathpunct{.} \equiv \mathpunct{.} \beta = \convdom\text{‘}R \qquad \text{[*30·4 . *33·121]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·125 -->
+    <paragraphs xml:id="star-33-prop-33-125">
+        <title>*33·125</title>
+        <p>
+            <!-- As printed: the citation reads "*32·123" (PDF 301, confirmed on a 270-dpi zoom); *33·122 is presumably meant. -->
+            <md>
+                <mrow>\vdash : \gamma C R \mathpunct{.} \equiv \mathpunct{.} \gamma = C\text{‘}R \qquad \text{[*30·4 . *32·123]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·13 -->
+    <paragraphs xml:id="star-33-prop-33-13">
+        <title>*33·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in \mathrm{D}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} (\exists y) \mathpunct{.} xRy \qquad \text{[*33·11 . *20·3·57]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·131 -->
+    <paragraphs xml:id="star-33-prop-33-131">
+        <title>*33·131</title>
+        <p>
+            <md>
+                <mrow>\vdash : y \in \convdom\text{‘}R \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} xRy</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·132 -->
+    <paragraphs xml:id="star-33-prop-33-132">
+        <title>*33·132</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x \in C\text{‘}R \mathpunct{.} \equiv : (\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} yRx</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·14 -->
+    <paragraphs xml:id="star-33-prop-33-14">
+        <title>*33·14</title>
+        <p>
+            <md>
+                <mrow>\vdash : xRy \mathpunct{.} \supset \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} y \in \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·24} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \amp \supset : (\exists y) \mathpunct{.} xRy : (\exists x) \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*33·13·131]} \amp \supset : x \in \mathrm{D}\text{‘}R \mathpunct{.} y \in \convdom\text{‘}R :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 250 (PDF 302) -->
+    <!-- Original: *33·15 -->
+    <paragraphs xml:id="star-33-prop-33-15">
+        <title>*33·15</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}\text{‘}y \subset \mathrm{D}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·18} \mathpunct{.} \supset \vdash : x \in \overrightarrow{R}\text{‘}y \mathpunct{.} \amp \supset_x \mathpunct{.} xRy \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \amp \supset_x \mathpunct{.} (\exists y) \mathpunct{.} xRy \mathpunct{.}</mrow>
+                <mrow>\text{[*33·13]} \amp \supset_x \mathpunct{.} x \in \mathrm{D}\text{‘}R : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·151 -->
+    <paragraphs xml:id="star-33-prop-33-151">
+        <title>*33·151</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overleftarrow{R}\text{‘}x \subset \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·152 -->
+    <paragraphs xml:id="star-33-prop-33-152">
+        <title>*33·152</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}\text{‘}x \cup \overleftarrow{R}\text{‘}x \subset C\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·16 -->
+    <paragraphs xml:id="star-33-prop-33-16">
+        <title>*33·16</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}R = \mathrm{D}\text{‘}R \cup \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*33·132} \mathpunct{.} \text{*10·42} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. x \in C\text{‘}R \mathpunct{.} \equiv : (\exists y) \mathpunct{.} xRy \mathpunct{.} \vee \mathpunct{.} (\exists y) \mathpunct{.} yRx :</mrow>
+                <mrow>\text{[*33·13·131]} \amp \equiv : x \in \mathrm{D}\text{‘}R \mathpunct{.} \vee \mathpunct{.} x \in \convdom\text{‘}R :</mrow>
+                <mrow>\text{[*22·34]} \amp \equiv : x \in \mathrm{D}\text{‘}R \cup \convdom\text{‘}R \tag{1}</mrow>
+                <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11} \mathpunct{.} \text{*20·43} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·161 -->
+    <paragraphs xml:id="star-33-prop-33-161">
+        <title>*33·161</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}R \subset C\text{‘}R \mathpunct{.} \convdom\text{‘}R \subset C\text{‘}R \qquad \text{[*33·16 . *22·58]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·17 -->
+    <paragraphs xml:id="star-33-prop-33-17">
+        <title>*33·17</title>
+        <p>
+            <md>
+                <mrow>\vdash : xRy \mathpunct{.} \supset \mathpunct{.} x, y \in C\text{‘}R \qquad \text{[*33·14·161]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·18 -->
+    <paragraphs xml:id="star-33-prop-33-18">
+        <title>*33·18</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R = \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R = C\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·56} \mathpunct{.} \supset \vdash : \mathrm{D}\text{‘}R = \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R \amp = \mathrm{D}\text{‘}R \cup \convdom\text{‘}R</mrow>
+                <mrow>\text{[*33·16]} \amp = C\text{‘}R : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·181 -->
+    <paragraphs xml:id="star-33-prop-33-181">
+        <title>*33·181</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}R = C\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·62} \mathpunct{.} \supset \vdash : \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}R \amp = \mathrm{D}\text{‘}R \cup \convdom\text{‘}R</mrow>
+                <mrow>\text{[*33·16]} \amp = C\text{‘}R : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·182 -->
+    <paragraphs xml:id="star-33-prop-33-182">
+        <title>*33·182</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \subset \convdom\text{‘}R \mathpunct{.} \equiv \mathpunct{.} \convdom\text{‘}R = C\text{‘}R \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 247-255).
+        If <m>R</m> is the sort of relation which generates a series, so that <q><m>xRy</m></q> may
+        be read <q><m>x</m> precedes <m>y</m>,</q> then <m>\convdom\text{‘}R \subset \mathrm{D}\text{‘}R</m> is the condition that the series may
+        have no last term, since it states that every term which follows some term
+        precedes some other term, and is therefore not the last of the series.
     </p>
+    <!-- Original: *33·2 -->
+    <paragraphs xml:id="star-33-prop-33-2">
+        <title>*33·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom\text{‘}R = \mathrm{D}\text{‘}\breve{R}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*31·11} \mathpunct{.} \text{*10·11} \mathpunct{.} \amp \supset \vdash : xRy \mathpunct{.} \equiv_x \mathpunct{.} y\breve{R}x :</mrow>
+                <mrow>\text{[*10·281]} \amp \supset \vdash : (\exists x) \mathpunct{.} xRy \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} y\breve{R}x :</mrow>
+                <mrow>\text{[*33·13·131]} \amp \supset \vdash : y \in \convdom\text{‘}R \mathpunct{.} \equiv \mathpunct{.} y \in \mathrm{D}\text{‘}\breve{R} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11} \mathpunct{.} \text{*20·43} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·21 -->
+    <paragraphs xml:id="star-33-prop-33-21">
+        <title>*33·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}R = \convdom\text{‘}\breve{R} \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 251 (PDF 303) -->
+    <!-- Original: *33·22 -->
+    <paragraphs xml:id="star-33-prop-33-22">
+        <title>*33·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}R = C\text{‘}\breve{R}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·16·2·21} \mathpunct{.} \supset \vdash \mathpunct{.} C\text{‘}R \amp = \convdom\text{‘}\breve{R} \cup \mathrm{D}\text{‘}\breve{R}</mrow>
+                <mrow>\text{[*33·16]} \amp = C\text{‘}\breve{R} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·24 -->
+    <paragraphs xml:id="star-33-prop-33-24">
+        <title>*33·24</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \mathrm{D}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} \exists ! \convdom\text{‘}R \mathpunct{.} \equiv \mathpunct{.} \exists ! C\text{‘}R \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·13} \mathpunct{.} \supset \vdash :. \exists ! \mathrm{D}\text{‘}R \mathpunct{.} \amp \equiv : (\exists x) : (\exists y) \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*25·5 . (*11·03)]} \amp \equiv : \dot\exists ! R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*33·131} \mathpunct{.} \supset \vdash :. \exists ! \convdom\text{‘}R \mathpunct{.} \amp \equiv : (\exists y) : (\exists x) \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*11·2]} \amp \equiv : (\exists x, y) \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*25·5]} \amp \equiv : \dot\exists ! R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*33·132} \mathpunct{.} \supset \vdash :: \exists ! C\text{‘}R \mathpunct{.} \amp \equiv :. (\exists x) :. (\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} yRx :.</mrow>
+                <mrow>\text{[*11·7]} \amp \equiv :. (\exists x, y) \mathpunct{.} xRy :.</mrow>
+                <mrow>\text{[*25·5]} \amp \equiv :. \dot\exists ! R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·241 -->
+    <paragraphs xml:id="star-33-prop-33-241">
+        <title>*33·241</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R = \Lambda \mathpunct{.} \equiv \mathpunct{.} \convdom\text{‘}R = \Lambda \mathpunct{.} \equiv \mathpunct{.} C\text{‘}R = \Lambda \mathpunct{.} \equiv \mathpunct{.} R = \dot\Lambda</mrow>
+                <mrow>\text{[*33·24 . Transp . *24·51 . *25·51]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·25 -->
+    <paragraphs xml:id="star-33-prop-33-25">
+        <title>*33·25</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}(R \mathbin{\dot\cap} S) \subset \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: the last line cites "[*21·33]" (PDF 303, confirmed at 500 dpi). -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·13} \mathpunct{.} \supset \vdash :. x \in \mathrm{D}\text{‘}(R \mathbin{\dot\cap} S) \mathpunct{.} \amp \equiv : (\exists y) \mathpunct{.} x (R \mathbin{\dot\cap} S) y :</mrow>
+                <mrow>\text{[*21·33 . *10·281]} \amp \equiv : (\exists y) \mathpunct{.} xRy \mathpunct{.} xSy :</mrow>
+                <mrow>\text{[*10·5]} \amp \supset : (\exists y) \mathpunct{.} xRy : (\exists y) \mathpunct{.} xSy :</mrow>
+                <mrow>\text{[*33·13]} \amp \supset : x \in \mathrm{D}\text{‘}R \mathpunct{.} x \in \mathrm{D}\text{‘}S :</mrow>
+                <mrow>\text{[*21·33]} \amp \supset : x \in \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·251 -->
+    <paragraphs xml:id="star-33-prop-33-251">
+        <title>*33·251</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom\text{‘}(R \mathbin{\dot\cap} S) \subset \convdom\text{‘}R \cap \convdom\text{‘}S \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·252 -->
+    <paragraphs xml:id="star-33-prop-33-252">
+        <title>*33·252</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}(R \mathbin{\dot\cap} S) \subset C\text{‘}R \cap C\text{‘}S \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·26 -->
+    <paragraphs xml:id="star-33-prop-33-26">
+        <title>*33·26</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}(R \mathbin{\dot\cup} S) = \mathrm{D}\text{‘}R \cup \mathrm{D}\text{‘}S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·13} \mathpunct{.} \supset \vdash :. x \in \mathrm{D}\text{‘}(R \mathbin{\dot\cup} S) \mathpunct{.} \amp \equiv : (\exists y) \mathpunct{.} x (R \mathbin{\dot\cup} S) y :</mrow>
+                <mrow>\text{[*23·34 . *10·281]} \amp \equiv : (\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} xSy :</mrow>
+                <mrow>\text{[*10·42]} \amp \equiv : (\exists y) \mathpunct{.} xRy : \vee : (\exists y) \mathpunct{.} xSy :</mrow>
+                <mrow>\text{[*33·13]} \amp \equiv : x \in \mathrm{D}\text{‘}R \mathpunct{.} \vee \mathpunct{.} x \in \mathrm{D}\text{‘}S :</mrow>
+                <mrow>\text{[*22·34]} \amp \equiv : x \in \mathrm{D}\text{‘}R \cup \mathrm{D}\text{‘}S \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11} \mathpunct{.} \text{*20·43} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·261 -->
+    <paragraphs xml:id="star-33-prop-33-261">
+        <title>*33·261</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom\text{‘}(R \mathbin{\dot\cup} S) = \convdom\text{‘}R \cup \convdom\text{‘}S \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·262 -->
+    <paragraphs xml:id="star-33-prop-33-262">
+        <title>*33·262</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}(R \mathbin{\dot\cup} S) = C\text{‘}R \cup C\text{‘}S \qquad \text{[*33·26·261·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 252 (PDF 304) -->
+    <!-- Original: *33·263 -->
+    <paragraphs xml:id="star-33-prop-33-263">
+        <title>*33·263</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R \subset \mathrm{D}\text{‘}S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*23·1} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \amp \supset : xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} xSy :</mrow>
+                <mrow>\text{[*10·28·27]} \amp \supset : (x) : (\exists y) \mathpunct{.} xRy \mathpunct{.} \supset \mathpunct{.} (\exists y) \mathpunct{.} xSy :</mrow>
+                <mrow>\text{[*33·13]} \amp \supset : (x) : x \in \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} x \in \mathrm{D}\text{‘}S :</mrow>
+                <mrow>\text{[*23·1]} \amp \supset : \mathrm{D}\text{‘}R \subset \mathrm{D}\text{‘}S :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·264 -->
+    <paragraphs xml:id="star-33-prop-33-264">
+        <title>*33·264</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}R \subset \convdom\text{‘}S \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·265 -->
+    <paragraphs xml:id="star-33-prop-33-265">
+        <title>*33·265</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \supset \mathpunct{.} C\text{‘}R \subset C\text{‘}S \qquad \text{[*33·263·264·16 . *22·72]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·27 -->
+    <paragraphs xml:id="star-33-prop-33-27">
+        <title>*33·27</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}R = \mathrm{D}\text{‘}(R \mathbin{\dot\cup} \breve{R})</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·16·2} \mathpunct{.} \supset \vdash \mathpunct{.} C\text{‘}R \amp = \mathrm{D}\text{‘}R \cup \mathrm{D}\text{‘}\breve{R}</mrow>
+                <mrow>\text{[*33·26]} \amp = \mathrm{D}\text{‘}(R \mathbin{\dot\cup} \breve{R}) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·271 -->
+    <paragraphs xml:id="star-33-prop-33-271">
+        <title>*33·271</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}R = \convdom\text{‘}(R \mathbin{\dot\cup} \breve{R}) \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·272 -->
+    <paragraphs xml:id="star-33-prop-33-272">
+        <title>*33·272</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}(R \mathbin{\dot\cup} \breve{R}) = \convdom\text{‘}(R \mathbin{\dot\cup} \breve{R}) = C\text{‘}(R \mathbin{\dot\cup} \breve{R}) = C\text{‘}R \qquad \text{[*33·27·271·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·28 -->
+    <paragraphs xml:id="star-33-prop-33-28">
+        <title>*33·28</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}\dot{V} = \convdom\text{‘}\dot{V} = C\text{‘}\dot{V} = V</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·25} \mathpunct{.} \text{*25·104} \mathpunct{.} \amp \supset \vdash :. (x) : (\exists y) \mathpunct{.} x\dot{V}y :. (x) : (\exists y) \mathpunct{.} y\dot{V}x :.</mrow>
+                <mrow>\text{[*33·13·131]} \amp \supset \vdash :. (x) \mathpunct{.} x \in \mathrm{D}\text{‘}\dot{V} : (x) \mathpunct{.} x \in \convdom\text{‘}\dot{V} :.</mrow>
+                <mrow>\text{[*24·14]} \amp \supset \vdash : \mathrm{D}\text{‘}\dot{V} = V \mathpunct{.} \convdom\text{‘}\dot{V} = V \tag{1}</mrow>
+                <mrow>\text{[*33·16]} \amp \supset \vdash \mathpunct{.} C\text{‘}\dot{V} = V \cup V</mrow>
+                <mrow>\text{[*22·56]} \amp \phantom{\supset \vdash \mathpunct{.} C\text{‘}\dot{V}} = V \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·29 -->
+    <paragraphs xml:id="star-33-prop-33-29">
+        <title>*33·29</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}\dot\Lambda = \convdom\text{‘}\dot\Lambda = C\text{‘}\dot\Lambda = \Lambda \qquad \text{[*33·241 . *21·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·3 -->
+    <paragraphs xml:id="star-33-prop-33-3">
+        <title>*33·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \subset \mathrm{D}\text{‘}R \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} \supset_x \mathpunct{.} \exists ! \overleftarrow{R}\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·181} \mathpunct{.} \supset \vdash :. x \in \alpha \mathpunct{.} \supset_x \mathpunct{.} \exists ! \overleftarrow{R}\text{‘}x : \amp \equiv : x \in \alpha \mathpunct{.} \supset_x \mathpunct{.} (\exists y) \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*33·13]} \amp \equiv : x \in \alpha \mathpunct{.} \supset_x \mathpunct{.} x \in \mathrm{D}\text{‘}R :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·31 -->
+    <paragraphs xml:id="star-33-prop-33-31">
+        <title>*33·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \beta \subset \convdom\text{‘}R \mathpunct{.} \equiv : y \in \beta \mathpunct{.} \supset_y \mathpunct{.} \exists ! \overrightarrow{R}\text{‘}y \qquad \text{[Proof as in *33·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The three following propositions are used in the theory of selections (*80<!-- XREF: star-80, not yet transcribed -->,
+        *83<!-- XREF: star-83, not yet transcribed --> and *85<!-- XREF: star-85, not yet transcribed -->). The second of them is also used in the theory of greater and
+        less (*117<!-- XREF: *117, in Volume II -->) and in the theory of transitive relations (*201<!-- XREF: *201, in Volume II -->).
+    </p>
+    <!-- Original: *33·32 -->
+    <paragraphs xml:id="star-33-prop-33-32">
+        <title>*33·32</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S = \Lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S = \dot\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            The converse of this proposition is not true.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*23·33} \mathpunct{.} \amp \supset \vdash : x (R \mathbin{\dot\cap} S) y \mathpunct{.} \supset \mathpunct{.} xRy \mathpunct{.} xSy \mathpunct{.}</mrow>
+                <mrow>\text{[*33·14 . *22·33]} \amp \phantom{\supset \vdash : x (R \mathbin{\dot\cap} S) y \mathpunct{.}} \supset \mathpunct{.} x \in \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S \mathpunct{.}</mrow>
+                <!-- page 253 (PDF 305) -->
+                <mrow>\text{[*10·24]} \amp \phantom{\supset \vdash : x (R \mathbin{\dot\cap} S) y \mathpunct{.}} \supset \mathpunct{.} \exists ! \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{Transp} \mathpunct{.} \amp \supset \vdash : \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S = \Lambda \mathpunct{.} \supset \mathpunct{.} \sim \{x (R \mathbin{\dot\cap} S) y\} \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*11·11·3} \mathpunct{.} \amp \supset \vdash : \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S = \Lambda \mathpunct{.} \supset \mathpunct{.} (x, y) \mathpunct{.} \sim \{x (R \mathbin{\dot\cap} S) y\} \mathpunct{.}</mrow>
+                <mrow>\text{[*25·15]} \amp \phantom{\supset \vdash : \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S = \Lambda \mathpunct{.}} \supset \mathpunct{.} R \mathbin{\dot\cap} S = \dot\Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·33 -->
+    <paragraphs xml:id="star-33-prop-33-33">
+        <title>*33·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \cap \convdom\text{‘}S = \Lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S = \dot\Lambda \qquad \text{[Proof as in *33·32]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·34 -->
+    <paragraphs xml:id="star-33-prop-33-34">
+        <title>*33·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : C\text{‘}R \cap C\text{‘}S = \Lambda \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} S = \dot\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·161} \mathpunct{.} \text{*22·49} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S \subset C\text{‘}R \cap C\text{‘}S \mathpunct{.}</mrow>
+                <mrow>\text{[*24·13]} \amp \supset \vdash : C\text{‘}R \cap C\text{‘}S = \Lambda \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*33·32]} \amp \phantom{\supset \vdash : C\text{‘}R \cap C\text{‘}S = \Lambda \mathpunct{.}} \supset \mathpunct{.} R \mathbin{\dot\cap} S = \dot\Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·35 -->
+    <paragraphs xml:id="star-33-prop-33-35">
+        <title>*33·35</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \mathrm{D}\text{‘}R \subset \alpha \mathpunct{.} \equiv : xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} x \in \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·13} \mathpunct{.} \supset \vdash :. \mathrm{D}\text{‘}R \subset \alpha \mathpunct{.} \amp \equiv : (\exists y) \mathpunct{.} xRy \mathpunct{.} \supset_x \mathpunct{.} x \in \alpha :</mrow>
+                <mrow>\text{[*10·23]} \amp \equiv : xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} x \in \alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·351 -->
+    <paragraphs xml:id="star-33-prop-33-351">
+        <title>*33·351</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \convdom\text{‘}R \subset \alpha \mathpunct{.} \equiv : xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} y \in \alpha \qquad \text{[Proof as in *33·35]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·352 -->
+    <paragraphs xml:id="star-33-prop-33-352">
+        <title>*33·352</title>
+        <p>
+            <md>
+                <mrow>\vdash :. C\text{‘}R \subset \alpha \mathpunct{.} \equiv : xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} x, y \in \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash \mathpunct{.} \text{*33·16} \mathpunct{.} \text{*22·59} \mathpunct{.} \supset</mrow>
+                <mrow>\amp \vdash :. C\text{‘}R \subset \alpha \mathpunct{.} \equiv : \mathrm{D}\text{‘}R \subset \alpha \mathpunct{.} \convdom\text{‘}R \subset \alpha :</mrow>
+                <mrow>\text{[*33·35·351]} \amp \equiv : xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} x \in \alpha : xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} y \in \alpha :</mrow>
+                <mrow>\text{[*11·391]} \amp \equiv : xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} x, y \in \alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        The two following propositions (<xref ref="star-33-prop-33-4" text="custom">*33·4</xref><xref ref="star-33-prop-33-41" text="custom">·41</xref>) are very frequently used.
+    </p>
+    <!-- Original: *33·4 -->
+    <paragraphs xml:id="star-33-prop-33-4">
+        <title>*33·4</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}R = \hat{x} \{\exists ! \overleftarrow{R}\text{‘}x\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·13} \mathpunct{.} \supset \vdash : x \in \mathrm{D}\text{‘}R \mathpunct{.} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} xRy \mathpunct{.}</mrow>
+                <mrow>\text{[*32·181]} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \overleftarrow{R}\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*24·5]} \amp \equiv \mathpunct{.} \exists ! \overleftarrow{R}\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11} \mathpunct{.} \text{*20·33} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·41 -->
+    <paragraphs xml:id="star-33-prop-33-41">
+        <title>*33·41</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom\text{‘}R = \hat{y} \{\exists ! \overrightarrow{R}\text{‘}y\} \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·42 -->
+    <paragraphs xml:id="star-33-prop-33-42">
+        <title>*33·42</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}R = \hat{x} \{\exists ! (\overrightarrow{R}\text{‘}x \cup \overleftarrow{R}\text{‘}x)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·4·41·16} \mathpunct{.} \supset \vdash \mathpunct{.} C\text{‘}R \amp = \hat{x} \{\exists ! \overrightarrow{R}\text{‘}x\} \cup \hat{x} \{\exists ! \overleftarrow{R}\text{‘}x\}</mrow>
+                <mrow>\text{[*22·391]} \amp = \hat{x} \{\exists ! \overrightarrow{R}\text{‘}x \mathpunct{.} \vee \mathpunct{.} \exists ! \overleftarrow{R}\text{‘}x\}</mrow>
+                <mrow>\text{[*24·56 . *20·15]} \amp = \hat{x} \{\exists ! (\overrightarrow{R}\text{‘}x \cup \overleftarrow{R}\text{‘}x)\} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 254 (PDF 306) -->
+    <!-- Original: *33·43 -->
+    <paragraphs xml:id="star-33-prop-33-43">
+        <title>*33·43</title>
+        <p>
+            <!-- The inverted comma of the first "R‘y" is blotted on the page (PDF 306); read as ‘, as in the Dem. -->
+            <md>
+                <mrow>\vdash : E! R\text{‘}y \mathpunct{.} \supset \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} R\text{‘}y \in \mathrm{D}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*30·32} \mathpunct{.} \supset \vdash : E! R\text{‘}y \mathpunct{.} \amp \supset \mathpunct{.} (R\text{‘}y) R y \mathpunct{.}</mrow>
+                <mrow>\text{[*33·14]} \amp \supset \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.} R\text{‘}y \in \mathrm{D}\text{‘}R : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·431 -->
+    <paragraphs xml:id="star-33-prop-33-431">
+        <title>*33·431</title>
+        <p>
+            <md>
+                <mrow>\vdash : (y) \mathpunct{.} E! R\text{‘}y \mathpunct{.} \supset \mathpunct{.} (\beta) \mathpunct{.} \beta \subset \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·43} \mathpunct{.} \amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : y \in \convdom\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[Simp]} \amp \phantom{\supset \vdash :. \text{Hp} \mathpunct{.}} \supset : y \in \beta \mathpunct{.} \supset \mathpunct{.} y \in \convdom\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \amp \supset \vdash : \text{Hp} \mathpunct{.} \supset \mathpunct{.} \beta \subset \convdom\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·432 -->
+    <paragraphs xml:id="star-33-prop-33-432">
+        <title>*33·432</title>
+        <p>
+            <md>
+                <mrow>\vdash : (y) \mathpunct{.} E! R\text{‘}y \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}R = V</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·43} \mathpunct{.} \text{*10·11·27} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \amp \supset \mathpunct{.} (y) \mathpunct{.} y \in \convdom\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*24·14]} \amp \supset \mathpunct{.} \convdom\text{‘}R = V : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·44 -->
+    <paragraphs xml:id="star-33-prop-33-44">
+        <title>*33·44</title>
+        <p>
+            <md>
+                <mrow>\vdash : E! \breve{R}\text{‘}x \mathpunct{.} \supset \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \breve{R}\text{‘}x \in \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·43} \frac{\breve{R}}{R} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \amp \supset \mathpunct{.} x \in \convdom\text{‘}\breve{R} \mathpunct{.} \breve{R}\text{‘}x \in \mathrm{D}\text{‘}\breve{R} \mathpunct{.}</mrow>
+                <mrow>\text{[*33·2·21]} \amp \supset \mathpunct{.} x \in \mathrm{D}\text{‘}R \mathpunct{.} \breve{R}\text{‘}x \in \convdom\text{‘}R : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·45 -->
+    <paragraphs xml:id="star-33-prop-33-45">
+        <title>*33·45</title>
+        <p>
+            <md>
+                <mrow>\vdash :. y \in \convdom\text{‘}R \cup \convdom\text{‘}S \mathpunct{.} \supset_y \mathpunct{.} R\text{‘}y = S\text{‘}y : \supset \mathpunct{.} R = S</mrow>
+            </md>
+        </p>
+        <p>
+            Note that by our conventions as to denoting expressions, the scope of
+            both <m>R\text{‘}y</m> and <m>S\text{‘}y</m> in the above is <q><m>R\text{‘}y = S\text{‘}y</m>,</q> and <m>R\text{‘}y</m> is to be first
+            eliminated.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*30·11} \mathpunct{.} \supset \vdash :: R\text{‘}y = S\text{‘}y \mathpunct{.} \amp \equiv :. (\exists b) : xRy \mathpunct{.} \equiv_x \mathpunct{.} x = b : b = S\text{‘}y :.</mrow>
+                <mrow>\text{[*30·11]} \amp \equiv :. (\exists b) :. xRy \mathpunct{.} \equiv_x \mathpunct{.} x = b :. (\exists c) : xSy \mathpunct{.} \equiv_x \mathpunct{.} x = c : b = c :.</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv :. (\exists b) : xRy \mathpunct{.} \equiv_x \mathpunct{.} x = b : xSy \mathpunct{.} \equiv_x \mathpunct{.} x = b :.</mrow>
+                <mrow>\text{[*10·322]} \amp \supset :. xRy \mathpunct{.} \equiv_x \mathpunct{.} xSy \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \supset \vdash :: \text{Hp} \mathpunct{.} \amp \supset :. y \in \convdom\text{‘}R \cup \convdom\text{‘}S \mathpunct{.} \supset : xRy \mathpunct{.} \equiv \mathpunct{.} xSy :.</mrow>
+                <mrow>\text{[*5·32]} \amp \supset :. y \in \convdom\text{‘}R \cup \convdom\text{‘}S \mathpunct{.} xRy \mathpunct{.} \equiv \mathpunct{.} y \in \convdom\text{‘}R \cup \convdom\text{‘}S \mathpunct{.} xSy :.</mrow>
+                <mrow>\text{[*33·14 . *4·71]} \amp \supset :. xRy \mathpunct{.} \equiv \mathpunct{.} xSy \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*11·11·3} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \amp \supset : (x, y) : xRy \mathpunct{.} \equiv \mathpunct{.} xSy :</mrow>
+                <mrow>\text{[*21·43]} \amp \supset : R = S :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·46 -->
+    <paragraphs xml:id="star-33-prop-33-46">
+        <title>*33·46</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x \in \mathrm{D}\text{‘}R \cup \mathrm{D}\text{‘}S \mathpunct{.} \supset_x \mathpunct{.} \breve{R}\text{‘}x = \breve{S}\text{‘}x : \supset \mathpunct{.} R = S \qquad \text{[Proof as in *33·45]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·47 -->
+    <paragraphs xml:id="star-33-prop-33-47">
+        <title>*33·47</title>
+        <p>
+            <md>
+                <mrow>\vdash :. y \in \convdom\text{‘}R \cup \convdom\text{‘}S \mathpunct{.} \supset_y \mathpunct{.} \overrightarrow{R}\text{‘}y = \overrightarrow{S}\text{‘}y : \supset \mathpunct{.} R = S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·41} \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash : y \sim\in \convdom\text{‘}R \cup \convdom\text{‘}S \mathpunct{.} \amp \supset \mathpunct{.} \overrightarrow{R}\text{‘}y = \Lambda \mathpunct{.} \overrightarrow{S}\text{‘}y = \Lambda \tag{1}</mrow>
+                <!-- page 255 (PDF 307) -->
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*13·172} \mathpunct{.} \text{*4·83} \mathpunct{.} \supset \vdash : \text{Hp} \mathpunct{.} \amp \supset \mathpunct{.} (y) \mathpunct{.} \overrightarrow{R}\text{‘}y = \overrightarrow{S}\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*30·41]} \amp \supset \mathpunct{.} \overrightarrow{R} = \overrightarrow{S} \mathpunct{.}</mrow>
+                <mrow>\text{[*32·14]} \amp \supset \mathpunct{.} R = S : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·48 -->
+    <paragraphs xml:id="star-33-prop-33-48">
+        <title>*33·48</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x \in \mathrm{D}\text{‘}R \cup \mathrm{D}\text{‘}S \mathpunct{.} \supset_x \mathpunct{.} \overleftarrow{R}\text{‘}x = \overleftarrow{S}\text{‘}x : \supset \mathpunct{.} R = S \qquad \text{[Proof as in *33·47]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·5 -->
+    <paragraphs xml:id="star-33-prop-33-5">
+        <title>*33·5</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C = \overrightarrow{F}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·1} \mathpunct{.} \supset \vdash :. \alpha \overrightarrow{F} R \mathpunct{.} \amp \equiv \mathpunct{.} \alpha = \hat{x} (xFR)</mrow>
+                <mrow>\text{[*33·103]} \amp \phantom{\equiv \mathpunct{.} \alpha} = \hat{x} \{(\exists y) : xRy \mathpunct{.} \vee \mathpunct{.} yRx\} \mathpunct{.}</mrow>
+                <mrow>\text{[*33·102]} \amp \equiv \mathpunct{.} \alpha C R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11} \mathpunct{.} \text{*21·43} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·51 -->
+    <paragraphs xml:id="star-33-prop-33-51">
+        <title>*33·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in C\text{‘}R \mathpunct{.} \equiv \mathpunct{.} xFR \qquad \text{[*33·132·103]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <p>
+        <m>F</m> is useful in ordinal arithmetic, where we are concerned with a series
+        generated by a relation <m>P</m>, and <q><m>xFP</m></q> expresses the fact that <m>x</m> is a member
+        of this series. The above two propositions (<xref ref="star-33-prop-33-5" text="custom">*33·5</xref><xref ref="star-33-prop-33-51" text="custom">·51</xref>) will be much used in
+        Part IV<!-- XREF: Part IV (Volume II) -->, where we deal with the foundations of ordinal arithmetic, but will
+        not often be referred to elsewhere.
+    </p>
+    <!-- Original: *33·6 -->
+    <paragraphs xml:id="star-33-prop-33-6">
+        <title>*33·6</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \overleftarrow{\mathrm{D}}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \alpha = \mathrm{D}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·181} \mathpunct{.} \supset \vdash : R \in \overleftarrow{\mathrm{D}}\text{‘}\alpha \mathpunct{.} \amp \equiv \mathpunct{.} \alpha \mathrm{D} R \mathpunct{.}</mrow>
+                <mrow>\text{[*33·123]} \amp \equiv \mathpunct{.} \alpha = \mathrm{D}\text{‘}R : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·61 -->
+    <paragraphs xml:id="star-33-prop-33-61">
+        <title>*33·61</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \overleftarrow{\convdom}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \alpha = \convdom\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *33·62 -->
+    <paragraphs xml:id="star-33-prop-33-62">
+        <title>*33·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \overleftarrow{C}\text{‘}\alpha \mathpunct{.} \equiv \mathpunct{.} \alpha = C\text{‘}R</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
