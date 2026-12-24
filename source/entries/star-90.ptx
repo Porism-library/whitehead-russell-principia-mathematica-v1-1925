@@ -1,8 +1,968 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *90. On the Ancestral Relation -->
 <chapter xml:id="star-90" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*90. ON THE ANCESTRAL RELATION"; the star number is the -->
+    <!-- chapter's label. -->
     <title>On the Ancestral Relation</title>
-    <p>
-        Not yet transcribed (printed pages 549-557).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *88: R_* for the     -->
+    <!-- ancestral relation (the List of Definitions, 90·01); \breve{R} the converse; the          -->
+    <!-- inverted commas \text{‘}, \text{“}; \overleftarrow{R}_* with the arrow over the letter only, -->
+    <!-- as printed;domain \mathrm{D}, converse domain \convdom; the dotted        -->
+    <!-- inclusion of relations \mathrel{\dot\subset}; I \upharpoonright C\text{‘}R.               -->
+    <!-- Each numbered definition or proposition after the summary is a titled paragraphs element -->
+    <!-- with the printed star number as its title and an xml:id star-90-prop-90-NNN; PreTeXt     -->
+    <!-- numbers none.  The propositions restated in the Summary are plain paragraphs, their      -->
+    <!-- printed number an xref to the proposition.  The labels (1), (2), ... of the demonstrations -->
+    <!-- are hand tags; references in square brackets inside demonstrations are text.            -->
+
+    <!-- page 549 (PDF 601) -->
+    <!-- Original: unnumbered italic heading "Summary of *90.", running to the rule on page 549 -->
+    <paragraphs xml:id="star-90-summary">
+        <title>Summary of *90</title>
+        <p>
+            If <m>R</m> is any relation, <q><m>xR_*y</m></q> is to mean <q><m>x</m> is an ancestor of <m>y</m> with
+            respect to <m>R</m>,</q> where a term counts as its own ancestor provided it belongs
+            to the field of <m>R</m>. The definition of <m>R_*</m> is as follows:
+        </p>
+        <!-- Original: *90·01, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-01" text="custom">*90·01</xref>.
+            <md>
+                <mrow>R_* = \hat{x}\hat{y}\{x \in C\text{‘}R : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} y \in \mu\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            That is, <m>xR_*y</m> is to hold when <m>x</m> belongs to the field of <m>R</m>, and <m>y</m> belongs to
+            every hereditary class to which <m>x</m> belongs; a hereditary class being a class <m>\mu</m>
+            such that <m>\breve{R}\text{“}\mu \subset \mu</m>, <em>i.e.</em> such that all successors of <m>\mu</m>'s are <m>\mu</m>'s.
+        </p>
+        <!-- Original: *90·02, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-02" text="custom">*90·02</xref>.
+            <md>
+                <mrow>\breve{R}_* = \mathrm{Cnv}\text{‘}R_* \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            This definition serves merely to decide the ambiguity between <m>(\breve{R})_*</m> and
+            <m>\mathrm{Cnv}\text{‘}R_*</m>, either of which might be meant of <m>\breve{R}_*</m>. It will be shown, however,
+            that the two are equal (<xref ref="star-90-prop-90-132" text="custom">*90·132</xref>).
+        </p>
+        <p>
+            The most important propositions of this number are the following:
+        </p>
+        <!-- Original: *90·112, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-112" text="custom">*90·112</xref>.
+            <md>
+                <mrow>\vdash :. xR_*y : \phi z \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} \phi w : \phi x : \supset \mathpunct{.} \phi y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if <m>xR_*y</m> and if <m>\phi\hat{z}</m> is a hereditary property belonging to <m>x</m>, then it
+            belongs to <m>y</m>.
+        </p>
+        <!-- Original: *90·12, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-12" text="custom">*90·12</xref>.
+            <md>
+                <mrow>\vdash : x \in C\text{‘}R \mathpunct{.} \equiv \mathpunct{.} xR_*x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <m>R_*</m> is reflexive throughout the field of <m>R</m>, but not elsewhere.
+        </p>
+        <!-- Original: *90·14, stated in the summary -->
+        <!-- The star of the third R_* is broken in the print; the same formula at *90·14 on page 551 is whole. -->
+        <p>
+            <xref ref="star-90-prop-90-14" text="custom">*90·14</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}R_* = \convdom\text{‘}R_* = C\text{‘}R_* = C\text{‘}R</mrow>
+            </md>
+        </p>
+        <!-- Original: *90·15, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-15" text="custom">*90·15</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} I \upharpoonright C\text{‘}R \mathrel{\dot\subset} R_*</mrow>
+            </md>
+        </p>
+        <!-- Original: *90·151, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-151" text="custom">*90·151</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathrel{\dot\subset} R_*</mrow>
+            </md>
+        </p>
+        <!-- Original: *90·16, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-16" text="custom">*90·16</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* | R \mathrel{\dot\subset} R_*</mrow>
+            </md>
+        </p>
+        <!-- Original: *90·163, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-163" text="custom">*90·163</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{R}\text{“}\overleftarrow{R}_*\text{‘}x \subset \overleftarrow{R}_*\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <m>\overleftarrow{R}_*\text{‘}x</m> is a hereditary class.
+        </p>
+        <!-- Original: *90·17, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-17" text="custom">*90·17</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} R_*^2 = R_*</mrow>
+            </md>
+        </p>
+        <!-- Original: *90·21, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-21" text="custom">*90·21</xref>.
+            <md>
+                <mrow>\vdash : \alpha \subset C\text{‘}R \mathpunct{.} \equiv \mathpunct{.} \alpha \subset \breve{R}_*\text{“}\alpha \mathpunct{.} \equiv \mathpunct{.} \alpha \subset R_*\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *90·22, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-22" text="custom">*90·22</xref>.
+            <md>
+                <mrow>\vdash : \breve{R}\text{“}\alpha \subset \alpha \mathpunct{.} \equiv \mathpunct{.} \breve{R}_*\text{“}\alpha \subset \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> the classes that are hereditary with respect to <m>R</m> are the same as those
+            that are hereditary with respect to <m>R_*</m>.
+        </p>
+        <!-- Original: *90·31, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-31" text="custom">*90·31</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* = I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_* | R</mrow>
+            </md>
+        </p>
+        <!-- Original: *90·32, stated in the summary -->
+        <!-- The last bar, in R_* | R, is faint in the print; the same formula at *90·32 is whole. -->
+        <p>
+            <xref ref="star-90-prop-90-32" text="custom">*90·32</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} R | R_* = R \mathbin{\dot\cup} R | R_* | R = R_* | R</mrow>
+            </md>
+        </p>
+        <!-- Original: *90·33, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-33" text="custom">*90·33</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} R_*\text{“}\alpha = (\alpha \cap C\text{‘}R) \cup R_*\text{“}R\text{“}\alpha = (\alpha \cap C\text{‘}R) \cup R\text{“}R_*\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *90·4, stated in the summary -->
+        <p>
+            <xref ref="star-90-prop-90-4" text="custom">*90·4</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} (R_*)_* = R_*</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule ending the summary -->
+    <!-- page 550 (PDF 602) -->
+    <!-- Original: *90·01 -->
+    <paragraphs xml:id="star-90-prop-90-01">
+        <title>*90·01</title>
+        <p>
+            <md>
+                <mrow>R_* = \hat{x}\hat{y}\{x \in C\text{‘}R : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} y \in \mu\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·02 -->
+    <paragraphs xml:id="star-90-prop-90-02">
+        <title>*90·02</title>
+        <p>
+            <md>
+                <mrow>\breve{R}_* = \mathrm{Cnv}\text{‘}R_* \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·1 -->
+    <paragraphs xml:id="star-90-prop-90-1">
+        <title>*90·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :. xR_*y \mathpunct{.} \equiv : x \in C\text{‘}R : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} y \in \mu \qquad \text{[*21·3 . (*90·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·101 -->
+    <paragraphs xml:id="star-90-prop-90-101">
+        <title>*90·101</title>
+        <p>
+            <md>
+                <mrow>\vdash : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \equiv \mathpunct{.} R\text{“} - \mu \subset - \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·171} \mathpunct{.} \supset \vdash :. \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \equiv : x \in \mu \mathpunct{.} xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} y \in \mu :</mrow>
+                <mrow>\text{[Transp]} \qquad \equiv : y \in - \mu \mathpunct{.} xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} x \in - \mu :</mrow>
+                <mrow>\text{[*37·17]} \qquad \equiv : R\text{“} - \mu \subset - \mu :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            <xref ref="star-90-prop-90-102" text="custom">*90·102</xref> is a lemma for <xref ref="star-90-prop-90-11" text="custom">*90·11</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *90·102 -->
+    <paragraphs xml:id="star-90-prop-90-102">
+        <title>*90·102</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \breve{R}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} y \in \mu : \equiv : R\text{“}\mu \subset \mu \mathpunct{.} y \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} x \in \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·101} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \breve{R}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset \mathpunct{.} y \in \mu : \equiv : R\text{“} - \mu \subset - \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset \mathpunct{.} y \in \mu :</mrow>
+                <mrow>\text{[Transp]} \qquad \equiv : R\text{“} - \mu \subset - \mu \mathpunct{.} y \in - \mu \mathpunct{.} \supset \mathpunct{.} x \in - \mu \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·271} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} y \in \mu : \equiv : R\text{“} - \mu \subset - \mu \mathpunct{.} y \in - \mu \mathpunct{.} \supset_\mu \mathpunct{.} x \in - \mu :</mrow>
+                <mrow>\text{[*22·94]} \qquad \equiv : R\text{“}\mu \subset \mu \mathpunct{.} y \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} x \in \mu :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·11 -->
+    <paragraphs xml:id="star-90-prop-90-11">
+        <title>*90·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :. xR_*y \mathpunct{.} \equiv : x \in C\text{‘}R : R\text{“}\mu \subset \mu \mathpunct{.} y \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} x \in \mu \qquad \text{[*90·1·102]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·111 -->
+    <!-- The page prints four dots (::) after C'R, seen at 600 dpi. -->
+    <paragraphs xml:id="star-90-prop-90-111">
+        <title>*90·111</title>
+        <p>
+            <md>
+                <mrow>\vdash :: xR_*y \mathpunct{.} \equiv :. x \in C\text{‘}R :: z \in \mu \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} w \in \mu : x \in \mu : \supset_\mu \mathpunct{.} y \in \mu</mrow>
+                <mrow>\text{[*90·1 . *37·171]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·112 -->
+    <paragraphs xml:id="star-90-prop-90-112">
+        <title>*90·112</title>
+        <p>
+            <md>
+                <mrow>\vdash :. xR_*y : \phi z \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} \phi w : \phi x : \supset \mathpunct{.} \phi y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·111} \frac{\hat{z}(\phi z)}{\mu} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :: xR_*y \mathpunct{.} \supset :. z \in \hat{z}(\phi z) \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} w \in \hat{z}(\phi z) : x \in \hat{z}(\phi z) : \supset : y \in \hat{z}(\phi z) :.</mrow>
+                <mrow>\text{[*20·3]} \qquad \supset :. \phi z \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} \phi w : \phi x : \supset \mathpunct{.} \phi y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{Imp} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·12 -->
+    <paragraphs xml:id="star-90-prop-90-12">
+        <title>*90·12</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in C\text{‘}R \mathpunct{.} \equiv \mathpunct{.} xR_*x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·1} \mathpunct{.} \qquad \supset \vdash : xR_*x \mathpunct{.} \supset \mathpunct{.} x \in C\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*3·27} \mathpunct{.} \text{*10·11} \mathpunct{.} \supset \vdash : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} x \in \mu :</mrow>
+                <mrow>\text{[*3·21]} \qquad \supset \vdash :. x \in C\text{‘}R \mathpunct{.} \supset : x \in C\text{‘}R : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} x \in \mu :</mrow>
+                <mrow>\text{[*90·1]} \qquad \supset : xR_*x \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 551 (PDF 603) -->
+    <!-- Original: *90·13 -->
+    <paragraphs xml:id="star-90-prop-90-13">
+        <title>*90·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : xR_*y \mathpunct{.} \supset \mathpunct{.} x, y \in C\text{‘}R \mathpunct{.} xR_*x \mathpunct{.} yR_*y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·16} \mathpunct{.} \text{*33·161} \mathpunct{.} \supset \vdash \mathpunct{.} \breve{R}\text{“}C\text{‘}R \subset C\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·1} \mathpunct{.} \qquad \supset \vdash : xR_*y \mathpunct{.} \supset \mathpunct{.} x \in C\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·1} \frac{C\text{‘}R}{\mu} \mathpunct{.} \qquad \supset \vdash :. xR_*y \mathpunct{.} \supset : \breve{R}\text{“}C\text{‘}R \subset C\text{‘}R \mathpunct{.} x \in C\text{‘}R \mathpunct{.} \supset \mathpunct{.} y \in C\text{‘}R :</mrow>
+                <mrow>\text{[(1).(2)]} \qquad \supset : y \in C\text{‘}R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*90·12} \mathpunct{.} \supset \vdash : xR_*y \mathpunct{.} \supset \mathpunct{.} xR_*x \mathpunct{.} yR_*y \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The following proposition is a lemma for <xref ref="star-90-prop-90-132" text="custom">*90·132</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *90·131 -->
+    <paragraphs xml:id="star-90-prop-90-131">
+        <title>*90·131</title>
+        <p>
+            <md>
+                <mrow>\vdash :. xR_*y \mathpunct{.} \equiv : y \in C\text{‘}R : R\text{“}\mu \subset \mu \mathpunct{.} y \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} x \in \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·11·13} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. xR_*y \mathpunct{.} \supset : y \in C\text{‘}R : R\text{“}\mu \subset \mu \mathpunct{.} y \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} x \in \mu \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·15} \mathpunct{.} \text{*33·161} \mathpunct{.} \supset \vdash \mathpunct{.} R\text{“}C\text{‘}R \subset C\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \supset \vdash :. y \in C\text{‘}R : R\text{“}\mu \subset \mu \mathpunct{.} y \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} x \in \mu : \supset :</mrow>
+                <mrow>\qquad y \in C\text{‘}R : R\text{“}C\text{‘}R \subset C\text{‘}R \mathpunct{.} y \in C\text{‘}R \mathpunct{.} \supset \mathpunct{.} x \in C\text{‘}R :</mrow>
+                <mrow>\text{[*5·33]} \qquad \supset : R\text{“}C\text{‘}R \subset C\text{‘}R \mathpunct{.} \supset \mathpunct{.} x \in C\text{‘}R :</mrow>
+                <mrow>\text{[(2)]} \qquad \supset : x \in C\text{‘}R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*5·3} \mathpunct{.} \supset \vdash :. y \in C\text{‘}R : R\text{“}\mu \subset \mu \mathpunct{.} y \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} x \in \mu : \supset :</mrow>
+                <mrow>\qquad x \in C\text{‘}R : R\text{“}\mu \subset \mu \mathpunct{.} y \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} x \in \mu :</mrow>
+                <mrow>\text{[*90·11]} \qquad \supset : xR_*y \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·132 -->
+    <paragraphs xml:id="star-90-prop-90-132">
+        <title>*90·132</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (\breve{R})_* = \breve{R}_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*31·33} \mathpunct{.} \text{*33·22} \mathpunct{.} \text{*90·1} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. y (\breve{R})_* x \mathpunct{.} \equiv : y \in C\text{‘}R : R\text{“}\mu \subset \mu \mathpunct{.} y \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} x \in \mu :</mrow>
+                <mrow>\text{[*90·131]} \qquad \equiv : xR_*y :</mrow>
+                <mrow>\text{[*31·11]} \qquad \equiv : y\breve{R}_*x :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In accordance with our general convention as regards suffixes, and with
+            the definition <xref ref="star-90-prop-90-02" text="custom">*90·02</xref>, <m>\breve{R}_*</m> means <m>\mathrm{Cnv}\text{‘}R_*</m>, not <m>(\breve{R})_*</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *90·14 -->
+    <paragraphs xml:id="star-90-prop-90-14">
+        <title>*90·14</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}R_* = \convdom\text{‘}R_* = C\text{‘}R_* = C\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·12} \mathpunct{.} \text{*33·14·17} \mathpunct{.} \supset \vdash : x \in C\text{‘}R \mathpunct{.} \supset \mathpunct{.} x \in \mathrm{D}\text{‘}R_* \mathpunct{.} x \in \convdom\text{‘}R_* \mathpunct{.} x \in C\text{‘}R_* \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*33·13} \mathpunct{.} \qquad \supset \vdash : x \in \mathrm{D}\text{‘}R_* \mathpunct{.} \equiv \mathpunct{.} (\exists y) \mathpunct{.} xR_*y \mathpunct{.}</mrow>
+                <mrow>\text{[*90·13]} \qquad \supset \mathpunct{.} x \in C\text{‘}R \tag{2}</mrow>
+                <mrow>\text{Similarly} \qquad \vdash : x \in \convdom\text{‘}R_* \mathpunct{.} \supset \mathpunct{.} x \in C\text{‘}R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*33·16} \mathpunct{.} \qquad \supset \vdash : x \in C\text{‘}R_* \mathpunct{.} \supset \mathpunct{.} x \in C\text{‘}R \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 552 (PDF 604) -->
+    <!-- Original: *90·141 -->
+    <paragraphs xml:id="star-90-prop-90-141">
+        <title>*90·141</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! R_* \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! R \qquad \text{[*90·14 . *33·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·15 -->
+    <paragraphs xml:id="star-90-prop-90-15">
+        <title>*90·15</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} I \upharpoonright C\text{‘}R \mathrel{\dot\subset} R_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·1} \mathpunct{.} \text{*35·101} \mathpunct{.} \supset \vdash : x (I \upharpoonright C\text{‘}R) y \mathpunct{.} \equiv \mathpunct{.} x = y \mathpunct{.} y \in C\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*90·12]} \qquad \equiv \mathpunct{.} x = y \mathpunct{.} yR_*y \mathpunct{.}</mrow>
+                <mrow>\text{[*13·13]} \qquad \supset \mathpunct{.} xR_*y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            Note that <m>I \upharpoonright C\text{‘}R</m> may be conveniently regarded as the 0th power of <m>R</m>.
+            By *50·64·65<!-- XREF: *50·64 and *50·65, in star-50 -->, when multiplied by <m>R</m> it gives <m>R</m>; also it is contained in <m>R | \breve{R}</m>,
+            <m>R^2 | \breve{R}^2</m>, etc. <m>I</m> has properties, as regards relational multiplication, analogous
+            to those of 1 in ordinary multiplication; thus to regard <m>I \upharpoonright C\text{‘}R</m> as the 0th
+            power of <m>R</m> is analogous to regarding 1 as the 0th power of <m>n</m>, where <m>n</m> is a
+            number.
+        </p>
+    </paragraphs>
+    <!-- Original: *90·151 -->
+    <paragraphs xml:id="star-90-prop-90-151">
+        <title>*90·151</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R \mathrel{\dot\subset} R_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·1} \mathpunct{.} \supset \vdash :: z \in \mu \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} w \in \mu : \supset :. x \in \mu \mathpunct{.} xRy \mathpunct{.} \supset \mathpunct{.} y \in \mu :.</mrow>
+                <mrow>\text{[Exp . Comm]} \qquad \supset :. xRy \mathpunct{.} \supset : x \in \mu \mathpunct{.} \supset \mathpunct{.} y \in \mu \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{Comm} \mathpunct{.} \text{Imp} \mathpunct{.} \supset</mrow>
+                <mrow>\qquad \vdash :: xRy \mathpunct{.} \supset :. z \in \mu \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} w \in \mu : x \in \mu : \supset \mathpunct{.} y \in \mu \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset</mrow>
+                <mrow>\qquad \vdash :: xRy \mathpunct{.} \supset :. z \in \mu \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} w \in \mu : x \in \mu : \supset_\mu \mathpunct{.} y \in \mu :.</mrow>
+                <mrow>\text{[*90·111 . *33·17]} \qquad \supset :. xR_*y :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·16 -->
+    <paragraphs xml:id="star-90-prop-90-16">
+        <title>*90·16</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* | R \mathrel{\dot\subset} R_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*11·1} \mathpunct{.} \supset \vdash :. z \in \mu \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} w \in \mu : \supset : y \in \mu \mathpunct{.} yRv \mathpunct{.} \supset \mathpunct{.} v \in \mu \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·111} \mathpunct{.} \text{*10·1} \mathpunct{.} \text{Fact} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :: xR_*y \mathpunct{.} yRv \mathpunct{.} \supset :. z \in \mu \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} w \in \mu : x \in \mu : \supset \mathpunct{.} y \in \mu \mathpunct{.} yRv \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :: xR_*y \mathpunct{.} yRv \mathpunct{.} \supset :. z \in \mu \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} w \in \mu : x \in \mu : \supset \mathpunct{.} v \in \mu \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \text{*90·111} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : xR_*y \mathpunct{.} yRv \mathpunct{.} \supset \mathpunct{.} xR_*v \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \text{*34·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·161 -->
+    <paragraphs xml:id="star-90-prop-90-161">
+        <title>*90·161</title>
+        <p>
+            <md>
+                <mrow>\vdash : S \mathrel{\dot\subset} R_* \mathpunct{.} \supset \mathpunct{.} S | R \mathrel{\dot\subset} R_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·34} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} S | R \mathrel{\dot\subset} R_* | R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*90·16} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·162 -->
+    <paragraphs xml:id="star-90-prop-90-162">
+        <title>*90·162</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R^2 \mathrel{\dot\subset} R_* \qquad \text{[*90·151·161]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·163 -->
+    <paragraphs xml:id="star-90-prop-90-163">
+        <title>*90·163</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{R}\text{“}\overleftarrow{R}_*\text{‘}x \subset \overleftarrow{R}_*\text{‘}x \qquad \text{[*37·301 . *32·19 . *90·16]}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is important, since it proves that <m>\overleftarrow{R}_*\text{‘}x</m> is a hereditary class.
+        </p>
+    </paragraphs>
+    <!-- page 553 (PDF 605) -->
+    <!-- Original: *90·164 -->
+    <paragraphs xml:id="star-90-prop-90-164">
+        <title>*90·164</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{R}\text{“}\breve{R}_*\text{“}\alpha \subset \breve{R}_*\text{“}\alpha \qquad \text{[*37·33·201 . *90·16]}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition shows that <m>\breve{R}_*\text{“}\alpha</m> is a hereditary class.
+        </p>
+    </paragraphs>
+    <!-- Original: *90·17 -->
+    <paragraphs xml:id="star-90-prop-90-17">
+        <title>*90·17</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_*^2 = R_*</mrow>
+            </md>
+        </p>
+        <p>
+            Note that <m>R_*^2</m> means <m>(R_*)^2</m>, not <m>(R^2)_*</m>.
+        </p>
+        <!-- The substitution after *90·163·1 prints its numerator as R'x with the arrow and no star -->
+        <!-- (seen at 600 dpi), where R_*'x is meant; kept as printed. -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·13} \mathpunct{.} \qquad \supset \vdash : xR_*y \mathpunct{.} \supset \mathpunct{.} xR_*y \mathpunct{.} yR_*y \mathpunct{.}</mrow>
+                <mrow>\text{[*34·5 . *10·24]} \qquad \supset \mathpunct{.} xR_*^2y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·163·1} \frac{\overleftarrow{R}\text{‘}x}{\mu} \mathpunct{.} \supset \vdash :. yR_*z \mathpunct{.} \supset : y \in \overleftarrow{R}_*\text{‘}x \mathpunct{.} \supset \mathpunct{.} z \in \overleftarrow{R}_*\text{‘}x :</mrow>
+                <mrow>\text{[*32·181]} \qquad \supset : xR_*y \mathpunct{.} \supset \mathpunct{.} xR_*z \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{Imp} \mathpunct{.} \qquad \supset \vdash : xR_*y \mathpunct{.} yR_*z \mathpunct{.} \supset \mathpunct{.} xR_*z :</mrow>
+                <mrow>\text{[*11·11 . *34·55]} \qquad \supset \vdash : R_*^2 \mathrel{\dot\subset} R_* \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·171 -->
+    <paragraphs xml:id="star-90-prop-90-171">
+        <title>*90·171</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{R}_*\text{“}\breve{R}_*\text{“}\alpha = \breve{R}_*\text{“}\alpha \qquad \text{[*90·17 . *37·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·172 -->
+    <paragraphs xml:id="star-90-prop-90-172">
+        <title>*90·172</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R | R_* \mathrel{\dot\subset} R_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·151} \mathpunct{.} \supset \vdash \mathpunct{.} R | R_* \mathrel{\dot\subset} R_*^2 \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*90·17} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·18 -->
+    <paragraphs xml:id="star-90-prop-90-18">
+        <title>*90·18</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \mathrel{\dot\subset} Q \mathpunct{.} \supset \mathpunct{.} P_* \mathrel{\dot\subset} Q_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·265} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : x \in C\text{‘}P \mathpunct{.} \supset \mathpunct{.} x \in C\text{‘}Q \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·201} \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. \breve{P}\text{“}\mu \subset \breve{Q}\text{“}\mu :.</mrow>
+                <mrow>\text{[*22·44]} \qquad \supset :. \breve{Q}\text{“}\mu \subset \mu \mathpunct{.} \supset \mathpunct{.} \breve{P}\text{“}\mu \subset \mu :.</mrow>
+                <mrow>\text{[Fact]} \qquad \supset :. \breve{Q}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset \mathpunct{.} \breve{P}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu :.</mrow>
+                <mrow>\text{[Syll]} \qquad \supset :. \breve{P}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset \mathpunct{.} y \in \mu : \supset : \breve{Q}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset \mathpunct{.} y \in \mu \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·21·27} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :: \mathrm{Hp} \mathpunct{.} \supset :. \breve{P}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} y \in \mu : \supset : \breve{Q}\text{“}\mu \subset \mu \mathpunct{.} x \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} y \in \mu \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \text{*90·1} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : xP_*y \mathpunct{.} \supset \mathpunct{.} xQ_*y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·21 -->
+    <paragraphs xml:id="star-90-prop-90-21">
+        <title>*90·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset C\text{‘}R \mathpunct{.} \equiv \mathpunct{.} \alpha \subset \breve{R}_*\text{“}\alpha \mathpunct{.} \equiv \mathpunct{.} \alpha \subset R_*\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·7} \mathpunct{.} \supset \vdash :. \alpha \subset C\text{‘}R \mathpunct{.} \supset : x \in \alpha \mathpunct{.} \supset \mathpunct{.} x \in \alpha \mathpunct{.} x \in C\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*90·12]} \qquad \supset \mathpunct{.} x \in \alpha \mathpunct{.} xR_*x \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24 . *37·1·105]} \qquad \supset \mathpunct{.} x \in \breve{R}_*\text{“}\alpha \mathpunct{.} x \in R_*\text{“}\alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·16} \mathpunct{.} \supset \vdash : \alpha \subset \breve{R}_*\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha \subset \convdom\text{‘}R_* \mathpunct{.}</mrow>
+                <mrow>\text{[*90·14]} \qquad \supset \mathpunct{.} \alpha \subset C\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·15} \mathpunct{.} \text{*90·14} \mathpunct{.} \supset \vdash : \alpha \subset R_*\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha \subset C\text{‘}R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 554 (PDF 606) -->
+    <!-- Original: *90·22 -->
+    <paragraphs xml:id="star-90-prop-90-22">
+        <title>*90·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : \breve{R}\text{“}\alpha \subset \alpha \mathpunct{.} \equiv \mathpunct{.} \breve{R}_*\text{“}\alpha \subset \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·1} \mathpunct{.} \supset \vdash :. xR_*y \mathpunct{.} \supset_{x, y} : \breve{R}\text{“}\alpha \subset \alpha \mathpunct{.} x \in \alpha \mathpunct{.} \supset \mathpunct{.} y \in \alpha :.</mrow>
+                <mrow>\text{[Comm]} \qquad \supset \vdash :. \breve{R}\text{“}\alpha \subset \alpha \mathpunct{.} \supset : xR_*y \mathpunct{.} x \in \alpha \mathpunct{.} \supset_{x, y} \mathpunct{.} y \in \alpha :</mrow>
+                <mrow>\text{[*37·171]} \qquad \supset : \breve{R}_*\text{“}\alpha \subset \alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·151} \mathpunct{.} \text{*37·201} \mathpunct{.} \supset \vdash \mathpunct{.} \breve{R}\text{“}\alpha \subset \breve{R}_*\text{“}\alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*22·44]} \qquad \supset \vdash : \breve{R}_*\text{“}\alpha \subset \alpha \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}\alpha \subset \alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·23 -->
+    <paragraphs xml:id="star-90-prop-90-23">
+        <title>*90·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset C\text{‘}R \mathpunct{.} \breve{R}\text{“}\alpha \subset \alpha \mathpunct{.} \equiv \mathpunct{.} \alpha = \breve{R}_*\text{“}\alpha \qquad \text{[*90·21·22]}</mrow>
+            </md>
+        </p>
+        <!-- The displayed condition prints R"α without a breve (seen at 500 dpi), unlike *90·23; kept as printed. -->
+        <p>
+            <xref ref="star-90-prop-90-23" text="custom">*90·23</xref> is useful in the theory of sections of a series (*211<!-- XREF: *211, in Volume II -->). A section of
+            the series generated by <m>R</m> is defined as a class <m>\alpha</m> satisfying
+            <md>
+                <mrow>\alpha \subset C\text{‘}R \mathpunct{.} R\text{“}\alpha \subset \alpha.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·24 -->
+    <paragraphs xml:id="star-90-prop-90-24">
+        <title>*90·24</title>
+        <p>
+            <md>
+                <mrow>\vdash : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \alpha \subset \mu \mathpunct{.} \supset \mathpunct{.} \breve{R}_*\text{“}\alpha \subset \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·2} \mathpunct{.} \qquad \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \breve{R}_*\text{“}\alpha \subset \breve{R}_*\text{“}\mu \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·22} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \breve{R}_*\text{“}\mu \subset \mu \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition shows that if <m>\mu</m> is a hereditary class which contains <m>\alpha</m>, then
+            <m>\mu</m> contains all the descendants of <m>\alpha</m>'s.
+        </p>
+    </paragraphs>
+    <!-- Original: *90·25 -->
+    <paragraphs xml:id="star-90-prop-90-25">
+        <title>*90·25</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset C\text{‘}R \mathpunct{.} \breve{R}_*\text{“}\alpha \subset \mu \mathpunct{.} \supset \mathpunct{.} \alpha \subset \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·21} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \alpha \subset \breve{R}_*\text{“}\alpha \mathpunct{.}</mrow>
+                <mrow>\text{[Hp]} \qquad \supset \mathpunct{.} \alpha \subset \mu : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·26 -->
+    <paragraphs xml:id="star-90-prop-90-26">
+        <title>*90·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \subset C\text{‘}R \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \supset : \alpha \subset \mu \mathpunct{.} \equiv \mathpunct{.} \breve{R}_*\text{“}\alpha \subset \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·24} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \alpha \subset \mu \mathpunct{.} \supset \mathpunct{.} \breve{R}_*\text{“}\alpha \subset \mu \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·25} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \breve{R}_*\text{“}\alpha \subset \mu \mathpunct{.} \supset \mathpunct{.} \alpha \subset \mu \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·27 -->
+    <paragraphs xml:id="star-90-prop-90-27">
+        <title>*90·27</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \subset C\text{‘}R \mathpunct{.} \supset : \alpha \cup \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \equiv \mathpunct{.} \breve{R}_*\text{“}\alpha \cup \breve{R}\text{“}\mu \subset \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·26} \mathpunct{.} \text{Exp} \mathpunct{.} \text{*5·32} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \alpha \subset C\text{‘}R \mathpunct{.} \supset : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \alpha \subset \mu \mathpunct{.} \equiv \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \breve{R}_*\text{“}\alpha \subset \mu :</mrow>
+                <mrow>\text{[*22·59]} \qquad \supset : \alpha \cup \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \equiv \mathpunct{.} \breve{R}_*\text{“}\alpha \cup \breve{R}\text{“}\mu \subset \mu :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·31 -->
+    <paragraphs xml:id="star-90-prop-90-31">
+        <title>*90·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* = I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_* | R</mrow>
+            </md>
+        </p>
+        <!-- A small mark after the label (2), at the right margin of page 555, is a speck, not a sign. -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·15·16} \mathpunct{.} \supset \vdash \mathpunct{.} I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_* | R \mathrel{\dot\subset} R_* \tag{1}</mrow>
+                <!-- page 555 (PDF 607) -->
+                <mrow>\text{[Fact]} \qquad \supset \vdash : x (I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_* | R) z \mathpunct{.} zRw \mathpunct{.} \supset \mathpunct{.} xR_*z \mathpunct{.} zRw \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24 . *34·1]} \qquad \supset \mathpunct{.} x (R_* | R) w \mathpunct{.}</mrow>
+                <mrow>\text{[*23·58]} \qquad \supset \mathpunct{.} x (I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_* | R) w \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·13} \mathpunct{.} \text{*50·3} \mathpunct{.} \supset \vdash : xR_*y \mathpunct{.} \supset \mathpunct{.} xIx \mathpunct{.} x \in C\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*35·101]} \qquad \supset \mathpunct{.} x (I \upharpoonright C\text{‘}R) x \mathpunct{.}</mrow>
+                <mrow>\text{[*23·58]} \qquad \supset \mathpunct{.} x (I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_* | R) x \mathpunct{.}</mrow>
+                <mrow>\text{[*4·7]} \qquad \supset \mathpunct{.} xR_*y \mathpunct{.} x (I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_* | R) x \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*90·112} \frac{x (I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_* | R) z}{\phi z} \mathpunct{.} \supset</mrow>
+                <mrow>\qquad \vdash : xR_*y \mathpunct{.} \supset \mathpunct{.} x (I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_* | R) y \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In the last line of the above proof, the process is as follows. Writing <m>\phi z</m>
+            for <m>x (I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_* | R) z</m>, (2) becomes <m>\phi z \mathpunct{.} zRw \mathpunct{.} \supset \mathpunct{.} \phi w</m>, while (3) becomes
+            <m>xR_*y \mathpunct{.} \supset \mathpunct{.} xR_*y \mathpunct{.} \phi x</m>. Hence, by (2) and (3),
+            <md>
+                <mrow>xR_*y \mathpunct{.} \supset : xR_*y : \phi z \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} \phi w : \phi x.</mrow>
+            </md>
+            Hence, by <xref ref="star-90-prop-90-112" text="custom">*90·112</xref>, <m>xR_*y \mathpunct{.} \supset \mathpunct{.} \phi y</m>, which is the proposition to be proved.
+        </p>
+    </paragraphs>
+    <!-- Original: *90·311 -->
+    <paragraphs xml:id="star-90-prop-90-311">
+        <title>*90·311</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_* = I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R | R_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·31} \frac{\breve{R}}{R} \mathpunct{.} \text{*90·132} \mathpunct{.} \supset</mrow>
+                <mrow>\qquad \vdash \mathpunct{.} \breve{R}_* = I \upharpoonright C\text{‘}\breve{R} \mathbin{\dot\cup} \breve{R}_* | \breve{R}</mrow>
+                <mrow>\text{[*33·22 . *34·2]} \qquad = I \upharpoonright C\text{‘}R \mathbin{\dot\cup} \mathrm{Cnv}\text{‘}(R | R_*)</mrow>
+                <mrow>\text{[*50·5·51]} \qquad = \mathrm{Cnv}\text{‘}(I \upharpoonright C\text{‘}R) \mathbin{\dot\cup} \mathrm{Cnv}\text{‘}(R | R_*)</mrow>
+                <mrow>\text{[*31·15]} \qquad = \mathrm{Cnv}\text{‘}(I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R | R_*) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*31·32} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·32 -->
+    <!-- The page prints a label (2) at the right of the proposition itself; kept as printed. -->
+    <paragraphs xml:id="star-90-prop-90-32">
+        <title>*90·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R | R_* = R \mathbin{\dot\cup} R | R_* | R = R_* | R \tag{2}</mrow>
+            </md>
+        </p>
+        <!-- A speck between I and the half-arrow in the first line is not a sign. -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·31} \mathpunct{.} \supset \vdash \mathpunct{.} R | R_* = R | I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R | R_* | R</mrow>
+                <mrow>\text{[*50·64]} \qquad = R \mathbin{\dot\cup} R | R_* | R \tag{1}</mrow>
+                <mrow>\text{[*50·65]} \qquad = (I \upharpoonright C\text{‘}R) | R \mathbin{\dot\cup} R | R_* | R</mrow>
+                <mrow>\text{[*90·311 . *34·26]} \qquad = R_* | R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·33 -->
+    <paragraphs xml:id="star-90-prop-90-33">
+        <title>*90·33</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R_*\text{“}\alpha = (\alpha \cap C\text{‘}R) \cup R_*\text{“}R\text{“}\alpha = (\alpha \cap C\text{‘}R) \cup R\text{“}R_*\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·31} \mathpunct{.} \text{*37·221} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash \mathpunct{.} R_*\text{“}\alpha = (I \upharpoonright C\text{‘}R)\text{“}\alpha \cup (R_* | R)\text{“}\alpha</mrow>
+                <mrow>\text{[*37·412·33]} = I\text{“}(C\text{‘}R \cap \alpha) \cup R_*\text{“}R\text{“}\alpha</mrow>
+                <mrow>\text{[*50·16]} \qquad = (C\text{‘}R \cap \alpha) \cup R_*\text{“}R\text{“}\alpha \tag{1}</mrow>
+            </md>
+            Similarly, by <xref ref="star-90-prop-90-311" text="custom">*90·311</xref>,
+            <md>
+                <mrow>\vdash \mathpunct{.} R_*\text{“}\alpha = (C\text{‘}R \cap \alpha) \cup R\text{“}R_*\text{“}\alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 556 (PDF 608) -->
+    <!-- Original: *90·331 -->
+    <paragraphs xml:id="star-90-prop-90-331">
+        <title>*90·331</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{R}_*\text{“}\alpha = (\alpha \cap C\text{‘}R) \cup \breve{R}_*\text{“}\breve{R}\text{“}\alpha = (\alpha \cap C\text{‘}R) \cup \breve{R}\text{“}\breve{R}_*\text{“}\alpha</mrow>
+                <mrow>\text{[Proof as in *90·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·34 -->
+    <paragraphs xml:id="star-90-prop-90-34">
+        <title>*90·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset C\text{‘}R \mathpunct{.} \supset \mathpunct{.} R_*\text{“}\alpha = \alpha \cup R_*\text{“}R\text{“}\alpha = \alpha \cup R\text{“}R_*\text{“}\alpha</mrow>
+                <mrow>\text{[*90·33 . *22·621]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·341 -->
+    <!-- In the second term the star of R_* is printed raised, level with the top of the R, not as -->
+    <!-- a subscript; written as a subscript, as everywhere else. -->
+    <paragraphs xml:id="star-90-prop-90-341">
+        <title>*90·341</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \subset C\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{R}_*\text{“}\alpha = \alpha \cup \breve{R}_*\text{“}\breve{R}\text{“}\alpha = \alpha \cup \breve{R}\text{“}\breve{R}_*\text{“}\alpha</mrow>
+                <mrow>\text{[*90·331 . *22·621]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·35 -->
+    <paragraphs xml:id="star-90-prop-90-35">
+        <title>*90·35</title>
+        <p>
+            <md>
+                <mrow>\vdash :. xR | R_*z \mathpunct{.} \supset : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \overleftarrow{R}\text{‘}x \subset \mu \mathpunct{.} \supset_\mu \mathpunct{.} z \in \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·181} \mathpunct{.} \supset \vdash :. xRy \mathpunct{.} \supset : y \in \overleftarrow{R}\text{‘}x :</mrow>
+                <mrow>\text{[*22·46]} \qquad \supset : \overleftarrow{R}\text{‘}x \subset \mu \mathpunct{.} \supset \mathpunct{.} y \in \mu :</mrow>
+                <mrow>\text{[Fact]} \qquad \supset : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \overleftarrow{R}\text{‘}x \subset \mu \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} y \in \mu \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·1} \mathpunct{.} \qquad \supset \vdash :. yR_*z \mathpunct{.} \supset : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} y \in \mu \mathpunct{.} \supset \mathpunct{.} z \in \mu \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :. xRy \mathpunct{.} yR_*z \mathpunct{.} \supset : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \overleftarrow{R}\text{‘}x \subset \mu \mathpunct{.} \supset \mathpunct{.} z \in \mu :.</mrow>
+                <mrow>\text{[*10·11·23 . *34·1]} \supset \vdash :. xR | R_*z \mathpunct{.} \supset : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \overleftarrow{R}\text{‘}x \subset \mu \mathpunct{.} \supset \mathpunct{.} z \in \mu \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·351 -->
+    <paragraphs xml:id="star-90-prop-90-351">
+        <title>*90·351</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \overleftarrow{R}\text{‘}x \subset \mu \mathpunct{.} \supset_\mu \mathpunct{.} z \in \mu : \supset \mathpunct{.} xR | R_*z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·172} \mathpunct{.} \text{Fact} \mathpunct{.} \supset \vdash : xR | R_*z \mathpunct{.} zRw \mathpunct{.} \supset \mathpunct{.} xR_*z \mathpunct{.} zRw \mathpunct{.}</mrow>
+                <mrow>\text{[*34·1]} \qquad \supset \mathpunct{.} xR_* | Rw \mathpunct{.}</mrow>
+                <mrow>\text{[*90·32]} \qquad \supset \mathpunct{.} xR | R_*w \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*37·171} \mathpunct{.} \supset \vdash \mathpunct{.} \breve{R}\text{“}\hat{z} (xR | R_*z) \subset \hat{z} (xR | R_*z) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·32} \mathpunct{.} \qquad \supset \vdash : xRy \mathpunct{.} \supset \mathpunct{.} xR | R_*y :</mrow>
+                <mrow>\text{[*32·181 . *20·3]} \supset \vdash : y \in \overleftarrow{R}\text{‘}x \mathpunct{.} \supset \mathpunct{.} y \in \hat{z} (xR | R_*z) :</mrow>
+                <mrow>\text{[*10·11 . *22·1]} \supset \vdash \mathpunct{.} \overleftarrow{R}\text{‘}x \subset \hat{z} (xR | R_*z) \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*10·1} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \overleftarrow{R}\text{‘}x \subset \mu \mathpunct{.} \supset_\mu \mathpunct{.} z \in \mu : \supset \mathpunct{.} z \in \hat{z} (xR | R_*z) \mathpunct{.}</mrow>
+                <mrow>\text{[*20·3]} \qquad \supset \mathpunct{.} xR | R_*z :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·36 -->
+    <paragraphs xml:id="star-90-prop-90-36">
+        <title>*90·36</title>
+        <p>
+            <md>
+                <mrow>\vdash :. xR | R_*z \mathpunct{.} \equiv : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \overleftarrow{R}\text{‘}x \subset \mu \mathpunct{.} \supset_\mu \mathpunct{.} z \in \mu \qquad \text{[*90·35·351]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·4 -->
+    <paragraphs xml:id="star-90-prop-90-4">
+        <title>*90·4</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R_*)_* = R_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·151·18} \mathpunct{.} \supset \vdash \mathpunct{.} R_* \mathrel{\dot\subset} (R_*)_* \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·112} \frac{R_*,\; xR_*z}{R,\; \phi z} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. x (R_*)_* y : xR_*z \mathpunct{.} zR_*w \mathpunct{.} \supset_{z, w} \mathpunct{.} xR_*w : xR_*x : \supset \mathpunct{.} xR_*y \tag{2}</mrow>
+                <!-- page 557 (PDF 609) -->
+                <mrow>\vdash \mathpunct{.} \text{*90·13} \mathpunct{.} \supset \vdash : x (R_*)_* y \mathpunct{.} \supset \mathpunct{.} x \in C\text{‘}R_* \mathpunct{.}</mrow>
+                <mrow>\text{[*90·14]} \qquad \supset \mathpunct{.} x \in C\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*90·12]} \qquad \supset \mathpunct{.} xR_*x \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·17} \mathpunct{.} \supset \vdash : xR_*z \mathpunct{.} zR_*w \mathpunct{.} \supset_{z, w} \mathpunct{.} xR_*w \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash : x (R_*)_* y \mathpunct{.} \supset \mathpunct{.} xR_*y \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (5) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·41 -->
+    <paragraphs xml:id="star-90-prop-90-41">
+        <title>*90·41</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}P_* \fieldlim \alpha = \alpha \cap C\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·41} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} C\text{‘}P_* \fieldlim \alpha = \alpha \cap (P_*\text{“}\alpha \cup \breve{P}_*\text{“}\alpha) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*37·15·16} \mathpunct{.} \text{*90·14} \mathpunct{.} \supset \vdash \mathpunct{.} C\text{‘}P_* \fieldlim \alpha \subset \alpha \cap C\text{‘}P \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·33·331} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} \alpha \cap C\text{‘}P \subset P_*\text{“}\alpha \cup \breve{P}_*\text{“}\alpha \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (1) \mathpunct{.} \qquad \supset \vdash \mathpunct{.} \alpha \cap C\text{‘}P \subset C\text{‘}P_* \fieldlim \alpha \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (4) \mathpunct{.} \qquad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *90·42 -->
+    <paragraphs xml:id="star-90-prop-90-42">
+        <title>*90·42</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (Q_* \fieldlim \alpha)_* = Q_* \fieldlim \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·18} \mathpunct{.} \supset \vdash \mathpunct{.} (Q_* \fieldlim \alpha)_* \mathrel{\dot\subset} (Q_*)_*</mrow>
+                <mrow>\text{[*90·4]} \qquad \mathrel{\dot\subset} Q_* \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·13} \mathpunct{.} \supset \vdash : x (Q_* \fieldlim \alpha)_* y \mathpunct{.} \supset \mathpunct{.} x, y \in C\text{‘}Q_* \fieldlim \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*90·41]} \qquad \supset \mathpunct{.} x, y \in \alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} (Q_* \fieldlim \alpha)_* \mathrel{\dot\subset} Q_* \fieldlim \alpha \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*90·151} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
