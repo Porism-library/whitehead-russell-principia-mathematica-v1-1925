@@ -1,0 +1,11 @@
+entry: star-54
+decisions:
+  - pdf_page: 413
+    where: "*54·411, the asserted formula"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\cup", "\\dot\\cup"]
+    note: "At 300 dpi the page prints a round dot centred over the second ∪, the same as the relational ∪̇. It is a misprint for the class sum ∪, since 0, 1 and 2 are classes. Following the misprint rule and the rule never to drop the dot, it is now \\dot\\cup, with a comment calling it a misprint. Before, the comment wrongly called it a speck."
+summary: "The single finding is confirmed: *54·411 prints a dotted ∪̇ where ∪ is meant. It is now kept as printed, with a comment marking it a misprint. Nothing else was reported or found."

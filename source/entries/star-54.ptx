@@ -322,9 +322,9 @@
     <paragraphs xml:id="star-54-prop-54-411">
         <title>*54·411</title>
         <p>
-            <!-- A faint speck stands above and to the right of the second ∪; read as a plain ∪ (a sum of classes). -->
+            <!-- The second sum sign is printed with a dot centred over it (relational ∪̇), a misprint for the class sum ∪; kept as printed. -->
             <md>
-                <mrow>\vdash :. \alpha \in 2 \mathpunct{.} \supset : \beta \subset \alpha \mathpunct{.} \supset \mathpunct{.} \beta \in 0 \cup 1 \cup 2 \qquad \text{[*54·41·102]}</mrow>
+                <mrow>\vdash :. \alpha \in 2 \mathpunct{.} \supset : \beta \subset \alpha \mathpunct{.} \supset \mathpunct{.} \beta \in 0 \cup 1 \dot\cup 2 \qquad \text{[*54·41·102]}</mrow>
             </md>
         </p>
     </paragraphs>
