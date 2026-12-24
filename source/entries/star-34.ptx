@@ -386,11 +386,11 @@
         <md>
             <mrow>\text{Hp} \mathpunct{.} \supset : xRy \mathpunct{.} \equiv \mathpunct{.} xSy.</mrow>
         </md>
-        We then proceed by *11·11<!-- XREF: *11·11, in star-11 --> (together with *11·3<!-- XREF: *11·3, in star-11 --> in the second case) to
+        We then proceed by <xref ref="star-11-prop-11-11" text="custom">*11·11</xref> (together with <xref ref="star-11-prop-11-3" text="custom">*11·3</xref> in the second case) to
         <md>
             <mrow>(x, y) : xRy \mathpunct{.} \equiv \mathpunct{.} xSy \quad \text{or} \quad \text{Hp} \mathpunct{.} \supset : (x, y) : xRy \mathpunct{.} \equiv \mathpunct{.} xSy,</mrow>
         </md>
-        whence the result follows by *21·43<!-- XREF: *21·43, in star-21 -->. We shall in future omit these steps,
+        whence the result follows by <xref ref="star-21-prop-21-43" text="custom">*21·43</xref>. We shall in future omit these steps,
         and write <q><m>\supset \vdash \mathpunct{.} \text{Prop}</m></q> after we have established
         <md>
             <mrow>xRy \mathpunct{.} \equiv \mathpunct{.} xSy \quad \text{or} \quad \text{Hp} \mathpunct{.} \supset : xRy \mathpunct{.} \equiv \mathpunct{.} xSy.</mrow>

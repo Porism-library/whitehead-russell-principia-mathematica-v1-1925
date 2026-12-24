@@ -1,0 +1,10 @@
+entry: star-34
+decisions:
+  - pdf_page: 310
+    where: "page 258, paragraph after *34·29, references *11·11, *11·3, *21·43"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-11 and star-21 are transcribed and the targets star-11-prop-11-11, star-11-prop-11-3 and star-21-prop-21-43 exist; the XREF comments are replaced by custom-text xrefs, printed words unchanged"
+summary: "The single finding was right: three references into entries that are already transcribed (*11, *21) are now xrefs. Nothing else needed changing."
