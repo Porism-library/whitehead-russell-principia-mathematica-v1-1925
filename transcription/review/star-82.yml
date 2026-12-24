@@ -1,0 +1,17 @@
+entry: star-82
+decisions:
+  - pdf_page: 553
+    where: "Summary of *82, last paragraph: 'By *62·26'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-62 is transcribed and has xml:id star-62-prop-62-26; the plain text with an XREF comment is now an xref (text=custom, *62·26)"
+  - pdf_page: 553
+    where: "Summary of *82, last paragraph: 'in *85'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-85 is still a placeholder ('Not yet transcribed'); the xref is replaced by the printed words *85 with an <!-- XREF --> comment, as the standing rule asks"
+summary: "Both findings were cross-reference markup points in the Summary on page 553, and both are fixed: *62·26 is now an xref to the transcribed proposition, and *85, whose entry is still a placeholder, is now the printed words with an XREF comment."
