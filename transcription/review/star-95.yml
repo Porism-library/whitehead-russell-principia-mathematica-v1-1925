@@ -1,0 +1,10 @@
+entry: star-95
+decisions:
+  - pdf_page: 654
+    where: "*95·44, Dem., last line (citation before \"⊃ ⊢ : Hp . Hp (1)\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page clearly prints *95:14 (colon for the raised point), a misprint for *95·14. The transcription had silently corrected it; restored to *95:14 as printed, with the XML comment noting the misprint. The intended reference is unambiguous, so no reader note."
+summary: "One finding, confirmed on the scan: a misprinted citation *95:14 on PDF 654 had been silently corrected and is now kept as printed with a comment. Nothing else was reported."
