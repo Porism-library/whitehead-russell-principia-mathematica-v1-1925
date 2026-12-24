@@ -1,0 +1,10 @@
+entry: star-90
+decisions:
+  - pdf_page: 602
+    where: "*90·111, citation on the second line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the page prints no raised point in '*37 171' (dropped or uninked type). The transcription had quietly supplied it. *37·171 stays, since the number is unambiguous and is cited the same way elsewhere in this entry, and an XML comment now records what the page shows."
+summary: "There was one finding: a missing citation point in *90·111 (PDF 602). It is confirmed on the scan. The reading *37·171 stays, now with a comment noting that the point is absent on the page. Nothing else was changed."

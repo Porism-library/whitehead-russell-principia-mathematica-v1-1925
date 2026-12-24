@@ -252,6 +252,7 @@
         <p>
             <md>
                 <mrow>\vdash :: xR_*y \mathpunct{.} \equiv :. x \in C\text{‘}R :: z \in \mu \mathpunct{.} zRw \mathpunct{.} \supset_{z, w} \mathpunct{.} w \in \mu : x \in \mu : \supset_\mu \mathpunct{.} y \in \mu</mrow>
+                <!-- The scan shows no raised point between 37 and 171 here (dropped or uninked type); the number is *37·171, as cited elsewhere in this entry. -->
                 <mrow>\text{[*90·1 . *37·171]}</mrow>
             </md>
         </p>
