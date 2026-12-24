@@ -381,7 +381,7 @@
             <md>
                 <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} Q, T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} Q | T | \breve{Q} = T</mrow>
             </md>
-            [<xref ref="star-92-prop-92-15" text="custom">*92·15</xref> . *91·34<!-- XREF: star-91-prop-91-34 -->]
+            [<xref ref="star-92-prop-92-15" text="custom">*92·15</xref> . <xref ref="star-91-prop-91-34" text="custom">*91·34</xref>]
         </p>
     </paragraphs>
     <!-- Original: *92·153 -->

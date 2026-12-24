@@ -984,7 +984,7 @@
         </p>
         <p>
             The above proposition, besides being used in the next two, is used in the
-            theory of couples (*54·6<!-- XREF: star-54, *54·6 -->), in the theory of greater and less (*117·632<!-- XREF: *117·632, in Volume II, not in this book -->), and in
+            theory of couples (<xref ref="star-54-prop-54-6" text="custom">*54·6</xref>), in the theory of greater and less (*117·632<!-- XREF: *117·632, in Volume II, not in this book -->), and in
             the chapter on the ordering of classes by the principle of first differences
             (*170·68<!-- XREF: *170·68, in Volume II, not in this book -->).
         </p>
@@ -1216,9 +1216,9 @@
             if there were no instances of anything; hence it implies the existence of
             something. It will be observed that the above proposition (<xref ref="star-24-prop-24-52" text="custom">*24·52</xref>) depends
             on <xref ref="star-24-prop-24-1" text="custom">*24·1</xref>, which depends on <xref ref="star-22-prop-22-351" text="custom">*22·351</xref>, which depends on <xref ref="star-10-prop-10-251" text="custom">*10·251</xref>, which depends
-            on <xref ref="star-10-prop-10-24" text="custom">*10·24</xref>, which depends on <xref ref="star-10-prop-10-1" text="custom">*10·1</xref> or on *9·1<!-- XREF: star-9, *9·1 -->. The assumption that there is
+            on <xref ref="star-10-prop-10-24" text="custom">*10·24</xref>, which depends on <xref ref="star-10-prop-10-1" text="custom">*10·1</xref> or on <xref ref="star-9-prop-9-1" text="custom">*9·1</xref>. The assumption that there is
             something is involved in the use of the real variable, which would otherwise
-            be meaningless. This is made explicit in *9·1<!-- XREF: star-9, *9·1 -->, and in the proof of *9·2<!-- XREF: star-9, *9·2 -->, which
+            be meaningless. This is made explicit in <xref ref="star-9-prop-9-1" text="custom">*9·1</xref>, and in the proof of <xref ref="star-9-prop-9-2" text="custom">*9·2</xref>, which
             is the same proposition as <xref ref="star-10-prop-10-1" text="custom">*10·1</xref>.
         </p>
     </paragraphs>

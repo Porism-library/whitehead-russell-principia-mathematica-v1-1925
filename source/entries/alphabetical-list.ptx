@@ -13,138 +13,138 @@
         </row>
         <row>
             <cell>Abs</cell>
-            <cell>*2·01.<!-- XREF: *2·01 in star-2 --></cell>
+            <cell><xref ref="star-2-prop-2-01" text="custom">*2·01</xref>.</cell>
             <cell><m>\vdash : p \supset {\sim}p \mathpunct{.} \supset \mathpunct{.} {\sim}p</m></cell>
         </row>
         <row>
             <cell>Add</cell>
-            <cell>*1·3.<!-- XREF: *1·3 in star-1 --></cell>
+            <cell><xref ref="star-1-prop-1-3" text="custom">*1·3</xref>.</cell>
             <cell><m>\vdash : q \mathpunct{.} \supset \mathpunct{.} p \vee q</m></cell>
         </row>
         <row>
             <cell>Ass</cell>
-            <cell>*3·35.<!-- XREF: *3·35 in star-3 --></cell>
+            <cell><xref ref="star-3-prop-3-35" text="custom">*3·35</xref>.</cell>
             <cell><m>\vdash : p \mathpunct{.} p \supset q \mathpunct{.} \supset \mathpunct{.} q</m></cell>
         </row>
         <row>
             <cell>Assoc</cell>
-            <cell>*1·5.<!-- XREF: *1·5 in star-1 --></cell>
+            <cell><xref ref="star-1-prop-1-5" text="custom">*1·5</xref>.</cell>
             <cell><m>\vdash : p \vee (q \vee r) \mathpunct{.} \supset \mathpunct{.} q \vee (p \vee r)</m></cell>
         </row>
         <row>
             <cell>Comm</cell>
-            <cell>*2·04.<!-- XREF: *2·04 in star-2 --></cell>
+            <cell><xref ref="star-2-prop-2-04" text="custom">*2·04</xref>.</cell>
             <cell><m>\vdash :. p \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset : q \mathpunct{.} \supset \mathpunct{.} p \supset r</m></cell>
         </row>
         <row>
             <cell>Comp</cell>
-            <cell>*3·43.<!-- XREF: *3·43 in star-3 --></cell>
+            <cell><xref ref="star-3-prop-3-43" text="custom">*3·43</xref>.</cell>
             <cell><m>\vdash :. p \supset q \mathpunct{.} p \supset r \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r</m></cell>
         </row>
         <row>
             <cell>Exp</cell>
-            <cell>*3·3.<!-- XREF: *3·3 in star-3 --></cell>
+            <cell><xref ref="star-3-prop-3-3" text="custom">*3·3</xref>.</cell>
             <cell><m>\vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r : \supset : p \mathpunct{.} \supset \mathpunct{.} q \supset r</m></cell>
         </row>
         <row>
             <cell>Fact</cell>
-            <cell>*3·45.<!-- XREF: *3·45 in star-3 --></cell>
+            <cell><xref ref="star-3-prop-3-45" text="custom">*3·45</xref>.</cell>
             <cell><m>\vdash :. p \supset q \mathpunct{.} \supset : p \mathpunct{.} r \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r</m></cell>
         </row>
         <row>
             <cell>Id</cell>
-            <cell>*2·08.<!-- XREF: *2·08 in star-2 --></cell>
+            <cell><xref ref="star-2-prop-2-08" text="custom">*2·08</xref>.</cell>
             <cell><m>\vdash \mathpunct{.} p \supset p</m></cell>
         </row>
         <row>
             <cell>Imp</cell>
-            <cell>*3·31.<!-- XREF: *3·31 in star-3 --></cell>
+            <cell><xref ref="star-3-prop-3-31" text="custom">*3·31</xref>.</cell>
             <cell><m>\vdash :. p \mathpunct{.} \supset \mathpunct{.} q \supset r : \supset : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r</m></cell>
         </row>
         <row>
             <cell>Perm</cell>
-            <cell>*1·4.<!-- XREF: *1·4 in star-1 --></cell>
+            <cell><xref ref="star-1-prop-1-4" text="custom">*1·4</xref>.</cell>
             <cell><m>\vdash : p \vee q \mathpunct{.} \supset \mathpunct{.} q \vee p</m></cell>
         </row>
         <row>
             <cell>Simp</cell>
-            <cell>*2·02.<!-- XREF: *2·02 in star-2 --></cell>
+            <cell><xref ref="star-2-prop-2-02" text="custom">*2·02</xref>.</cell>
             <cell><m>\vdash : q \mathpunct{.} \supset \mathpunct{.} p \supset q</m></cell>
         </row>
         <row>
             <cell><rq/></cell>
-            <cell>*3·26.<!-- XREF: *3·26 in star-3 --></cell>
+            <cell><xref ref="star-3-prop-3-26" text="custom">*3·26</xref>.</cell>
             <cell><m>\vdash : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} p</m></cell>
         </row>
         <row>
             <cell><rq/></cell>
-            <cell>*3·27.<!-- XREF: *3·27 in star-3 --></cell>
+            <cell><xref ref="star-3-prop-3-27" text="custom">*3·27</xref>.</cell>
             <cell><m>\vdash : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} q</m></cell>
         </row>
         <row>
             <cell>Sum</cell>
-            <cell>*1·6.<!-- XREF: *1·6 in star-1 --></cell>
+            <cell><xref ref="star-1-prop-1-6" text="custom">*1·6</xref>.</cell>
             <cell><m>\vdash :. q \supset r \mathpunct{.} \supset : p \vee q \mathpunct{.} \supset \mathpunct{.} p \vee r</m></cell>
         </row>
         <row>
             <cell>Syll</cell>
-            <cell>*2·05.<!-- XREF: *2·05 in star-2 --></cell>
+            <cell><xref ref="star-2-prop-2-05" text="custom">*2·05</xref>.</cell>
             <cell><m>\vdash :. q \supset r \mathpunct{.} \supset : p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r</m></cell>
         </row>
         <row>
             <cell><rq/></cell>
-            <cell>*2·06.<!-- XREF: *2·06 in star-2 --></cell>
+            <cell><xref ref="star-2-prop-2-06" text="custom">*2·06</xref>.</cell>
             <cell><m>\vdash :. p \supset q \mathpunct{.} \supset : q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r</m></cell>
         </row>
         <row>
             <cell><rq/></cell>
-            <cell>*3·33.<!-- XREF: *3·33 in star-3 --></cell>
+            <cell><xref ref="star-3-prop-3-33" text="custom">*3·33</xref>.</cell>
             <cell><m>\vdash : p \supset q \mathpunct{.} q \supset r \mathpunct{.} \supset \mathpunct{.} p \supset r</m></cell>
         </row>
         <row>
             <cell><rq/></cell>
-            <cell>*3·34.<!-- XREF: *3·34 in star-3 --></cell>
+            <cell><xref ref="star-3-prop-3-34" text="custom">*3·34</xref>.</cell>
             <!-- A faint speck above the dot before the second horseshoe; a single dot, as in *3·33. -->
             <cell><m>\vdash : q \supset r \mathpunct{.} p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r</m></cell>
         </row>
         <row>
             <cell>Taut</cell>
-            <cell>*1·2.<!-- XREF: *1·2 in star-1 --></cell>
+            <cell><xref ref="star-1-prop-1-2" text="custom">*1·2</xref>.</cell>
             <cell><m>\vdash : p \vee p \mathpunct{.} \supset \mathpunct{.} p</m></cell>
         </row>
         <row>
             <cell>Transp</cell>
-            <cell>*2·03.<!-- XREF: *2·03 in star-2 --></cell>
+            <cell><xref ref="star-2-prop-2-03" text="custom">*2·03</xref>.</cell>
             <cell><m>\vdash : p \supset {\sim}q \mathpunct{.} \supset \mathpunct{.} q \supset {\sim}p</m></cell>
         </row>
         <row>
             <cell><rq/></cell>
-            <cell>*2·15.<!-- XREF: *2·15 in star-2 --></cell>
+            <cell><xref ref="star-2-prop-2-15" text="custom">*2·15</xref>.</cell>
             <cell><m>\vdash : {\sim}p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset p</m></cell>
         </row>
         <row>
             <cell><rq/></cell>
-            <cell>*2·16.<!-- XREF: *2·16 in star-2 --></cell>
+            <cell><xref ref="star-2-prop-2-16" text="custom">*2·16</xref>.</cell>
             <cell><m>\vdash : p \supset q \mathpunct{.} \supset \mathpunct{.} {\sim}q \supset {\sim}p</m></cell>
         </row>
         <row>
             <cell><rq/></cell>
-            <cell>*2·17.<!-- XREF: *2·17 in star-2 --></cell>
+            <cell><xref ref="star-2-prop-2-17" text="custom">*2·17</xref>.</cell>
             <cell><m>\vdash : {\sim}q \supset {\sim}p \mathpunct{.} \supset \mathpunct{.} p \supset q</m></cell>
         </row>
         <row>
             <cell><rq/></cell>
-            <cell>*3·37.<!-- XREF: *3·37 in star-3 --></cell>
+            <cell><xref ref="star-3-prop-3-37" text="custom">*3·37</xref>.</cell>
             <cell><m>\vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r : \supset : p \mathpunct{.} {\sim}r \mathpunct{.} \supset \mathpunct{.} {\sim}q</m></cell>
         </row>
         <row>
             <cell><rq/></cell>
-            <cell>*4·1.<!-- XREF: *4·1 in star-4 --></cell>
+            <cell><xref ref="star-4-prop-4-1" text="custom">*4·1</xref>.</cell>
             <cell><m>\vdash : p \supset q \mathpunct{.} \equiv \mathpunct{.} {\sim}q \supset {\sim}p</m></cell>
         </row>
         <row>
             <cell><rq/></cell>
-            <cell>*4·11.<!-- XREF: *4·11 in star-4 --></cell>
+            <cell><xref ref="star-4-prop-4-11" text="custom">*4·11</xref>.</cell>
             <!-- A speck beside the assertion sign; the sign is followed by a colon, as in the rows above. -->
             <cell><m>\vdash : p \equiv q \mathpunct{.} \equiv \mathpunct{.} {\sim}p \equiv {\sim}q</m></cell>
         </row>

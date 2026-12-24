@@ -11,7 +11,7 @@
         will be arguments <m>x</m> with which <m>\phi x</m> is meaningless, <em>i.e.</em> with which as arguments
         <m>\phi</m> does not have any value. The arguments with which <m>\phi x</m> has values
         form what we will call the <q>range of significance</q> of <m>\phi x</m>. A <q><em>type</em></q> is defined
-        as the range of significance of some function. In virtue of *9·14,<!-- XREF: *9·14, in star-9 --> if <m>\phi x</m>, <m>\phi y</m>,
+        as the range of significance of some function. In virtue of <xref ref="star-9-prop-9-14" text="custom">*9·14</xref>, if <m>\phi x</m>, <m>\phi y</m>,
         and <m>\psi x</m> are significant, <em>i.e.</em> either true or false, so is <m>\psi y</m>. From this it follows
         that two types which have a common member coincide, and that two different
         types are mutually exclusive. Any proposition of the form <m>(x) \mathpunct{.} \phi x</m>, <em>i.e.</em> any
@@ -381,7 +381,7 @@
         Of the above two axioms, the first is chiefly needed in the theory of classes
         (<xref ref="star-20" text="custom">*20</xref>), and the second in the theory of relations (<xref ref="star-21" text="custom">*21</xref>). But the first is also
         essential to the theory of identity, if identity is to be defined (as we have done,
-        in *13·01<!-- XREF: *13·01, in star-13 -->); its use in the theory of identity is embodied in the proof of *13·101,<!-- XREF: *13·101, in star-13 -->
+        in <xref ref="star-13-prop-13-01" text="custom">*13·01</xref>); its use in the theory of identity is embodied in the proof of <xref ref="star-13-prop-13-101" text="custom">*13·101</xref>,
         below.
     </p>
     <p>

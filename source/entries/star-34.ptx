@@ -565,7 +565,7 @@
         </p>
     </paragraphs>
     <p>
-        The following proposition is a lemma for *95·31<!-- XREF: *95·31, in star-95 (not yet transcribed) -->.
+        The following proposition is a lemma for <xref ref="star-95-prop-95-31" text="custom">*95·31</xref>.
     </p>
     <!-- Original: *34·361 -->
     <paragraphs xml:id="star-34-prop-34-361">
@@ -948,7 +948,7 @@
     </paragraphs>
     <p>
         <!-- As printed: the sentence ends with a comma (confirmed at 600 dpi). -->
-        The following propositions are lemmas for <xref ref="star-34-prop-34-85" text="custom">*34·85</xref>, which is used in *72·64<!-- XREF: *72·64, in star-72 (not yet transcribed) -->,
+        The following propositions are lemmas for <xref ref="star-34-prop-34-85" text="custom">*34·85</xref>, which is used in <xref ref="star-72-prop-72-64" text="custom">*72·64</xref>,
     </p>
     <!-- Original: *34·82 -->
     <paragraphs xml:id="star-34-prop-34-82">

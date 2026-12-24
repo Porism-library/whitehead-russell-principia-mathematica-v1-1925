@@ -257,7 +257,7 @@
             or functions. We shall never have occasion explicitly to consider
             classes of functions, but classes of classes will occur constantly<mdash/>for example,
             every cardinal number will be defined as a class of classes. Classes of relations,
-            which will also frequently occur, will be considered in *21<!-- XREF: star-21, chapter *21, General Theory of Relations -->.
+            which will also frequently occur, will be considered in <xref ref="star-21" text="custom">*21</xref>.
         </p>
     </paragraphs>
 
@@ -1036,11 +1036,11 @@
         classes as individuals have to classes of individuals. It is only necessary to
         prove the analogues of our primitive propositions, and of our definitions in
         cases where their analogues are not themselves definitions. We shall take
-        the propositions <xref ref="star-10-prop-10-1" text="custom">*10·1</xref><xref ref="star-10-prop-10-11" text="custom">·11</xref><xref ref="star-10-prop-10-12" text="custom">·12</xref><xref ref="star-10-prop-10-121" text="custom">·121</xref><xref ref="star-10-prop-10-122" text="custom">·122</xref>, rather than those of *9<!-- XREF: star-9, chapter *9 -->, and we shall
+        the propositions <xref ref="star-10-prop-10-1" text="custom">*10·1</xref><xref ref="star-10-prop-10-11" text="custom">·11</xref><xref ref="star-10-prop-10-12" text="custom">·12</xref><xref ref="star-10-prop-10-121" text="custom">·121</xref><xref ref="star-10-prop-10-122" text="custom">·122</xref>, rather than those of <xref ref="star-9" text="custom">*9</xref>, and we shall
         prove the analogue of <xref ref="star-10-prop-10-01" text="custom">*10·01</xref>. As was pointed out in <xref ref="star-10" text="custom">*10</xref>, we shall thus have
         proved everything upon which subsequent proofs depend. The analogues of
         <xref ref="star-20-prop-20-01" text="custom">*20·01</xref><xref ref="star-20-prop-20-02" text="custom">·02</xref> and of <xref ref="star-14-prop-14-01" text="custom">*14·01</xref> remain definitions, but those of <xref ref="star-10-prop-10-01" text="custom">*10·01</xref> and <xref ref="star-13-prop-13-01" text="custom">*13·01</xref>
-        become propositions to be proved. *9·131<!-- XREF: *9·131, in star-9 --> must be extended by the definition:
+        become propositions to be proved. <xref ref="star-9-prop-9-131" text="custom">*9·131</xref> must be extended by the definition:
         Two classes are <q>of the same type</q> when they have predicative defining
         functions of the same type. In addition to these, we have to prove the
         analogues of <xref ref="star-10-prop-10-1" text="custom">*10·1</xref><xref ref="star-10-prop-10-11" text="custom">·11</xref><xref ref="star-10-prop-10-12" text="custom">·12</xref><xref ref="star-10-prop-10-121" text="custom">·121</xref><xref ref="star-10-prop-10-122" text="custom">·122</xref>, <xref ref="star-11-prop-11-07" text="custom">*11·07</xref> and <xref ref="star-12-prop-12-1" text="custom">*12·1</xref><xref ref="star-12-prop-12-11" text="custom">·11</xref>. When these have been

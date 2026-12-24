@@ -393,9 +393,9 @@
         In the above proposition (<xref ref="star-50-prop-50-33" text="custom">*50·33</xref>), the hypothesis <m>\dot\exists ! J</m> is equivalent to
         the hypothesis that more than one object exists of the type in question. This
         can be proved for all except the lowest type. For the lowest type, we can
-        only prove the existence of at least one object: this is proved in *24·52<!-- XREF: *24·52, proposition in star-24 -->. For
+        only prove the existence of at least one object: this is proved in <xref ref="star-24-prop-24-52" text="custom">*24·52</xref>. For
         the next type, we can prove the existence of at least two objects, namely <m>\Lambda</m>
-        and <m>\mathrm{V}</m>; these are distinct, by *24·1<!-- XREF: *24·1, proposition in star-24 -->. For the next type, we can prove the
+        and <m>\mathrm{V}</m>; these are distinct, by <xref ref="star-24-prop-24-1" text="custom">*24·1</xref>. For the next type, we can prove the
         existence of <m>2^2</m> objects; for the next, <m>2^4</m>, etc. But for the class of individuals
         we cannot prove, from our primitive propositions, that there is more than
         one object in the universe, and therefore we cannot prove <m>\dot\exists ! J</m>. We might,

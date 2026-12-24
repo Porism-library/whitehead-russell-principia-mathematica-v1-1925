@@ -14,7 +14,7 @@
         The difficulties which arise in connection with mathematical induction when
         the axiom of reducibility is rejected have been explained in the
         <xref ref="introduction-second-edition" text="custom">Introduction to the present edition</xref>.
-        Retaining the definition of <m>R_*</m> (*90·01<!-- XREF: *90·01 in star-90 -->), we have
+        Retaining the definition of <m>R_*</m> (<xref ref="star-90-prop-90-01" text="custom">*90·01</xref>), we have
         <!-- A faint speck above the dot after the first "μ ⊂ μ" makes it look like a colon; -->
         <!-- the upper mark is much smaller than a colon's dots: a single dot, as in *90·01.  -->
         <md>
@@ -58,7 +58,7 @@
     <p>
         In <xref ref="star-90" text="custom">*90</xref>, substituting <m>R_{*m}</m> for <m>R_*</m> and
         <m>\mu_m</m> for <m>\mu</m> and <m>\phi_m z</m> for <m>\phi z</m>, the first
-        proposition involving an invalid induction is *90·17<!-- XREF: *90·17 in star-90 -->, where we use the fact
+        proposition involving an invalid induction is <xref ref="star-90-prop-90-17" text="custom">*90·17</xref>, where we use the fact
         that <m>\overleftarrow{R}_*\text{‘}x</m> is hereditary. It is obvious that
         <m>\overleftarrow{R}_{*m}\text{‘}x</m> is a class of order <m>m + 1</m>,
         and therefore, although
@@ -89,7 +89,7 @@
     </p>
     <p>
         The next difficulty<mdash/>and this one is more serious<mdash/>arises in connection
-        with *90·31<!-- XREF: *90·31 in star-90 -->. The present proof uses the fact that
+        with <xref ref="star-90-prop-90-31" text="custom">*90·31</xref>. The present proof uses the fact that
         <md>
             <mrow>x (I \upharpoonright C\text{‘}R \mathbin{\dot\cup} R_* | R) z</mrow>
         </md>

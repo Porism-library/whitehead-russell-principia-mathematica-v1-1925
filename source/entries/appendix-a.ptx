@@ -177,7 +177,7 @@
         apply the definitions until the whole asserted proposition is brought into the
         form of a matrix with a prefix.  If necessary, we apply <xref ref="appendix-a-8-13" text="custom">*8·13</xref> to change the
         order of the variables in the prefix.  When the proposition to be proved has
-        been brought into this form, we deduce it by means of *8·1·11<!-- XREF: *8·1 and *8·11 of this entry (appendix-a-8-1, appendix-a-8-11) -->, using <xref ref="appendix-a-8-12" text="custom">*8·12</xref> in
+        been brought into this form, we deduce it by means of <xref ref="appendix-a-8-1" text="custom">*8·1</xref><xref ref="appendix-a-8-11" text="custom">·11</xref>, using <xref ref="appendix-a-8-12" text="custom">*8·12</xref> in
         the deduction if necessary.  It will be observed that <xref ref="appendix-a-8-1" text="custom">*8·1</xref> is <m>\vdash : \phi a \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} \phi x</m>.
         Hence, by <xref ref="appendix-a-8-12" text="custom">*8·12</xref>, whenever we know <m>\phi a</m>, we can assert <m>(\exists x) \mathpunct{.} \phi x</m>; <xref ref="appendix-a-8-1" text="custom">*8·1</xref> is often
         used in this way.
@@ -323,7 +323,7 @@
             <mrow>\amp \hphantom{p \mathpunct{.} \supset \mathpunct{.} \phi a \mathpunct{.} \phi b : \supset :.} \phi b \mathpunct{.} \supset \mathpunct{.} \psi y' \mathpunct{.} \psi z' : \supset : p \mathpunct{.} \supset \mathpunct{.} \psi y' \mathpunct{.} \psi z',</mrow>
         </md>
         which is true by Syll.  Hence our proposition results by repeated applications
-        of *8·1·13<!-- XREF: *8·1 and *8·13 of this entry (appendix-a-8-1, appendix-a-8-13) -->.
+        of <xref ref="appendix-a-8-1" text="custom">*8·1</xref><xref ref="appendix-a-8-13" text="custom">·13</xref>.
     </p>
     <p>
         Analogous proofs apply to other forms of the syllogism.
@@ -607,7 +607,7 @@
         <md>
             <mrow>\phi a \mathpunct{.} \supset \mathpunct{.} fa.</mrow>
         </md>
-        Hence by *8·1·24<!-- XREF: *8·1 and *8·24 of this entry (appendix-a-8-1, appendix-a-8-24) -->
+        Hence by <xref ref="appendix-a-8-1" text="custom">*8·1</xref><xref ref="appendix-a-8-24" text="custom">·24</xref>
         <md>
             <mrow>\phi x \mathpunct{.} \supset \mathpunct{.} (\exists a) \mathpunct{.} fa,</mrow>
         </md>
@@ -897,7 +897,7 @@
         </md>
     </p>
     <p>
-        Similarly if <m>{\sim}q \mathpunct{.} \phi u</m> or <m>{\sim}q \mathpunct{.} \phi y'</m> or <m>{\sim}q \mathpunct{.} \phi u'</m>.  Hence by *8·1·28<!-- XREF: *8·1 and *8·28 of this entry (appendix-a-8-1, appendix-a-8-28) -->
+        Similarly if <m>{\sim}q \mathpunct{.} \phi u</m> or <m>{\sim}q \mathpunct{.} \phi y'</m> or <m>{\sim}q \mathpunct{.} \phi u'</m>.  Hence by <xref ref="appendix-a-8-1" text="custom">*8·1</xref><xref ref="appendix-a-8-28" text="custom">·28</xref>
         <md>
             <mrow>\vdash : {\sim}q \mathpunct{.} \phi y \vee \phi u \vee \phi y' \vee \phi u' \mathpunct{.} \amp \supset \mathpunct{.} (\exists a, z, v, z', v') \mathpunct{.} M(a, z, v, z', v') \tag{5}</mrow>
             <mrow>\vdash : {\sim}\phi y \mathpunct{.} {\sim}\phi u \mathpunct{.} {\sim}\phi y' \mathpunct{.} {\sim}\phi u' \mathpunct{.} \amp \supset \mathpunct{.} \phi y \supset {\sim}\chi z \mathpunct{.} \phi u \supset {\sim}\chi v \mathpunct{.} \phi y' \supset {\sim}\chi z' \mathpunct{.} \phi u' \supset {\sim}\chi v' \mathpunct{.}</mrow>
@@ -1021,7 +1021,7 @@
         <md>
             <mrow>p \mathpunct{.} \supset \mathpunct{.} \psi x \mathpunct{.} \psi x' : \supset :. {\sim}\psi x \mathpunct{.} \supset \mathpunct{.} {\sim}p :. {\sim}\psi x' \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} \theta z' \mathpunct{.} \theta w',</mrow>
         </md>
-        which is true.  Similarly if <m>{\sim}\theta w \vee {\sim}\theta z' \vee {\sim}\theta w'</m>.  Hence Prop, by *8·1·28<!-- XREF: *8·1 and *8·28 of this entry (appendix-a-8-1, appendix-a-8-28) -->.
+        which is true.  Similarly if <m>{\sim}\theta w \vee {\sim}\theta z' \vee {\sim}\theta w'</m>.  Hence Prop, by <xref ref="appendix-a-8-1" text="custom">*8·1</xref><xref ref="appendix-a-8-28" text="custom">·28</xref>.
     </p>
     <p xml:id="appendix-a-8-352">
         <md>

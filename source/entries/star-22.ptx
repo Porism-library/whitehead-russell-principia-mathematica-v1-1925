@@ -153,10 +153,10 @@
             I <em>b</em>, in <xref ref="star-22-prop-22-36" text="custom">*22·36</xref>, namely <q><m>\vdash \mathpunct{.} \alpha \cap \beta \in \text{Cls}</m></q>
         </p>
         <p>
-            II <em>a</em>, in *24·24<!-- XREF: star-24, *24·24 -->, namely <q><m>\vdash \mathpunct{.} \alpha \cup \Lambda = \alpha</m></q>
+            II <em>a</em>, in <xref ref="star-24-prop-24-24" text="custom">*24·24</xref>, namely <q><m>\vdash \mathpunct{.} \alpha \cup \Lambda = \alpha</m></q>
         </p>
         <p>
-            II <em>b</em>, in *24·26<!-- XREF: star-24, *24·26 -->, namely <q><m>\vdash \mathpunct{.} \alpha \cap \mathrm{V} = \alpha</m></q>
+            II <em>b</em>, in <xref ref="star-24-prop-24-26" text="custom">*24·26</xref>, namely <q><m>\vdash \mathpunct{.} \alpha \cap \mathrm{V} = \alpha</m></q>
         </p>
         <p>
             III <em>a</em>, in <xref ref="star-22-prop-22-57" text="custom">*22·57</xref>, namely <q><m>\vdash \mathpunct{.} \alpha \cup \beta = \beta \cup \alpha</m></q>
@@ -171,10 +171,10 @@
             IV <em>b</em>, in <xref ref="star-22-prop-22-68" text="custom">*22·68</xref>, namely <q><m>\vdash \mathpunct{.} (\alpha \cap \beta) \cup (\alpha \cap \gamma) = \alpha \cap (\beta \cup \gamma)</m></q>
         </p>
         <p>
-            V, in *24·21·22<!-- XREF: star-24, *24·21 and *24·22 -->, namely <q><m>\vdash \mathpunct{.} \alpha \cap - \alpha = \Lambda</m></q> and <q><m>\vdash \mathpunct{.} \alpha \cup - \alpha = \mathrm{V}</m></q>
+            V, in <xref ref="star-24-prop-24-21" text="custom">*24·21</xref><xref ref="star-24-prop-24-22" text="custom">·22</xref>, namely <q><m>\vdash \mathpunct{.} \alpha \cap - \alpha = \Lambda</m></q> and <q><m>\vdash \mathpunct{.} \alpha \cup - \alpha = \mathrm{V}</m></q>
         </p>
         <p>
-            VI, in *24·1<!-- XREF: star-24, *24·1 -->, namely <q><m>\vdash \mathpunct{.} \Lambda \neq \mathrm{V}</m></q>
+            VI, in <xref ref="star-24-prop-24-1" text="custom">*24·1</xref>, namely <q><m>\vdash \mathpunct{.} \Lambda \neq \mathrm{V}</m></q>
         </p>
         <p>
             Hence, assuming Huntington's analysis of the postulates for the formal
@@ -470,7 +470,7 @@
         <!-- page 208 (PDF 260) -->
         <p>
             This proposition is used in proving that the null-class is not identical
-            with the class containing everything (*24·1<!-- XREF: star-24, *24·1 -->), which is used to show that at
+            with the class containing everything (<xref ref="star-24-prop-24-1" text="custom">*24·1</xref>), which is used to show that at
             least two classes exist. Our axioms do not suffice to prove that more than
             one <em>individual</em> exists, but they prove the existence of at least two <em>classes</em> and
             at least two <em>relations</em>.
@@ -805,7 +805,7 @@
             </md>
         </p>
         <p>
-            The analogue of *4·78<!-- XREF: star-4, *4·78 -->, <em>i.e.</em>
+            The analogue of <xref ref="star-4-prop-4-78" text="custom">*4·78</xref>, <em>i.e.</em>
             <md>
                 <mrow>\alpha \subset \beta \mathpunct{.} \vee \mathpunct{.} \alpha \subset \gamma : \equiv \mathpunct{.} \alpha \subset \beta \cup \gamma</mrow>
             </md>
@@ -813,7 +813,7 @@
             <md>
                 <mrow>\alpha \subset \beta \mathpunct{.} \vee \mathpunct{.} \alpha \subset \gamma : \supset \mathpunct{.} \alpha \subset \beta \cup \gamma.</mrow>
             </md>
-            A similar remark applies to the analogue of *4·79<!-- XREF: star-4, *4·79 -->. Cf. <xref ref="star-22-prop-22-64" text="custom">*22·64</xref><xref ref="star-22-prop-22-65" text="custom">·65</xref>.
+            A similar remark applies to the analogue of <xref ref="star-4-prop-4-79" text="custom">*4·79</xref>. Cf. <xref ref="star-22-prop-22-64" text="custom">*22·64</xref><xref ref="star-22-prop-22-65" text="custom">·65</xref>.
         </p>
     </paragraphs>
     <!-- Original: *22·6 -->
@@ -888,9 +888,9 @@
             </md>
         </p>
         <p>
-            The process of obtaining <xref ref="star-22-prop-22-63" text="custom">*22·63</xref> from *4·44<!-- XREF: star-4, *4·44 --> is of the same kind as the
+            The process of obtaining <xref ref="star-22-prop-22-63" text="custom">*22·63</xref> from <xref ref="star-4-prop-4-44" text="custom">*4·44</xref> is of the same kind as the
             process employed in the proofs that have been written out in this number.
-            Hence only *4·44<!-- XREF: star-4, *4·44 --> is referred to. We shall similarly restrict references for
+            Hence only <xref ref="star-4-prop-4-44" text="custom">*4·44</xref> is referred to. We shall similarly restrict references for
             later propositions in this number. The process is always roughly as follows:
             <m>p</m>, <m>q</m>, <m>r</m> are replaced by <m>x \in \alpha</m>, <m>x \in \beta</m>, <m>x \in \gamma</m>; then <xref ref="star-10-prop-10-11" text="custom">*10·11</xref> is applied, and such
             further propositions of <xref ref="star-10" text="custom">*10</xref> as may be required, together with <xref ref="star-22-prop-22-33" text="custom">*22·33</xref><xref ref="star-22-prop-22-34" text="custom">·34</xref><xref ref="star-22-prop-22-35" text="custom">·35</xref>.
@@ -1252,7 +1252,7 @@
         </p>
         <p>
             This proposition is used in connection with mathematical induction, in
-            *90·102<!-- XREF: star-90, *90·102 -->, which is required for the proof of *90·132<!-- XREF: star-90, *90·132 -->, which is one of the
+            <xref ref="star-90-prop-90-102" text="custom">*90·102</xref>, which is required for the proof of <xref ref="star-90-prop-90-132" text="custom">*90·132</xref>, which is one of the
             fundamental propositions in the theory of mathematical induction.
         </p>
     </paragraphs>

@@ -72,7 +72,7 @@
             <m>(x,y) \mathpunct{.} \phi(x,y)</m> is true
         </p>
         <p>
-            These two propositions are the analogues of *10·1·11.<!-- XREF: *10·1 and *10·11, in star-10 -->
+            These two propositions are the analogues of <xref ref="star-10-prop-10-1" text="custom">*10·1</xref><xref ref="star-10-prop-10-11" text="custom">·11</xref>.
         </p>
         <!-- page 152 (PDF 204) -->
         <!-- Original: *11·2 to *11·62, restated in the summary -->
@@ -88,15 +88,15 @@
             *11·3. <m>\vdash :. p \mathpunct{.} \supset \mathpunct{.} (x,y) \mathpunct{.} \phi(x,y) : \equiv : (x,y) : p \mathpunct{.} \supset \mathpunct{.} \phi(x,y)</m>
         </p>
         <p>
-            This is the analogue of *10·21.<!-- XREF: *10·21, in star-10 -->
+            This is the analogue of <xref ref="star-10-prop-10-21" text="custom">*10·21</xref>.
         </p>
         <p>
             *11·32. <m>\vdash :. (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} \psi(x,y) : \supset : (x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset \mathpunct{.} (x,y) \mathpunct{.} \psi(x,y)</m>
         </p>
         <p>
             <em>I.e.</em> <q>if <m>\phi(x,y)</m> always implies <m>\psi(x,y)</m>, then <sq><m>\phi(x,y)</m> always</sq> implies
-            <sq><m>\psi(x,y)</m> always.</sq></q> This is the analogue of *10·27.<!-- XREF: *10·27, in star-10 --> <xref ref="star-11-prop-11-33" text="custom">*11·33</xref><xref ref="star-11-prop-11-34" text="custom">·34</xref><xref ref="star-11-prop-11-341" text="custom">·341</xref> are
-            respectively the analogues of *10·271·28·281,<!-- XREF: *10·271, *10·28 and *10·281, in star-10 --> and are also much used.
+            <sq><m>\psi(x,y)</m> always.</sq></q> This is the analogue of <xref ref="star-10-prop-10-27" text="custom">*10·27</xref>. <xref ref="star-11-prop-11-33" text="custom">*11·33</xref><xref ref="star-11-prop-11-34" text="custom">·34</xref><xref ref="star-11-prop-11-341" text="custom">·341</xref> are
+            respectively the analogues of <xref ref="star-10-prop-10-271" text="custom">*10·271</xref><xref ref="star-10-prop-10-28" text="custom">·28</xref><xref ref="star-10-prop-10-281" text="custom">·281</xref>, and are also much used.
         </p>
         <p>
             *11·35. <m>\vdash :. (x,y) : \phi(x,y) \mathpunct{.} \supset \mathpunct{.} p : \equiv : (\exists x,y) \mathpunct{.} \phi(x,y) \mathpunct{.} \supset \mathpunct{.} p</m>
@@ -109,7 +109,7 @@
             *11·45. <m>\vdash :. (\exists x,y) : p \mathpunct{.} \phi(x,y) : \equiv : p : (\exists x,y) \mathpunct{.} \phi(x,y)</m>
         </p>
         <p>
-            This is the analogue of *10·35.<!-- XREF: *10·35, in star-10 -->
+            This is the analogue of <xref ref="star-10-prop-10-35" text="custom">*10·35</xref>.
         </p>
         <p>
             *11·54. <m>\vdash :. (\exists x,y) \mathpunct{.} \phi x \mathpunct{.} \psi y \mathpunct{.} \equiv : (\exists x) \mathpunct{.} \phi x : (\exists y) \mathpunct{.} \psi y</m>
@@ -225,8 +225,8 @@
             <em>Dem.</em>
         </p>
         <p>
-            By *10·11,<!-- XREF: *10·11, in star-10 --> the hypothesis implies that <m>(y) \mathpunct{.} \phi(z,y)</m> is true whatever
-            possible argument <m>z</m> may be; and this, by *10·11,<!-- XREF: *10·11, in star-10 --> implies <m>(x,y) \mathpunct{.} \phi(x,y)</m>.
+            By <xref ref="star-10-prop-10-11" text="custom">*10·11</xref>, the hypothesis implies that <m>(y) \mathpunct{.} \phi(z,y)</m> is true whatever
+            possible argument <m>z</m> may be; and this, by <xref ref="star-10-prop-10-11" text="custom">*10·11</xref>, implies <m>(x,y) \mathpunct{.} \phi(x,y)</m>.
         </p>
     </paragraphs>
     <!-- Original: *11·12 -->
@@ -253,7 +253,7 @@
         <p>
             If <m>\phi(\hat{x},\hat{y})</m>, <m>\psi(\hat{x},\hat{y})</m> take their first and second arguments respectively
             of the same type, and we have <q><m>\vdash \mathpunct{.} \phi(x,y)</m></q> and <q><m>\vdash \mathpunct{.} \psi(x,y)</m>,</q> we shall have
-            <q><m>\vdash \mathpunct{.} \phi(x,y) \mathpunct{.} \psi(x,y)</m>.</q> [Proof as in *10·13<!-- XREF: *10·13, in star-10 -->]
+            <q><m>\vdash \mathpunct{.} \phi(x,y) \mathpunct{.} \psi(x,y)</m>.</q> [Proof as in <xref ref="star-10-prop-10-13" text="custom">*10·13</xref>]
         </p>
     </paragraphs>
     <!-- Original: *11·14 -->
@@ -271,7 +271,7 @@
         </p>
     </paragraphs>
     <p>
-        This proposition, like *10·14,<!-- XREF: *10·14, in star-10 --> is not always significant when its hypothesis
+        This proposition, like <xref ref="star-10-prop-10-14" text="custom">*10·14</xref>, is not always significant when its hypothesis
         is true. <xref ref="star-11-prop-11-13" text="custom">*11·13</xref>, on the contrary, is always significant when its hypothesis is
         true. For this reason, <xref ref="star-11-prop-11-13" text="custom">*11·13</xref> may always be safely used in <em>inference</em>, whereas
         <xref ref="star-11-prop-11-14" text="custom">*11·14</xref> can only be used in <em>inference</em> (<em>i.e.</em> for the actual assertion of the
@@ -460,7 +460,7 @@
     <p>
         The proofs of most of the following propositions are conducted exactly as
         those of <xref ref="star-11-prop-11-3" text="custom">*11·3</xref><xref ref="star-11-prop-11-31" text="custom">·31</xref> are conducted: the analogous proposition in <xref ref="star-10" text="custom">*10</xref> is used
-        twice, together with *10·27 or *10·271 or *10·28 or *10·281<!-- XREF: *10·27, *10·271, *10·28, *10·281, in star-10 --> as the case may
+        twice, together with <xref ref="star-10-prop-10-27" text="custom">*10·27</xref> or <xref ref="star-10-prop-10-271" text="custom">*10·271</xref> or <xref ref="star-10-prop-10-28" text="custom">*10·28</xref> or <xref ref="star-10-prop-10-281" text="custom">*10·281</xref> as the case may
         be. When proofs conform to this pattern we shall merely give references to
         the propositions used.<!-- PDF 207: a second, fainter dot follows the full stop ("used.."); read as a speck. -->
     </p>
@@ -470,7 +470,7 @@
         <p>
             If <m>\phi(\hat{x},\hat{y})</m>, <m>\psi(\hat{x},\hat{y})</m> take arguments of the same type, and we have
             <q><m>\vdash \mathpunct{.} \phi(x,y)</m></q> and <q><m>\vdash \mathpunct{.} \psi(x,y)</m>,</q> we shall have <q><m>\vdash \mathpunct{.} \phi(x,y) \mathpunct{.} \psi(x,y)</m>.</q> [Proof
-            as in *10·13.<!-- XREF: *10·13, in star-10 -->]
+            as in <xref ref="star-10-prop-10-13" text="custom">*10·13</xref>.]
         </p>
     </paragraphs>
     <!-- Original: *11·32 -->
@@ -854,7 +854,7 @@
         </p>
     </paragraphs>
     <p>
-        The use of *4·24<!-- XREF: *4·24, in star-4 --> here depends upon the fact that <m>(x) \mathpunct{.} \phi x</m> and <m>(y) \mathpunct{.} \phi y</m> are
+        The use of <xref ref="star-4-prop-4-24" text="custom">*4·24</xref> here depends upon the fact that <m>(x) \mathpunct{.} \phi x</m> and <m>(y) \mathpunct{.} \phi y</m> are
         the same proposition.
     </p>
     <!-- Original: *11·58 -->
