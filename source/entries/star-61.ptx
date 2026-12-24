@@ -20,7 +20,7 @@
         <title>Summary of *61</title>
         <p>
             The propositions of this number (except that <xref ref="star-61-prop-61-371" text="custom">*61·371</xref><xref ref="star-61-prop-61-372" text="custom">·372</xref><xref ref="star-61-prop-61-373" text="custom">·373</xref> imperfectly
-            correspond to *60·371<!-- XREF: *60·371, in star-60 (star-60-prop-60-371) -->) are the analogues of those with the same decimal part
+            correspond to <xref ref="star-60-prop-60-371" text="custom">*60·371</xref>) are the analogues of those with the same decimal part
             in <xref ref="star-60" text="custom">*60</xref>. Proofs are omitted, as they are exactly analogous to those in <xref ref="star-60" text="custom">*60</xref>.
             There are very few subsequent references to the propositions of this number.
         </p>
@@ -445,7 +445,7 @@
             </md>
         </p>
         <p>
-            The analogue of *60·61<!-- XREF: *60·61, in star-60 (star-60-prop-60-61) --> is not given, because we have no suitable notation
+            The analogue of <xref ref="star-60-prop-60-61" text="custom">*60·61</xref> is not given, because we have no suitable notation
             for expressing it.
         </p>
     </paragraphs>

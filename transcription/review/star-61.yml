@@ -1,0 +1,17 @@
+entry: star-61
+decisions:
+  - pdf_page: 445
+    where: "Summary of *61: \"correspond to *60·371\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-60 is transcribed and has xml:id star-60-prop-60-371; the XREF placeholder comment is replaced by an xref"
+  - pdf_page: 446
+    where: "paragraph after *61·6: \"The analogue of *60·61\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-60 is transcribed and has xml:id star-60-prop-60-61; the XREF placeholder comment is replaced by an xref"
+summary: "Both findings were real: two references into star-60, which is now transcribed, had been left as XREF comments and are now xrefs to star-60-prop-60-371 and star-60-prop-60-61. Nothing else needed changing."
