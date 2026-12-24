@@ -1,8 +1,392 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *5. Miscellaneous Propositions -->
 <chapter xml:id="star-5" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*5. MISCELLANEOUS PROPOSITIONS";                        -->
+    <!-- the star number is the chapter's label.                                              -->
     <title>Miscellaneous Propositions</title>
+    <!-- As in star-2, star-3 and star-4: the printed propositions keep their printed numbers -->
+    <!-- (*5·1, *5·11, ...), written by hand at the head of each display, as                  -->
+    <!-- transcription/conventions.md asks; PreTeXt numbers none of them.  Each proposition   -->
+    <!-- of the body of the number has an xml:id star-5-prop-5-NNN; the restatements in the   -->
+    <!-- Summary have none.  References inside a display (the hints in square brackets) are   -->
+    <!-- written as printed.  The italic "Dem." that opens a proof is a word, not a PreTeXt   -->
+    <!-- proof.  Proof-line labels (1), (2), ... restart in each proof.                       -->
+
+    <!-- page 123 (PDF 175) -->
+    <!-- Original: unnumbered italic heading "Summary of *5." -->
+    <paragraphs xml:id="star-5-summary">
+        <title>Summary of *5</title>
+        <p>
+            The present number consists chiefly of propositions of two sorts: (1) those
+            which will be required as lemmas in one or more subsequent proofs, (2) those
+            which are on their own account illustrative, or would be important in other
+            developments than those that we wish to make. A few of the propositions of
+            this number, however, will be used very frequently. These are:
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*5·1.}\quad \vdash : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} p \equiv q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> two propositions are equivalent if they are both true. (The statement
+            that two propositions are equivalent if they are both false is <xref ref="star-5-prop-5-21" text="custom">*5·21</xref>.)
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*5·32.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} q \equiv r : \equiv : p \mathpunct{.} q \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> to say that, on the hypothesis <m>p</m>, <m>q</m> and <m>r</m> are equivalent, is equivalent
+            to saying that the joint assertion of <m>p</m> and <m>q</m> is equivalent to the joint assertion
+            of <m>p</m> and <m>r</m>. This is a very useful rule in inference.
+        </p>
+        <p>
+            <md>
+                <mrow>\text{*5·6.}\quad \vdash :. p \mathpunct{.} {\sim}q \mathpunct{.} \supset \mathpunct{.} r : \equiv : p \mathpunct{.} \supset \mathpunct{.} q \vee r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <q><m>p</m> and not-<m>q</m> imply <m>r</m></q> is equivalent to <q><m>p</m> implies <m>q</m> or <m>r</m>.</q>
+        </p>
+        <p>
+            Among propositions never subsequently referred to, but inserted for their
+            intrinsic interest, are the following: <xref ref="star-5-prop-5-11" text="custom">*5·11</xref>·<xref ref="star-5-prop-5-12" text="custom">12</xref>·<xref ref="star-5-prop-5-13" text="custom">13</xref>·<xref ref="star-5-prop-5-14" text="custom">14</xref>, which state that, given
+            any two propositions <m>p</m>, <m>q</m>, either <m>p</m> or <m>{\sim}p</m> must imply <m>q</m>, and <m>p</m> must imply
+            either <m>q</m> or not-<m>q</m>, and either <m>p</m> implies <m>q</m> or <m>q</m> implies <m>p</m>; and given any third
+            proposition <m>r</m>, either <m>p</m> implies <m>q</m> or <m>q</m> implies <m>r</m><!-- Original: footnote * --><fn>Cf. Schröder, <pubtitle>Vorlesungen über Algebra der Logik</pubtitle>, Zweiter Band (Leipzig, 1891), pp. 270<ndash/>271, where the apparent oddity of the above proposition is explained.<!-- The page range is printed with a long dash at a line end ("270—" / "271"); written as an en dash. --></fn>.
+        </p>
+        <p>
+            Other propositions not subsequently referred to are <xref ref="star-5-prop-5-22" text="custom">*5·22</xref>·<xref ref="star-5-prop-5-23" text="custom">23</xref>·<xref ref="star-5-prop-5-24" text="custom">24</xref>; in these
+            it is shown that two propositions are not equivalent when, and only when,
+            one is true and the other false, and that two propositions are equivalent
+            when, and only when, both are true or both false. It follows (<xref ref="star-5-prop-5-24" text="custom">*5·24</xref>) that the
+            negation of <q><m>p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} {\sim}p \mathpunct{.} {\sim}q</m></q> is equivalent to <q><m>p \mathpunct{.} {\sim}q \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} {\sim}p</m>.</q> <xref ref="star-5-prop-5-54" text="custom">*5·54</xref>·<xref ref="star-5-prop-5-55" text="custom">55</xref>
+            state that both the product and the sum of <m>p</m> and <m>q</m> are equivalent, respectively,
+            either to <m>p</m> or to <m>q</m>.
+        </p>
+        <p>
+            The proofs of the following propositions are all easy, and we shall therefore
+            often merely indicate the propositions used in the proofs.
+        </p>
+    </paragraphs>
+    <!-- A short horizontal rule closes the Summary (PDF 175). -->
+
+    <!-- Original: *5·1 -->
+    <p xml:id="star-5-prop-5-1">
+        <md>
+            <mrow>\text{*5·1.}\quad \vdash : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} p \equiv q \qquad [\text{*3·4·22}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·11 -->
+    <p xml:id="star-5-prop-5-11">
+        <md>
+            <mrow>\text{*5·11.}\quad \vdash : p \supset q \mathpunct{.} \vee \mathpunct{.} {\sim}p \supset q \qquad [\text{*2·5·54}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·12 -->
+    <p xml:id="star-5-prop-5-12">
+        <md>
+            <mrow>\text{*5·12.}\quad \vdash : p \supset q \mathpunct{.} \vee \mathpunct{.} p \supset {\sim}q \qquad [\text{*2·51·54}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·13 -->
+    <p xml:id="star-5-prop-5-13">
+        <md>
+            <mrow>\text{*5·13.}\quad \vdash : p \supset q \mathpunct{.} \vee \mathpunct{.} q \supset p \qquad [\text{*2·521}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·14 -->
+    <p xml:id="star-5-prop-5-14">
+        <md>
+            <mrow>\text{*5·14.}\quad \vdash : p \supset q \mathpunct{.} \vee \mathpunct{.} q \supset r \qquad [\text{Simp} \mathpunct{.} \text{Transp} \mathpunct{.} \text{*2·21}]</mrow>
+        </md>
+    </p>
+
+    <!-- page 124 (PDF 176) -->
+    <!-- Original: *5·15 -->
+    <p xml:id="star-5-prop-5-15">
+        <md>
+            <mrow>\text{*5·15.}\quad \vdash : p \equiv q \mathpunct{.} \vee \mathpunct{.} p \equiv {\sim}q</mrow>
+        </md>
+    </p>
     <p>
-        Not yet transcribed (printed pages 123-126).
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*4·61} \mathpunct{.} \amp\amp \supset \vdash : {\sim}(p \supset q) \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} {\sim}q \mathpunct{.}</mrow>
+            <mrow>\amp [\text{*5·1}] \amp\amp \qquad \supset \mathpunct{.} p \equiv {\sim}q :</mrow>
+            <mrow>\amp [\text{*2·54}] \amp\amp \supset \vdash : p \supset q \mathpunct{.} \vee \mathpunct{.} p \equiv {\sim}q \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*4·61} \mathpunct{.} \amp\amp \supset \vdash : {\sim}(q \supset p) \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} {\sim}p \mathpunct{.}</mrow>
+            <mrow>\amp [\text{*5·1}] \amp\amp \qquad \supset \mathpunct{.} q \equiv {\sim}p \mathpunct{.}</mrow>
+            <mrow>\amp [\text{*4·12}] \amp\amp \qquad \supset \mathpunct{.} p \equiv {\sim}q :</mrow>
+            <mrow>\amp [\text{*2·54}] \amp\amp \supset \vdash : q \supset p \mathpunct{.} \vee \mathpunct{.} p \equiv {\sim}q \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*4·41} \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·16 -->
+    <p xml:id="star-5-prop-5-16">
+        <md>
+            <mrow>\text{*5·16.}\quad \vdash \mathpunct{.} {\sim}(p \equiv q \mathpunct{.} p \equiv {\sim}q)</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·26} \mathpunct{.} \amp\amp \supset \vdash : p \equiv q \mathpunct{.} p \supset {\sim}q \mathpunct{.} \supset \mathpunct{.} p \supset q \mathpunct{.} p \supset {\sim}q \mathpunct{.}</mrow>
+            <mrow>\amp [\text{*4·82}] \amp\amp \qquad \supset \mathpunct{.} {\sim}p \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·27} \mathpunct{.} \amp\amp \supset \vdash : p \equiv q \mathpunct{.} p \supset {\sim}q \mathpunct{.} \supset \mathpunct{.} q \supset p \mathpunct{.} p \supset {\sim}q \mathpunct{.}</mrow>
+            <mrow>\amp [\text{Syll}] \amp\amp \qquad \supset \mathpunct{.} q \supset {\sim}q \mathpunct{.}</mrow>
+            <mrow>\amp [\text{Abs}] \amp\amp \qquad \supset \mathpunct{.} {\sim}q \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{Comp} \mathpunct{.} \amp\amp \supset \vdash : p \equiv q \mathpunct{.} p \supset {\sim}q \mathpunct{.} \supset \mathpunct{.} {\sim}p \mathpunct{.} {\sim}q \mathpunct{.}</mrow>
+            <mrow>\amp \left[\text{*4·65}\,\frac{q,\ p}{p,\ q}\right] \amp\amp \qquad \supset \mathpunct{.} {\sim}({\sim}q \supset p) \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \text{Exp} \mathpunct{.} \amp\amp \supset \vdash :. p \equiv q \mathpunct{.} \supset : p \supset {\sim}q \mathpunct{.} \supset \mathpunct{.} {\sim}({\sim}q \supset p) :</mrow>
+            <mrow>\amp [\text{Id} \mathpunct{.} (\text{*1·01})] \amp\amp \qquad \supset : {\sim}(p \supset {\sim}q) \mathpunct{.} \vee \mathpunct{.} {\sim}({\sim}q \supset p) :</mrow>
+            <mrow>\amp [\text{*4·51} \mathpunct{.} (\text{*4·01})] \amp\amp \qquad \supset : {\sim}(p \equiv {\sim}q) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·17 -->
+    <p xml:id="star-5-prop-5-17">
+        <md>
+            <mrow>\text{*5·17.}\quad \vdash : p \vee q \mathpunct{.} {\sim}(p \mathpunct{.} q) \mathpunct{.} \equiv \mathpunct{.} p \equiv {\sim}q</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*4·64·21} \mathpunct{.} \amp\amp \supset \vdash : p \vee q \mathpunct{.} \equiv \mathpunct{.} {\sim}q \supset p \tag{1}</mrow>
+            <!-- Line (2): a small raised speck stands right after the horseshoe ("p ⊃· ~q", PDF 176, zoomed at 600 dpi); smaller and higher than the book's dots, read as no sign. -->
+            <mrow>\amp \vdash \mathpunct{.} \text{*4·63} \mathpunct{.} \text{Transp} \mathpunct{.} \amp\amp \supset \vdash : {\sim}(p \mathpunct{.} q) \mathpunct{.} \equiv \mathpunct{.} p \supset {\sim}q \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*4·38·21} \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·18 -->
+    <p xml:id="star-5-prop-5-18">
+        <md>
+            <mrow>\text{*5·18.}\quad \vdash : p \equiv q \mathpunct{.} \equiv \mathpunct{.} {\sim}(p \equiv {\sim}q) \qquad \left[\text{*5·15·16} \mathpunct{.} \text{*5·17}\,\frac{p \equiv q,\ p \equiv {\sim}q}{p,\qquad\quad q}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·19 -->
+    <p xml:id="star-5-prop-5-19">
+        <md>
+            <mrow>\text{*5·19.}\quad \vdash \mathpunct{.} {\sim}(p \equiv {\sim}p) \qquad \left[\text{*5·18}\,\frac{p}{q} \mathpunct{.} \text{*4·2}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·21 -->
+    <p xml:id="star-5-prop-5-21">
+        <md>
+            <mrow>\text{*5·21.}\quad \vdash : {\sim}p \mathpunct{.} {\sim}q \mathpunct{.} \supset \mathpunct{.} p \equiv q \qquad [\text{*5·1} \mathpunct{.} \text{*4·11}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·22 -->
+    <p xml:id="star-5-prop-5-22">
+        <md>
+            <mrow>\text{*5·22.}\quad \vdash :. {\sim}(p \equiv q) \mathpunct{.} \equiv : p \mathpunct{.} {\sim}q \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} {\sim}p \qquad [\text{*4·61·51·39}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·23 -->
+    <p xml:id="star-5-prop-5-23">
+        <md>
+            <mrow>\text{*5·23.}\quad \vdash :. p \equiv q \mathpunct{.} \equiv : p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} {\sim}p \mathpunct{.} {\sim}q \qquad \left[\text{*5·18} \mathpunct{.} \text{*5·22}\,\frac{{\sim}q}{q} \mathpunct{.} \text{*4·13·36}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·24 -->
+    <p xml:id="star-5-prop-5-24">
+        <md>
+            <mrow>\text{*5·24.}\quad \vdash :. {\sim}(p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} {\sim}p \mathpunct{.} {\sim}q) \mathpunct{.} \equiv : p \mathpunct{.} {\sim}q \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} {\sim}p \qquad [\text{*5·22·23}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·25 -->
+    <p xml:id="star-5-prop-5-25">
+        <md>
+            <mrow>\text{*5·25.}\quad \vdash :. p \vee q \mathpunct{.} \equiv : p \supset q \mathpunct{.} \supset \mathpunct{.} q \qquad [\text{*2·62·68}]</mrow>
+        </md>
+    </p>
+
+    <!-- page 125 (PDF 177) -->
+    <p>
+        From <xref ref="star-5-prop-5-25" text="custom">*5·25</xref> it appears that we might have taken implication, instead of
+        disjunction, as a primitive idea, and have defined <q><m>p \vee q</m></q> as meaning
+        <q><m>p \supset q \mathpunct{.} \supset \mathpunct{.} q</m>.</q> This course, however, requires more primitive propositions
+        than are required by the method we have adopted.
+    </p>
+    <!-- Original: *5·3 -->
+    <p xml:id="star-5-prop-5-3">
+        <md>
+            <mrow>\text{*5·3.}\quad \vdash :. p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r : \equiv : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} r \qquad [\text{Simp} \mathpunct{.} \text{Comp} \mathpunct{.} \text{Syll}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·31 -->
+    <p xml:id="star-5-prop-5-31">
+        <md>
+            <mrow>\text{*5·31.}\quad \vdash :. r \mathpunct{.} p \supset q : \supset : p \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r \qquad [\text{Simp} \mathpunct{.} \text{Comp}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·32 -->
+    <p xml:id="star-5-prop-5-32">
+        <md>
+            <mrow>\text{*5·32.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} q \equiv r : \equiv : p \mathpunct{.} q \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} r \qquad [\text{*4·76} \mathpunct{.} \text{*3·3·31} \mathpunct{.} \text{*5·3}]</mrow>
+        </md>
+    </p>
+    <p>
+        This proposition is constantly required in subsequent proofs.
+    </p>
+    <!-- Original: *5·33 -->
+    <p xml:id="star-5-prop-5-33">
+        <md>
+            <mrow>\text{*5·33.}\quad \vdash :. p \mathpunct{.} q \supset r \mathpunct{.} \equiv : p : p \mathpunct{.} q \mathpunct{.} \supset \mathpunct{.} r \qquad [\text{*4·73·84} \mathpunct{.} \text{*5·32}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·35 -->
+    <p xml:id="star-5-prop-5-35">
+        <md>
+            <mrow>\text{*5·35.}\quad \vdash :. p \supset q \mathpunct{.} p \supset r \mathpunct{.} \supset : p \mathpunct{.} \supset \mathpunct{.} q \equiv r \qquad [\text{Comp} \mathpunct{.} \text{*5·1}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·36 -->
+    <p xml:id="star-5-prop-5-36">
+        <md>
+            <mrow>\text{*5·36.}\quad \vdash : p \mathpunct{.} p \equiv q \mathpunct{.} \equiv \mathpunct{.} q \mathpunct{.} p \equiv q \qquad [\text{Ass} \mathpunct{.} \text{*4·38}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·4 -->
+    <p xml:id="star-5-prop-5-4">
+        <md>
+            <mrow>\text{*5·4.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} p \supset q : \equiv \mathpunct{.} p \supset q \qquad [\text{Simp} \mathpunct{.} \text{*2·43}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·41 -->
+    <p xml:id="star-5-prop-5-41">
+        <md>
+            <mrow>\text{*5·41.}\quad \vdash :. p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r : \equiv : p \mathpunct{.} \supset \mathpunct{.} q \supset r \qquad [\text{*2·77·86}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·42 -->
+    <p xml:id="star-5-prop-5-42">
+        <md>
+            <mrow>\text{*5·42.}\quad \vdash :: p \mathpunct{.} \supset \mathpunct{.} q \supset r : \equiv :. p \mathpunct{.} \supset : q \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} r \qquad [\text{*5·3} \mathpunct{.} \text{*4·87}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·44 -->
+    <p xml:id="star-5-prop-5-44">
+        <md>
+            <mrow>\text{*5·44.}\quad \vdash :: p \supset q \mathpunct{.} \supset :. p \supset r \mathpunct{.} \equiv : p \mathpunct{.} \supset \mathpunct{.} q \mathpunct{.} r \qquad [\text{*4·76} \mathpunct{.} \text{*5·3·32}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·5 -->
+    <p xml:id="star-5-prop-5-5">
+        <md>
+            <mrow>\text{*5·5.}\quad \vdash :. p \mathpunct{.} \supset : p \supset q \mathpunct{.} \equiv \mathpunct{.} q \qquad [\text{Ass} \mathpunct{.} \text{Exp} \mathpunct{.} \text{Simp}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·501 -->
+    <p xml:id="star-5-prop-5-501">
+        <md>
+            <mrow>\text{*5·501.}\quad \vdash :. p \mathpunct{.} \supset : q \mathpunct{.} \equiv \mathpunct{.} p \equiv q \qquad [\text{*5·1} \mathpunct{.} \text{Exp} \mathpunct{.} \text{Ass}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·53 -->
+    <p xml:id="star-5-prop-5-53">
+        <md>
+            <mrow>\text{*5·53.}\quad \vdash :. p \vee q \vee r \mathpunct{.} \supset \mathpunct{.} s : \equiv : p \supset s \mathpunct{.} q \supset s \mathpunct{.} r \supset s \qquad [\text{*4·77}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·54 -->
+    <p xml:id="star-5-prop-5-54">
+        <md>
+            <mrow>\text{*5·54.}\quad \vdash :. p \mathpunct{.} q \mathpunct{.} \equiv \mathpunct{.} p : \vee : p \mathpunct{.} q \mathpunct{.} \equiv \mathpunct{.} q \qquad [\text{*4·73} \mathpunct{.} \text{*4·44} \mathpunct{.} \text{Transp} \mathpunct{.} \text{*5·1}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·55 -->
+    <!-- The dot after the second "≡" is printed low and faint (PDF 177, zoomed at 600 dpi); read as a dot. -->
+    <p xml:id="star-5-prop-5-55">
+        <md>
+            <mrow>\text{*5·55.}\quad \vdash :. p \vee q \mathpunct{.} \equiv \mathpunct{.} p : \vee : p \vee q \mathpunct{.} \equiv \mathpunct{.} q \qquad [\text{*1·3} \mathpunct{.} \text{*5·1} \mathpunct{.} \text{*4·74}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·6 -->
+    <p xml:id="star-5-prop-5-6">
+        <md>
+            <mrow>\text{*5·6.}\quad \vdash :. p \mathpunct{.} {\sim}q \mathpunct{.} \supset \mathpunct{.} r : \equiv : p \mathpunct{.} \supset \mathpunct{.} q \vee r \qquad \left[\text{*4·87}\,\frac{{\sim}q}{q} \mathpunct{.} \text{*4·64·85}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·61 -->
+    <p xml:id="star-5-prop-5-61">
+        <md>
+            <mrow>\text{*5·61.}\quad \vdash : p \vee q \mathpunct{.} {\sim}q \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} {\sim}q \qquad [\text{*4·74} \mathpunct{.} \text{*5·32}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·62 -->
+    <p xml:id="star-5-prop-5-62">
+        <md>
+            <mrow>\text{*5·62.}\quad \vdash :. p \mathpunct{.} q \mathpunct{.} \vee \mathpunct{.} {\sim}q : \equiv \mathpunct{.} p \vee {\sim}q \qquad \left[\text{*4·7}\,\frac{q,\ p}{p,\ q}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·63 -->
+    <p xml:id="star-5-prop-5-63">
+        <md>
+            <mrow>\text{*5·63.}\quad \vdash :. p \vee q \mathpunct{.} \equiv : p \mathpunct{.} \vee \mathpunct{.} {\sim}p \mathpunct{.} q \qquad \left[\text{*5·62}\,\frac{{\sim}p,\ q}{q,\quad p}\right]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·7 -->
+    <p xml:id="star-5-prop-5-7">
+        <md>
+            <mrow>\text{*5·7.}\quad \vdash :. p \vee r \mathpunct{.} \equiv \mathpunct{.} q \vee r : \equiv : r \mathpunct{.} \vee \mathpunct{.} p \equiv q \qquad [\text{*4·74} \mathpunct{.} \text{*1·3} \mathpunct{.} \text{*5·1} \mathpunct{.} \text{*4·37}]</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·71 -->
+    <p xml:id="star-5-prop-5-71">
+        <md>
+            <mrow>\text{*5·71.}\quad \vdash :. q \supset {\sim}r \mathpunct{.} \supset : p \vee q \mathpunct{.} r \mathpunct{.} \equiv \mathpunct{.} p \mathpunct{.} r</mrow>
+        </md>
+    </p>
+    <p>
+        In the following proof, as always henceforth, <q>Hp</q> means the hypothesis
+        of the proposition to be proved.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*4·4} \mathpunct{.} \amp\amp \supset \vdash :. p \vee q \mathpunct{.} r \mathpunct{.} \equiv : p \mathpunct{.} r \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} r \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*4·62·51} \mathpunct{.} \amp\amp \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. {\sim}(q \mathpunct{.} r) :.</mrow>
+            <mrow>\amp [\text{*4·74}] \amp\amp \qquad \supset :. p \mathpunct{.} r \mathpunct{.} \vee \mathpunct{.} q \mathpunct{.} r : \equiv : p \mathpunct{.} r \tag{2}</mrow>
+            <!-- A speck above the first dot of the last line ("⊢ .̇(1)", PDF 177): not a sign, left out. -->
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*4·22} \mathpunct{.} \amp\amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 126 (PDF 178) -->
+    <!-- Original: *5·74 -->
+    <p xml:id="star-5-prop-5-74">
+        <md>
+            <mrow>\text{*5·74.}\quad \vdash :. p \mathpunct{.} \supset \mathpunct{.} q \equiv r : \equiv : p \supset q \mathpunct{.} \equiv \mathpunct{.} p \supset r</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*5·41} \mathpunct{.} \amp\amp \supset \vdash :: p \supset q \mathpunct{.} \supset \mathpunct{.} p \supset r : \equiv : p \mathpunct{.} \supset \mathpunct{.} q \supset r :.</mrow>
+            <mrow>\amp \amp\amp \qquad p \supset r \mathpunct{.} \supset \mathpunct{.} p \supset q : \equiv : p \mathpunct{.} \supset \mathpunct{.} r \supset q \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*4·38} \mathpunct{.} \amp\amp \supset \vdash :: p \supset q \mathpunct{.} \equiv \mathpunct{.} p \supset r \mathpunct{.} \equiv :. p \mathpunct{.} \supset \mathpunct{.} q \supset r : p \mathpunct{.} \supset \mathpunct{.} r \supset q :.</mrow>
+            <mrow>\amp [\text{*4·76}] \amp\amp \qquad \equiv :. p \mathpunct{.} \supset \mathpunct{.} q \equiv r :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
+    </p>
+    <!-- Original: *5·75 -->
+    <p xml:id="star-5-prop-5-75">
+        <md>
+            <mrow>\text{*5·75.}\quad \vdash :. r \supset {\sim}q : p \mathpunct{.} \equiv \mathpunct{.} q \vee r : \supset : p \mathpunct{.} {\sim}q \mathpunct{.} \equiv \mathpunct{.} r</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash \mathpunct{.} \text{*5·6} \mathpunct{.} \amp\amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : p \mathpunct{.} {\sim}q \mathpunct{.} \supset \mathpunct{.} r \tag{1}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·27} \mathpunct{.} \amp\amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : q \vee r \mathpunct{.} \supset \mathpunct{.} p :</mrow>
+            <mrow>\amp [\text{*4·77}] \amp\amp \qquad \supset : r \supset p \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*3·26} \mathpunct{.} \amp\amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : r \supset {\sim}q \tag{3}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{Comp} \mathpunct{.} \amp\amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : r \supset p \mathpunct{.} r \supset {\sim}q :</mrow>
+            <mrow>\amp [\text{Comp}] \amp\amp \qquad \supset : r \mathpunct{.} \supset \mathpunct{.} p \mathpunct{.} {\sim}q \tag{4}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \text{Comp} \mathpunct{.} \amp\amp \supset \vdash :. \text{Hp} \mathpunct{.} \supset : p \mathpunct{.} {\sim}q \mathpunct{.} \equiv \mathpunct{.} r :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+        </md>
     </p>
 </chapter>
