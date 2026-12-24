@@ -1,0 +1,10 @@
+entry: star-91
+decisions:
+  - pdf_page: 622
+    where: "*91·62, paragraph after the formula, first line: 'compared with *90·1'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "*90 is transcribed (source/entries/star-90.ptx has xml:id star-90-prop-90-1), so the printed *90·1 with an XREF comment is now <xref ref=\"star-90-prop-90-1\" text=\"custom\">*90·1</xref>; the printed text is unchanged."
+summary: "The single finding was right: a reference to *90·1 on page 570 (PDF 622) pointed into the already-transcribed *90 and is now an xref. Nothing else was reported or changed."
