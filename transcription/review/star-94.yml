@@ -1,0 +1,10 @@
+entry: star-94
+decisions:
+  - pdf_page: 647
+    where: "*94·63, Dem., line after (2): M ⊂̇ R_po | S_po"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the first subscript looks like 'ro', but with no descender: the letter could be a p whose descender has worn away or a wrong sort. Either way 'ro' means nothing here, and the same expression R_po | S_po stands in (1), (2) and the next line, so the sense is not in doubt. The file keeps 'po', and a comment already records that the page shows 'ro'. Nothing to change."
+summary: "The reviewer's single, low-confidence finding (a subscript in *94·63 that looks like 'ro') is rejected: 'po' is the only reading that makes sense, and the file's comment already says what the page shows. The transcription is unchanged."

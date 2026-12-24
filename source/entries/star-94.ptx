@@ -1,8 +1,707 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *94. On Powers of Relative Products -->
 <chapter xml:id="star-94" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*94. ON POWERS OF RELATIVE PRODUCTS"; the star number is the -->
+    <!-- chapter's label. -->
     <title>On Powers of Relative Products</title>
-    <p>
-        Not yet transcribed (printed pages 588-595).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *43, *73, *91-*93:     -->
+    <!-- the relative product R | S, the double bar R \Vert S; the relations of *38 written R | and  -->
+    <!-- | R with the plain bar (R |\text{“}\lambda, | R\text{“}\lambda); converse \breve{R}; domain    -->
+    <!-- \mathrm{D}, converse domain \convdom, field C; the inverted commas \text{‘}, \text{“} and   -->
+    <!-- the triple \text{‘‘‘}; \mathrm{Pot}, \mathrm{Potid}, \mathrm{gen}, \mathrm{Cls}, \mathrm{Hp}  -->
+    <!-- upright; R_{\mathrm{po}}, R_*; the dotted inclusion \mathrel{\dot\subset}; the dotted s     -->
+    <!-- \dot{s}; similarity \sm.  Each numbered proposition is a titled paragraphs element with the -->
+    <!-- printed star number as its title and an xml:id star-94-prop-94-NNN; PreTeXt numbers none.  -->
+    <!-- Propositions restated in the Summary are plain paragraphs, their printed number an xref to -->
+    <!-- the proposition.  The labels (1), (2), ... of the demonstrations are hand tags; references  -->
+    <!-- in square brackets inside demonstrations are text.  The number begins with *94·12 (no     -->
+    <!-- *94·1 or *94·11 is printed).                                                               -->
+
+    <!-- page 588 (PDF 640) -->
+    <!-- Original: unnumbered italic heading "Summary of *94.", running to the rule on page 590 -->
+    <paragraphs xml:id="star-94-summary">
+        <title>Summary of *94</title>
+        <p>
+            In this number we shall be chiefly concerned with propositions connecting
+            powers of <m>R | S</m> with powers of <m>S | R</m>. If <m>P</m> is a power of <m>R | S</m>, <m>S | P | R</m> will be
+            a power of <m>S | R</m>. If <m>P</m> is a power of <m>R | S</m>, it is a product of the form
+            <md>
+                <mrow>(R | S) | (R | S) | \ldots | (R | S).</mrow>
+            </md>
+        </p>
+        <p>
+            If we transfer the initial <m>R</m> to the end, we get a power of <m>S | R</m>. Thus there
+            is a power of <m>S | R</m>, say <m>T</m>, such that
+            <md>
+                <mrow>P | R = R | T.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}(R | S) \subset \mathrm{D}\text{‘}R</m>, we find
+            <!-- As printed: no bar between the last two factors on the right, "(R | S) ... (R | S)". -->
+            <md>
+                <mrow>R | (S | R) | (S | R) | \ldots | (S | R) | \breve{R} = (R | S) | (R | S) \ldots (R | S)</mrow>
+            </md>
+            by rearranging and observing that <m>R | \breve{R} = I \upharpoonright \mathrm{D}\text{‘}R</m>. Thus
+            <md>
+                <mrow>R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}(R | S) \subset \mathrm{D}\text{‘}R \mathpunct{.} P \in \mathrm{Pot}\text{‘}R | S \mathpunct{.} \supset \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Pot}\text{‘}S | R \mathpunct{.} P = R | T | \breve{R}.</mrow>
+            </md>
+        </p>
+        <p>
+            Expressions of the form <m>R | T | \breve{R}</m> are constantly needed. They will be
+            specially dealt with in *150<!-- XREF: *150, Volume II, not in this book -->, and will occur constantly in the sequel.
+        </p>
+        <p>
+            The above connections of <m>\mathrm{Pot}\text{‘}(R | S)</m> and <m>\mathrm{Pot}\text{‘}(S | R)</m> are embodied in the
+            following propositions:
+        </p>
+        <!-- Original: *94·14, stated in the summary -->
+        <p>
+            <xref ref="star-94-prop-94-14" text="custom">*94·14</xref>.
+            <!-- The page shows a brown speck above the point after the assertion sign; not a sign. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} | R\text{“}\mathrm{Pot}\text{‘}(R | S) = R | \text{“}\mathrm{Pot}\text{‘}(S | R)</mrow>
+            </md>
+        </p>
+        <!-- Original: *94·21, stated in the summary -->
+        <p>
+            <xref ref="star-94-prop-94-21" text="custom">*94·21</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Pot}\text{‘}(S | R) = (S \Vert R)\text{“}\{\mathrm{Pot}\text{‘}(R | S) \cup \iota\text{‘}I\}</mrow>
+            </md>
+        </p>
+        <!-- Original: *94·31, stated in the summary -->
+        <p>
+            <xref ref="star-94-prop-94-31" text="custom">*94·31</xref>.
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}(R | S) \subset \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{Pot}\text{‘}(R | S) = (R \Vert \breve{R})\text{“}\mathrm{Pot}\text{‘}(S | R)</mrow>
+            </md>
+        </p>
+        <p>
+            From <xref ref="star-94-prop-94-4" text="custom">*94·4</xref> to <xref ref="star-94-prop-94-54" text="custom">*94·54</xref>, the propositions are all concerned with <m>p\text{‘}\convdom\text{“}(R | S)</m>
+            and <m>p\text{‘}\convdom\text{“}(S | R)</m>. We prove
+        </p>
+        <!-- Original: *94·5, stated in the summary -->
+        <p>
+            <xref ref="star-94-prop-94-5" text="custom">*94·5</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R) = p\text{‘}\convdom\text{“}R | \text{“}\mathrm{Pot}\text{‘}(S | R)</mrow>
+            </md>
+        </p>
+        <!-- Original: *94·51, stated in the summary -->
+        <p>
+            <xref ref="star-94-prop-94-51" text="custom">*94·51</xref>.
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R) = \breve{R}\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S)</mrow>
+            </md>
+        </p>
+        <p>
+            Finally we prove (<xref ref="star-94-prop-94-53" text="custom">*94·53</xref>·<xref ref="star-94-prop-94-54" text="custom">54</xref>) that if either <m>R</m> is one-one and <m>\convdom\text{‘}(R | S) \subset \mathrm{D}\text{‘}R</m>,
+            or <m>S</m> is one-one and <m>\convdom\text{‘}(S | R) \subset \mathrm{D}\text{‘}S</m>, then <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S)</m> is similar to
+            <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R)</m>.
+        </p>
+        <p>
+            The only proposition of this number which is ever subsequently referred
+            to is the last, <xref ref="star-94-prop-94-64" text="custom">*94·64</xref>, which, owing to the fact that the Schröder-Bernstein
+            theorem has been already proved (<xref ref="star-73-prop-73-88" text="custom">*73·88</xref>), is only used in *95·23<!-- XREF: *95·23, in star-95, not yet transcribed -->. But *95·23<!-- XREF: *95·23, in star-95, not yet transcribed -->
+            itself is never referred to again. The reader may therefore omit the reading
+            of the propositions of this number (as also of <xref ref="star-95" text="custom">*95</xref>) without detriment to the
+            understanding of what follows; he should, however, read the summaries.
+        </p>
+        <!-- page 589 (PDF 641) -->
+        <p>
+            The chief importance of the propositions in the present number is when
+            <m>R</m> and <m>S</m> fulfil the hypothesis of the Schröder-Bernstein theorem, <ie/>
+            <md>
+                <mrow>R, S \in 1 \rightarrow 1 \mathpunct{.} \convdom\text{‘}R \subset \mathrm{D}\text{‘}S \mathpunct{.} \convdom\text{‘}S \subset \mathrm{D}\text{‘}R.</mrow>
+            </md>
+        </p>
+        <p>
+            In this case, <m>R | S</m> gives what we may call a <q>reflexion</q> of <m>\mathrm{D}\text{‘}R</m> into part
+            of itself; this part may be again reflected by <m>R | S</m> into a part of itself, and so
+            on. The terms in <m>\mathrm{D}\text{‘}R</m> which are eliminated sooner or later by this process of
+            reflexion constitute <m>s\text{‘}\mathrm{gen}\text{‘}(R | S)</m>, since any one reflexion eliminates terms which
+            constitute one generation of <m>R | S</m>. The terms not eliminated by any number
+            of reflexions constitute <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S)</m>. These two sets of terms together
+            constitute <m>\mathrm{D}\text{‘}(R | S)</m>, <ie/> <m>\mathrm{D}\text{‘}R</m>. In this number and <xref ref="star-95" text="custom">*95</xref> we shall prove that,
+            with the Schröder-Bernstein hypothesis,
+            <md>
+                <mrow>s\text{‘}\mathrm{gen}\text{‘}(R | S) \sm s\text{‘}\mathrm{gen}\text{‘}(S | R) \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) \sm p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R).</mrow>
+            </md>
+        </p>
+        <p>
+            These two propositions together yield a proof of the Schröder-Bernstein
+            theorem, in virtue of <xref ref="star-93-prop-93-274" text="custom">*93·274</xref>·<xref ref="star-93-prop-93-275" text="custom">275</xref>. This proof is essentially the same as
+            Bernstein's published originally by Borel<fn><pubtitle>Leçons sur la théorie des fonctions</pubtitle> (Paris, 1898), Note I (pp. 102<mdash/>7).</fn>.
+        </p>
+        <p>
+            The nature of the two proofs of the Schröder-Bernstein theorem, namely
+            Zermelo's (that given in <xref ref="star-73" text="custom">*73</xref>) and Bernstein's (that to be given in this number
+            and <xref ref="star-95" text="custom">*95</xref>) will be best apprehended by means of figures.
+        </p>
+        <p>
+            In Zermelo's proof, we first prove that if <m>R</m> is one-one, and <m>\beta</m> is a class
+            contained in <m>\mathrm{D}\text{‘}R</m> and containing <m>\convdom\text{‘}R</m>, then <m>\beta</m> is similar both to <m>\mathrm{D}\text{‘}R</m> and to
+            <m>\convdom\text{‘}R</m>. In the figure, the points of the outer rectangle form <m>\mathrm{D}\text{‘}R</m>, those of the
+            inner rectangle form <m>\convdom\text{‘}R</m>, and those of the outer oval form <m>\beta</m>. Thus the shaded
+            portion of the figure is <m>\beta - \convdom\text{‘}R</m>. We now define a class of classes <m>\kappa</m> by the
+            following characteristics: <m>\alpha</m> is a member of <m>\kappa</m> if (1) <m>\alpha</m> is contained in <m>\mathrm{D}\text{‘}R</m>,
+            (2) <m>\alpha</m> contains the whole of the shaded area, (3) <m>\breve{R}\text{“}\alpha \subset \alpha</m>, <ie/> if <m>x</m> is a member
+            of <m>\alpha</m>, so is any term to which <m>x</m> has the relation <m>R</m>. Our proposition is obtained
+            by considering <m>p\text{‘}\kappa</m>, <ie/> the area common to all the members of <m>\kappa</m>. We prove
+            <!-- page 590 (PDF 642) -->
+            (<xref ref="star-73-prop-73-81" text="custom">*73·81</xref>) that <m>p\text{‘}\kappa \in \kappa</m>, and (<xref ref="star-73-prop-73-811" text="custom">*73·811</xref>) that <m>\breve{R}\text{“}p\text{‘}\kappa</m> does not contain any of the
+            shaded area. In the figure, <m>\breve{R}\text{“}p\text{‘}\kappa</m> is the smaller oval. We then prove (<xref ref="star-73-prop-73-83" text="custom">*73·83</xref>)
+            that <m>p\text{‘}\kappa</m> consists entirely of the shaded portion and the smaller oval. Hence
+            <m>\beta</m> (the larger oval) consists of two mutually exclusive parts, namely <m>p\text{‘}\kappa</m> and
+            <m>\convdom\text{‘}R - \breve{R}\text{“}p\text{‘}\kappa</m>, the latter being that part of the inner rectangle which lies
+            outside the inner oval. Assuming now that <m>R</m> is one-one, <m>p\text{‘}\kappa</m> is similar to
+            <m>\breve{R}\text{“}p\text{‘}\kappa</m>; hence, adding <m>\convdom\text{‘}R - \breve{R}\text{“}p\text{‘}\kappa</m>, it follows that <m>\beta</m> is similar to <m>\convdom\text{‘}R</m>, and
+            therefore to <m>\mathrm{D}\text{‘}R</m>.
+        </p>
+        <!-- Original: unnumbered, uncaptioned figure in the middle of the paragraph on page 589 (PDF 641); -->
+        <!-- moved here, after the paragraph that describes it. -->
+        <figure xml:id="star-94-figure-1">
+            <caption/>
+            <image source="star-94-figure-1" width="40%">
+                <description>
+                    <p>
+                        A large rectangle labelled D of R (the domain of R) at its top. Inside it an oval,
+                        labelled beta at its upper left, and inside the oval a smaller rectangle labelled
+                        with the reversed D and R (the converse domain of R). The part of the oval outside
+                        the inner rectangle is shaded with oblique lines. Inside the inner rectangle a
+                        smaller oval, labelled R-breve, double inverted comma, p, inverted comma, kappa.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            In order to obtain hence the Schröder-Bernstein theorem, it is only
+            necessary to replace <m>R</m> by <m>R | S</m> and <m>\beta</m> by <m>\convdom\text{‘}S</m>, and to assume further that
+            <m>S</m> is a one-one whose domain contains <m>\convdom\text{‘}R</m>. Then <m>\mathrm{D}\text{‘}R = \mathrm{D}\text{‘}(R | S)</m>, and we
+            obtain (<xref ref="star-73-prop-73-87" text="custom">*73·87</xref>) <m>\convdom\text{‘}S \sm \mathrm{D}\text{‘}R</m>, and therefore <m>\mathrm{D}\text{‘}S \sm \mathrm{D}\text{‘}R</m>, which was to be
+            proved.
+        </p>
+        <p>
+            In Bernstein's proof, we have the two relations <m>R</m> and <m>S</m> from the beginning.
+            In the left-hand part of the figure, the outer rectangle is <m>\mathrm{D}\text{‘}R</m>, which <m>= \mathrm{D}\text{‘}(R | S)</m>,
+            the oval is <m>\convdom\text{‘}S</m>, and the second rectangle is <m>\convdom\text{‘}(R | S)</m>. Thus the points of the
+            outer but not the second rectangle form the first generation of <m>R | S</m>. Within
+            <m>\convdom\text{‘}(R | S)</m> we can form a third rectangle, which will be <m>\breve{S}\text{“}\breve{R}\text{“}\convdom\text{‘}(R | S)</m>,
+            <ie/> <m>\convdom\text{‘}(R | S)^2</m>. The points belonging to the second rectangle but not to the
+            third form the second generation of <m>R | S</m>. We can proceed in this way to
+            continually smaller rectangles. The points which sooner or later are left outside
+            some rectangle form <m>s\text{‘}\mathrm{gen}\text{‘}(R | S)</m>; those which are common to all the rectangles
+            form <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S)</m>. A similar analysis, exhibited in the right-hand part of
+            the figure, may be applied to <m>\mathrm{D}\text{‘}S</m>, which is thus divided into <m>s\text{‘}\mathrm{gen}\text{‘}(S | R)</m>
+            and <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R)</m>. We prove in this number (<xref ref="star-94-prop-94-53" text="custom">*94·53</xref>) that, with a
+            hypothesis which is part of the hypothesis of the Schröder-Bernstein
+            theorem, <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) \sm p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R)</m>; in the next number (*95·71<!-- XREF: *95·71, in star-95, not yet transcribed -->)
+            we prove that with the hypothesis of the Schröder-Bernstein theorem,
+            <m>s\text{‘}\mathrm{gen}\text{‘}(R | S) \sm s\text{‘}\mathrm{gen}\text{‘}(S | R)</m>. Hence by addition, <m>\mathrm{D}\text{‘}R \sm \mathrm{D}\text{‘}S</m>.
+        </p>
+        <!-- Original: unnumbered, uncaptioned figure inside the sentence "which = D‘(R|S), [figure] the -->
+        <!-- oval is ..." on page 590 (PDF 642); moved here, after the paragraph that describes it. -->
+        <figure xml:id="star-94-figure-2">
+            <caption/>
+            <image source="star-94-figure-2" width="70%">
+                <description>
+                    <p>
+                    Two rectangles side by side, labelled D of R (left) and D of S (right). In each an oval:
+                    the left oval labelled with the reversed D and S, the right one with the reversed D
+                    and R. Inside each oval a rectangle, labelled reversed D of (R|S) on the left and
+                    reversed D of (S|R) on the right, and inside each of these a smaller blank rectangle.
+                    Arrows run between points of the two figures: one labelled S from a point at the top
+                    of the right figure to a point in the left oval; one labelled R from that point to
+                    a point in the right inner rectangle; one labelled S from a point in the right oval
+                    to a point in the left inner rectangle; and one labelled R from a point near the
+                    bottom of the left oval to that point in the right oval.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered propositions -->
+    <!-- page 591 (PDF 643) -->
+    <!-- Original: *94·12 -->
+    <paragraphs xml:id="star-94-prop-94-12">
+        <title>*94·12</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} \supset \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} P | R = R | T</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·21} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} (R | S) | R = R | (S | R) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·36} \mathpunct{.} \text{*34·27} \mathpunct{.} \supset \vdash : T \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} P | R = R | T \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad T | S | R \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} P | R | S | R = R | T | S | R \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \qquad \supset \mathpunct{.} (\exists T') \mathpunct{.} T' \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} P | R | S | R = R | T' \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \supset \vdash : (\exists T) \mathpunct{.} T \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} P | R = R | T \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad (\exists T') \mathpunct{.} T' \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} P | R | S | R = R | T' \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \text{*91·171} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·13 -->
+    <paragraphs xml:id="star-94-prop-94-13">
+        <title>*94·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : T \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} \supset \mathpunct{.} (\exists P) \mathpunct{.} P \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} P | R = R | T</mrow>
+            </md>
+            [Proof as in <xref ref="star-94-prop-94-12" text="custom">*94·12</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *94·14 -->
+    <paragraphs xml:id="star-94-prop-94-14">
+        <title>*94·14</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} | R\text{“}\mathrm{Pot}\text{‘}(R | S) = R | \text{“}\mathrm{Pot}\text{‘}(S | R)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*94·12} \mathpunct{.} \text{*43·111·1} \mathpunct{.} \text{*37·1} \mathpunct{.} \supset \vdash : P \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} \supset \mathpunct{.} | R\text{‘}P \in R | \text{“}\mathrm{Pot}\text{‘}(S | R) :</mrow>
+                <mrow>\text{[*37·61]} \supset \vdash \mathpunct{.} | R\text{“}\mathrm{Pot}\text{‘}(R | S) \subset R | \text{“}\mathrm{Pot}\text{‘}(S | R) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*94·13} \mathpunct{.} \text{*43·11·101} \mathpunct{.} \text{*37·1} \mathpunct{.} \supset</mrow>
+                <mrow>\qquad \vdash : T \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} \supset \mathpunct{.} R | \text{‘}T \in | R\text{“}\mathrm{Pot}\text{‘}(R | S) :</mrow>
+                <mrow>\text{[*37·61]} \supset \vdash \mathpunct{.} R | \text{“}\mathrm{Pot}\text{‘}(S | R) \subset | R\text{“}\mathrm{Pot}\text{‘}(R | S) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·2 -->
+    <paragraphs xml:id="star-94-prop-94-2">
+        <title>*94·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Pot}\text{‘}(R | S) \cup \iota\text{‘}I \mathpunct{.} \supset \mathpunct{.} S | P | R \in \mathrm{Pot}\text{‘}(S | R)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: the second line of the step marked (2) has no sign before it. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·21} \mathpunct{.} \supset \vdash \mathpunct{.} S | (R | S) | R = (S | R)^2 \mathpunct{.}</mrow>
+                <mrow>\text{[*91·352]} \quad \supset \vdash \mathpunct{.} S | (R | S) | R \in \mathrm{Pot}\text{‘}(S | R) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*34·21} \mathpunct{.} \text{*91·282} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : S | P | R \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} \supset \mathpunct{.} S | (P | R | S) | R = (S | P | R) | S | R \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad (S | P | R) | S | R \in \mathrm{Pot}\text{‘}(S | R) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·171} \frac{S | P | R \in \mathrm{Pot}\text{‘}(S | R)}{\phi S} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : P \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} \supset \mathpunct{.} S | P | R \in \mathrm{Pot}\text{‘}(S | R) \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*50·4} \mathpunct{.} \text{*91·351} \mathpunct{.} \supset \vdash \mathpunct{.} S | I | R \in \mathrm{Pot}\text{‘}(S | R) \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·201 -->
+    <paragraphs xml:id="star-94-prop-94-201">
+        <title>*94·201</title>
+        <p>
+            <md>
+                <mrow>\vdash : T \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} \supset \mathpunct{.} (\exists P) \mathpunct{.} P \in \mathrm{Pot}\text{‘}(R | S) \cup \iota\text{‘}I \mathpunct{.} T = S | P | R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·4} \mathpunct{.} \text{*51·16} \mathpunct{.} \quad \supset \vdash \mathpunct{.} S | R = S | I | R \mathpunct{.} I \in \mathrm{Pot}\text{‘}(R | S) \cup \iota\text{‘}I \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \qquad\qquad \supset \vdash \mathpunct{.} (\exists P) \mathpunct{.} P \in \mathrm{Pot}\text{‘}(R | S) \cup \iota\text{‘}I \mathpunct{.} S | R = S | P | R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·282} \mathpunct{.} \text{*34·21} \mathpunct{.} \supset \vdash : P \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} T = S | P | R \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad P | R | S \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} T | S | R = S | (P | R | S) | R \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \qquad \supset \mathpunct{.} (\exists Q) \mathpunct{.} Q \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} T | S | R = S | Q | R \tag{2}</mrow>
+                <!-- page 592 (PDF 644) -->
+                <mrow>\vdash \mathpunct{.} \text{*50·4} \mathpunct{.} \text{*34·21} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : P = I \mathpunct{.} T = S | P | R \mathpunct{.} \supset \mathpunct{.} T | S | R = S | (R | S) | R \mathpunct{.}</mrow>
+                <mrow>\text{[*91·351]} \qquad \supset \mathpunct{.} (\exists Q) \mathpunct{.} Q \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} T | S | R = S | Q | R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \supset \vdash : (\exists P) \mathpunct{.} P \in \mathrm{Pot}\text{‘}(R | S) \cup \iota\text{‘}I \mathpunct{.} T = S | P | R \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad (\exists Q) \mathpunct{.} Q \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} T | S | R = S | Q | R \mathpunct{.}</mrow>
+                <mrow>\text{[*22·58]} \qquad \supset \mathpunct{.} (\exists Q) \mathpunct{.} Q \in \mathrm{Pot}\text{‘}(R | S) \cup \iota\text{‘}I \mathpunct{.} T | S | R = S | Q | R \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \text{*91·171} \frac{S | R,}{P,} \frac{(\exists P) \mathpunct{.} P \in \mathrm{Pot}\text{‘}(R | S) \cup \iota\text{‘}I \mathpunct{.} T = S | P | R}{\phi T} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·21 -->
+    <paragraphs xml:id="star-94-prop-94-21">
+        <title>*94·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Pot}\text{‘}(S | R) = (S \Vert R)\text{“}\{\mathrm{Pot}\text{‘}(R | S) \cup \iota\text{‘}I\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*94·2} \mathpunct{.} \text{*43·112} \mathpunct{.} \text{*37·61} \mathpunct{.} \quad \supset \vdash \mathpunct{.} (S \Vert R)\text{“}\{\mathrm{Pot}\text{‘}(R | S) \cup \iota\text{‘}I\} \subset \mathrm{Pot}\text{‘}(S | R) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*94·201} \mathpunct{.} \text{*43·102} \mathpunct{.} \text{*37·1} \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{Pot}\text{‘}(S | R) \subset (S \Vert R)\text{“}\{\mathrm{Pot}\text{‘}(R | S) \cup \iota\text{‘}I\} \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·22 -->
+    <paragraphs xml:id="star-94-prop-94-22">
+        <title>*94·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \convdom\text{‘}R \subset \mathrm{D}\text{‘}S \mathpunct{.} \vee \mathpunct{.} \mathrm{D}\text{‘}S \subset \convdom\text{‘}R : \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad \mathrm{Pot}\text{‘}(S | R) = (S \Vert R)\text{“}\mathrm{Potid}\text{‘}(R | S)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*94·21} \mathpunct{.} \text{*43·112} \mathpunct{.} \text{*50·4} \mathpunct{.} \text{*53·31} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash \mathpunct{.} \mathrm{Pot}\text{‘}(S | R) = (S \Vert R)\text{“}\mathrm{Pot}\text{‘}(R | S) \cup \iota\text{‘}(S | R) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·321} \mathpunct{.} \supset \vdash : \convdom\text{‘}R \subset \mathrm{D}\text{‘}S \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R = \mathrm{D}\text{‘}(R | S) \mathpunct{.}</mrow>
+                <mrow>\text{[*33·161]} \qquad\qquad \supset \mathpunct{.} \mathrm{D}\text{‘}R \subset C\text{‘}(R | S) \mathpunct{.}</mrow>
+                <mrow>\text{[*50·63]} \qquad\qquad \supset \mathpunct{.} I \upharpoonright C\text{‘}(R | S) | R = R \mathpunct{.}</mrow>
+                <mrow>\text{[*34·28]} \qquad\qquad \supset \mathpunct{.} S | I \upharpoonright C\text{‘}(R | S) | R = S | R \mathpunct{.}</mrow>
+                <mrow>\text{[*43·112]} \qquad\qquad \supset \mathpunct{.} (S \Vert R)\text{‘}I \upharpoonright C\text{‘}(R | S) = S | R \tag{2}</mrow>
+                <mrow>\text{Similarly} \qquad \vdash : \mathrm{D}\text{‘}S \subset \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} (S \Vert R)\text{‘}I \upharpoonright C\text{‘}(R | S) = S | R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \mathrm{Pot}\text{‘}(S | R) = (S \Vert R)\text{“}\mathrm{Pot}\text{‘}(R | S) \cup \iota\text{‘}(S \Vert R)\text{‘}I \upharpoonright C\text{‘}(R | S)</mrow>
+                <mrow>\text{[*91·23]} \qquad\qquad = (S \Vert R)\text{“}\mathrm{Potid}\text{‘}(R | S) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·3 -->
+    <paragraphs xml:id="star-94-prop-94-3">
+        <title>*94·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}(R | S) \subset \mathrm{D}\text{‘}R \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad\qquad P \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} \equiv \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} P = R | T | \breve{R}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*94·12} \mathpunct{.} \supset \vdash : P \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} \supset \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} P | R | \breve{R} = R | T | \breve{R} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·271} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : P \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}P \subset \mathrm{D}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*72·6]} \qquad\qquad\qquad\qquad \supset \mathpunct{.} P | R | \breve{R} = P \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : P \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad (\exists T) \mathpunct{.} T \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} P = R | T | \breve{R} \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*94·13} \mathpunct{.} \supset \vdash : T \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad (\exists P) \mathpunct{.} P \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} P | R | \breve{R} = R | T | \breve{R} \tag{4}</mrow>
+                <!-- page 593 (PDF 645) -->
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (4) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : T \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad (\exists P) \mathpunct{.} P \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} P = R | T | \breve{R} \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \qquad\qquad \supset \mathpunct{.} R | T | \breve{R} \in \mathrm{Pot}\text{‘}(R | S) :</mrow>
+                <mrow>\text{[*13·12]} \qquad \supset : T \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} P = R | T | \breve{R} \mathpunct{.} \supset \mathpunct{.} P \in \mathrm{Pot}\text{‘}(R | S) \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (5) \mathpunct{.} \text{*10·11·21·23} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \supset : (\exists T) \mathpunct{.} T \in \mathrm{Pot}\text{‘}(S | R) \mathpunct{.} P = R | T | \breve{R} \mathpunct{.} \supset \mathpunct{.} P \in \mathrm{Pot}\text{‘}(R | S) \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (6) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·31 -->
+    <paragraphs xml:id="star-94-prop-94-31">
+        <title>*94·31</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}(R | S) \subset \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{Pot}\text{‘}(R | S) = (R \Vert \breve{R})\text{“}\mathrm{Pot}\text{‘}(S | R)</mrow>
+            </md>
+            [<xref ref="star-94-prop-94-3" text="custom">*94·3</xref>]
+        </p>
+        <p>
+            The following series of propositions lead up to the proof that when
+            <m>R \in 1 \rightarrow 1 \mathpunct{.} \convdom\text{‘}(R | S) \subset \mathrm{D}\text{‘}R</m>, or <m>S \in 1 \rightarrow 1 \mathpunct{.} \convdom\text{‘}(S | R) \subset \mathrm{D}\text{‘}S</m>, we have
+            <md>
+                <mrow>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) \sm p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R).</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·4 -->
+    <paragraphs xml:id="star-94-prop-94-4">
+        <title>*94·4</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) = p\text{‘}\convdom\text{“} | S\text{“} | R\text{“}\mathrm{Pot}\text{‘}(R | S)</mrow>
+                <mrow>\qquad\qquad = p\text{‘}\breve{S}\text{‘‘‘}\convdom\text{“} | R\text{“}\mathrm{Pot}\text{‘}(R | S)</mrow>
+                <mrow>\qquad\qquad = p\text{‘}\breve{S}\text{‘‘‘}\breve{R}\text{‘‘‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·431} \mathpunct{.} \supset \vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) = p\text{‘}\convdom\text{“} | (R | S)\text{“}\mathrm{Pot}\text{‘}(R | S)</mrow>
+                <mrow>\text{[*43·201.*37·33]} \qquad\qquad = p\text{‘}\convdom\text{“} | S\text{“} | R\text{“}\mathrm{Pot}\text{‘}(R | S) \tag{1}</mrow>
+                <mrow>\text{[*43·411]} \qquad\qquad\qquad = p\text{‘}\breve{S}\text{‘‘‘}\convdom\text{“} | R\text{“}\mathrm{Pot}\text{‘}(R | S) \tag{2}</mrow>
+                <mrow>\text{[*43·411]} \qquad\qquad\qquad = p\text{‘}\breve{S}\text{‘‘‘}\breve{R}\text{‘‘‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·401 -->
+    <paragraphs xml:id="star-94-prop-94-401">
+        <title>*94·401</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) = p\text{‘}\convdom\text{“}R | \text{“}S | \text{“}\mathrm{Pot}\text{‘}(R | S)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·431} \mathpunct{.} \text{*91·304} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) = p\text{‘}\convdom\text{“}(R | S) | \text{“}\mathrm{Pot}\text{‘}(R | S)</mrow>
+                <mrow>\text{[*43·2.*37·33]} \qquad = p\text{‘}\convdom\text{“}R | \text{“}S | \text{“}\mathrm{Pot}\text{‘}(R | S) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·402 -->
+    <paragraphs xml:id="star-94-prop-94-402">
+        <title>*94·402</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\convdom\text{“}R | \text{“}\lambda \subset p\text{‘}\convdom\text{“}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*43·11} \mathpunct{.} \text{*34·36} \mathpunct{.} \supset \vdash \mathpunct{.} (P) \mathpunct{.} \convdom\text{‘}R | \text{‘}P \subset \convdom\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*40·451} \mathpunct{.} \quad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·41 -->
+    <paragraphs xml:id="star-94-prop-94-41">
+        <title>*94·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}(S | R) \subset \mathrm{D}\text{‘}S \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad S\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) = p\text{‘}\convdom\text{“} | R\text{“}\mathrm{Pot}\text{‘}(R | S)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·12} \mathpunct{.} \text{*91·351} \mathpunct{.} \supset \vdash \mathpunct{.} p\text{‘}\convdom\text{“} | R\text{“}\mathrm{Pot}\text{‘}(R | S) \subset \convdom\text{‘} | R\text{‘}(R | S)</mrow>
+                <mrow>\text{[*43·111]} \qquad\qquad\qquad\qquad \subset \convdom\text{‘}(R | S | R)</mrow>
+                <mrow>\text{[*34·36]} \qquad\qquad\qquad\qquad \subset \convdom\text{‘}(S | R) \tag{1}</mrow>
+                <!-- page 594 (PDF 646) -->
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} p\text{‘}\convdom\text{“} | R\text{“}\mathrm{Pot}\text{‘}(R | S) \subset \mathrm{D}\text{‘}S \mathpunct{.}</mrow>
+                <mrow>\text{[*72·502]} \qquad \supset \mathpunct{.} p\text{‘}\convdom\text{“} | R\text{“}\mathrm{Pot}\text{‘}(R | S) = S\text{“}\breve{S}\text{“}p\text{‘}\convdom\text{“} | R\text{“}\mathrm{Pot}\text{‘}(R | S)</mrow>
+                <mrow>\text{[*72·34]} \qquad\qquad\qquad = S\text{“}p\text{‘}\breve{S}\text{‘‘‘}\convdom\text{“} | R\text{“}\mathrm{Pot}\text{‘}(R | S)</mrow>
+                <mrow>\text{[*94·4]} \qquad\qquad\qquad = S\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·42 -->
+    <paragraphs xml:id="star-94-prop-94-42">
+        <title>*94·42</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) = p\text{‘}\convdom\text{“} | R\text{“}\mathrm{Pot}\text{‘}(R | S)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*72·34} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) = p\text{‘}\breve{R}\text{‘‘‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S)</mrow>
+                <mrow>\text{[*43·411]} \qquad\qquad\qquad = p\text{‘}\convdom\text{“} | R\text{“}\mathrm{Pot}\text{‘}(R | S) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·43 -->
+    <paragraphs xml:id="star-94-prop-94-43">
+        <title>*94·43</title>
+        <p>
+            <md>
+                <mrow>\vdash : R, S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}(S | R) \subset \mathrm{D}\text{‘}S \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad S\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) = \breve{R}\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) \qquad \text{[*94·41·42]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·441 -->
+    <paragraphs xml:id="star-94-prop-94-441">
+        <title>*94·441</title>
+        <p>
+            <md>
+                <mrow>\vdash : S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}(S | R) \subset \mathrm{D}\text{‘}S \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad S\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) = p\text{‘}\convdom\text{“}R | \text{“}\mathrm{Pot}\text{‘}(S | R) \qquad \text{[*94·14·41]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·442 -->
+    <paragraphs xml:id="star-94-prop-94-442">
+        <title>*94·442</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) = p\text{‘}\convdom\text{“}R | \text{“}\mathrm{Pot}\text{‘}(S | R)</mrow>
+            </md>
+            [<xref ref="star-94-prop-94-14" text="custom">*94·14</xref>·<xref ref="star-94-prop-94-42" text="custom">42</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *94·5 -->
+    <paragraphs xml:id="star-94-prop-94-5">
+        <title>*94·5</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R) = p\text{‘}\convdom\text{“}R | \text{“}\mathrm{Pot}\text{‘}(S | R)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*94·402} \mathpunct{.} \supset \vdash \mathpunct{.} p\text{‘}\convdom\text{“}R | \text{“}\mathrm{Pot}\text{‘}(S | R) \subset p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*94·402} \mathpunct{.} \supset \vdash \mathpunct{.} p\text{‘}\convdom\text{“}S | \text{“}R | \text{“}\mathrm{Pot}\text{‘}(S | R) \subset p\text{‘}\convdom\text{“}R | \text{“}\mathrm{Pot}\text{‘}(S | R) \mathpunct{.}</mrow>
+                <mrow>\text{[*94·401]} \quad \supset \vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R) \subset p\text{‘}\convdom\text{“}R | \text{“}\mathrm{Pot}\text{‘}(S | R) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·51 -->
+    <paragraphs xml:id="star-94-prop-94-51">
+        <title>*94·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R) = \breve{R}\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S)</mrow>
+            </md>
+            [<xref ref="star-94-prop-94-5" text="custom">*94·5</xref>·<xref ref="star-94-prop-94-442" text="custom">442</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *94·52 -->
+    <paragraphs xml:id="star-94-prop-94-52">
+        <title>*94·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}(S | R) \subset \mathrm{D}\text{‘}S \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R) = S\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) \qquad \text{[*94·5·441]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·53 -->
+    <paragraphs xml:id="star-94-prop-94-53">
+        <title>*94·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \convdom\text{‘}(R | S) \subset \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) \sm p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·261} \mathpunct{.} \supset \vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) \subset \convdom\text{‘}(R | S) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \qquad \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) \subset \mathrm{D}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*94·51} \mathpunct{.} \text{*73·21} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·54 -->
+    <paragraphs xml:id="star-94-prop-94-54">
+        <title>*94·54</title>
+        <p>
+            <md>
+                <mrow>\vdash : S \in 1 \rightarrow 1 \mathpunct{.} \convdom\text{‘}(S | R) \subset \mathrm{D}\text{‘}S \mathpunct{.} \supset \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R | S) \sm p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S | R)</mrow>
+            </md>
+            <md>
+                <mrow>\left[\text{*94·53} \frac{S, R}{R, S}\right]</mrow>
+            </md>
+            [Or, <xref ref="star-94-prop-94-52" text="custom">*94·52</xref> . <xref ref="star-93-prop-93-261" text="custom">*93·261</xref> . <xref ref="star-73-prop-73-22" text="custom">*73·22</xref>]
+        </p>
+    </paragraphs>
+
+    <!-- page 595 (PDF 647) -->
+    <!-- Original: *94·6 -->
+    <paragraphs xml:id="star-94-prop-94-6">
+        <title>*94·6</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R | S = S | R \mathpunct{.} \supset : M \in \mathrm{Pot}\text{‘}R \mathpunct{.} N \in \mathrm{Pot}\text{‘}S \mathpunct{.} \supset \mathpunct{.} M | N = N | M</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·27·28} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} M | S = S | M \mathpunct{.} \supset \mathpunct{.} M | R | S = S | M | R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*91·171} \frac{M | S = S | M}{\phi M} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} M \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset : M | S = S | M : \tag{2}</mrow>
+                <mrow>\left[(2) \frac{S, M, N}{R, S, M}\right] \qquad \supset : N \in \mathrm{Pot}\text{‘}S \mathpunct{.} \supset \mathpunct{.} M | N = N | M :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·61 -->
+    <paragraphs xml:id="star-94-prop-94-61">
+        <title>*94·61</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R | S = S | R \mathpunct{.} \supset : M \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} M | S_{\mathrm{po}} = S_{\mathrm{po}} | M :</mrow>
+                <mrow>\qquad\qquad\qquad N \in \mathrm{Pot}\text{‘}S \mathpunct{.} \supset \mathpunct{.} N | R_{\mathrm{po}} = R_{\mathrm{po}} | N</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*43·42} \mathpunct{.} \quad \supset \vdash \mathpunct{.} M | S_{\mathrm{po}} = \dot{s}\text{‘}M | \text{“}\mathrm{Pot}\text{‘}S \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*94·6} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} M \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} M | S_{\mathrm{po}} = \dot{s}\text{‘} | M\text{“}\mathrm{Pot}\text{‘}S</mrow>
+                <mrow>\text{[*43·421]} \qquad\qquad\qquad\qquad = S_{\mathrm{po}} | M \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \frac{S, R}{R, S} \mathpunct{.} \quad \supset \vdash : \mathrm{Hp} \mathpunct{.} N \in \mathrm{Pot}\text{‘}S \mathpunct{.} \supset \mathpunct{.} N | R_{\mathrm{po}} = R_{\mathrm{po}} | N \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \quad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·62 -->
+    <paragraphs xml:id="star-94-prop-94-62">
+        <title>*94·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : R | S = S | R \mathpunct{.} \supset \mathpunct{.} R_{\mathrm{po}} | S_{\mathrm{po}} = S_{\mathrm{po}} | R_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*43·42} \mathpunct{.} \text{*94·61} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} R_{\mathrm{po}} | S_{\mathrm{po}} = \dot{s}\text{‘} | R_{\mathrm{po}}\text{“}\mathrm{Pot}\text{‘}S</mrow>
+                <mrow>\text{[*43·421]} \qquad\qquad\qquad\qquad = S_{\mathrm{po}} | R_{\mathrm{po}} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·63 -->
+    <paragraphs xml:id="star-94-prop-94-63">
+        <title>*94·63</title>
+        <p>
+            <md>
+                <mrow>\vdash : R | S = S | R \mathpunct{.} \supset \mathpunct{.} (R | S)_{\mathrm{po}} \mathrel{\dot\subset} R_{\mathrm{po}} | S_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In the line after (2) the page prints the first subscript as "ro": the descender of the -->
+            <!-- p is broken off (600-dpi zoom).  Read as "po", as everywhere else in the entry.         -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·502} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} R | S \mathrel{\dot\subset} R_{\mathrm{po}} | S_{\mathrm{po}} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*94·61} \mathpunct{.} \qquad \supset \vdash : \mathrm{Hp} \mathpunct{.} M \mathrel{\dot\subset} R_{\mathrm{po}} | S_{\mathrm{po}} \mathpunct{.} \supset \mathpunct{.} M | R | S \mathrel{\dot\subset} R_{\mathrm{po}} | R | S_{\mathrm{po}} | S</mrow>
+                <mrow>\text{[*91·511]} \qquad\qquad\qquad\qquad\qquad \mathrel{\dot\subset} R_{\mathrm{po}} | S_{\mathrm{po}} \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·171} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : M \in \mathrm{Pot}\text{‘}(R | S) \mathpunct{.} \supset \mathpunct{.} M \mathrel{\dot\subset} R_{\mathrm{po}} | S_{\mathrm{po}} :</mrow>
+                <mrow>\text{[*41·151]} \qquad\qquad \supset : (R | S)_{\mathrm{po}} \mathrel{\dot\subset} R_{\mathrm{po}} | S_{\mathrm{po}} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *94·64 -->
+    <paragraphs xml:id="star-94-prop-94-64">
+        <title>*94·64</title>
+        <p>
+            <md>
+                <mrow>\vdash : R | S = S | R \mathpunct{.} \supset \mathpunct{.} (R | S)_* \mathrel{\dot\subset} R_* | S_*</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*34·36} \mathpunct{.} \qquad\qquad \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}(R | S) \subset \mathrm{D}\text{‘}R \mathpunct{.} \convdom\text{‘}(S | R) \subset \convdom\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*33·16]} \qquad\qquad\qquad \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} C\text{‘}(R | S) \subset C\text{‘}R \tag{1}</mrow>
+                <mrow>\text{Similarly} \qquad\qquad\qquad \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} C\text{‘}(R | S) \subset C\text{‘}S \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*50·6} \mathpunct{.} \text{*35·31} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} I \upharpoonright C\text{‘}(R | S) \mathrel{\dot\subset} I \upharpoonright C\text{‘}R | I \upharpoonright C\text{‘}S \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*94·63} \mathpunct{.} \text{*91·54} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
