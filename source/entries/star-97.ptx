@@ -1,8 +1,1092 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *97. Analysis of the Field of a Relation into Families -->
 <chapter xml:id="star-97" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*97. ANALYSIS OF THE FIELD OF A RELATION INTO FAMILIES"; the -->
+    <!-- star number is the chapter's label. -->
     <title>Analysis of the Field of a Relation into Families</title>
-    <p>
-        Not yet transcribed (printed pages 623-634).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *88 to *93: the double  -->
+    <!-- arrow over a relation letter (the family, *97·01) \overleftrightarrow{R}, the arrows of     -->
+    <!-- *32 \overrightarrow{R}, \overleftarrow{R}, each over the letter only, with the subscripts   -->
+    <!-- * and po after it (\overleftrightarrow{R}_*, \overrightarrow{R}_{\mathrm{po}}); B the       -->
+    <!-- relation of a beginner (*93); \mathrm{gen}, \mathrm{Pot}, \mathrm{Potid} upright; the        -->
+    <!-- selection relation \in_\Delta as in *88; \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} as in     -->
+    <!-- *84; negated membership \mathrel{{\sim}{\in}}; the field-limiting sign of *36 \fieldlim;     -->
+    <!-- the sign =|= (not identical) \neq.  *\omega, the type of converses of relations of type     -->
+    <!-- \omega, is {}^*\omega.                                                                       -->
+    <!-- Each numbered definition or proposition after the rule on page 624 is a titled paragraphs  -->
+    <!-- element with the printed star number as its title and an xml:id star-97-prop-97-NNN;        -->
+    <!-- PreTeXt numbers none.  Propositions restated in the Summary are plain paragraphs, their     -->
+    <!-- printed number an xref to the proposition.  The labels (1), (2), ... of the demonstrations  -->
+    <!-- are hand tags; references in square brackets inside demonstrations are text.               -->
+
+    <!-- page 623 (PDF 675) -->
+    <!-- Original: unnumbered italic heading "Summary of *97.", running to the rule on page 624 -->
+    <paragraphs xml:id="star-97-summary">
+        <title>Summary of *97</title>
+        <p>
+            In this number, we consider not only the posterity of a term, but the
+            ancestry and posterity together, <ie/> <m>\overrightarrow{R}_*\text{‘}x \cup \overleftarrow{R}_*\text{‘}x</m>. We put
+            <md>
+                <mrow>\overleftrightarrow{R}\text{‘}x = \overrightarrow{R}\text{‘}x \cup (\iota\text{‘}x \cap C\text{‘}R) \cup \overleftarrow{R}\text{‘}x \qquad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            Thus the whole family of a term, <ie/> its ancestry and posterity together,
+            is <m>\overleftrightarrow{R}_*\text{‘}x</m>. The most important case here is when <m>R \in 1 \rightarrow 1</m>; in this case families
+            are mutually exclusive, <ie/> we have
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{“}C\text{‘}R \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}.</mrow>
+            </md>
+        </p>
+        <p>
+            In case <m>R \in 1 \rightarrow 1</m> and <m>y</m> belongs to a family which has a beginning, <ie/>
+            in case <m>\exists ! \overleftrightarrow{R}_*\text{‘}y \cap \overrightarrow{B}\text{‘}R</m>, the whole family of <m>y</m> consists of the posterity of the
+            beginning, <ie/> we have
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} xBR \mathpunct{.} xR_*y \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}y = \overleftarrow{R}_*\text{‘}x,</mrow>
+            </md>
+            whence
+        </p>
+        <!-- Original: *97·21, stated in the summary -->
+        <p>
+            <xref ref="star-97-prop-97-21" text="custom">*97·21</xref>.
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{“}s\text{‘}\mathrm{gen}\text{‘}R = \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            When <m>R \in 1 \rightarrow 1</m>, the relation of <m>\mathrm{gen}\text{‘}R</m> to <m>\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R</m> may be pictured as
+            the relation of rows to columns. <em>E.g.</em> let the field of <m>R</m> consist of the dots
+        </p>
+        <figure xml:id="star-97-figure-rows-columns">
+            <!-- Original: unnumbered, uncaptioned figure, page 623 -->
+            <caption/>
+            <image source="star-97-figure-1" width="45%">
+                <description>
+                    <p>
+                        A rectangle of dots in four rows of six. Arrows labelled R at the left and
+                        right point downward from each row to the next. The top row is labelled
+                        B-arrow-R; the third column is enclosed in an oval, its top dot labelled x
+                        and the oval labelled R-star-left-arrow of x.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            in the accompanying rectangle, and let each dot have the relation <m>R</m> to the
+            dot below it. Then the top row is <m>\overrightarrow{B}\text{‘}R</m>, the second row is <m>\convdom\text{‘}R - \convdom\text{‘}R^2</m>, the
+            third is <m>\convdom\text{‘}R^2 - \convdom\text{‘}R^3</m>, and so on; thus the rows are the generations of <m>R</m>.
+            Again, if <m>x</m> is any dot in the top row, the column beginning with <m>x</m> is <m>\overleftarrow{R}_*\text{‘}x</m>,
+            and if <m>y</m> is any member of this column, the column is <m>\overleftrightarrow{R}_*\text{‘}y</m>. Thus the columns
+            are the families of <m>R</m>. It will be seen that in the case represented by the
+            above figure, every family consists of a selection from the generations, and
+            every generation consists of a selection from the families, <ie/>
+            <md>
+                <mrow>\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\mathrm{gen}\text{‘}R \mathpunct{.} \mathrm{gen}\text{‘}R \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R.</mrow>
+            </md>
+            <!-- page 624 (PDF 676) -->
+            The circumstances under which this occurs will be considered in the
+            present number (<xref ref="star-97-prop-97-3" text="custom">*97·3</xref><mdash/><xref ref="star-97-prop-97-47" text="custom">·47</xref>). The results are summed up in <xref ref="star-97-prop-97-47" text="custom">*97·47</xref>.
+        </p>
+        <p>
+            The remaining propositions (<xref ref="star-97-prop-97-5" text="custom">*97·5</xref><mdash/><xref ref="star-97-prop-97-58" text="custom">·58</xref>) are concerned with <em>circular</em>
+            families of one-one relations. If <m>R \in 1 \rightarrow 1</m>, <m>\overleftrightarrow{R}_*\text{‘}x</m> is a circular family if
+            <m>xR_{\mathrm{po}}x</m>. In that case, we have <m>xR_{\mathrm{po}}y \mathpunct{.} \supset \mathpunct{.} yR_{\mathrm{po}}x</m>; moreover there is a definite
+            power of <m>R</m>, say <m>P</m>, such that every member of the family of <m>x</m> has the relation
+            <m>P</m> to itself (<xref ref="star-97-prop-97-54" text="custom">*97·54</xref>). (The same will hold, of course, of all powers of <m>P</m>.) The
+            families of a <m>1 \rightarrow 1</m> are all either circular or open, <ie/> we have (<xref ref="star-97-prop-97-55" text="custom">*97·55</xref>) either
+            <m>y \in \overleftrightarrow{R}_*\text{‘}x \mathpunct{.} \supset_y \mathpunct{.} yR_{\mathrm{po}}y</m>, or <m>y \in \overleftrightarrow{R}_*\text{‘}x \mathpunct{.} \supset_y \mathpunct{.} {\sim}(yR_{\mathrm{po}}y)</m>. The <m>Q</m>-shaped families considered
+            in <xref ref="star-96"/> are not possible for a <m>1 \rightarrow 1</m>, since in such families the term at
+            the junction of the tail and the circle has two predecessors. The family of
+            any member of <m>s\text{‘}\mathrm{gen}\text{‘}R</m> must be open (<xref ref="star-97-prop-97-57" text="custom">*97·57</xref>). The family of a member of
+            <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}R</m> need not be closed, but cannot have a beginning; if open, it
+            forms a series of type <m>{}^*\omega</m> or <m>{}^*\omega + \omega</m>, according as it has or has not an
+            end<!-- Original: footnote marked * --><fn xml:id="star-97-fn-1">Here the type <q><m>{}^*\omega</m></q> is the type of converses of relations of type <m>\omega</m>, <ie/> the type of the
+            negative integers in order of magnitude, ending with <m>-1</m>, <m>\omega</m> being the type of the positive
+            integers in order of magnitude, and therefore <m>{}^*\omega + \omega</m> being the type of negative and positive
+            integers in order of magnitude.</fn>. Finite open families are contained in <m>s\text{‘}\mathrm{gen}\text{‘}R \cap s\text{‘}\mathrm{gen}\text{‘}\breve{R}</m>; families
+            of type <m>\omega</m> are contained in <m>s\text{‘}\mathrm{gen}\text{‘}R \cap p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}\breve{R}</m>; those of type <m>{}^*\omega</m>, in
+            <m>s\text{‘}\mathrm{gen}\text{‘}\breve{R} \cap p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}R</m>; those of type <m>{}^*\omega + \omega</m> and circular families are contained
+            in <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}R \cap p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}\breve{R}</m>. Those of type <m>{}^*\omega + \omega</m> are distinguished from
+            circular families by the fact that in the former we do not have <m>xR_{\mathrm{po}}x</m>, while
+            in the latter we do have this.
+        </p>
+        <p>
+            In addition to the propositions already mentioned, the most useful propositions
+            of the present number are the following:
+        </p>
+        <!-- Original: *97·13, stated in the summary -->
+        <p>
+            <xref ref="star-97-prop-97-13" text="custom">*97·13</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overrightarrow{R}_*\text{‘}x \cup \overleftarrow{R}_*\text{‘}x</mrow>
+            </md>
+        </p>
+        <!-- Original: *97·17, stated in the summary -->
+        <p>
+            <xref ref="star-97-prop-97-17" text="custom">*97·17</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overleftrightarrow{R}_{\mathrm{po}}\text{‘}x = \overrightarrow{R}_*\text{‘}x \cup \overleftarrow{R}_{\mathrm{po}}\text{‘}x = \overrightarrow{R}_{\mathrm{po}}\text{‘}x \cup \overleftarrow{R}_*\text{‘}x</mrow>
+            </md>
+        </p>
+        <!-- Original: *97·5, stated in the summary -->
+        <p>
+            <xref ref="star-97-prop-97-5" text="custom">*97·5</xref>.
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} xR_{\mathrm{po}}x \mathpunct{.} xR_{\mathrm{po}}y \mathpunct{.} \supset \mathpunct{.} yR_{\mathrm{po}}x</mrow>
+            </md>
+        </p>
+        <!-- Original: *97·501, stated in the summary -->
+        <p>
+            <xref ref="star-97-prop-97-501" text="custom">*97·501</xref>.
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} xR_{\mathrm{po}}x \mathpunct{.} yR_{\mathrm{po}}x \mathpunct{.} \supset \mathpunct{.} xR_{\mathrm{po}}y</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule ending the summary -->
+    <!-- Original: *97·01 -->
+    <paragraphs xml:id="star-97-prop-97-01">
+        <title>*97·01</title>
+        <p>
+            <md>
+                <mrow>\overleftrightarrow{R}\text{‘}x = \overrightarrow{R}\text{‘}x \cup (\iota\text{‘}x \cap C\text{‘}R) \cup \overleftarrow{R}\text{‘}x \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            Observe that <q><m>\iota\text{‘}x \cap C\text{‘}R</m></q> means that <m>x</m> is to be included if it is a member
+            of <m>C\text{‘}R</m>, but not otherwise; for <m>\iota\text{‘}x \cap C\text{‘}R = \iota\text{‘}x</m> if <m>x \in C\text{‘}R</m>, and otherwise
+            <m>\iota\text{‘}x \cap C\text{‘}R = \Lambda</m>.
+        </p>
+    </paragraphs>
+
+    <!-- page 625 (PDF 677) -->
+    <!-- Original: *97·1 -->
+    <paragraphs xml:id="star-97-prop-97-1">
+        <title>*97·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :. y \in \overleftrightarrow{R}\text{‘}x \mathpunct{.} \equiv : yRx \mathpunct{.} \vee \mathpunct{.} y = x \mathpunct{.} x \in C\text{‘}R \mathpunct{.} \vee \mathpunct{.} xRy</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·18·181} \mathpunct{.} \text{*51·15} \mathpunct{.} \text{(*97·01)} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. y \in \overleftrightarrow{R}\text{‘}x \mathpunct{.} \equiv : yRx \mathpunct{.} \vee \mathpunct{.} y = x \mathpunct{.} y \in C\text{‘}R \mathpunct{.} \vee \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*13·193]} \quad \equiv : yRx \mathpunct{.} \vee \mathpunct{.} y = x \mathpunct{.} x \in C\text{‘}R \mathpunct{.} \vee \mathpunct{.} xRy :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·101 -->
+    <paragraphs xml:id="star-97-prop-97-101">
+        <title>*97·101</title>
+        <p>
+            <md>
+                <mrow>\vdash : y \in \overleftrightarrow{R}\text{‘}x \mathpunct{.} \equiv \mathpunct{.} x \in \overleftrightarrow{R}\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·18·181} \mathpunct{.} \text{*51·15} \mathpunct{.} \text{(*97·01)} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. x \in \overleftrightarrow{R}\text{‘}y \mathpunct{.} \equiv : xRy \mathpunct{.} \vee \mathpunct{.} x = y \mathpunct{.} x \in C\text{‘}R \mathpunct{.} \vee \mathpunct{.} yRx :</mrow>
+                <mrow>\text{[*97·1]} \qquad \equiv : y \in \overleftrightarrow{R}\text{‘}x :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·11 -->
+    <paragraphs xml:id="star-97-prop-97-11">
+        <title>*97·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\overleftrightarrow{R}\text{“}C\text{‘}R = C\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·1} \mathpunct{.} \text{*40·11} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. y \in s\text{‘}\overleftrightarrow{R}\text{“}C\text{‘}R \mathpunct{.} \equiv : (\exists x) \mathpunct{.} yRx \mathpunct{.} \vee \mathpunct{.} (\exists x) \mathpunct{.} y = x \mathpunct{.} x \in C\text{‘}R \mathpunct{.} \vee \mathpunct{.} (\exists x) \mathpunct{.} xRy :</mrow>
+                <mrow>\text{[*33·13·131 . *13·195]} \equiv : y \in \mathrm{D}\text{‘}R \mathpunct{.} \vee \mathpunct{.} y \in C\text{‘}R \mathpunct{.} \vee \mathpunct{.} y \in \convdom\text{‘}R :</mrow>
+                <mrow>\text{[*33·16]} \qquad \equiv : y \in C\text{‘}R :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·111 -->
+    <paragraphs xml:id="star-97-prop-97-111">
+        <title>*97·111</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in C\text{‘}R \mathpunct{.} \equiv \mathpunct{.} x \in \overleftrightarrow{R}\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \exists ! \overleftrightarrow{R}\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·1} \mathpunct{.} \supset \vdash :. x \in \overleftrightarrow{R}\text{‘}x \mathpunct{.} \equiv : xRx \mathpunct{.} \vee \mathpunct{.} x \in C\text{‘}R :</mrow>
+                <mrow>\text{[*33·17]} \qquad \equiv : x \in C\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*97·1} \mathpunct{.} \supset \vdash :. \exists ! \overleftrightarrow{R}\text{‘}x \mathpunct{.} \equiv : (\exists y) : yRx \mathpunct{.} \vee \mathpunct{.} xRy : \vee : (\exists y) \mathpunct{.} x \in C\text{‘}R \mathpunct{.} y = x :</mrow>
+                <mrow>\text{[*33·132 . *13·19]} \quad \equiv : x \in C\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·12 -->
+    <paragraphs xml:id="star-97-prop-97-12">
+        <title>*97·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \Lambda \mathrel{{\sim}{\in}} \overleftrightarrow{R}_*\text{“}C\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·111} \mathpunct{.} \text{*37·63} \mathpunct{.} \supset \vdash : \alpha \in \overleftrightarrow{R}_*\text{“}C\text{‘}R \mathpunct{.} \supset_\alpha \mathpunct{.} \exists ! \alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*24·63} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·13 -->
+    <paragraphs xml:id="star-97-prop-97-13">
+        <title>*97·13</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overrightarrow{R}_*\text{‘}x \cup \overleftarrow{R}_*\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Note.</em> <m>\overleftrightarrow{R}_*</m> is to mean <m>(\overleftrightarrow{R}_*)</m>, not <m>(\overleftrightarrow{R})_*</m>. The latter is unmeaning, since <m>\overleftrightarrow{R}</m> is
+            never a homogeneous relation, and therefore its square and higher powers
+            are unmeaning.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The line [*51·15] ends with a full point after x, as printed. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·12} \mathpunct{.} \supset \vdash : y = x \mathpunct{.} y \in C\text{‘}R \mathpunct{.} \supset \mathpunct{.} yR_*x :</mrow>
+                <mrow>\text{[*51·15]} \quad \supset \vdash \mathpunct{.} \iota\text{‘}x \cap C\text{‘}R \subset \overleftarrow{R}_*\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*90·14]} \quad \supset \vdash \mathpunct{.} \iota\text{‘}x \cap C\text{‘}R_* \subset \overleftarrow{R}_*\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{(*97·01)} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 626 (PDF 678) -->
+    <!-- Original: *97·14 -->
+    <paragraphs xml:id="star-97-prop-97-14">
+        <title>*97·14</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} xR_*y \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overleftrightarrow{R}_*\text{‘}y \qquad \text{[*96·32 . *97·13]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·15 -->
+    <paragraphs xml:id="star-97-prop-97-15">
+        <title>*97·15</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} x \in \overleftrightarrow{R}_*\text{‘}y \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overleftrightarrow{R}_*\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·13} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : xR_*y \mathpunct{.} \vee \mathpunct{.} yR_*x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*97·14} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·16 -->
+    <paragraphs xml:id="star-97-prop-97-16">
+        <title>*97·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{“}C\text{‘}R \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·15} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : x \in \overleftrightarrow{R}_*\text{‘}y \mathpunct{.} x \in \overleftrightarrow{R}_*\text{‘}z \mathpunct{.} \supset_x \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overleftrightarrow{R}_*\text{‘}y \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overleftrightarrow{R}_*\text{‘}z \mathpunct{.}</mrow>
+                <mrow>\text{[*13·171]} \qquad\qquad \supset_x \mathpunct{.} \overleftrightarrow{R}_*\text{‘}y = \overleftrightarrow{R}_*\text{‘}z :</mrow>
+                <mrow>\text{[*10·23]} \qquad \supset : \exists ! \overleftrightarrow{R}_*\text{‘}y \cap \overleftrightarrow{R}_*\text{‘}z \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}y = \overleftrightarrow{R}_*\text{‘}z \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·3} \mathpunct{.} \text{*37·63} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \supset : \alpha, \beta \in \overleftrightarrow{R}_*\text{“}C\text{‘}R \mathpunct{.} \exists ! \alpha \cap \beta \mathpunct{.} \supset_{\alpha, \beta} \mathpunct{.} \alpha = \beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*97·12} \mathpunct{.} \text{*84·132} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·17 -->
+    <paragraphs xml:id="star-97-prop-97-17">
+        <title>*97·17</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overleftrightarrow{R}_{\mathrm{po}}\text{‘}x = \overrightarrow{R}_*\text{‘}x \cup \overleftarrow{R}_{\mathrm{po}}\text{‘}x = \overrightarrow{R}_{\mathrm{po}}\text{‘}x \cup \overleftarrow{R}_*\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·13} \mathpunct{.} \text{*91·54} \mathpunct{.} \supset \vdash \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overrightarrow{R}_{\mathrm{po}}\text{‘}x \cup (\iota\text{‘}x \cap C\text{‘}R) \cup \overleftarrow{R}_{\mathrm{po}}\text{‘}x \tag{1}</mrow>
+                <mrow>\text{[*91·504 . (*97·01)]} \qquad\qquad = \overleftrightarrow{R}_{\mathrm{po}}\text{‘}x \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*91·54} \mathpunct{.} \quad \supset \vdash \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overrightarrow{R}_{\mathrm{po}}\text{‘}x \cup \overleftarrow{R}_*\text{‘}x = \overrightarrow{R}_*\text{‘}x \cup \overleftarrow{R}_{\mathrm{po}}\text{‘}x \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·18 -->
+    <paragraphs xml:id="star-97-prop-97-18">
+        <title>*97·18</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}(R \fieldlim \overleftrightarrow{R}\text{‘}x) = \overleftrightarrow{R}\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck above the C of line (1) is read as no sign. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·41} \mathpunct{.} \supset \vdash \mathpunct{.} C\text{‘}(R \fieldlim \overleftrightarrow{R}\text{‘}x) \subset \overleftrightarrow{R}\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*97·1} \mathpunct{.} \text{*36·13} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. x \in C\text{‘}R \mathpunct{.} y \in \overrightarrow{R}\text{‘}x \cup \overleftarrow{R}\text{‘}x \mathpunct{.} \supset : x \, (R \fieldlim \overleftrightarrow{R}\text{‘}x) \, y \mathpunct{.} \vee \mathpunct{.} y \, (R \fieldlim \overleftrightarrow{R}\text{‘}x) \, x :</mrow>
+                <mrow>\text{[*33·17]} \qquad\qquad \supset : x, y \in C\text{‘}(R \fieldlim \overleftrightarrow{R}\text{‘}x) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*97·1} \mathpunct{.} \quad \supset \vdash : x \in C\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}\text{‘}x \subset C\text{‘}(R \fieldlim \overleftrightarrow{R}\text{‘}x) \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*97·111} \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash : x \mathrel{{\sim}{\in}} C\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}\text{‘}x \subset C\text{‘}(R \fieldlim \overleftrightarrow{R}\text{‘}x) \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·2 -->
+    <paragraphs xml:id="star-97-prop-97-2">
+        <title>*97·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : xBR \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overleftarrow{R}_*\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·104} \mathpunct{.} \text{*97·13} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \iota\text{‘}x \cup \overleftarrow{R}_*\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*93·101} \mathpunct{.} \text{*90·12} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} x \in \overleftarrow{R}_*\text{‘}x \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 627 (PDF 679) -->
+    <!-- Original: *97·21 -->
+    <paragraphs xml:id="star-97-prop-97-21">
+        <title>*97·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{“}s\text{‘}\mathrm{gen}\text{‘}R = \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·14·2} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : xBR \mathpunct{.} xR_*y \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}_*\text{‘}x = \overleftrightarrow{R}_*\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*37·62]} \qquad\qquad\qquad\qquad \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}y \in \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R :</mrow>
+                <mrow>\text{[*93·36]} \qquad\qquad \supset : y \in s\text{‘}\mathrm{gen}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}y \in \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R :</mrow>
+                <mrow>\text{[*37·61]} \qquad\qquad \supset : \overleftrightarrow{R}_*\text{“}s\text{‘}\mathrm{gen}\text{‘}R \subset \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*97·2} \mathpunct{.} \text{*93·22} \mathpunct{.} \supset \vdash \mathpunct{.} \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \subset \overleftrightarrow{R}_*\text{“}s\text{‘}\mathrm{gen}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·22 -->
+    <paragraphs xml:id="star-97-prop-97-22">
+        <title>*97·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \cup \overleftrightarrow{R}_*\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}R = \overleftrightarrow{R}_*\text{“}C\text{‘}R</mrow>
+                <mrow>\text{[*97·21 . *93·37]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·23 -->
+    <paragraphs xml:id="star-97-prop-97-23">
+        <title>*97·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \overleftrightarrow{R}\text{“}C\text{‘}R \in 0 \cup 1 \mathpunct{.} \equiv :. x, y \in C\text{‘}R \mathpunct{.} \supset_{x,y} : x = y \mathpunct{.} \vee \mathpunct{.} xRy \mathpunct{.} \vee \mathpunct{.} yRx</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*52·4} \mathpunct{.} \text{(*54·01)} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash ::. \overleftrightarrow{R}\text{“}C\text{‘}R \in 0 \cup 1 \mathpunct{.} \equiv :: \alpha, \beta \in \overleftrightarrow{R}\text{“}C\text{‘}R \mathpunct{.} \supset_{\alpha, \beta} \mathpunct{.} \alpha = \beta ::</mrow>
+                <mrow>\text{[*37·63]} \qquad \equiv :: x, y \in C\text{‘}R \mathpunct{.} \supset_{x,y} \mathpunct{.} \overleftrightarrow{R}\text{‘}x = \overleftrightarrow{R}\text{‘}y ::</mrow>
+                <mrow>\text{[*97·1]} \qquad \equiv :: x, y \in C\text{‘}R \mathpunct{.} \supset_{x,y} :. zRx \mathpunct{.} \vee \mathpunct{.} x \in C\text{‘}R \mathpunct{.} z = x \mathpunct{.} \vee \mathpunct{.} xRz \mathpunct{.} \equiv_z :</mrow>
+                <mrow>\qquad\qquad\qquad\qquad zRy \mathpunct{.} \vee \mathpunct{.} y \in C\text{‘}R \mathpunct{.} z = y \mathpunct{.} \vee \mathpunct{.} yRz :.</mrow>
+                <mrow>\text{[*4·71]} \qquad \equiv :: x, y \in C\text{‘}R \mathpunct{.} \supset_{x,y} :. zRx \mathpunct{.} \vee \mathpunct{.} z = x \mathpunct{.} \vee \mathpunct{.} xRz : \equiv_z :</mrow>
+                <mrow>\qquad\qquad\qquad\qquad zRy \mathpunct{.} \vee \mathpunct{.} z = y \mathpunct{.} \vee \mathpunct{.} yRz :. \tag{1}</mrow>
+                <mrow>\text{[*10·1]} \qquad \supset :: x, y \in C\text{‘}R \mathpunct{.} \supset_{x,y} :. xRx \mathpunct{.} \vee \mathpunct{.} x = x \mathpunct{.} \vee \mathpunct{.} xRx : \equiv :</mrow>
+                <mrow>\qquad\qquad\qquad\qquad xRy \mathpunct{.} \vee \mathpunct{.} x = y \mathpunct{.} \vee \mathpunct{.} yRx :.</mrow>
+                <mrow>\text{[*13·15]} \qquad\qquad\qquad \supset_{x,y} :. xRy \mathpunct{.} \vee \mathpunct{.} x = y \mathpunct{.} \vee \mathpunct{.} yRx \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \supset \vdash :: x, y \in C\text{‘}R : z \in C\text{‘}R :. x, y \in C\text{‘}R \mathpunct{.} \supset_{x,y} : xRy \mathpunct{.} \vee \mathpunct{.} x = y \mathpunct{.} \vee \mathpunct{.} yRx :. \supset :.</mrow>
+                <mrow>\qquad\qquad xRz \mathpunct{.} \vee \mathpunct{.} x = z \mathpunct{.} \vee \mathpunct{.} zRx : yRz \mathpunct{.} \vee \mathpunct{.} y = z \mathpunct{.} \vee \mathpunct{.} zRy :.</mrow>
+                <mrow>\text{[*5·1]} \qquad \supset :. xRz \mathpunct{.} \vee \mathpunct{.} x = z \mathpunct{.} \vee \mathpunct{.} zRx : \equiv : yRz \mathpunct{.} \vee \mathpunct{.} y = z \mathpunct{.} \vee \mathpunct{.} zRy \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*33·132} \mathpunct{.} \text{Transp} \mathpunct{.} \text{*13·14} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :: x, y \in C\text{‘}R : z \mathrel{{\sim}{\in}} C\text{‘}R : \supset :. {\sim}(xRz \mathpunct{.} \vee \mathpunct{.} zRx) \mathpunct{.} x \neq z : {\sim}(yRz \mathpunct{.} \vee \mathpunct{.} zRy) \mathpunct{.} y \neq z :.</mrow>
+                <mrow>\text{[*5·21]} \qquad\qquad \supset :. xRz \mathpunct{.} \vee \mathpunct{.} x = z \mathpunct{.} \vee \mathpunct{.} zRx : \equiv :</mrow>
+                <mrow>\qquad\qquad\qquad\qquad yRz \mathpunct{.} \vee \mathpunct{.} y = z \mathpunct{.} \vee \mathpunct{.} zRy \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash ::. x, y \in C\text{‘}R \mathpunct{.} \supset_{x,y} : xRy \mathpunct{.} \vee \mathpunct{.} x = y \mathpunct{.} \vee \mathpunct{.} yRx :. \supset ::</mrow>
+                <mrow>\quad x, y \in C\text{‘}R \mathpunct{.} \supset_{x,y} :. xRz \mathpunct{.} \vee \mathpunct{.} x = z \mathpunct{.} \vee \mathpunct{.} zRx : \equiv_z : yRz \mathpunct{.} \vee \mathpunct{.} y = z \mathpunct{.} \vee \mathpunct{.} zRy \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (5) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·231 -->
+    <paragraphs xml:id="star-97-prop-97-231">
+        <title>*97·231</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \overleftrightarrow{R}\text{“}C\text{‘}R \in 0 \cup 1 \mathpunct{.} \equiv : x \in C\text{‘}R \mathpunct{.} \supset_x \mathpunct{.} C\text{‘}R = \overrightarrow{R}\text{‘}x \cup \iota\text{‘}x \cup \overleftarrow{R}\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·23} \mathpunct{.} \text{*32·18·181} \mathpunct{.} \text{*51·15} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \overleftrightarrow{R}\text{“}C\text{‘}R \in 0 \cup 1 \mathpunct{.} \equiv : x \in C\text{‘}R \mathpunct{.} \supset \mathpunct{.} C\text{‘}R \subset \overrightarrow{R}\text{‘}x \cup \iota\text{‘}x \cup \overleftarrow{R}\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*33·152} \mathpunct{.} \text{*51·2} \mathpunct{.} \supset \vdash : x \in C\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{‘}x \cup \iota\text{‘}x \cup \overleftarrow{R}\text{‘}x \subset C\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 628 (PDF 680) -->
+    <!-- Original: *97·24 -->
+    <paragraphs xml:id="star-97-prop-97-24">
+        <title>*97·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \overleftrightarrow{R}_*\text{“}C\text{‘}R \in 0 \cup 1 \mathpunct{.} \equiv : x \in C\text{‘}R \mathpunct{.} \supset_x \mathpunct{.} C\text{‘}R = \overrightarrow{R}_*\text{‘}x \cup \overleftarrow{R}_*\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In (2) the page shows a speck above the dot after the second implication sign, read as a single dot. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·231} \mathpunct{.} \text{*90·14} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \overleftrightarrow{R}_*\text{“}C\text{‘}R \in 0 \cup 1 \mathpunct{.} \equiv : x \in C\text{‘}R \mathpunct{.} \supset_x \mathpunct{.} C\text{‘}R = \overrightarrow{R}_*\text{‘}x \cup \iota\text{‘}x \cup \overleftarrow{R}_*\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·12} \mathpunct{.} \qquad \supset \vdash : x \in C\text{‘}R \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \subset \overrightarrow{R}_*\text{‘}x \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*22·62} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·241 -->
+    <paragraphs xml:id="star-97-prop-97-241">
+        <title>*97·241</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \overleftrightarrow{R}_*\text{“}C\text{‘}R \in 0 \cup 1 \mathpunct{.} \equiv :. x, y \in C\text{‘}R \mathpunct{.} \supset_{x,y} : xR_*y \mathpunct{.} \vee \mathpunct{.} yR_*x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·24} \mathpunct{.} \text{*32·18·181} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash ::. \overleftrightarrow{R}_*\text{“}C\text{‘}R \in 0 \cup 1 \mathpunct{.} \equiv :: x \in C\text{‘}R \mathpunct{.} \supset_x :. y \in C\text{‘}R \mathpunct{.} \equiv_y : xR_*y \mathpunct{.} \vee \mathpunct{.} yR_*x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·13} \mathpunct{.} \supset \vdash :. xR_*y \mathpunct{.} \vee \mathpunct{.} yR_*x : \supset \mathpunct{.} y \in C\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*4·73} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·242 -->
+    <paragraphs xml:id="star-97-prop-97-242">
+        <title>*97·242</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \overleftrightarrow{R}_*\text{“}C\text{‘}R \in 0 \cup 1 \mathpunct{.} \equiv :. x, y \in C\text{‘}R \mathpunct{.} \supset_{x,y} : x = y \mathpunct{.} \vee \mathpunct{.} xR_{\mathrm{po}}y \mathpunct{.} \vee \mathpunct{.} yR_{\mathrm{po}}x :.</mrow>
+                <mrow>\qquad\qquad\qquad\qquad \equiv :. \overleftrightarrow{R}_{\mathrm{po}}\text{“}C\text{‘}R \in 0 \cup 1</mrow>
+                <mrow>\text{[*91·542 . *97·23 . *91·504]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: unnumbered paragraphs between *97·242 and *97·3 -->
+        <p xml:id="star-97-remaining-propositions">
+            The remaining propositions of this number (except <xref ref="star-97-prop-97-5" text="custom">*97·5</xref> ff.) are concerned
+            with proving that, under certain hypotheses,
+            <md>
+                <mrow>\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\mathrm{gen}\text{‘}R, \quad \textit{i.e.}\ \overleftrightarrow{R}_*\text{“}s\text{‘}\mathrm{gen}\text{‘}R \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\mathrm{gen}\text{‘}R,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R.</mrow>
+            </md>
+        </p>
+        <p>
+            These propositions have the merit of proving the existence of selections
+            in the cases to which they apply.
+        </p>
+    <!-- Original: *97·3 -->
+    <paragraphs xml:id="star-97-prop-97-3">
+        <title>*97·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overleftarrow{R}_* \upharpoonright \overrightarrow{B}\text{‘}R \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*90·12} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. x, y \in \overrightarrow{B}\text{‘}R \mathpunct{.} \overleftarrow{R}_*\text{‘}x = \overleftarrow{R}_*\text{‘}y \mathpunct{.} \supset : y \in \overleftarrow{R}_*\text{‘}x :</mrow>
+                <mrow>\text{[*91·54]} \qquad\qquad\qquad \supset : y = x \mathpunct{.} \vee \mathpunct{.} xR_{\mathrm{po}}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·504} \mathpunct{.} \quad \supset \vdash : xR_{\mathrm{po}}y \mathpunct{.} \supset \mathpunct{.} y \in \convdom\text{‘}R :</mrow>
+                <mrow>\text{[Transp . *93·101]} \supset \vdash : y \in \overrightarrow{B}\text{‘}R \mathpunct{.} \supset \mathpunct{.} {\sim}(xR_{\mathrm{po}}y) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \quad \supset \vdash : x, y \in \overrightarrow{B}\text{‘}R \mathpunct{.} \overleftarrow{R}_*\text{‘}x = \overleftarrow{R}_*\text{‘}y \mathpunct{.} \supset \mathpunct{.} x = y \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*71·55} \mathpunct{.} \text{*72·12} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·301 -->
+    <paragraphs xml:id="star-97-prop-97-301">
+        <title>*97·301</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} I \upharpoonright \overrightarrow{B}\text{‘}R \in (\breve{R}_*)_\Delta\text{‘}\overrightarrow{B}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*72·17} \mathpunct{.} \quad \supset \vdash \mathpunct{.} I \upharpoonright \overrightarrow{B}\text{‘}R \in 1 \rightarrow \mathrm{Cls} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·15} \mathpunct{.} \quad \supset \vdash \mathpunct{.} I \upharpoonright \overrightarrow{B}\text{‘}R \mathrel{\dot\subset} \breve{R}_* \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*50·5·52} \mathpunct{.} \supset \vdash \mathpunct{.} \convdom\text{‘}I \upharpoonright \overrightarrow{B}\text{‘}R = \overrightarrow{B}\text{‘}R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 629 (PDF 681) -->
+    <!-- Original: *97·31 -->
+    <paragraphs xml:id="star-97-prop-97-31">
+        <title>*97·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (\overrightarrow{B}\text{‘}R) \upharpoonleft \mathrm{Cnv}\text{‘}\overleftarrow{R}_* \in \in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.} \mathrm{D}\text{‘}\{(\overrightarrow{B}\text{‘}R) \upharpoonleft \mathrm{Cnv}\text{‘}\overleftarrow{R}_*\} = \overrightarrow{B}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·3} \mathpunct{.} \text{*85·13} \frac{\breve{R}_*}{Q} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : S \in (\breve{R}_*)_\Delta\text{‘}\overrightarrow{B}\text{‘}R \mathpunct{.} \supset \mathpunct{.} S \,|\, \mathrm{Cnv}\text{‘}\overleftarrow{R}_* \in \in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*97·301} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} I \upharpoonright \overrightarrow{B}\text{‘}R \,|\, \mathrm{Cnv}\text{‘}\overleftarrow{R}_* \in \in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*50·61]} \qquad\qquad\qquad \supset \vdash \mathpunct{.} (\overrightarrow{B}\text{‘}R) \upharpoonleft \mathrm{Cnv}\text{‘}\overleftarrow{R}_* \in \in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·62} \mathpunct{.} \text{*33·431} \mathpunct{.} \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}\{(\overrightarrow{B}\text{‘}R) \upharpoonleft \mathrm{Cnv}\text{‘}\overleftarrow{R}_*\} = \overrightarrow{B}\text{‘}R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·32 -->
+    <paragraphs xml:id="star-97-prop-97-32">
+        <title>*97·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{B}\text{‘}R \in \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \qquad \text{[*97·31]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·33 -->
+    <paragraphs xml:id="star-97-prop-97-33">
+        <title>*97·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \alpha \subset s\text{‘}\overleftrightarrow{R}_*\text{“}\beta \mathpunct{.} \beta \subset s\text{‘}\overleftrightarrow{R}_*\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{“}\alpha = \overleftrightarrow{R}_*\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·15} \mathpunct{.} \text{Fact} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : y \in \beta \mathpunct{.} x \in \overleftrightarrow{R}_*\text{‘}y \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}y = \overleftrightarrow{R}_*\text{‘}x \mathpunct{.} y \in \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*37·62]} \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x \in \overleftrightarrow{R}_*\text{“}\beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·21·23} \mathpunct{.} \text{*40·4} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : x \in s\text{‘}\overleftrightarrow{R}_*\text{“}\beta \mathpunct{.} \supset_x \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x \in \overleftrightarrow{R}_*\text{“}\beta :</mrow>
+                <mrow>\text{[Hp . Syll]} \qquad\qquad\qquad\qquad \supset : x \in \alpha \mathpunct{.} \supset_x \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x \in \overleftrightarrow{R}_*\text{“}\beta :</mrow>
+                <mrow>\text{[*37·61]} \qquad\qquad\qquad\qquad \supset : \overleftrightarrow{R}_*\text{“}\alpha \subset \overleftrightarrow{R}_*\text{“}\beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*40·4} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : y \in \beta \mathpunct{.} \supset \mathpunct{.} (\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} y \in \overleftrightarrow{R}_*\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*97·15]} \qquad\qquad\qquad \supset \mathpunct{.} (\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overleftrightarrow{R}_*\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*37·62]} \qquad\qquad\qquad \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}y \in \overleftrightarrow{R}_*\text{“}\alpha \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*37·61} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{“}\beta \subset \overleftrightarrow{R}_*\text{“}\alpha \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·34 -->
+    <paragraphs xml:id="star-97-prop-97-34">
+        <title>*97·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \beta \in \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftrightarrow{R}_*\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{“}\alpha = \overleftrightarrow{R}_*\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*83·6·62} \mathpunct{.} \qquad\quad \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : x \in \alpha \mathpunct{.} \supset_x \mathpunct{.} \exists ! \beta \cap \overleftrightarrow{R}_*\text{‘}x : \beta \subset s\text{‘}\overleftrightarrow{R}_*\text{“}\alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*40·4} \mathpunct{.} \text{*97·101} \mathpunct{.} \supset \vdash :. x \in \alpha \mathpunct{.} \supset_x \mathpunct{.} \exists ! \beta \cap \overleftrightarrow{R}_*\text{‘}x : \equiv \mathpunct{.} \alpha \subset s\text{‘}\overleftrightarrow{R}_*\text{“}\beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*97·33} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·341 -->
+    <paragraphs xml:id="star-97-prop-97-341">
+        <title>*97·341</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \beta \in \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{“}\beta = \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R</mrow>
+                <mrow>\left[\text{*97·34} \frac{\overrightarrow{B}\text{‘}R}{\alpha} \mathpunct{.} \text{*97·2}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·35 -->
+    <paragraphs xml:id="star-97-prop-97-35">
+        <title>*97·35</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{‘}T \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad \mathrm{Cnv}\text{‘}\{(\overleftarrow{R}_* \upharpoonright \overrightarrow{B}\text{‘}R) \,|\, T\} \in \in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.} \convdom\text{‘}\{(\overleftarrow{R}_* \upharpoonright \overrightarrow{B}\text{‘}R) \,|\, T\} = \breve{T}\text{“}\overrightarrow{B}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·3} \mathpunct{.} \text{*92·101} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \mathrm{Cnv}\text{‘}\{(\overleftarrow{R}_* \upharpoonright \overrightarrow{B}\text{‘}R) \,|\, T\} \in 1 \rightarrow \mathrm{Cls} \tag{1}</mrow>
+                <!-- page 630 (PDF 682) -->
+                <mrow>\vdash \mathpunct{.} \text{*35·101} \mathpunct{.} \text{*30·4} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : \alpha \, \{(\overleftarrow{R}_* \upharpoonright \overrightarrow{B}\text{‘}R) \,|\, T\} \, y \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} x \in \overrightarrow{B}\text{‘}R \mathpunct{.} \alpha = \overleftarrow{R}_*\text{‘}x \mathpunct{.} xTy \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·58} \mathpunct{.} \qquad\qquad \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : xTy \mathpunct{.} \supset \mathpunct{.} y \in \overleftarrow{R}_*\text{‘}x :</mrow>
+                <mrow>\text{[*13·12]} \qquad\qquad\qquad\qquad \supset : \alpha = \overleftarrow{R}_*\text{‘}x \mathpunct{.} xTy \mathpunct{.} \supset \mathpunct{.} y \in \alpha \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \qquad\quad \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \alpha \, \{(\overleftarrow{R}_* \upharpoonright \overrightarrow{B}\text{‘}R) \,|\, T\} \, y \mathpunct{.} \supset_{\alpha, y} \mathpunct{.} y \in \alpha :</mrow>
+                <mrow>\text{[*23·1 . *31·131]} \qquad\qquad \supset : \mathrm{Cnv}\text{‘}\{(\overleftarrow{R}_* \upharpoonright \overrightarrow{B}\text{‘}R) \,|\, T\} \mathrel{\dot\subset} \in \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·321} \mathpunct{.} \text{*35·65} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}\{(\overleftarrow{R}_* \upharpoonright \overrightarrow{B}\text{‘}R) \,|\, T\} = \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \mathrm{Cnv}\text{‘}\{(\overleftarrow{R}_* \upharpoonright \overrightarrow{B}\text{‘}R) \,|\, T\} \in \in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·65} \mathpunct{.} \qquad\qquad \supset \vdash \mathpunct{.} \convdom\text{‘}(\overleftarrow{R}_* \upharpoonright \overrightarrow{B}\text{‘}R) = \overrightarrow{B}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*37·32]} \qquad\qquad\qquad\quad \supset \vdash \mathpunct{.} \convdom\text{‘}\{(\overleftarrow{R}_* \upharpoonright \overrightarrow{B}\text{‘}R) \,|\, T\} = \breve{T}\text{“}\overrightarrow{B}\text{‘}R \tag{7}</mrow>
+                <mrow>\vdash \mathpunct{.} (6) \mathpunct{.} (7) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·36 -->
+    <paragraphs xml:id="star-97-prop-97-36">
+        <title>*97·36</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{‘}T \mathpunct{.} \supset \mathpunct{.} \breve{T}\text{“}\overrightarrow{B}\text{‘}R \in \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R</mrow>
+                <mrow>\text{[*97·35]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·37 -->
+    <paragraphs xml:id="star-97-prop-97-37">
+        <title>*97·37</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{gen}\text{‘}R \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*92·14} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{‘}T \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*93·32} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \alpha \in \mathrm{gen}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \alpha = \breve{T}\text{“}\overrightarrow{B}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*97·36} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·38 -->
+    <paragraphs xml:id="star-97-prop-97-38">
+        <title>*97·38</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\mathrm{gen}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·36} \mathpunct{.} \text{*40·52} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} s\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R = s\text{‘}\mathrm{gen}\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*84·43} \mathpunct{.} \text{*97·37} \mathpunct{.} \text{*93·25} \mathpunct{.} \text{*97·16·21} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·4 -->
+    <paragraphs xml:id="star-97-prop-97-4">
+        <title>*97·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : S \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \breve{S}\text{“}\overrightarrow{B}\text{‘}\breve{R} = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·31} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} S = R \,|\, T \mathpunct{.}</mrow>
+                <mrow>\text{[*37·341]} \qquad\qquad\qquad \supset \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}R \mathpunct{.} \breve{S}\text{“}\overrightarrow{B}\text{‘}\breve{R} = \breve{T}\text{“}\breve{R}\text{“}\overrightarrow{B}\text{‘}\breve{R}</mrow>
+                <mrow>\text{[*37·261·29 . *93·101]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*10·35]} \qquad\qquad\qquad \supset \mathpunct{.} \breve{S}\text{“}\overrightarrow{B}\text{‘}\breve{R} = \Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·401 -->
+    <paragraphs xml:id="star-97-prop-97-401">
+        <title>*97·401</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x \in \mathrm{D}\text{‘}R : S \in \mathrm{Pot}\text{‘}R \mathpunct{.} xSy \mathpunct{.} \supset_{S, y} \mathpunct{.} y \in \mathrm{D}\text{‘}R : \supset : S \in \mathrm{Pot}\text{‘}R \mathpunct{.} \supset_S \mathpunct{.} x \in \mathrm{D}\text{‘}S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·13} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : S \in \mathrm{Pot}\text{‘}R \mathpunct{.} xSy \mathpunct{.} \supset_{S, y} \mathpunct{.} (\exists z) \mathpunct{.} yRz \mathpunct{.} xSy \mathpunct{.}</mrow>
+                <mrow>\text{[*34·1 . *33·13]} \qquad\qquad\qquad\qquad\qquad\qquad \supset_{S, y} \mathpunct{.} x \in \mathrm{D}\text{‘}(S \,|\, R) :</mrow>
+                <mrow>\text{[*10·28 . *33·13]} \qquad \supset : S \in \mathrm{Pot}\text{‘}R \mathpunct{.} x \in \mathrm{D}\text{‘}S \mathpunct{.} \supset_S \mathpunct{.} x \in \mathrm{D}\text{‘}(S \,|\, R) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*91·373} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 631 (PDF 683) -->
+    <!-- Original: *97·402 -->
+    <paragraphs xml:id="star-97-prop-97-402">
+        <title>*97·402</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} x \in \mathrm{D}\text{‘}R : (\exists S) \mathpunct{.} S \in \mathrm{Pot}\text{‘}R \mathpunct{.} x \mathrel{{\sim}{\in}} \mathrm{D}\text{‘}S : \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad (\exists S) \mathpunct{.} S \in \mathrm{Pot}\text{‘}R \mathpunct{.} \breve{S}\text{‘}x \in \overrightarrow{B}\text{‘}\breve{R}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·401} \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (\exists S, y) \mathpunct{.} S \in \mathrm{Pot}\text{‘}R \mathpunct{.} xSy \mathpunct{.} y \mathrel{{\sim}{\in}} \mathrm{D}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*91·271 . *33·14 . *93·101]} \quad \supset \mathpunct{.} (\exists S, y) \mathpunct{.} S \in \mathrm{Pot}\text{‘}R \mathpunct{.} xSy \mathpunct{.} y \in \overrightarrow{B}\text{‘}\breve{R} \mathpunct{.}</mrow>
+                <mrow>\text{[*71·321]} \qquad\qquad\qquad\qquad \supset \mathpunct{.} (\exists S) \mathpunct{.} S \in \mathrm{Pot}\text{‘}R \mathpunct{.} \breve{S}\text{‘}x \in \overrightarrow{B}\text{‘}\breve{R} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·403 -->
+    <paragraphs xml:id="star-97-prop-97-403">
+        <title>*97·403</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} x \in \overrightarrow{B}\text{‘}R \mathpunct{.} T \in \mathrm{Pot}\text{‘}R \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} = \breve{T}\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad (\exists S) \mathpunct{.} S \in \mathrm{Pot}\text{‘}R \mathpunct{.} x \mathrel{{\sim}{\in}} \mathrm{D}\text{‘}S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*92·131} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : xTy \mathpunct{.} xTz \mathpunct{.} zRw \mathpunct{.} \supset \mathpunct{.} yRw \mathpunct{.}</mrow>
+                <mrow>\text{[*33·14]} \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} y \mathrel{{\sim}{\in}} \overrightarrow{B}\text{‘}\breve{R} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·3·35} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :: \mathrm{Hp} \mathpunct{.} \supset :. xTy : (\exists z, w) \mathpunct{.} xTz \mathpunct{.} zRw : \supset \mathpunct{.} y \mathrel{{\sim}{\in}} \overrightarrow{B}\text{‘}\breve{R} :.</mrow>
+                <mrow>\text{[*34·1 . *33·13]} \supset :. xTy \mathpunct{.} x \in \mathrm{D}\text{‘}(T \,|\, R) \mathpunct{.} \supset \mathpunct{.} y \mathrel{{\sim}{\in}} \overrightarrow{B}\text{‘}\breve{R} :.</mrow>
+                <mrow>\text{[Transp]} \qquad \supset :. xTy \mathpunct{.} y \in \overrightarrow{B}\text{‘}\breve{R} \mathpunct{.} \supset \mathpunct{.} x \mathrel{{\sim}{\in}} \mathrm{D}\text{‘}(T \,|\, R) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·24} \mathpunct{.} \quad \supset \vdash : \mathrm{Hp} \mathpunct{.} x \mathrel{{\sim}{\in}} \mathrm{D}\text{‘}T \mathpunct{.} \supset \mathpunct{.} (\exists S) \mathpunct{.} S \in \mathrm{Pot}\text{‘}R \mathpunct{.} x \mathrel{{\sim}{\in}} \mathrm{D}\text{‘}S \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·105} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} xTy \mathpunct{.} \supset \mathpunct{.} y \in \overrightarrow{B}\text{‘}\breve{R} \mathpunct{.}</mrow>
+                <mrow>\text{[(2)]} \qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} x \mathrel{{\sim}{\in}} \mathrm{D}\text{‘}(T \,|\, R) \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} \text{*10·11·23·35} \mathpunct{.} \text{*33·13} \mathpunct{.} \supset</mrow>
+                <mrow>\qquad\qquad\qquad \vdash : \mathrm{Hp} \mathpunct{.} x \in \mathrm{D}\text{‘}T \mathpunct{.} \supset \mathpunct{.} x \mathrel{{\sim}{\in}} \mathrm{D}\text{‘}(T \,|\, R) \mathpunct{.}</mrow>
+                <mrow>\text{[*91·282]} \qquad\qquad\qquad\qquad \supset \mathpunct{.} (\exists S) \mathpunct{.} S \in \mathrm{Pot}\text{‘}R \mathpunct{.} x \mathrel{{\sim}{\in}} \mathrm{D}\text{‘}S \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (5) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·41 -->
+    <paragraphs xml:id="star-97-prop-97-41">
+        <title>*97·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} x \in \overrightarrow{B}\text{‘}R \mathpunct{.} T \in \mathrm{Pot}\text{‘}R \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} = \breve{T}\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad (\exists S) \mathpunct{.} S \in \mathrm{Pot}\text{‘}R \mathpunct{.} \breve{S}\text{‘}x \in \overrightarrow{B}\text{‘}\breve{R}</mrow>
+                <mrow>\text{[*97·402·403]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·42 -->
+    <paragraphs xml:id="star-97-prop-97-42">
+        <title>*97·42</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} x \in \overrightarrow{B}\text{‘}R \mathpunct{.} S, T \in \mathrm{Pot}\text{‘}R \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} = \breve{T}\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.} \breve{S}\text{‘}x \in \overrightarrow{B}\text{‘}\breve{R} \mathpunct{.} \supset \mathpunct{.} S = T</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·6} \mathpunct{.} \qquad \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (\exists y) \mathpunct{.} y \in \overrightarrow{B}\text{‘}R \mathpunct{.} \breve{S}\text{‘}x = \breve{T}\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·62} \mathpunct{.} (1) \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \breve{S}\text{‘}x \in \breve{S}\text{“}\overrightarrow{B}\text{‘}R \cap \breve{T}\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*93·3]} \qquad\qquad\qquad\qquad \supset \mathpunct{.} \breve{S}\text{‘}x \in \overrightarrow{\mathrm{min}}_R\text{‘}\convdom\text{‘}S \cap \overrightarrow{\mathrm{min}}_R\text{‘}\convdom\text{‘}T \mathpunct{.}</mrow>
+                <mrow>\text{[*93·24 . Transp]} \qquad\quad \supset \mathpunct{.} S = T : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·43 -->
+    <paragraphs xml:id="star-97-prop-97-43">
+        <title>*97·43</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} T \in \mathrm{Pot}\text{‘}R \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} = \breve{T}\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{‘}T</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·42} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} x \in \overrightarrow{B}\text{‘}R \mathpunct{.} \supset : S \in \mathrm{Pot}\text{‘}R \mathpunct{.} \breve{S}\text{‘}x \in \overrightarrow{B}\text{‘}\breve{R} \mathpunct{.} \supset \mathpunct{.} \breve{T}\text{‘}x \in \overrightarrow{B}\text{‘}\breve{R} :</mrow>
+                <mrow>\text{[*10·11·21·23]} \quad \supset : (\exists S) \mathpunct{.} S \in \mathrm{Pot}\text{‘}R \mathpunct{.} \breve{S}\text{‘}x \in \overrightarrow{B}\text{‘}\breve{R} \mathpunct{.} \supset \mathpunct{.} \breve{T}\text{‘}x \in \overrightarrow{B}\text{‘}\breve{R} :</mrow>
+                <mrow>\text{[*97·41]} \qquad\quad \supset : \breve{T}\text{‘}x \in \overrightarrow{B}\text{‘}\breve{R} :</mrow>
+                <mrow>\text{[*14·21]} \qquad\quad \supset : \mathrm{E} ! \breve{T}\text{‘}x :</mrow>
+                <mrow>\text{[*33·44]} \qquad\quad \supset : x \in \mathrm{D}\text{‘}T :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 632 (PDF 684) -->
+    <!-- Original: *97·44 -->
+    <!-- In *97·44 the page prints \breve{S}\text{“}\overrightarrow{B}\text{‘}R, the last R without a breve, -->
+    <!-- in the hypothesis and in the line from *97·4 (which itself has \overrightarrow{B}\text{‘}\breve{R}); kept as printed. -->
+    <paragraphs xml:id="star-97-prop-97-44">
+        <title>*97·44</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} S, T \in \mathrm{Pot}\text{‘}R \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} = \breve{T}\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.} \exists ! \breve{S}\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{‘}S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·45} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : (\exists U) : U \in \mathrm{Potid}\text{‘}R : S = U \,|\, T \mathpunct{.} \vee \mathpunct{.} T = U \,|\, S \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*97·4} \mathpunct{.} \quad \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : U \in \mathrm{Pot}\text{‘}R \mathpunct{.} S = U \,|\, T \mathpunct{.} \supset \mathpunct{.} \breve{S}\text{“}\overrightarrow{B}\text{‘}R = \Lambda :</mrow>
+                <mrow>\text{[*91·23]} \qquad\qquad\qquad \supset : U \in \mathrm{Potid}\text{‘}R \mathpunct{.} S = U \,|\, T \mathpunct{.} \exists ! \breve{S}\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.} \supset \mathpunct{.} U = I \upharpoonright C\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*50·63 . *91·271]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} S = T \mathpunct{.}</mrow>
+                <mrow>\text{[*97·43]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{‘}S \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·34} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : U \in \mathrm{Potid}\text{‘}R \mathpunct{.} T = U \,|\, S \mathpunct{.} \supset \mathpunct{.} T = S \,|\, U \mathpunct{.}</mrow>
+                <mrow>\text{[*34·36]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \mathrm{D}\text{‘}T \subset \mathrm{D}\text{‘}S \mathpunct{.}</mrow>
+                <mrow>\text{[*97·43]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{‘}S \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·45 -->
+    <paragraphs xml:id="star-97-prop-97-45">
+        <title>*97·45</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} \in \mathrm{gen}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·44} \mathpunct{.} \text{*10·11·23·35} \mathpunct{.} \text{*93·32} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} \in \mathrm{gen}\text{‘}R \mathpunct{.} S \in \mathrm{Pot}\text{‘}R \mathpunct{.} \exists ! \breve{S}\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{‘}S \mathpunct{.}</mrow>
+                <mrow>\text{[*97·36]} \qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \breve{S}\text{“}\overrightarrow{B}\text{‘}R \in \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*13·12} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} \in \mathrm{gen}\text{‘}R \mathpunct{.} S \in \mathrm{Pot}\text{‘}R \mathpunct{.} \alpha = \breve{S}\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.} \exists ! \alpha \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \alpha \in \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·23·35} \mathpunct{.} \text{*93·32} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} \in \mathrm{gen}\text{‘}R \mathpunct{.} \alpha \in \mathrm{gen}\text{‘}R \mathpunct{.} \exists ! \alpha \mathpunct{.} \supset \mathpunct{.} \alpha \in \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*53·52} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·46 -->
+    <paragraphs xml:id="star-97-prop-97-46">
+        <title>*97·46</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} \in \mathrm{gen}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{“}\in_\Delta\text{‘}(\mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·36} \mathpunct{.} \text{*40·52} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} s\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R = s\text{‘}\mathrm{gen}\text{‘}R</mrow>
+                <mrow>\text{[*53·18]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = s\text{‘}(\mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*84·43} \mathpunct{.} \text{*97·45·16·21} \mathpunct{.} \text{*93·25} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·47 -->
+    <paragraphs xml:id="star-97-prop-97-47">
+        <title>*97·47</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} \in \mathrm{gen}\text{‘}R \cup \iota\text{‘}\Lambda \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad \mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.} \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{“}\in_\Delta\text{‘}(\mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·32} \mathpunct{.} \supset \vdash : \overrightarrow{B}\text{‘}R = \Lambda \mathpunct{.} \supset \mathpunct{.} \mathrm{gen}\text{‘}R = \iota\text{‘}\Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*37·29} \mathpunct{.} \supset \vdash : \overrightarrow{B}\text{‘}R = \Lambda \mathpunct{.} \supset \mathpunct{.} \mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda = \Lambda \mathpunct{.} \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*24·12]} \qquad\qquad\qquad\qquad \supset \mathpunct{.} \mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad\qquad\qquad \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{“}\in_\Delta\text{‘}(\mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda) \tag{2}</mrow>
+                <!-- page 633 (PDF 685) -->
+                <mrow>\vdash \mathpunct{.} \text{*24·3} \mathpunct{.} \text{Fact} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \exists ! \overrightarrow{B}\text{‘}R \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} = \Lambda \mathpunct{.} \supset \mathpunct{.} R \in 1 \rightarrow 1 \mathpunct{.} \exists ! \overrightarrow{B}\text{‘}R \mathpunct{.} \convdom\text{‘}R \subset \mathrm{D}\text{‘}R \mathpunct{.} \tag{3}</mrow>
+                <mrow>\text{[*93·41]} \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \Lambda \mathrel{{\sim}{\in}} \mathrm{gen}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*51·222]} \qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda = \mathrm{gen}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[(3) . *97·37·38]} \qquad\qquad\qquad\quad \supset \mathpunct{.} \mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad\qquad\qquad\qquad \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{“}\in_\Delta\text{‘}(\mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda) \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (4) \mathpunct{.} \supset \vdash : R \in 1 \rightarrow 1 \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} = \Lambda \mathpunct{.} \supset \mathpunct{.} \mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad\qquad\qquad\qquad \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{“}\in_\Delta\text{‘}(\mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda) \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*97·45·46} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} \in \mathrm{gen}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad\qquad\qquad\qquad \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{“}\in_\Delta\text{‘}(\mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda) \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (5) \mathpunct{.} (6) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·5 -->
+    <paragraphs xml:id="star-97-prop-97-5">
+        <title>*97·5</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} xR_{\mathrm{po}}x \mathpunct{.} xR_{\mathrm{po}}y \mathpunct{.} \supset \mathpunct{.} yR_{\mathrm{po}}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*92·111} \mathpunct{.} \qquad \supset \vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} xR_{\mathrm{po}}x \mathpunct{.} xRy \mathpunct{.} \supset : yR_*x :</mrow>
+                <mrow>\text{[*91·54]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset : y = x \mathpunct{.} \vee \mathpunct{.} yR_{\mathrm{po}}x :</mrow>
+                <mrow>\text{[Hp]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset : yR_{\mathrm{po}}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \text{*34·1} \mathpunct{.} \supset \vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} xR_{\mathrm{po}}x \mathpunct{.} P \in \mathrm{Pot}\text{‘}R :</mrow>
+                <mrow>\qquad\qquad\qquad\qquad xPy \mathpunct{.} \supset_y \mathpunct{.} yR_{\mathrm{po}}x : xP \,|\, Rz : \supset : (\exists y) \mathpunct{.} yR_{\mathrm{po}}x \mathpunct{.} yRz :</mrow>
+                <mrow>\text{[*92·111]} \qquad\qquad \supset : zR_*x :</mrow>
+                <mrow>\text{[*91·54]} \qquad\qquad \supset : z = x \mathpunct{.} \vee \mathpunct{.} zR_{\mathrm{po}}x :</mrow>
+                <mrow>\text{[Hp]} \qquad\qquad\quad \supset : zR_{\mathrm{po}}x \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·171} \mathpunct{.} \supset \vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} xR_{\mathrm{po}}x \mathpunct{.} P \in \mathrm{Pot}\text{‘}R \mathpunct{.} xPy \mathpunct{.} \supset \mathpunct{.} yR_{\mathrm{po}}x :</mrow>
+                <mrow>\text{[(*91·05)]} \qquad\qquad \supset \vdash : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} xR_{\mathrm{po}}x \mathpunct{.} xR_{\mathrm{po}}y \mathpunct{.} \supset \mathpunct{.} yR_{\mathrm{po}}x : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·501 -->
+    <paragraphs xml:id="star-97-prop-97-501">
+        <title>*97·501</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} xR_{\mathrm{po}}x \mathpunct{.} yR_{\mathrm{po}}x \mathpunct{.} \supset \mathpunct{.} xR_{\mathrm{po}}y \qquad \text{[Proof as in *97·5]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·51 -->
+    <paragraphs xml:id="star-97-prop-97-51">
+        <title>*97·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} xR_{\mathrm{po}}x \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overrightarrow{R}_*\text{‘}x = \overleftarrow{R}_*\text{‘}x = \overleftarrow{R}_*\text{‘}x \cap \overrightarrow{R}_*\text{‘}x</mrow>
+                <mrow>\text{[*97·5·501·17]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·52 -->
+    <paragraphs xml:id="star-97-prop-97-52">
+        <title>*97·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} xR_{\mathrm{po}}x \mathpunct{.} xR_{\mathrm{po}}y \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x = \overleftarrow{R}_*\text{‘}x \cap \overrightarrow{R}_*\text{‘}y \qquad \text{[*97·5·501·51·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·53 -->
+    <paragraphs xml:id="star-97-prop-97-53">
+        <title>*97·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} P \in \mathrm{Pot}\text{‘}R \mathpunct{.} xPx \mathpunct{.} y \in \overleftrightarrow{R}_*\text{‘}x \mathpunct{.} \supset \mathpunct{.} yPy \qquad \text{[*92·132·133]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·54 -->
+    <paragraphs xml:id="star-97-prop-97-54">
+        <title>*97·54</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} xR_{\mathrm{po}}x \mathpunct{.} \supset \mathpunct{.} (\exists P) \mathpunct{.} P \in \mathrm{Pot}\text{‘}R \mathpunct{.} P \upharpoonright \overleftrightarrow{R}_*\text{‘}x = I \upharpoonright \overleftrightarrow{R}_*\text{‘}x</mrow>
+                <mrow>\text{[*97·53]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·55 -->
+    <paragraphs xml:id="star-97-prop-97-55">
+        <title>*97·55</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R \in 1 \rightarrow 1 \mathpunct{.} \supset :. y \in \overleftrightarrow{R}_*\text{‘}x \mathpunct{.} \supset_y \mathpunct{.} yR_{\mathrm{po}}y : \vee : y \in \overleftrightarrow{R}_*\text{‘}x \mathpunct{.} \supset_y \mathpunct{.} {\sim}(yR_{\mathrm{po}}y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*97·53} \mathpunct{.} \qquad \supset \vdash :. \mathrm{Hp} \mathpunct{.} xR_{\mathrm{po}}x \mathpunct{.} \supset : y \in \overleftrightarrow{R}_*\text{‘}x \mathpunct{.} \supset_y \mathpunct{.} yR_{\mathrm{po}}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \frac{y, x}{x, y} \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} {\sim}(xR_{\mathrm{po}}x) \mathpunct{.} x \in \overleftrightarrow{R}_*\text{‘}y \mathpunct{.} \supset \mathpunct{.} {\sim}(yR_{\mathrm{po}}y) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*97·101} \mathpunct{.} \quad \supset \vdash :. \mathrm{Hp} \mathpunct{.} {\sim}(xR_{\mathrm{po}}x) \mathpunct{.} \supset : y \in \overleftrightarrow{R}_*\text{‘}x \mathpunct{.} \supset_y \mathpunct{.} {\sim}(yR_{\mathrm{po}}y) \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 634 (PDF 686) -->
+    <!-- Original: *97·56 -->
+    <paragraphs xml:id="star-97-prop-97-56">
+        <title>*97·56</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow 1 \mathpunct{.} x \in \overrightarrow{B}\text{‘}R \mathpunct{.} \supset : y \in \overleftrightarrow{R}_*\text{‘}x \mathpunct{.} \supset_y \mathpunct{.} {\sim}(yR_{\mathrm{po}}y)</mrow>
+                <mrow>\text{[*96·23·1 . *97·55]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·57 -->
+    <paragraphs xml:id="star-97-prop-97-57">
+        <title>*97·57</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow 1 \mathpunct{.} x \in s\text{‘}\mathrm{gen}\text{‘}R \mathpunct{.} \supset : y \in \overleftrightarrow{R}_*\text{‘}x \mathpunct{.} \supset_y \mathpunct{.} {\sim}(yR_{\mathrm{po}}y)</mrow>
+                <mrow>\text{[*97·21·56]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *97·58 -->
+    <paragraphs xml:id="star-97-prop-97-58">
+        <title>*97·58</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : x \in s\text{‘}\mathrm{gen}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x \subset s\text{‘}\mathrm{gen}\text{‘}R :</mrow>
+                <mrow>\qquad\qquad\qquad\qquad x \in p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overleftrightarrow{R}_*\text{‘}x \subset p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·412} \mathpunct{.} \qquad\qquad\qquad \supset \vdash \mathpunct{.} \breve{R}\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}R \subset p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}R \tag{1}</mrow>
+                <mrow>\text{[*90·101 . *93·273 . *37·265]} \supset \vdash \mathpunct{.} R\text{“}s\text{‘}\mathrm{gen}\text{‘}R \subset s\text{‘}\mathrm{gen}\text{‘}R \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*93·33} \mathpunct{.} \text{*40·13·38·43} \mathpunct{.} \quad \supset \vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}s\text{‘}\mathrm{gen}\text{‘}R \subset s\text{‘}\mathrm{gen}\text{‘}R \mathpunct{.} \tag{3}</mrow>
+                <mrow>\text{[*90·101 . *93·271 . *37·265]} \quad \supset \mathpunct{.} R\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}R \subset p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}R \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \text{*90·22} \mathpunct{.} \text{*40·5·52} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} s\text{‘}\overleftrightarrow{R}_*\text{“}s\text{‘}\mathrm{gen}\text{‘}R \subset s\text{‘}\mathrm{gen}\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad s\text{‘}\overleftrightarrow{R}_*\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}R \subset p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}R : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            It follows from this proposition that every family is either wholly contained
+            in the generations of <m>R</m> or wholly contained in <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}R</m>, which may be
+            called the <em>residue</em> of the field of <m>R</m>.
+        </p>
+    </paragraphs>
 </chapter>
