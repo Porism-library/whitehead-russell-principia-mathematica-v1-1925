@@ -1,0 +1,10 @@
+entry: star-93
+decisions:
+  - pdf_page: 631
+    where: "Summary of *93, paragraph 'If α is any class', after the definition of min_P"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The page indents 'We shall also, when convenient, write \"min (P)\"' as a new paragraph after the Df display; the transcription had run it into the preceding p. Split there; 'We have' stays in the new paragraph, flush left as printed."
+summary: "The single finding, a paragraph break the transcription had missed on page 579 (PDF 631), was confirmed on the scan and fixed. Nothing else was reported or seen."

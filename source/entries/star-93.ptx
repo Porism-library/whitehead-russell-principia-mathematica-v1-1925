@@ -1,8 +1,1006 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *93. Inductive Analysis of the Field of a Relation -->
 <chapter xml:id="star-93" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*93. INDUCTIVE ANALYSIS OF THE FIELD OF A RELATION"; the  -->
+    <!-- star number is the chapter's label. -->
     <title>Inductive Analysis of the Field of a Relation</title>
+    <!-- Notation, after transcription/conventions.md and the house style of *91 and *92:        -->
+    <!-- B (italic) the relation of a beginner, \overrightarrow{B}\text{‘}P its referents;        -->
+    <!-- \mathrm{min}_P, \mathrm{max}_P, \mathrm{min}\,(P), \mathrm{gen} upright, as printed; the   -->
+    <!-- arrow of \overrightarrow{\mathrm{min}}_P stands over "min" only; P_* the ancestral       -->
+    <!-- relation, \mathrm{Pot}, \mathrm{Potid}; \mathrm{Cls}^2\,\mathrm{excl} and                 -->
+    <!-- \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} as in *84; (| P) the function of *38/*43.       -->
+    <!-- Each numbered definition or proposition after the summary is a titled paragraphs element -->
+    <!-- with the printed star number as its title and an xml:id star-93-prop-93-NNN; PreTeXt     -->
+    <!-- numbers none.  Propositions restated in the Summary are plain paragraphs, their printed  -->
+    <!-- number an xref to the proposition.  The labels (1), (2), ... of the demonstrations are   -->
+    <!-- hand tags; references in square brackets inside demonstrations are text.                -->
+
+    <!-- page 579 (PDF 631) -->
+    <!-- Original: unnumbered italic heading "Summary of *93.", running to the rule on page 581 -->
+    <paragraphs xml:id="star-93-summary">
+        <title>Summary of *93</title>
+        <p>
+            For this number, we introduce three new notations, of which the first two
+            will be used constantly, especially in the theory of series, while the third will
+            be seldom used except in the present section. The two which are constantly
+            used are
+            <md>
+                <mrow>xBP, \text{ meaning } x \in \mathrm{D}\text{‘}P - \convdom\text{‘}P</mrow>
+            </md>
+            and
+            <md>
+                <mrow>x \mathrel{\mathrm{min}_P} \alpha, \text{ meaning } x \in \alpha \cap C\text{‘}P - \breve{P}\text{“}\alpha,</mrow>
+            </md>
+            <ie/> <m>x</m> is a member of <m>\alpha</m> and of <m>C\text{‘}P</m>, and no member of <m>\alpha</m> precedes <m>x</m> in <m>C\text{‘}P</m>.
+        </p>
+        <p>
+            The letter <m>B</m> may be regarded as standing for <q>begins.</q> Thus if we take
+            any member <m>y</m> of <m>C\text{‘}P</m>, and proceed backwards and forwards as far as possible
+            by <m>P</m>-steps, we obtain a series which may be called the <q>family</q> of <m>y</m>: this
+            series, if it has a first term, has one which is a member of <m>\mathrm{D}\text{‘}P - \convdom\text{‘}P</m>; thus
+            the members of <m>\mathrm{D}\text{‘}P - \convdom\text{‘}P</m> are the beginners of families. For example, if <m>P</m>
+            is the relation of a peer to his heir, <q><m>xBP</m></q> will mean <q><m>x</m> is a peer who is not
+            the heir of a peer</q>; thus <m>x</m> is the first of his family. If <m>P</m> is the relation of
+            parent and child, <q><m>xBP</m></q> will be satisfied only by Adam and Eve; and so for
+            other relations.
+        </p>
+        <p>
+            The definition of <m>B</m> is
+            <md>
+                <mrow>B = \hat{x}\hat{P}(x \in \mathrm{D}\text{‘}P - \convdom\text{‘}P) \qquad \text{Df.}</mrow>
+            </md>
+            Hence <m>\overrightarrow{B}\text{‘}P = \mathrm{D}\text{‘}P - \convdom\text{‘}P</m>. If <m>P</m> is the generating relation of a series which
+            has a first term, that first term is <m>B\text{‘}P</m>; if there is a last term it is <m>B\text{‘}\breve{P}</m>.
+        </p>
+        <p>
+            If <m>\alpha</m> is any class, we may call a term <m>x</m> a <em>minimum</em> of <m>\alpha</m> with respect to <m>P</m>
+            if it is a member of <m>\alpha</m> and of <m>C\text{‘}P</m>, but does not follow any member of <m>\alpha</m>, <ie/> is
+            not a member of <m>\breve{P}\text{“}\alpha</m>. We denote this relation of <m>x</m> to <m>\alpha</m> by <q><m>\mathrm{min}_P</m></q>; thus
+            we have
+            <md>
+                <mrow>x \mathrel{\mathrm{min}_P} \alpha \mathpunct{.} \equiv \mathpunct{.} x \in \alpha \cap C\text{‘}P - \breve{P}\text{“}\alpha,</mrow>
+            </md>
+            and the definition of <m>\mathrm{min}_P</m> is
+            <md>
+                <mrow>\mathrm{min}_P = \hat{x}\hat{\alpha}(x \in \alpha \cap C\text{‘}P - \breve{P}\text{“}\alpha) \qquad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            We shall also, when convenient, write <q><m>\mathrm{min}\,(P)</m></q> in place of <q><m>\mathrm{min}_P</m>.</q>
+            We have
+            <md>
+                <mrow>\overrightarrow{\mathrm{min}}_P\text{‘}\alpha = \alpha \cap C\text{‘}P - \breve{P}\text{“}\alpha.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>P</m> is serial, <m>\overrightarrow{\mathrm{min}}_P\text{‘}\alpha</m> reduces to a single term if it is not null; thus if a
+            class <m>\alpha</m> has a first term, this term is <m>\mathrm{min}_P\text{‘}\alpha</m>. We also put
+            <md>
+                <mrow>\mathrm{max}_P = \mathrm{min}\,(\breve{P}) \qquad \text{Df,}</mrow>
+            </md>
+            and then <m>\mathrm{max}_P\text{‘}\alpha</m>, if it exists, is the last term of <m>\alpha</m> in the <m>P</m>-series. Thus if <m>\alpha</m>
+            <!-- page 580 (PDF 632) -->
+            is the class of peers, and <m>P</m> is the relation of father to son, <m>\overrightarrow{\mathrm{min}}_P\text{‘}\alpha</m> consists of
+            those peers who are the first of their line, while <m>\overrightarrow{\mathrm{max}}_P\text{‘}\alpha</m> consists of those
+            peers who are the last of their line. If <m>\alpha</m> is a class of numbers, and <m>P</m> is
+            the relation of less to greater, <m>\mathrm{min}_P\text{‘}\alpha</m> is the smallest member of <m>\alpha</m> (if it exists),
+            and <m>\mathrm{max}_P\text{‘}\alpha</m> is the largest (if it exists).
+        </p>
+        <p>
+            <m>B</m> and <q><m>\mathrm{max}_P</m></q> and <q><m>\mathrm{min}_P</m></q> will be used constantly in connection with
+            series, where the two latter will be considered in detail, but the present number
+            is more specially concerned with a less general idea, namely that of <em>generations</em>.
+            Take, <eg/>, the relation of parent and child; let us call it <m>P</m>. Then
+            the first generation consists of those who are parents but not children,
+            <ie/> <m>\overrightarrow{B}\text{‘}P</m>; the second consists of those who are children but not grandchildren,
+            <ie/> <m>\convdom\text{‘}P - \convdom\text{‘}P^2</m>, <ie/> <m>\convdom\text{‘}P - \breve{P}\text{“}\convdom\text{‘}P</m>, <ie/> <m>\overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}P</m>; the third consists of those
+            who are grandchildren but not great-grandchildren, <ie/> <m>\convdom\text{‘}P^2 - \convdom\text{‘}P^3</m>, <ie/>
+            <m>\convdom\text{‘}P^2 - \breve{P}\text{“}\convdom\text{‘}P^2</m>, <ie/> <m>\overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}P^2</m>; and so on. Also we have
+            <md>
+                <mrow>\overrightarrow{B}\text{‘}P = \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}(I \upharpoonright C\text{‘}P);</mrow>
+            </md>
+            hence the generations of <m>P</m> are <m>\overrightarrow{\mathrm{min}}_P\text{“}\convdom\text{“}\mathrm{Potid}\text{‘}P</m>. Thus we put
+            <md>
+                <mrow>\mathrm{gen}\text{‘}P = \overrightarrow{\mathrm{min}}_P\text{“}\convdom\text{“}\mathrm{Potid}\text{‘}P \qquad \text{Df,}</mrow>
+            </md>
+            where <q>gen</q> stands for <q>generation.</q>
+        </p>
+        <p>
+            When <m>P</m> is a one-many relation, such as that of father and son, every
+            generation is of the form <m>\breve{T}\text{“}\overrightarrow{B}\text{‘}P</m>, where <m>T</m> is a power of <m>P</m> (including <m>I \upharpoonright C\text{‘}P</m>).
+            When <m>P</m> is not a one-many relation, this is not in general the case.
+        </p>
+        <p>
+            The generations of <m>P</m> do not in general exhaust the field of <m>P</m>. For <m>x</m> will
+            only belong to a generation of <m>P</m> if <m>x</m> can be reached by successive <m>P</m>-steps
+            starting from a member of <m>\overrightarrow{B}\text{‘}P</m>. If some of the families constituting the
+            field of <m>P</m> have no beginning, the members of these families will not belong
+            to any generation of <m>P</m>. Such terms together constitute the class
+            <md>
+                <mrow>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>p\text{‘}\convdom\text{“}\mathrm{Potid}\text{‘}P,</mrow>
+            </md>
+            which is the same class.
+        </p>
+        <p>
+            Thus the field of <m>P</m> may be divided into two mutually exclusive portions,
+            <m>s\text{‘}\mathrm{gen}\text{‘}P</m> and <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P</m>.
+        </p>
+        <p>
+            The present number begins with some elementary properties of <m>B</m> and
+            <m>\mathrm{min}_P</m> and <m>\mathrm{max}_P</m>. We then (<xref ref="star-93-prop-93-2" text="custom">*93·2</xref><mdash/><xref ref="star-93-prop-93-275" text="custom">·275</xref>) consider such properties of generations
+            as do not demand any hypothesis as to <m>P</m>. We prove
+        </p>
+        <!-- Original: *93·25, stated in the summary -->
+        <p>
+            <xref ref="star-93-prop-93-25" text="custom">*93·25</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{gen}\text{‘}P \in \mathrm{Cls}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <!-- Original: *93·261, stated in the summary -->
+        <p>
+            <xref ref="star-93-prop-93-261" text="custom">*93·261</xref>.
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P = p\text{‘}\convdom\text{“}\mathrm{Potid}\text{‘}P \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P \subset \convdom\text{‘}P</mrow>
+            </md>
+        </p>
+        <!-- page 581 (PDF 633) -->
+        <p>
+            and we prove (<xref ref="star-93-prop-93-274" text="custom">*93·274</xref><xref ref="star-93-prop-93-275" text="custom">·275</xref>) that <m>s\text{‘}\mathrm{gen}\text{‘}P</m> and <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P</m> are mutually exclusive,
+            and together constitute <m>C\text{‘}P</m>. We then proceed to a set of propositions
+            (<xref ref="star-93-prop-93-3" text="custom">*93·3</xref><mdash/><xref ref="star-93-prop-93-41" text="custom">·41</xref>) demanding that <m>P</m> should be one-many or many-one or one-one.
+            We prove
+        </p>
+        <!-- Original: *93·32, stated in the summary -->
+        <p>
+            <xref ref="star-93-prop-93-32" text="custom">*93·32</xref>.
+            <md>
+                <mrow>\vdash :. P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : \alpha \in \mathrm{gen}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \alpha = \breve{T}\text{“}\overrightarrow{B}\text{‘}P</mrow>
+            </md>
+        </p>
+        <!-- Original: *93·36, stated in the summary -->
+        <p>
+            <xref ref="star-93-prop-93-36" text="custom">*93·36</xref>.
+            <md>
+                <mrow>\vdash : P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} s\text{‘}\mathrm{gen}\text{‘}P = \breve{P}_*\text{“}\overrightarrow{B}\text{‘}P</mrow>
+            </md>
+        </p>
+        <!-- Original: *93·381, stated in the summary -->
+        <p>
+            <xref ref="star-93-prop-93-381" text="custom">*93·381</xref>.
+            <md>
+                <mrow>\vdash :. P \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset : x \in p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}\breve{P} \mathpunct{.} \equiv \mathpunct{.} \overleftarrow{P}_*\text{‘}x \subset \mathrm{D}\text{‘}P \mathpunct{.} x \in C\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            and various other properties of <m>\mathrm{gen}\text{‘}P</m> and <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P</m> when <m>P \in 1 \rightarrow \mathrm{Cls}</m>.
+        </p>
+        <p>
+            The propositions of this number are used throughout the rest of this
+            section; they are also used in the cardinal theory of finite and infinite. The
+            early propositions, down to <xref ref="star-93-prop-93-12" text="custom">*93·12</xref> inclusive, are also used in the theory of
+            series.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule ending the summary -->
+    <!-- Original: *93·01 -->
+    <paragraphs xml:id="star-93-prop-93-01">
+        <title>*93·01</title>
+        <p>
+            <md>
+                <mrow>B = \hat{x}\hat{P}(x \in \mathrm{D}\text{‘}P - \convdom\text{‘}P) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·02 -->
+    <paragraphs xml:id="star-93-prop-93-02">
+        <title>*93·02</title>
+        <p>
+            <md>
+                <mrow>\mathrm{min}_P = \mathrm{min}\,(P) = \hat{x}\hat{\alpha}(x \in \alpha \cap C\text{‘}P - \breve{P}\text{“}\alpha) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·021 -->
+    <paragraphs xml:id="star-93-prop-93-021">
+        <title>*93·021</title>
+        <p>
+            <md>
+                <mrow>\mathrm{max}_P = \mathrm{max}\,(P) = \mathrm{min}\,(\breve{P}) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·03 -->
+    <paragraphs xml:id="star-93-prop-93-03">
+        <title>*93·03</title>
+        <p>
+            <md>
+                <mrow>\mathrm{gen}\text{‘}P = \overrightarrow{\mathrm{min}}_P\text{“}\convdom\text{“}\mathrm{Potid}\text{‘}P \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·1 -->
+    <paragraphs xml:id="star-93-prop-93-1">
+        <title>*93·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : xBP \mathpunct{.} \equiv \mathpunct{.} x \in \mathrm{D}\text{‘}P - \convdom\text{‘}P \qquad \text{[*21·3 . (*93·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·101 -->
+    <paragraphs xml:id="star-93-prop-93-101">
+        <title>*93·101</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{B}\text{‘}P = \mathrm{D}\text{‘}P - \convdom\text{‘}P \qquad \text{[*93·1 . *32·18]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·102 -->
+    <paragraphs xml:id="star-93-prop-93-102">
+        <title>*93·102</title>
+        <p>
+            <md>
+                <mrow>\vdash : x = B\text{‘}P \mathpunct{.} \equiv \mathpunct{.} x = \breve{\iota}\text{‘}(\mathrm{D}\text{‘}P - \convdom\text{‘}P) \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}P - \convdom\text{‘}P \in 1 \mathpunct{.} x \in \mathrm{D}\text{‘}P - \convdom\text{‘}P</mrow>
+            </md>
+            [<xref ref="star-93-prop-93-101" text="custom">*93·101</xref> . <xref ref="star-53-prop-53-4" text="custom">*53·4</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *93·103 -->
+    <paragraphs xml:id="star-93-prop-93-103">
+        <title>*93·103</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{B}\text{‘}P = C\text{‘}P - \convdom\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·9} \mathpunct{.} \text{*33·16} \mathpunct{.} \supset \vdash \mathpunct{.} C\text{‘}P - \convdom\text{‘}P = \mathrm{D}\text{‘}P - \convdom\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*93·101} \mathpunct{.} \quad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·104 -->
+    <paragraphs xml:id="star-93-prop-93-104">
+        <title>*93·104</title>
+        <p>
+            <md>
+                <mrow>\vdash : xBR \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}_*\text{‘}x = \iota\text{‘}x \mathpunct{.} \overrightarrow{R}_{\mathrm{po}}\text{‘}x = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In (3) the page shows a speck between "y" and the epsilon ("y.ε"), read as no sign. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·1} \mathpunct{.} \qquad \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} x \in C\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*90·12]} \qquad\qquad\quad \supset \mathpunct{.} x \in \overrightarrow{R}_*\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·504} \mathpunct{.} \quad \supset \vdash : \exists ! \overrightarrow{R}_{\mathrm{po}}\text{‘}x \mathpunct{.} \supset \mathpunct{.} x \in \convdom\text{‘}R :</mrow>
+                <mrow>\text{[Transp . *93·1]} \supset \vdash : xBR \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}_{\mathrm{po}}\text{‘}x = \Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·542} \mathpunct{.} \quad \supset \vdash : yR_*x \mathpunct{.} y \neq x \mathpunct{.} \supset \mathpunct{.} yR_{\mathrm{po}}x :</mrow>
+                <mrow>\text{[*32·18]} \qquad\quad \supset \vdash :. yR_*x \mathpunct{.} \supset : y = x \mathpunct{.} \vee \mathpunct{.} y \in \overrightarrow{R}_{\mathrm{po}}\text{‘}x \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \qquad \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : yR_*x \mathpunct{.} \supset \mathpunct{.} y = x \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \qquad \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}_*\text{‘}x = \iota\text{‘}x \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (5) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 582 (PDF 634) -->
+    <!-- Original: *93·11 -->
+    <paragraphs xml:id="star-93-prop-93-11">
+        <title>*93·11</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \mathrel{\mathrm{min}_P} \alpha \mathpunct{.} \equiv \mathpunct{.} x \in \alpha \cap C\text{‘}P - \breve{P}\text{“}\alpha \qquad \text{[(*93·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·111 -->
+    <paragraphs xml:id="star-93-prop-93-111">
+        <title>*93·111</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\alpha = \alpha \cap C\text{‘}P - \breve{P}\text{“}\alpha \qquad \text{[*93·11 . *32·18]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·112 -->
+    <paragraphs xml:id="star-93-prop-93-112">
+        <title>*93·112</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{B}\text{‘}P = \overrightarrow{\mathrm{min}}_P\text{‘}\mathrm{D}\text{‘}P = \overrightarrow{\mathrm{min}}_P\text{‘}C\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·111} \mathpunct{.} \supset \vdash \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\mathrm{D}\text{‘}P = \mathrm{D}\text{‘}P - \breve{P}\text{“}\mathrm{D}\text{‘}P</mrow>
+                <mrow>\text{[*37·25]} \qquad\qquad\qquad\qquad\qquad = \mathrm{D}\text{‘}P - \convdom\text{‘}P</mrow>
+                <mrow>\text{[*93·101]} \qquad\qquad\qquad\qquad\quad = \overrightarrow{B}\text{‘}P \tag{1}</mrow>
+                <mrow>\text{Similarly} \qquad \vdash \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}C\text{‘}P = \overrightarrow{B}\text{‘}P \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·113 -->
+    <paragraphs xml:id="star-93-prop-93-113">
+        <title>*93·113</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\alpha \subset \alpha \cap C\text{‘}P \qquad \text{[*93·111]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·114 -->
+    <paragraphs xml:id="star-93-prop-93-114">
+        <title>*93·114</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{max}_P = \mathrm{min}\,(\breve{P}) \qquad \text{[(*93·021)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·115 -->
+    <paragraphs xml:id="star-93-prop-93-115">
+        <title>*93·115</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \mathrel{\mathrm{max}_P} \alpha \mathpunct{.} \equiv \mathpunct{.} x \in \alpha \cap C\text{‘}P - P\text{“}\alpha \qquad \text{[*93·11·114]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·116 -->
+    <paragraphs xml:id="star-93-prop-93-116">
+        <title>*93·116</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{\mathrm{max}}_P\text{‘}\alpha = \alpha \cap C\text{‘}P - P\text{“}\alpha \qquad \text{[*93·115 . *32·18]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·117 -->
+    <paragraphs xml:id="star-93-prop-93-117">
+        <title>*93·117</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{B}\text{‘}\breve{P} = \overrightarrow{\mathrm{max}}_P\text{‘}\convdom\text{‘}P = \overrightarrow{\mathrm{max}}_P\text{‘}C\text{‘}P \qquad \text{[*93·112·114]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·118 -->
+    <paragraphs xml:id="star-93-prop-93-118">
+        <title>*93·118</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{\mathrm{max}}_P\text{‘}\alpha \subset \alpha \cap C\text{‘}P \qquad \text{[*93·116]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·12 -->
+    <paragraphs xml:id="star-93-prop-93-12">
+        <title>*93·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{B}\text{‘}\breve{P} = \convdom\text{‘}P - \mathrm{D}\text{‘}P = C\text{‘}P - \mathrm{D}\text{‘}P \qquad \text{[*93·101·103 . *33·2·21·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·13 -->
+    <paragraphs xml:id="star-93-prop-93-13">
+        <title>*93·13</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}(I \upharpoonright C\text{‘}P) = \overrightarrow{B}\text{‘}P \qquad \text{[*50·5·52 . *93·112]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·131 -->
+    <paragraphs xml:id="star-93-prop-93-131">
+        <title>*93·131</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}P = \convdom\text{‘}P - \convdom\text{‘}P^2</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·111} \mathpunct{.} \supset \vdash \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}P = \convdom\text{‘}P - \breve{P}\text{“}\convdom\text{‘}P</mrow>
+                <mrow>\text{[*37·36]} \qquad\qquad\qquad\qquad\qquad = \convdom\text{‘}P - \convdom\text{‘}P^2 \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·132 -->
+    <paragraphs xml:id="star-93-prop-93-132">
+        <title>*93·132</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T = C\text{‘}P \cap \convdom\text{‘}T - \convdom\text{‘}(T | P)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·111} \mathpunct{.} \supset \vdash \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T = C\text{‘}P \cap \convdom\text{‘}T - \breve{P}\text{“}\convdom\text{‘}T</mrow>
+                <mrow>\text{[*37·32]} \qquad\qquad\qquad\qquad\qquad = C\text{‘}P \cap \convdom\text{‘}T - \convdom\text{‘}(T | P) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·2 -->
+    <paragraphs xml:id="star-93-prop-93-2">
+        <title>*93·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in \mathrm{gen}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \alpha = \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T</mrow>
+            </md>
+            [<xref ref="star-37-prop-37-67" text="custom">*37·67</xref> . (<xref ref="star-93-prop-93-03" text="custom">*93·03</xref>)]
+        </p>
+    </paragraphs>
+    <!-- Original: *93·21 -->
+    <paragraphs xml:id="star-93-prop-93-21">
+        <title>*93·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in \mathrm{gen}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \alpha = \convdom\text{‘}T - \convdom\text{‘}(T | P)</mrow>
+            </md>
+            [<xref ref="star-93-prop-93-2" text="custom">*93·2</xref><xref ref="star-93-prop-93-132" text="custom">·132</xref> . <xref ref="star-91-prop-91-27" text="custom">*91·27</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *93·22 -->
+    <paragraphs xml:id="star-93-prop-93-22">
+        <title>*93·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{B}\text{‘}P \in \mathrm{gen}\text{‘}P \qquad \text{[*93·2·13 . *91·35]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·221 -->
+    <paragraphs xml:id="star-93-prop-93-221">
+        <title>*93·221</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom\text{‘}P - \convdom\text{‘}P^2 \in \mathrm{gen}\text{‘}P \qquad \text{[*93·2·131 . *91·351·23]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 583 (PDF 635) -->
+    <!-- Original: *93·23 -->
+    <paragraphs xml:id="star-93-prop-93-23">
+        <title>*93·23</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{gen}\text{‘}P = \iota\text{‘}\overrightarrow{B}\text{‘}P \cup \overrightarrow{\mathrm{min}}_P\text{“}\convdom\text{“}\mathrm{Pot}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·23} \mathpunct{.} \text{*37·22} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash \mathpunct{.} \mathrm{gen}\text{‘}P = \overrightarrow{\mathrm{min}}_P\text{“}\convdom\text{“}\iota\text{‘}(I \upharpoonright C\text{‘}P) \cup \overrightarrow{\mathrm{min}}_P\text{“}\convdom\text{“}\mathrm{Pot}\text{‘}P</mrow>
+                <mrow>\text{[*53·31]} \quad = \iota\text{‘}\overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}(I \upharpoonright C\text{‘}P) \cup \overrightarrow{\mathrm{min}}_P\text{“}\convdom\text{“}\mathrm{Pot}\text{‘}P</mrow>
+                <mrow>\text{[*93·13]} \quad = \iota\text{‘}\overrightarrow{B}\text{‘}P \cup \overrightarrow{\mathrm{min}}_P\text{“}\convdom\text{“}\mathrm{Pot}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·231 -->
+    <paragraphs xml:id="star-93-prop-93-231">
+        <title>*93·231</title>
+        <p>
+            <md>
+                <mrow>\vdash :. S, T \in \mathrm{Potid}\text{‘}P \mathpunct{.} S \neq T \mathpunct{.} \supset : \convdom\text{‘}S \subset \breve{P}\text{“}\convdom\text{‘}T \mathpunct{.} \vee \mathpunct{.} \convdom\text{‘}T \subset \breve{P}\text{“}\convdom\text{‘}S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·732} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \supset : (\exists M) : S = M | P | T \mathpunct{.} \vee \mathpunct{.} T = M | P | S :</mrow>
+                <mrow>\text{[*91·3]} \quad \supset : (\exists M) : S = M | T | P \mathpunct{.} \vee \mathpunct{.} T = M | S | P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*34·36} \mathpunct{.} \qquad \supset \vdash : S = M | T | P \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}S \subset \convdom\text{‘}(T | P) \mathpunct{.}</mrow>
+                <mrow>\text{[*37·32]} \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathpunct{.} \convdom\text{‘}S \subset \breve{P}\text{“}\convdom\text{‘}T \tag{2}</mrow>
+                <mrow>\text{Similarly} \qquad\quad \vdash : T = M | S | P \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}T \subset \breve{P}\text{“}\convdom\text{‘}S \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·24 -->
+    <paragraphs xml:id="star-93-prop-93-24">
+        <title>*93·24</title>
+        <p>
+            <md>
+                <mrow>\vdash : S, T \in \mathrm{Potid}\text{‘}P \mathpunct{.} S \neq T \mathpunct{.} \supset \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}S \cap \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·3} \mathpunct{.} \quad \supset \vdash : \convdom\text{‘}S \subset \breve{P}\text{“}\convdom\text{‘}T \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}S - \breve{P}\text{“}\convdom\text{‘}T = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*24·34]} \qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \convdom\text{‘}S \cap \convdom\text{‘}T - \breve{P}\text{“}\convdom\text{‘}T = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*24·34]} \qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} (\convdom\text{‘}S - \breve{P}\text{“}\convdom\text{‘}S) \cap (\convdom\text{‘}T - \breve{P}\text{“}\convdom\text{‘}T) = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*93·111]} \qquad\qquad\qquad\qquad\quad\; \supset \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}S \cap \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T = \Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \frac{T, S}{S, T} \mathpunct{.} \supset \vdash : \convdom\text{‘}T \subset \breve{P}\text{“}\convdom\text{‘}S \mathpunct{.} \supset \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}S \cap \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T = \Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*93·231} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·25 -->
+    <paragraphs xml:id="star-93-prop-93-25">
+        <title>*93·25</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{gen}\text{‘}P \in \mathrm{Cls}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \text{Transp} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. S, T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \alpha = \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}S \mathpunct{.} \beta = \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T \mathpunct{.} \alpha \neq \beta \mathpunct{.} \supset</mrow>
+                <mrow>\qquad\qquad S, T \in \mathrm{Potid}\text{‘}P \mathpunct{.} S \neq T :</mrow>
+                <mrow>\text{[*93·24]} \supset : \alpha \cap \beta = \Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·35·54} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. (\exists S) \mathpunct{.} S \in \mathrm{Potid}\text{‘}P \mathpunct{.} \alpha = \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}S : (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \beta = \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T :</mrow>
+                <mrow>\qquad\qquad \alpha \neq \beta : \supset \mathpunct{.} \alpha \cap \beta = \Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*93·2} \mathpunct{.} \supset \vdash : \alpha, \beta \in \mathrm{gen}\text{‘}P \mathpunct{.} \alpha \neq \beta \mathpunct{.} \supset \mathpunct{.} \alpha \cap \beta = \Lambda \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*84·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 584 (PDF 636) -->
+    <!-- Original: *93·26 -->
+    <paragraphs xml:id="star-93-prop-93-26">
+        <title>*93·26</title>
+        <p>
+            <md>
+                <mrow>\vdash : S, T \in \mathrm{Potid}\text{‘}P \mathpunct{.} T \in | S\text{“}\mathrm{Pot}\text{‘}P \mathpunct{.} \supset \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}S \cap \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·24} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} T \in | S\text{“} | P\text{“}\mathrm{Potid}\text{‘}P \mathpunct{.}</mrow>
+                <mrow>\text{[*43·111 . *37·67]} \qquad \supset \mathpunct{.} (\exists M) \mathpunct{.} T = M | P | S \mathpunct{.}</mrow>
+                <mrow>\text{[*91·3]} \qquad\qquad\qquad\qquad\; \supset \mathpunct{.} (\exists M) \mathpunct{.} T = M | S | P \mathpunct{.}</mrow>
+                <mrow>\text{[*34·36 . *37·32]} \qquad\quad\;\; \supset \mathpunct{.} \convdom\text{‘}T \subset \breve{P}\text{“}\convdom\text{‘}S \mathpunct{.}</mrow>
+                <mrow>\text{[*24·3]} \qquad\qquad\qquad\qquad\; \supset \mathpunct{.} \convdom\text{‘}T - \breve{P}\text{“}\convdom\text{‘}S = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*24·34]} \qquad\qquad\qquad\qquad \supset \mathpunct{.} (\convdom\text{‘}S - \breve{P}\text{“}\convdom\text{‘}S) \cap (\convdom\text{‘}T - \breve{P}\text{“}\convdom\text{‘}T) = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*93·111 . *91·27]} \qquad\; \supset \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}S \cap \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T = \Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·261 -->
+    <paragraphs xml:id="star-93-prop-93-261">
+        <title>*93·261</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P = p\text{‘}\convdom\text{“}\mathrm{Potid}\text{‘}P \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P \subset \convdom\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·23} \mathpunct{.} \qquad\qquad \supset \vdash \mathpunct{.} \convdom\text{“}\mathrm{Potid}\text{‘}P = \convdom\text{“}\mathrm{Pot}\text{‘}P \cup \iota\text{‘}\convdom\text{‘}(I \upharpoonright C\text{‘}P)</mrow>
+                <mrow>\text{[*50·5·52]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad = \convdom\text{“}\mathrm{Pot}\text{‘}P \cup \iota\text{‘}C\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*53·14} \mathpunct{.} \qquad\; \supset \vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Potid}\text{‘}P = p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P \cap C\text{‘}P \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*40·12} \mathpunct{.} \text{*91·351} \mathpunct{.} \supset \vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P \subset \convdom\text{‘}P \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*22·621} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·27 -->
+    <paragraphs xml:id="star-93-prop-93-27">
+        <title>*93·27</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x \in C\text{‘}P \mathpunct{.} \supset : x \sim\in s\text{‘}\mathrm{gen}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} x \in p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line [*93·21]: the group after the second sign of implication is read as ":"; its upper -->
+            <!-- dot is faint (1200 dpi), the lower one clear.  In "x ε C'P" of *93·271 a speck stands   -->
+            <!-- beside the epsilon, read as no sign. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·11} \mathpunct{.} \text{*10·51} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. x \sim\in s\text{‘}\mathrm{gen}\text{‘}P \mathpunct{.} \equiv : \alpha \in \mathrm{gen}\text{‘}P \mathpunct{.} \supset_\alpha \mathpunct{.} x \sim\in \alpha :</mrow>
+                <mrow>\text{[*93·21]} \qquad\qquad\quad \equiv : T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \supset_T : x \sim\in \convdom\text{‘}T - \convdom\text{‘}(T | P) :</mrow>
+                <mrow>\text{[*4·53 . *5·6]} \qquad\quad\, \equiv : T \in \mathrm{Potid}\text{‘}P \mathpunct{.} x \in \convdom\text{‘}T \mathpunct{.} \supset_T \mathpunct{.} x \in \convdom\text{‘}(T | P) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*50·5·52} \mathpunct{.} \supset \vdash : x \in C\text{‘}P \mathpunct{.} \supset \mathpunct{.} x \in \convdom\text{‘}(I \upharpoonright C\text{‘}P) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :: x \in C\text{‘}P \mathpunct{.} \supset :. x \sim\in s\text{‘}\mathrm{gen}\text{‘}P \mathpunct{.} \equiv :</mrow>
+                <mrow>\qquad\qquad\qquad x \in \convdom\text{‘}(I \upharpoonright C\text{‘}P) : T \in \mathrm{Potid}\text{‘}P \mathpunct{.} x \in \convdom\text{‘}T \mathpunct{.} \supset_T \mathpunct{.} x \in \convdom\text{‘}(T | P) :</mrow>
+                <mrow>\text{[*91·371]} \equiv : T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \supset_T \mathpunct{.} x \in \convdom\text{‘}T :</mrow>
+                <mrow>\text{[*40·41]} \quad \equiv : x \in p\text{‘}\convdom\text{“}\mathrm{Potid}\text{‘}P :</mrow>
+                <mrow>\text{[*93·261]} \equiv : x \in p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·271 -->
+    <paragraphs xml:id="star-93-prop-93-271">
+        <title>*93·271</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}P - s\text{‘}\mathrm{gen}\text{‘}P = p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*5·32} \mathpunct{.} \text{*93·27} \mathpunct{.} \supset \vdash : x \in C\text{‘}P - s\text{‘}\mathrm{gen}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} x \in C\text{‘}P \mathpunct{.} x \in p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P \mathpunct{.}</mrow>
+                <mrow>\text{[*93·261 . *4·71]} \qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathpunct{.} x \in p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·272 -->
+    <paragraphs xml:id="star-93-prop-93-272">
+        <title>*93·272</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\mathrm{gen}\text{‘}P \subset C\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·2·113} \mathpunct{.} \supset \vdash : \alpha \in \mathrm{gen}\text{‘}P \mathpunct{.} \supset \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \alpha \subset \convdom\text{‘}T \mathpunct{.}</mrow>
+                <mrow>\text{[*91·27]} \qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \alpha \subset C\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*40·151} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 585 (PDF 637) -->
+    <!-- Original: *93·273 -->
+    <paragraphs xml:id="star-93-prop-93-273">
+        <title>*93·273</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}P - p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P = s\text{‘}\mathrm{gen}\text{‘}P \qquad \text{[*93·271·272 . *24·492]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·274 -->
+    <paragraphs xml:id="star-93-prop-93-274">
+        <title>*93·274</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}P = s\text{‘}\mathrm{gen}\text{‘}P \cup p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P \qquad \text{[*24·411 . *93·271·272]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·275 -->
+    <paragraphs xml:id="star-93-prop-93-275">
+        <title>*93·275</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\mathrm{gen}\text{‘}P \cap p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P = \Lambda \qquad \text{[*93·271 . *24·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·3 -->
+    <paragraphs xml:id="star-93-prop-93-3">
+        <title>*93·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \supset \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T = \breve{T}\text{“}\overrightarrow{B}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·38} \mathpunct{.} \text{*93·101} \mathpunct{.} \quad \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \breve{T}\text{“}\overrightarrow{B}\text{‘}P = \breve{T}\text{“}\mathrm{D}\text{‘}P - \breve{T}\text{“}\convdom\text{‘}P</mrow>
+                <mrow>\text{[*37·25]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \breve{T}\text{“}\mathrm{D}\text{‘}P - \breve{T}\text{“}\breve{P}\text{“}\mathrm{D}\text{‘}P</mrow>
+                <mrow>\text{[*37·33 . *91·3]} \qquad\qquad\qquad\qquad\qquad\qquad\; = \breve{T}\text{“}\mathrm{D}\text{‘}P - \breve{P}\text{“}\breve{T}\text{“}\mathrm{D}\text{‘}P</mrow>
+                <mrow>\text{[*93·111 . *91·27]} \qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{min}}_P\text{‘}\breve{T}\text{“}\mathrm{D}\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*91·271} \mathpunct{.} \text{*37·271} \mathpunct{.} \supset \vdash : T \in \mathrm{Pot}\text{‘}P \mathpunct{.} \supset \mathpunct{.} \breve{T}\text{“}\mathrm{D}\text{‘}P = \convdom\text{‘}T \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*50·5·51·59} \mathpunct{.} \qquad \supset \vdash : T = I \upharpoonright C\text{‘}P \mathpunct{.} \supset \mathpunct{.} \breve{T}\text{“}\mathrm{D}\text{‘}P = \mathrm{D}\text{‘}P \mathpunct{.}</mrow>
+                <mrow>\text{[*93·112]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\breve{T}\text{“}\mathrm{D}\text{‘}P = \overrightarrow{B}\text{‘}P</mrow>
+                <mrow>\text{[*93·13]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*91·23} \mathpunct{.} \quad \supset \vdash : T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \supset \mathpunct{.} \overrightarrow{\mathrm{min}}_P\text{‘}\breve{T}\text{“}\mathrm{D}\text{‘}P = \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·31 -->
+    <paragraphs xml:id="star-93-prop-93-31">
+        <title>*93·31</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \breve{P}\text{“}\overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T = \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}(T | P)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*71·38} \mathpunct{.} \text{*93·111} \mathpunct{.} \text{*37·265} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \breve{P}\text{“}\overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T = \breve{P}\text{“}\convdom\text{‘}T - \breve{P}\text{“}\breve{P}\text{“}\convdom\text{‘}T</mrow>
+                <mrow>\text{[*37·32]} \qquad\qquad\qquad\qquad\qquad\quad = \convdom\text{‘}(T | P) - \breve{P}\text{“}\convdom\text{‘}(T | P)</mrow>
+                <mrow>\text{[*93·111 . *34·36]} \qquad\qquad\quad = \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}(T | P) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·32 -->
+    <paragraphs xml:id="star-93-prop-93-32">
+        <title>*93·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : \alpha \in \mathrm{gen}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \alpha = \breve{T}\text{“}\overrightarrow{B}\text{‘}P</mrow>
+            </md>
+            [<xref ref="star-93-prop-93-2" text="custom">*93·2</xref><xref ref="star-93-prop-93-3" text="custom">·3</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *93·33 -->
+    <paragraphs xml:id="star-93-prop-93-33">
+        <title>*93·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \alpha \in \mathrm{gen}\text{‘}P \mathpunct{.} \supset \mathpunct{.} \breve{P}\text{“}\alpha \in \mathrm{gen}\text{‘}P</mrow>
+            </md>
+            [<xref ref="star-93-prop-93-2" text="custom">*93·2</xref><xref ref="star-93-prop-93-31" text="custom">·31</xref> . <xref ref="star-91-prop-91-28" text="custom">*91·28</xref><xref ref="star-91-prop-91-281" text="custom">·281</xref>]
+        </p>
+    </paragraphs>
+    <!-- Original: *93·34 -->
+    <paragraphs xml:id="star-93-prop-93-34">
+        <title>*93·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \breve{P}\text{“}\overrightarrow{B}\text{‘}P \in \mathrm{gen}\text{‘}P \qquad \text{[*93·22·33]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·35 -->
+    <paragraphs xml:id="star-93-prop-93-35">
+        <title>*93·35</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \alpha \in \mathrm{gen}\text{‘}P \mathpunct{.} T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \supset \mathpunct{.} \breve{T}\text{“}\alpha \in \mathrm{gen}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·341} \mathpunct{.} \text{*37·33} \mathpunct{.} \text{*34·2} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : S, T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \alpha = \breve{S}\text{“}\overrightarrow{B}\text{‘}P \mathpunct{.} \supset \mathpunct{.} S | T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \breve{T}\text{“}\alpha = \{\mathrm{Cnv}\text{‘}(S | T)\}\text{“}\overrightarrow{B}\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*93·32} \mathpunct{.} \supset \vdash : \mathrm{Hp}\,(1) \mathpunct{.} P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \breve{T}\text{“}\alpha \in \mathrm{gen}\text{‘}P \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·23·35} \mathpunct{.} \text{*93·32} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 586 (PDF 638) -->
+    <!-- Original: *93·36 -->
+    <paragraphs xml:id="star-93-prop-93-36">
+        <title>*93·36</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} s\text{‘}\mathrm{gen}\text{‘}P = \breve{P}_*\text{“}\overrightarrow{B}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·32} \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \supset :.</mrow>
+                <mrow>y \in s\text{‘}\mathrm{gen}\text{‘}P \mathpunct{.} \equiv : (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}P \mathpunct{.} y \in \breve{T}\text{“}\overrightarrow{B}\text{‘}P :</mrow>
+                <mrow>\text{[*37·105]} \quad \equiv : (\exists T, x) \mathpunct{.} T \in \mathrm{Potid}\text{‘}P \mathpunct{.} x \in \overrightarrow{B}\text{‘}P \mathpunct{.} xTy :</mrow>
+                <mrow>\text{[*11·55]} \quad\; \equiv : (\exists x) : x \in \overrightarrow{B}\text{‘}P : (\exists T) \mathpunct{.} T \in \mathrm{Potid}\text{‘}P \mathpunct{.} xTy :</mrow>
+                <mrow>\text{[*41·11]} \quad\; \equiv : (\exists x) \mathpunct{.} x \in \overrightarrow{B}\text{‘}P \mathpunct{.} x(\dot{s}\text{‘}\mathrm{Potid}\text{‘}P)y :</mrow>
+                <mrow>\text{[*91·55]} \quad\; \equiv : (\exists x) \mathpunct{.} x \in \overrightarrow{B}\text{‘}P \mathpunct{.} xP_*y :</mrow>
+                <mrow>\text{[*37·105]} \quad \equiv : y \in \breve{P}_*\text{“}\overrightarrow{B}\text{‘}P :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·37 -->
+    <paragraphs xml:id="star-93-prop-93-37">
+        <title>*93·37</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} C\text{‘}P = \breve{P}_*\text{“}\overrightarrow{B}\text{‘}P \cup p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P \qquad \text{[*93·274·36]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·38 -->
+    <paragraphs xml:id="star-93-prop-93-38">
+        <title>*93·38</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset : x \in p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{P}_*\text{‘}x \subset \convdom\text{‘}P \mathpunct{.} x \in C\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·271·36} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :: \mathrm{Hp} \mathpunct{.} \supset :. x \in p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P \mathpunct{.} \equiv : x \in C\text{‘}P \mathpunct{.} x \sim\in \breve{P}_*\text{“}\overrightarrow{B}\text{‘}P :</mrow>
+                <mrow>\text{[*37·105 . *10·51]} \qquad\quad \equiv : x \in C\text{‘}P : yP_*x \mathpunct{.} \supset_y \mathpunct{.} y \sim\in \overrightarrow{B}\text{‘}P :</mrow>
+                <mrow>\text{[*93·101 . *22·84·8]} \qquad \equiv : x \in C\text{‘}P : yP_*x \mathpunct{.} \supset_y \mathpunct{.} y \in \convdom\text{‘}P \cup - \mathrm{D}\text{‘}P :</mrow>
+                <mrow>\text{[*90·13 . *33·16]} \qquad\quad\; \equiv : x \in C\text{‘}P : yP_*x \mathpunct{.} \supset_y \mathpunct{.}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad\qquad\qquad y \in (\convdom\text{‘}P \cup - \mathrm{D}\text{‘}P) \cap (\convdom\text{‘}P \cup \mathrm{D}\text{‘}P) :</mrow>
+                <mrow>\text{[*22·69 . *24·21]} \qquad\quad\; \equiv : x \in C\text{‘}P : yP_*x \mathpunct{.} \supset_y \mathpunct{.} y \in \convdom\text{‘}P :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·381 -->
+    <paragraphs xml:id="star-93-prop-93-381">
+        <title>*93·381</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset : x \in p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}\breve{P} \mathpunct{.} \equiv \mathpunct{.} \overleftarrow{P}_*\text{‘}x \subset \mathrm{D}\text{‘}P \mathpunct{.} x \in C\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·382 -->
+    <paragraphs xml:id="star-93-prop-93-382">
+        <title>*93·382</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \in 1 \rightarrow 1 \mathpunct{.} \supset : x \in p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P \cap p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}\breve{P} \mathpunct{.} \equiv \mathpunct{.}</mrow>
+                <mrow>\qquad \overrightarrow{P}_*\text{‘}x \cup \overleftarrow{P}_*\text{‘}x \subset \mathrm{D}\text{‘}P \cap \convdom\text{‘}P \mathpunct{.} x \in C\text{‘}P \qquad \text{[*93·38·381·261 . *90·31·311]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·4 -->
+    <paragraphs xml:id="star-93-prop-93-4">
+        <title>*93·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}P \subset \mathrm{D}\text{‘}P \mathpunct{.} \exists ! \overrightarrow{B}\text{‘}P \mathpunct{.} T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \supset \mathpunct{.} \exists ! \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·13} \mathpunct{.} \qquad\qquad\quad\; \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \exists ! \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}(I \upharpoonright C\text{‘}P) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*93·113} \mathpunct{.} \text{*33·181} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T \subset \mathrm{D}\text{‘}P :</mrow>
+                <mrow>\text{[*37·431]} \qquad\qquad\qquad\qquad\qquad\qquad \supset : \exists ! \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T \mathpunct{.} \supset \mathpunct{.} \exists ! \breve{P}\text{“}\overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T \mathpunct{.}</mrow>
+                <mrow>\text{[*93·31]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathpunct{.} \exists ! \overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}(T | P) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*91·17} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·41 -->
+    <paragraphs xml:id="star-93-prop-93-41">
+        <title>*93·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \convdom\text{‘}P \subset \mathrm{D}\text{‘}P \mathpunct{.} \exists ! \overrightarrow{B}\text{‘}P \mathpunct{.} \supset \mathpunct{.} \mathrm{gen}\text{‘}P \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}</mrow>
+            </md>
+            [<xref ref="star-93-prop-93-2" text="custom">*93·2</xref><xref ref="star-93-prop-93-4" text="custom">·4</xref><xref ref="star-93-prop-93-25" text="custom">·25</xref> . <xref ref="star-84-prop-84-13" text="custom">*84·13</xref> . <xref ref="star-24-prop-24-63" text="custom">*24·63</xref>]
+        </p>
+    </paragraphs>
+
+    <!-- page 587 (PDF 639) -->
+    <!-- Original: *93·412 -->
+    <paragraphs xml:id="star-93-prop-93-412">
+        <title>*93·412</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \breve{P}\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P \subset p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·261} \mathpunct{.} \supset \vdash \mathpunct{.} \breve{P}\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P = \breve{P}\text{“}p\text{‘}\convdom\text{“}\mathrm{Potid}\text{‘}P</mrow>
+                <mrow>\text{[*40·37]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\; \subset p\text{‘}\breve{P}\text{‘‘‘}\convdom\text{“}\mathrm{Potid}\text{‘}P</mrow>
+                <mrow>\text{[*43·411]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad \subset p\text{‘}\convdom\text{“} | P\text{“}\mathrm{Potid}\text{‘}P</mrow>
+                <mrow>\text{[*91·24]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \subset p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·42 -->
+    <paragraphs xml:id="star-93-prop-93-42">
+        <title>*93·42</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} \breve{P}\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P = p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*93·261} \mathpunct{.} \supset \vdash \mathpunct{.} \breve{P}\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P = \breve{P}\text{“}p\text{‘}\convdom\text{“}\mathrm{Potid}\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*72·34} \mathpunct{.} \text{*91·35} \mathpunct{.} \text{*10·24} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \breve{P}\text{“}p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P = p\text{‘}\breve{P}\text{‘‘‘}\convdom\text{“}\mathrm{Potid}\text{‘}P</mrow>
+                <mrow>\text{[*43·411]} \qquad\qquad\qquad\qquad\qquad\quad = p\text{‘}\convdom\text{“} | P\text{“}\mathrm{Potid}\text{‘}P</mrow>
+                <mrow>\text{[*91·24]} \qquad\qquad\qquad\qquad\qquad\quad\; = p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·431 -->
+    <paragraphs xml:id="star-93-prop-93-431">
+        <title>*93·431</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P = p\text{‘}\convdom\text{“} | P\text{“}\mathrm{Pot}\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*91·264·304} \mathpunct{.} \qquad\qquad\quad\; \supset \vdash \mathpunct{.} \mathrm{Pot}\text{‘}P = \iota\text{‘}P \cup | P\text{“}\mathrm{Pot}\text{‘}P \mathpunct{.}</mrow>
+                <mrow>\text{[*53·14]} \qquad\qquad\qquad\qquad\qquad\quad \supset \vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P = \convdom\text{‘}P \cap p\text{‘}\convdom\text{“} | P\text{“}\mathrm{Pot}\text{‘}P \mathpunct{.}</mrow>
+                <mrow>\text{[*91·271·283 . *40·151·23]} \supset \vdash \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P = p\text{‘}\convdom\text{“} | P\text{“}\mathrm{Pot}\text{‘}P \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 579-587).
+        The following propositions, not being needed in subsequent propositions,
+        are here inserted without proof, merely for the sake of their intrinsic interest.
     </p>
+    <!-- Original: *93·5 -->
+    <paragraphs xml:id="star-93-prop-93-5">
+        <title>*93·5</title>
+        <p>
+            <md>
+                <mrow>\vdash : T \in \mathrm{Potid}\text{‘}P \mathpunct{.} \supset \mathpunct{.} \overrightarrow{P}_{\mathrm{ts}}\text{‘}T = \overrightarrow{P}_{\mathrm{st}}\text{‘}T = T |\text{“}\mathrm{Potid}\text{‘}P = | T\text{“}\mathrm{Potid}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·51 -->
+    <paragraphs xml:id="star-93-prop-93-51">
+        <title>*93·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : T \in \mathrm{Pot}\text{‘}P \mathpunct{.} \supset \mathpunct{.} \mathrm{Pot}\text{‘}T \subset \overrightarrow{P}_{\mathrm{ts}}\text{‘}T \subset \mathrm{Pot}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·52 -->
+    <paragraphs xml:id="star-93-prop-93-52">
+        <title>*93·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : T \in \mathrm{Pot}\text{‘}P \mathpunct{.} \supset \mathpunct{.} p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}T = p\text{‘}\convdom\text{“}\overrightarrow{P}_{\mathrm{ts}}\text{‘}T = p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·53 -->
+    <paragraphs xml:id="star-93-prop-93-53">
+        <title>*93·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : S, T \in \mathrm{Pot}\text{‘}P \mathpunct{.} xSx \mathpunct{.} \supset \mathpunct{.} (\exists y) \mathpunct{.} y(S | T)x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·54 -->
+    <paragraphs xml:id="star-93-prop-93-54">
+        <title>*93·54</title>
+        <p>
+            <md>
+                <mrow>\vdash : S \in \mathrm{Pot}\text{‘}P \mathpunct{.} xSx \mathpunct{.} \supset \mathpunct{.} x \in p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·55 -->
+    <paragraphs xml:id="star-93-prop-93-55">
+        <title>*93·55</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{‘}(P_{\mathrm{po}} \mathbin{\dot\cap} I) \subset p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *93·56 -->
+    <paragraphs xml:id="star-93-prop-93-56">
+        <title>*93·56</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! (P_{\mathrm{po}} \mathbin{\dot\cap} I) \mathpunct{.} \supset \mathpunct{.} \exists ! p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- The entry ends at the foot of page 587 (PDF 639); *94 begins on page 588 (PDF 640). -->
 </chapter>
