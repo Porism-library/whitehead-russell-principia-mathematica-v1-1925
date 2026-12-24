@@ -1,8 +1,275 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *38. Relations and Classes Derived from a Double Descriptive Function -->
 <chapter xml:id="star-38" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*38. RELATIONS AND CLASSES DERIVED FROM A DOUBLE -->
+    <!-- DESCRIPTIVE FUNCTION"; the star number is the chapter's label.                 -->
     <title>Relations and Classes Derived from a Double Descriptive Function</title>
-    <p>
-        Not yet transcribed (printed pages 296-298).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *36 and *37: the       -->
+    <!-- functional sign of *38 \fsign; the double inverted comma printed under a sign (38·03,       -->
+    <!-- \alpha \underset{\text{„}}{\fsign} y, and \lambda \underset{\text{„}}{|} S on page 297) as  -->
+    <!-- \underset{\text{„}}{...}, as in the List of Definitions; the inverted commas \text{‘},     -->
+    <!-- \text{“}, \text{‘‘‘}; dotted signs for relations \mathbin{\dot\cap}, \mathbin{\dot\cup};    -->
+    <!-- \alpha \upharpoonleft R, R \upharpoonright \alpha, R \fieldlim \alpha; membership \in;       -->
+    <!-- E! and \exists !; dot groups \mathpunct{.}, :.  Each numbered definition or proposition    -->
+    <!-- after the rule on page 297 is a titled paragraphs element with the printed star number as  -->
+    <!-- its title and an xml:id star-38-prop-38-NNN; PreTeXt numbers none.  The labels (1) and (2) -->
+    <!-- of the demonstration of *38·24 are hand tags.                                              -->
+
+    <!-- page 296 (PDF 348) -->
+    <!-- Original: unnumbered italic heading "Summary of *38.", running to the rule on page 297 -->
+    <paragraphs xml:id="star-38-summary">
+        <title>Summary of *38</title>
+        <p>
+            A double descriptive function is a non-propositional function of two
+            arguments, such as <m>\alpha \cap \beta</m>, <m>\alpha \cup \beta</m>, <m>R \mathbin{\dot\cap} S</m>, <m>R \mathbin{\dot\cup} S</m>, <m>R | S</m>, <m>\alpha \upharpoonleft R</m>, <m>R \upharpoonright \alpha</m>, <m>R \fieldlim \alpha</m>. The
+            propositions of the present number apply to all such functions, assuming the
+            notation to be (as in the above instances) a functional sign placed between the
+            two arguments. In order to deal with all analogous cases at once, we shall in
+            this number adopt the notation
+            <md>
+                <mrow>x \fsign y,</mrow>
+            </md>
+            where <q><m>\fsign</m></q> stands for any such sign as <m>\cap</m>, <m>\cup</m>, <m>\dot\cap</m>, <m>\dot\cup</m>, <m>|</m>, <m>\upharpoonleft</m>, <m>\upharpoonright</m>, <m>\fieldlim</m>, or any functional
+            sign to be hereafter defined and satisfying the condition
+            <md>
+                <mrow>(x, y) \mathpunct{.} E! (x \fsign y).</mrow>
+            </md>
+            The derived relations and classes with which we shall be concerned may be
+            illustrated by taking the case of <m>\alpha \cap \beta</m>. The relation of <m>\alpha \cap \beta</m> to <m>\beta</m> will be
+            written <m>\alpha \cap</m>, and the relation of <m>\alpha \cap \beta</m> to <m>\alpha</m> will be written <m>\cap \beta</m>. Thus we
+            shall have
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \cap \beta = \alpha \cap\text{‘}\beta = \cap \beta\text{‘}\alpha.</mrow>
+            </md>
+            The utility of this notation is chiefly due to the possibility of such notations
+            as <m>\alpha \cap\text{“}\kappa</m> and <m>\cap \beta\text{“}\kappa</m>. For example, take such a phrase as <q>the foreign
+            members of English Clubs.</q> Then if we put <m>\alpha = \text{foreigners}</m>, <m>\kappa = \text{English Clubs}</m>,
+            we have
+            <md>
+                <mrow>\alpha \cap\text{“}\kappa = \text{the classes of foreign members of the various English Clubs.}</mrow>
+            </md>
+            Or again, let <m>\alpha</m> be a conic, and <m>\kappa</m> a pencil of lines; then
+            <md>
+                <mrow>\alpha \cap\text{“}\kappa = \text{the various pairs of points in which members of } \kappa \text{ meet } \alpha.</mrow>
+            </md>
+            In this case, since <m>\alpha \cap \beta = \beta \cap \alpha</m>, we have <m>\alpha \cap = \cap \alpha</m>. But when the function
+            concerned is not commutative, this does not hold. Thus for example we do
+            not have <m>R | = | R</m>.
+        </p>
+        <p>
+            The notations of this number will be frequently applied hereafter to <m>R | S</m>.
+            In accordance with what was said above, we write <m>R |</m> for the relation of <m>R | S</m>
+            to <m>S</m>, and <m>| S</m> for the relation of <m>R | S</m> to <m>R</m>. Hence we have
+            <md>
+                <mrow>R |\text{‘}S = | S\text{‘}R = R | S.</mrow>
+            </md>
+            Hence <m>| S\text{“}\lambda</m> will be the class of relations obtained by taking members of <m>\lambda</m>
+            and relatively multiplying them by <m>S</m>. Thus if <m>\lambda</m> were the class of relations
+            first cousin, second cousin, etc., and <m>S</m> were the relation of parent to child,
+            <m>| S\text{“}\lambda</m> would be the class of relations first cousin once removed, second cousin
+            once removed, etc., taken in the sense which goes from the older to the younger
+            generation.
+        </p>
+        <!-- page 297 (PDF 349) -->
+        <p>
+            It is often convenient to be able to exhibit <m>| S\text{“}\lambda</m> and kindred expressions
+            as descriptive functions of the first argument instead of the second. For this
+            purpose we put
+            <md>
+                <mrow>\lambda \underset{\text{„}}{|} S = | S\text{“}\lambda</mrow>
+            </md>
+            with similar notations for other descriptive double functions. We then have,
+            just as in the case of <m>R | S</m>,
+            <md>
+                <mrow>\lambda \underset{\text{„}}{|}\text{‘}S = \underset{\text{„}}{|} S\text{‘}\lambda = \lambda \underset{\text{„}}{|} S.</mrow>
+            </md>
+            This enables us to form the class <m>\lambda \underset{\text{„}}{|}\text{“}\mu</m>. This class is chiefly useful because
+            the members of its members (<em>i.e.</em> <m>s\text{‘}\lambda \underset{\text{„}}{|}\text{“}\mu</m>, as we shall define it in <xref ref="star-40" text="custom">*40</xref>) constitute
+            the class of all products <m>R | S</m> that can be formed of a member of <m>\lambda</m> and
+            a member of <m>\mu</m>.
+        </p>
+        <p>
+            Thus we are led to three general definitions for descriptive double functions,
+            namely (if <m>x \fsign y</m> be any such function)
+            <!-- The second line prints ditto marks (two raised commas) for the repeated words -->
+            <!-- "is the relation of x♀y to"; they are written \text{”}.                       -->
+            <md>
+                <mrow>x \fsign \amp \text{ is the relation of } x \fsign y \text{ to } y \text{ for any } y,</mrow>
+                <mrow>\fsign y \amp \quad \text{”} \quad\; \text{”} \quad\; \text{”} \quad\; \text{”} \quad\; \text{”} \quad x \quad \text{”} \quad\;\; x,</mrow>
+                <mrow>\alpha \underset{\text{„}}{\fsign} y \amp \text{ is the class of values of } x \fsign y \text{ when } x \text{ is an } \alpha.</mrow>
+            </md>
+            Since <m>\alpha \underset{\text{„}}{\fsign} y</m> is again a descriptive double function, the first two of the above
+            definitions can be applied to it. The third definition, for typographical reasons,
+            cannot be applied conveniently, though theoretically it is of course applicable.
+            The relations <m>x \fsign</m> and <m>\fsign y</m> represent the general idea contained in some of the
+            uses in mathematics of the term <q>operation,</q> <em>e.g.</em> <m>+1</m> is the operation of
+            adding 1.
+        </p>
+        <p>
+            The uses of the notations introduced in the present number occur chiefly
+            in arithmetic (Parts III and IV). Few propositions can be given at this stage,
+            since most of the important uses of the notation here introduced depend upon
+            the substitution of some special function for the general function <q><m>\fsign</m></q> here
+            used. In the present number, the propositions given are all immediate consequences
+            of the definitions.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *38·01 -->
+    <paragraphs xml:id="star-38-prop-38-01">
+        <title>*38·01</title>
+        <p>
+            <md>
+                <mrow>x \fsign = \hat{u} \hat{y} (u = x \fsign y) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·02 -->
+    <paragraphs xml:id="star-38-prop-38-02">
+        <title>*38·02</title>
+        <p>
+            <md>
+                <mrow>\fsign y = \hat{u} \hat{x} (u = x \fsign y) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·03 -->
+    <paragraphs xml:id="star-38-prop-38-03">
+        <title>*38·03</title>
+        <p>
+            <md>
+                <mrow>\alpha \underset{\text{„}}{\fsign} y = \fsign y\text{“}\alpha \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·1 -->
+    <paragraphs xml:id="star-38-prop-38-1">
+        <title>*38·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : u (x \fsign) y \mathpunct{.} \equiv \mathpunct{.} u = x \fsign y \qquad \text{[(*38·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·101 -->
+    <paragraphs xml:id="star-38-prop-38-101">
+        <title>*38·101</title>
+        <p>
+            <md>
+                <mrow>\vdash : u (\fsign y) x \mathpunct{.} \equiv \mathpunct{.} u = x \fsign y \qquad \text{[(*38·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·11 -->
+    <paragraphs xml:id="star-38-prop-38-11">
+        <title>*38·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x \fsign\text{‘}y = \fsign y\text{‘}x = x \fsign y \qquad \text{[*38·1·101 . *30·3]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·12 -->
+    <paragraphs xml:id="star-38-prop-38-12">
+        <title>*38·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! x \fsign\text{‘}y \mathpunct{.} E! \fsign y\text{‘}x \qquad \text{[*38·11 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·13 -->
+    <paragraphs xml:id="star-38-prop-38-13">
+        <title>*38·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : u \in x \fsign\text{“}\alpha \mathpunct{.} \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} u = x \fsign y \qquad \text{[*38·1 . *37·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·131 -->
+    <paragraphs xml:id="star-38-prop-38-131">
+        <title>*38·131</title>
+        <p>
+            <md>
+                <mrow>\vdash : u \in \fsign y\text{“}\alpha \mathpunct{.} \equiv \mathpunct{.} (\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} u = x \fsign y \qquad \text{[*38·101 . *37·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 298 (PDF 350) -->
+    <!-- Original: *38·2 -->
+    <paragraphs xml:id="star-38-prop-38-2">
+        <title>*38·2</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \underset{\text{„}}{\fsign} y = \fsign y\text{“}\alpha \qquad \text{[(*38·03)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·21 -->
+    <paragraphs xml:id="star-38-prop-38-21">
+        <title>*38·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \underset{\text{„}}{\fsign} y = \hat{u} \{(\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} u = x \fsign y\} \qquad \text{[*38·2·131]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·22 -->
+    <paragraphs xml:id="star-38-prop-38-22">
+        <title>*38·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \underset{\text{„}}{\fsign}\text{‘}y = \underset{\text{„}}{\fsign} y\text{‘}\alpha = \alpha \underset{\text{„}}{\fsign} y \qquad \text{[*38·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·23 -->
+    <paragraphs xml:id="star-38-prop-38-23">
+        <title>*38·23</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E! \alpha \underset{\text{„}}{\fsign}\text{‘}y \mathpunct{.} E! \underset{\text{„}}{\fsign} y\text{‘}\alpha \qquad \text{[*38·22 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·24 -->
+    <paragraphs xml:id="star-38-prop-38-24">
+        <title>*38·24</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \underset{\text{„}}{\fsign} y \mathpunct{.} \equiv \mathpunct{.} \exists ! \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*38·2} \mathpunct{.} \text{*37·29} \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash : \exists ! \alpha \underset{\text{„}}{\fsign} y \mathpunct{.} \supset \mathpunct{.} \exists ! \alpha \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*38·21} \mathpunct{.} \supset \vdash : x \in \alpha \mathpunct{.} \amp \supset \mathpunct{.} (x \fsign y) \in \alpha \underset{\text{„}}{\fsign} y \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \amp \supset \mathpunct{.} \exists ! \alpha \underset{\text{„}}{\fsign} y \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·3 -->
+    <paragraphs xml:id="star-38-prop-38-3">
+        <title>*38·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \underset{\text{„}}{\fsign}\text{“}\beta = \hat{\gamma} \{(\exists y) \mathpunct{.} y \in \beta \mathpunct{.} \gamma = \alpha \underset{\text{„}}{\fsign} y\} = \hat{\gamma} \{(\exists y) \mathpunct{.} y \in \beta \mathpunct{.} \gamma = \fsign y\text{“}\alpha\}</mrow>
+                <mrow>\text{[*38·13·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *38·31 -->
+    <paragraphs xml:id="star-38-prop-38-31">
+        <title>*38·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \underset{\text{„}}{\fsign} y\text{“}\kappa = \hat{\gamma} \{(\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} \gamma = \alpha \underset{\text{„}}{\fsign} y\} = \hat{\gamma} \{(\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} \gamma = \fsign y\text{“}\alpha\} = \fsign y\text{‘‘‘}\kappa</mrow>
+                <mrow>\text{[*38·131·2 . *37·103]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
