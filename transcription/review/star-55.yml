@@ -1,0 +1,45 @@
+entry: star-55
+decisions:
+  - pdf_page: 418
+    where: "Summary, second paragraph: 'in virtue of *40·7'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "*40 is transcribed and star-40-prop-40-7 exists; the XREF comment is replaced by <xref ref=\"star-40-prop-40-7\" text=\"custom\">*40·7</xref>. The printed words are unchanged."
+  - pdf_page: 419
+    where: "Summary, page 367: *54·22, *51·31 (after *55·3), *51·4 (after *55·34), *54·4 (after *55·5)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "*51 and *54 are transcribed and star-54-prop-54-22, star-51-prop-51-31, star-51-prop-51-4 and star-54-prop-54-4 exist; the four XREF comments are now xrefs with the printed numbers as custom text."
+  - pdf_page: 423
+    where: "Comments after *55·3 (*51·2, *51·31) and after *55·31 (*51·23)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The targets star-51-prop-51-2, -51-31 and -51-23 exist; the XREF comments are now xrefs."
+  - pdf_page: 424
+    where: "Comment before *55·4 (*51·232) and after *55·41 (*51·234, *51·235)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The targets star-51-prop-51-232, -51-234 and -51-235 exist; the XREF comments are now xrefs."
+  - pdf_page: 425
+    where: "Comments after *55·43 (*51·41) and after *55·44 (*51·43)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The targets star-51-prop-51-41 and -51-43 exist; the XREF comments are now xrefs. The comment recording the missing full stop after *51·43 is kept."
+  - pdf_page: 426
+    where: "Comment after the demonstration of *55·5: 'the analogue of *54·4.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-54-prop-54-4 exists; the XREF comment is now an xref."
+summary: "The reviewer found no textual or mathematical errors. The only findings were cross-references into *40, *51 and *54 that were left as XREF comments, and all of them are now xrefs to targets that exist. The comment for *113·142 stays, because that proposition is in Volume II and not in this book."

@@ -1,8 +1,1331 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *55. Ordinal Couples -->
 <chapter xml:id="star-55" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*55. ORDINAL COUPLES"; the star number is the chapter's label. -->
     <title>Ordinal Couples</title>
-    <p>
-        Not yet transcribed (printed pages 366-376).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *52 to *54: the ordinal   -->
+    <!-- couple x \downarrow y; the Cartesian product of *40 \alpha \uparrow \beta; the double inverted    -->
+    <!-- comma printed under a sign as \underset{\text{„}}{\downarrow} (as *38 does); membership \in;     -->
+    <!-- \neq for the old not-equal sign (= with a vertical stroke); the dotted signs for relations      -->
+    <!-- \mathrel{\dot\subset}, \mathbin{\dot\cap}, \mathbin{\dot\cup}, \dot\Lambda, \dot\exists; converse -->
+    <!-- \breve{R}, \breve{\iota}; Hp as \mathrm{Hp}.  Each numbered proposition after the Summary is a   -->
+    <!-- titled paragraphs element with the printed star number as its title and an xml:id             -->
+    <!-- star-55-prop-55-NNN; PreTeXt numbers none.  The propositions restated in the Summary are       -->
+    <!-- plain paragraphs.  The labels (1), (2), ... of the demonstrations are hand tags.               -->
+
+    <!-- page 366 (PDF 418) -->
+    <!-- Original: unnumbered italic heading "Summary of *55.", running to the rule on page 367 -->
+    <paragraphs xml:id="star-55-summary">
+        <title>Summary of *55</title>
+        <p>
+            Ordinal couples, which are now to be considered, are much more important,
+            even in cardinal arithmetic, than cardinal couples. Their properties are in
+            part analogous to those of cardinal couples, but in part also to those of unit
+            classes; for they are the smallest existent relations, just as unit classes are the
+            smallest existent classes. The properties which are analogous to those of unit
+            classes do not demand that the two terms of the couple should be distinct,
+            <em>i.e.</em> they hold for <m>\iota\text{‘}x \uparrow \iota\text{‘}x</m> as well as for <m>\iota\text{‘}x \uparrow \iota\text{‘}y</m> (where <m>x \neq y</m>); on the other
+            hand, the properties which are analogous to those of cardinal couples do in
+            general demand that the two terms of the ordinal couple should be distinct.
+        </p>
+        <p>
+            The notation <m>\iota\text{‘}x \uparrow \iota\text{‘}y</m> is cumbrous, and does not readily enable us to
+            exhibit the couple as a descriptive function of <m>x</m> for the argument <m>y</m>, or vice
+            versa. We therefore introduce a new symbol, <q><m>x \downarrow y</m>,</q> for the couple. In a
+            couple <m>x \downarrow y</m>, we shall call <m>x</m> the referent of the couple, and <m>y</m> the relatum. In
+            virtue of the definitions in <xref ref="star-38" text="custom">*38</xref>, this gives rise to two relations <m>x \downarrow</m> and <m>\downarrow y</m>;
+            hence we obtain the notations <m>x \downarrow\text{“}\beta</m>, <m>\downarrow y\text{“}\alpha</m>, <m>\alpha \underset{\text{„}}{\downarrow} y</m>, <m>\alpha \underset{\text{„}}{\downarrow}\text{“}\beta</m> and so on, which
+            will be much used in the sequel. It should be observed that <m>x \downarrow\text{“}\beta</m> means
+            the class of ordinal couples in which <m>x</m> is referent and a member of <m>\beta</m> is relatum,
+            while <m>\downarrow y\text{“}\alpha</m> or <m>\alpha \underset{\text{„}}{\downarrow} y</m> denotes the class of couples having <m>y</m> as relatum and a
+            member of <m>\alpha</m> as referent; <m>\alpha \underset{\text{„}}{\downarrow}\text{“}\beta</m> denotes all such classes of couples as <m>\downarrow y\text{“}\alpha</m>,
+            where <m>y</m> is any member of <m>\beta</m>; and in virtue of <xref ref="star-40-prop-40-7" text="custom">*40·7</xref>, <m>s\text{‘}\alpha \underset{\text{„}}{\downarrow}\text{“}\beta</m> denotes all
+            ordinal couples of which the referent is a member of <m>\alpha</m>, while the relatum is
+            a member of <m>\beta</m>. This is a very important class, which will be used to define
+            the product of two cardinal numbers; for it is evident that the number of
+            members of <m>s\text{‘}\alpha \underset{\text{„}}{\downarrow}\text{“}\beta</m> is the product of the number of members of <m>\alpha</m> and the
+            number of members of <m>\beta</m>.
+        </p>
+        <p>
+            The first few propositions of the present number are immediate consequences
+            of the definition of <m>x \downarrow y</m> and the notations introduced in <xref ref="star-38" text="custom">*38</xref>. We then proceed
+            to various elementary properties of the relation <m>x \downarrow y</m>, of which the most
+            used are the following:
+        </p>
+        <!-- Original: *55·13, stated in the summary -->
+        <p>
+            *55·13.
+            <md>
+                <mrow>\vdash : z (x \downarrow y) w \mathpunct{.} \equiv \mathpunct{.} z = x \mathpunct{.} w = y</mrow>
+            </md>
+        </p>
+        <!-- Original: *55·15, stated in the summary -->
+        <p>
+            *55·15.
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}(x \downarrow y) = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}(x \downarrow y) = \iota\text{‘}y \mathpunct{.} C\text{‘}(x \downarrow y) = \iota\text{‘}x \cup \iota\text{‘}y</mrow>
+            </md>
+        </p>
+        <!-- Original: *55·16, stated in the summary -->
+        <p>
+            *55·16.
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.} \equiv \mathpunct{.} R = x \downarrow y</mrow>
+            </md>
+        </p>
+        <!-- Original: *55·202, stated in the summary -->
+        <p>
+            *55·202.
+            <md>
+                <mrow>\vdash : x \downarrow y = z \downarrow w \mathpunct{.} \equiv \mathpunct{.} x = z \mathpunct{.} y = w \mathpunct{.} \equiv \mathpunct{.} y \downarrow x = w \downarrow z</mrow>
+            </md>
+        </p>
+        <!-- page 367 (PDF 419) -->
+        <p>
+            This proposition should be contrasted with <xref ref="star-54-prop-54-22" text="custom">*54·22</xref>, as giving one reason
+            why ordinal couples are more useful in arithmetic than cardinal couples. In
+            virtue of the above proposition, when two ordinal couples are identical, their
+            referents are identical, and their relata are identical.
+        </p>
+        <p>
+            We proceed next to various properties of the relations <m>x \downarrow</m> and <m>\downarrow x</m>. These
+            relations play a great part in arithmetic. It will be observed that if two terms
+            have the relation <m>x \downarrow</m>, the referent is a couple whose relatum is the relatum
+            in the relation <m>x \downarrow</m>, <em>i.e.</em> when we have <m>R (x \downarrow) y</m>, we have <m>R = x \downarrow y</m> (cf. <xref ref="star-55-prop-55-122" text="custom">*55·122</xref>).
+            Similar remarks apply to the relation <m>\downarrow x</m>. The class <m>\downarrow x\text{“}\alpha</m>, consisting of all
+            couples whose referent is a member of <m>\alpha</m>, while the relatum is <m>x</m>, is important.
+            We have
+        </p>
+        <!-- Original: *55·232, stated in the summary -->
+        <p>
+            *55·232.
+            <md>
+                <mrow>\vdash : \exists ! \downarrow x\text{“}\alpha \cap \downarrow y\text{“}\beta \mathpunct{.} \equiv \mathpunct{.} x = y \mathpunct{.} \exists ! \alpha \cap \beta</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is frequently useful.
+        </p>
+        <p>
+            We proceed next (<xref ref="star-55-prop-55-3" text="custom">*55·3</xref><mdash/><xref ref="star-55-prop-55-51" text="custom">·51</xref>) to give various properties of <m>x \downarrow y</m> which
+            are analogous to the properties of unit classes. Among the more important
+            of these properties are the following:
+        </p>
+        <!-- Original: *55·3, stated in the summary -->
+        <p>
+            *55·3.
+            <md>
+                <mrow>\vdash : xRy \mathpunct{.} \equiv \mathpunct{.} x \downarrow y \mathrel{\dot\subset} R \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! (x \downarrow y) \mathbin{\dot\cap} R</mrow>
+            </md>
+        </p>
+        <p>
+            This is the analogue of <xref ref="star-51-prop-51-31" text="custom">*51·31</xref>.
+        </p>
+        <!-- Original: *55·34, stated in the summary -->
+        <p>
+            *55·34.
+            <md>
+                <mrow>\vdash : \dot\exists ! R \mathpunct{.} R \mathrel{\dot\subset} x \downarrow y \mathpunct{.} \equiv \mathpunct{.} R = x \downarrow y</mrow>
+            </md>
+        </p>
+        <p>
+            This is the analogue of <xref ref="star-51-prop-51-4" text="custom">*51·4</xref>.
+        </p>
+        <!-- Original: *55·5, stated in the summary -->
+        <p>
+            *55·5.
+            <md>
+                <mrow>\vdash :. R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} z \downarrow w \mathpunct{.} \equiv :</mrow>
+                <mrow>\qquad R = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y \mathpunct{.} \vee \mathpunct{.} R = z \downarrow w \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y \mathbin{\dot\cup} z \downarrow w</mrow>
+            </md>
+        </p>
+        <p>
+            This is the analogue of <xref ref="star-54-prop-54-4" text="custom">*54·4</xref>.
+        </p>
+        <p>
+            We then proceed to such properties of ordinal couples as are not analogous
+            to those of unit classes. For connecting the cardinal number 2 with the
+            ordinal number <m>2_r</m>, we have the proposition
+        </p>
+        <!-- Original: *55·54, stated in the summary -->
+        <p>
+            *55·54.
+            <md>
+                <mrow>\vdash :: x \neq y \mathpunct{.} \supset :. C\text{‘}R = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \mathpunct{.} \equiv : R = x \downarrow y \mathpunct{.} \vee \mathpunct{.} R = y \downarrow x</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition shows that the only asymmetrical relations which have a
+            given cardinal couple <m>\iota\text{‘}x \cup \iota\text{‘}y</m> for their field are the two corresponding ordinal
+            couples <m>x \downarrow y</m> and <m>y \downarrow x</m>. We have next a set of propositions on the relative
+            products of couples and other relations, <em>i.e.</em> on <m>R | (x \downarrow y)</m>, <m>(x \downarrow y) | S</m>, and
+            <m>R | (x \downarrow y) | S</m>. These propositions are very useful in arithmetic. The chief of
+            them is
+        </p>
+        <!-- Original: *55·61, stated in the summary -->
+        <p>
+            *55·61.
+            <md>
+                <mrow>\vdash : E ! R\text{‘}z \mathpunct{.} E ! S\text{‘}w \mathpunct{.} \supset \mathpunct{.} (R \Vert \breve{S})\text{‘}(z \downarrow w) = (R\text{‘}z) \downarrow (S\text{‘}w)</mrow>
+            </md>
+        </p>
+        <p>
+            Finally we have four propositions which belong, by their subject, to <xref ref="star-43" text="custom">*43</xref>,
+            but could not be given there, because the proofs make use of ordinal couples.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+
+    <!-- page 368 (PDF 420) -->
+    <!-- Original: *55·01 (definition) -->
+    <paragraphs xml:id="star-55-prop-55-01">
+        <title>*55·01</title>
+        <p>
+            <md>
+                <mrow>x \downarrow y = \iota\text{‘}x \uparrow \iota\text{‘}y \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·02 (definition) -->
+    <paragraphs xml:id="star-55-prop-55-02">
+        <title>*55·02</title>
+        <p>
+            <md>
+                <mrow>R\text{‘}x \downarrow y = R\text{‘}(x \downarrow y) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            This definition serves merely for the avoidance of brackets.
+        </p>
+    </paragraphs>
+    <!-- Original: *55·1 -->
+    <paragraphs xml:id="star-55-prop-55-1">
+        <title>*55·1</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x \downarrow y = (\iota\text{‘}x) \uparrow (\iota\text{‘}y) \qquad \text{[(*55·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·11 -->
+    <paragraphs xml:id="star-55-prop-55-11">
+        <title>*55·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x \downarrow\text{‘}y = \downarrow y\text{‘}x = x \downarrow y = \iota\text{‘}x \uparrow \iota\text{‘}y \qquad \text{[*38·11 . *55·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·12 -->
+    <paragraphs xml:id="star-55-prop-55-12">
+        <title>*55·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E ! x \downarrow\text{‘}y \qquad \text{[*55·11 . *14·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·121 -->
+    <paragraphs xml:id="star-55-prop-55-121">
+        <title>*55·121</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} E ! \downarrow y\text{‘}x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·122 -->
+    <paragraphs xml:id="star-55-prop-55-122">
+        <title>*55·122</title>
+        <p>
+            <md>
+                <mrow>\vdash : R (x \downarrow) y \mathpunct{.} \equiv \mathpunct{.} R = x \downarrow y \qquad \text{[*55·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·123 -->
+    <paragraphs xml:id="star-55-prop-55-123">
+        <title>*55·123</title>
+        <p>
+            <md>
+                <mrow>\vdash : R (\downarrow y) x \mathpunct{.} \equiv \mathpunct{.} R = x \downarrow y \qquad \text{[*55·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·13 -->
+    <paragraphs xml:id="star-55-prop-55-13">
+        <title>*55·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : z (x \downarrow y) w \mathpunct{.} \equiv \mathpunct{.} z = x \mathpunct{.} w = y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·103} \mathpunct{.} \text{*55·1} \mathpunct{.} \supset \vdash : z (x \downarrow y) w \mathpunct{.} \amp \equiv \mathpunct{.} z \in \iota\text{‘}x \mathpunct{.} w \in \iota\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv \mathpunct{.} z = x \mathpunct{.} w = y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·132 -->
+    <paragraphs xml:id="star-55-prop-55-132">
+        <title>*55·132</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x (x \downarrow y) y \qquad \text{[*55·13]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·134 -->
+    <paragraphs xml:id="star-55-prop-55-134">
+        <title>*55·134</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot\exists ! (x \downarrow y) \qquad \text{[*55·132]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·14 -->
+    <paragraphs xml:id="star-55-prop-55-14">
+        <title>*55·14</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x \downarrow y = \mathrm{Cnv}\text{‘}y \downarrow x \qquad \text{[*55·13 . *31·131]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·15 -->
+    <paragraphs xml:id="star-55-prop-55-15">
+        <title>*55·15</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}x \downarrow y = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}x \downarrow y = \iota\text{‘}y \mathpunct{.} C\text{‘}x \downarrow y = \iota\text{‘}x \cup \iota\text{‘}y</mrow>
+                <mrow>\text{[*35·85·86 . *51·161]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·16 -->
+    <paragraphs xml:id="star-55-prop-55-16">
+        <title>*55·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.} \equiv \mathpunct{.} R = x \downarrow y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·13·131} \mathpunct{.} \text{*51·15} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.} \amp \equiv :. (\exists w) \mathpunct{.} zRw \mathpunct{.} \equiv_z \mathpunct{.} z = x : (\exists z) \mathpunct{.} zRw \mathpunct{.} \equiv_w \mathpunct{.} w = y :.</mrow>
+                <mrow>\text{[*14·122]} \amp \equiv :. (\exists z, w) \mathpunct{.} zRw : (\exists w) \mathpunct{.} zRw \mathpunct{.} \supset_z \mathpunct{.} z = x :</mrow>
+                <mrow>\amp \qquad (\exists w, z) \mathpunct{.} zRw : (\exists z) \mathpunct{.} zRw \mathpunct{.} \supset_w \mathpunct{.} w = y :.</mrow>
+                <mrow>\text{[*11·23.*4·71]} \amp \equiv :. (\exists z, w) \mathpunct{.} zRw : (\exists w) \mathpunct{.} zRw \mathpunct{.} \supset_z \mathpunct{.} z = x : (\exists z) \mathpunct{.} zRw \mathpunct{.} \supset_w \mathpunct{.} w = y :.</mrow>
+                <mrow>\text{[*10·23]} \amp \equiv :. (\exists z, w) \mathpunct{.} zRw : zRw \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x : zRw \mathpunct{.} \supset_{z,w} \mathpunct{.} w = y :.</mrow>
+                <mrow>\text{[*11·391]} \amp \equiv :. (\exists z, w) \mathpunct{.} zRw : zRw \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :.</mrow>
+                <mrow>\text{[*14·123]} \amp \equiv :. zRw \mathpunct{.} \equiv_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :.</mrow>
+                <mrow>\text{[*55·13]} \amp \equiv :. zRw \mathpunct{.} \equiv_{z,w} \mathpunct{.} z (x \downarrow y) w :.</mrow>
+                <mrow>\text{[*21·43]} \amp \equiv :. R = x \downarrow y :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is important, and will be frequently used.
+        </p>
+    </paragraphs>
+    <!-- Original: *55·161 -->
+    <paragraphs xml:id="star-55-prop-55-161">
+        <title>*55·161</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x \downarrow y = \breve{\iota}\text{‘}\hat{R} (\mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·16} \mathpunct{.} \text{*20·15} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash \mathpunct{.} \hat{R} (\mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y) \amp = \hat{R} (R = x \downarrow y)</mrow>
+                <mrow>\text{[*51·11]} \amp = \iota\text{‘}(x \downarrow y) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*51·51} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 369 (PDF 421) -->
+    <!-- Original: *55·17 -->
+    <paragraphs xml:id="star-55-prop-55-17">
+        <title>*55·17</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x \downarrow y = \breve{\iota}\text{‘}(\overleftarrow{\mathrm{D}}\text{‘}\iota\text{‘}x \cap \overleftarrow{\convdom}\text{‘}\iota\text{‘}y) \qquad \text{[*55·161 . *33·6·61]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·2 -->
+    <paragraphs xml:id="star-55-prop-55-2">
+        <title>*55·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \downarrow y = x \downarrow z \mathpunct{.} \equiv \mathpunct{.} y = z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \text{*55·11·12} \mathpunct{.} \supset \vdash : y = z \mathpunct{.} \supset \mathpunct{.} x \downarrow y = x \downarrow z \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \text{*33·121} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : x \downarrow y = x \downarrow z \mathpunct{.} \amp \supset \mathpunct{.} \convdom\text{‘}x \downarrow y = \convdom\text{‘}x \downarrow z \mathpunct{.}</mrow>
+                <mrow>\text{[*55·15]} \amp \supset \mathpunct{.} \iota\text{‘}y = \iota\text{‘}z \mathpunct{.}</mrow>
+                <mrow>\text{[*51·23]} \amp \supset \mathpunct{.} y = z \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·201 -->
+    <paragraphs xml:id="star-55-prop-55-201">
+        <title>*55·201</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \downarrow z = y \downarrow z \mathpunct{.} \equiv \mathpunct{.} x = y</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·202 -->
+    <paragraphs xml:id="star-55-prop-55-202">
+        <title>*55·202</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \downarrow y = z \downarrow w \mathpunct{.} \equiv \mathpunct{.} x = z \mathpunct{.} y = w \mathpunct{.} \equiv \mathpunct{.} y \downarrow x = w \downarrow z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·2·201} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : x = z \mathpunct{.} y = w \mathpunct{.} \amp \supset \mathpunct{.} x \downarrow y = z \downarrow y \mathpunct{.} z \downarrow y = z \downarrow w \mathpunct{.}</mrow>
+                <mrow>\text{[*13·17]} \amp \supset \mathpunct{.} x \downarrow y = z \downarrow w \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \text{*33·12·121} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : x \downarrow y = z \downarrow w \mathpunct{.} \amp \supset \mathpunct{.} \mathrm{D}\text{‘}x \downarrow y = \mathrm{D}\text{‘}z \downarrow w \mathpunct{.} \convdom\text{‘}x \downarrow y = \convdom\text{‘}z \downarrow w \mathpunct{.}</mrow>
+                <mrow>\text{[*55·15]} \amp \supset \mathpunct{.} \iota\text{‘}x = \iota\text{‘}z \mathpunct{.} \iota\text{‘}y = \iota\text{‘}w \mathpunct{.}</mrow>
+                <mrow>\text{[*51·23]} \amp \supset \mathpunct{.} x = z \mathpunct{.} y = w \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : x \downarrow y = z \downarrow w \mathpunct{.} \equiv \mathpunct{.} x = z \mathpunct{.} y = w \amp \tag{3}</mrow>
+                <mrow>\text{Similarly} \amp</mrow>
+                <mrow>\vdash : y \downarrow x = w \downarrow z \mathpunct{.} \equiv \mathpunct{.} x = z \mathpunct{.} y = w \amp \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is important.
+        </p>
+    </paragraphs>
+    <!-- Original: *55·21 -->
+    <paragraphs xml:id="star-55-prop-55-21">
+        <title>*55·21</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom\text{‘}x \downarrow = V \mathpunct{.} \convdom\text{‘} \downarrow x = V \qquad \text{[*33·432 . *55·12·121]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·22 -->
+    <paragraphs xml:id="star-55-prop-55-22">
+        <title>*55·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}x \downarrow = \hat{R} \{(\exists y) \mathpunct{.} R = x \downarrow y\} \qquad \text{[*55·122]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·221 -->
+    <paragraphs xml:id="star-55-prop-55-221">
+        <title>*55·221</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘} \downarrow x = \hat{R} \{(\exists y) \mathpunct{.} R = y \downarrow x\} \qquad \text{[*55·123]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·222 -->
+    <paragraphs xml:id="star-55-prop-55-222">
+        <title>*55·222</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{D}\text{‘}x \downarrow \mathpunct{.} \equiv \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R \in 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·22·16} \mathpunct{.} \supset \vdash :. R \in \mathrm{D}\text{‘}x \downarrow \mathpunct{.} \amp \equiv : (\exists y) \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*10·35]} \amp \equiv : \mathrm{D}\text{‘}R = \iota\text{‘}x : (\exists y) \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*52·1]} \amp \equiv : \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R \in 1 :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·223 -->
+    <paragraphs xml:id="star-55-prop-55-223">
+        <title>*55·223</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \mathrm{D}\text{‘} \downarrow x \mathpunct{.} \equiv \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}x \mathpunct{.} \mathrm{D}\text{‘}R \in 1 \qquad \text{[Proof as in *55·222]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·224 -->
+    <paragraphs xml:id="star-55-prop-55-224">
+        <title>*55·224</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{‘}x \downarrow \cap \mathrm{D}\text{‘} \downarrow y = \iota\text{‘}(x \downarrow y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·222·223} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : R \in \mathrm{D}\text{‘}x \downarrow \cap \mathrm{D}\text{‘} \downarrow y \mathpunct{.} \amp \equiv \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R \in 1 \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.} \mathrm{D}\text{‘}R \in 1 \mathpunct{.}</mrow>
+                <!-- page 370 (PDF 422) -->
+                <mrow>\text{[*52·22.*4·71]} \amp \equiv \mathpunct{.} \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \convdom\text{‘}R = \iota\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*55·16]} \amp \equiv \mathpunct{.} R = x \downarrow y \mathpunct{.}</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv \mathpunct{.} R \in \iota\text{‘}(x \downarrow y) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·23 -->
+    <paragraphs xml:id="star-55-prop-55-23">
+        <title>*55·23</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} x \downarrow\text{“}\alpha = \hat{R} \{(\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} R = x \downarrow y\} \qquad \text{[*38·13]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·231 -->
+    <paragraphs xml:id="star-55-prop-55-231">
+        <title>*55·231</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \downarrow x\text{“}\alpha = \hat{R} \{(\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} R = y \downarrow x\} \qquad \text{[*38·131]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·232 -->
+    <paragraphs xml:id="star-55-prop-55-232">
+        <title>*55·232</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \downarrow x\text{“}\alpha \cap \downarrow y\text{“}\beta \mathpunct{.} \equiv \mathpunct{.} x = y \mathpunct{.} \exists ! \alpha \cap \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·231} \mathpunct{.} \text{*11·55} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. \exists ! \downarrow x\text{“}\alpha \cap \downarrow y\text{“}\beta \mathpunct{.} \amp \equiv : (\exists R) : (\exists z, w) \mathpunct{.} z \in \alpha \mathpunct{.} R = z \downarrow x \mathpunct{.} w \in \beta \mathpunct{.} R = w \downarrow y :</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv : (\exists z, w) \mathpunct{.} z \in \alpha \mathpunct{.} w \in \beta \mathpunct{.} z \downarrow x = w \downarrow y :</mrow>
+                <mrow>\text{[*55·202]} \amp \equiv : (\exists z, w) \mathpunct{.} z \in \alpha \mathpunct{.} w \in \beta \mathpunct{.} x = y \mathpunct{.} z = w :</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv : (\exists z) \mathpunct{.} z \in \alpha \cap \beta \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*10·35]} \amp \equiv : \exists ! \alpha \cap \beta \mathpunct{.} x = y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·233 -->
+    <paragraphs xml:id="star-55-prop-55-233">
+        <title>*55·233</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \neq y \mathpunct{.} \supset \mathpunct{.} \downarrow x\text{“}\alpha \cap \downarrow y\text{“}\beta = \Lambda \qquad \text{[*55·232 . Transp]}</mrow>
+            </md>
+        </p>
+        <p>
+            The above two propositions are frequently useful in arithmetic.
+        </p>
+    </paragraphs>
+    <!-- Original: *55·24 -->
+    <paragraphs xml:id="star-55-prop-55-24">
+        <title>*55·24</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}x \downarrow\text{“}\alpha = \iota\text{‘}x \uparrow \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*41·11} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. z (\dot{s}\text{‘}x \downarrow\text{“}\alpha) w \mathpunct{.} \amp \equiv \mathpunct{.} (\exists R) \mathpunct{.} R \in x \downarrow\text{“}\alpha \mathpunct{.} zRw \mathpunct{.}</mrow>
+                <mrow>\text{[*55·23]} \amp \equiv \mathpunct{.} (\exists R, y) \mathpunct{.} y \in \alpha \mathpunct{.} R = x \downarrow y \mathpunct{.} zRw \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} z (x \downarrow y) w \mathpunct{.}</mrow>
+                <mrow>\text{[*55·13]} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} z = x \mathpunct{.} w = y \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv \mathpunct{.} z = x \mathpunct{.} w \in \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*51·15.*35·103]} \amp \equiv \mathpunct{.} z (\iota\text{‘}x \uparrow \alpha) w :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·241 -->
+    <paragraphs xml:id="star-55-prop-55-241">
+        <title>*55·241</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘} \downarrow x\text{“}\alpha = \alpha \uparrow \iota\text{‘}x \qquad \text{[Proof as in *55·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·25 -->
+    <paragraphs xml:id="star-55-prop-55-25">
+        <title>*55·25</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{“}x \downarrow\text{“}\alpha = \iota\text{‘}\iota\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·67} \mathpunct{.} \text{*33·12} \mathpunct{.} \text{*55·12} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : \beta \in \mathrm{D}\text{“}x \downarrow\text{“}\alpha \mathpunct{.} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} \beta = \mathrm{D}\text{‘}x \downarrow y \mathpunct{.}</mrow>
+                <mrow>\text{[*55·15]} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} \beta = \iota\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*10·35]} \amp \equiv \mathpunct{.} \exists ! \alpha \mathpunct{.} \beta = \iota\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \beta \in \mathrm{D}\text{“}x \downarrow\text{“}\alpha \mathpunct{.} \amp \equiv \mathpunct{.} \beta = \iota\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv \mathpunct{.} \beta \in \iota\text{‘}\iota\text{‘}x :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·251 -->
+    <paragraphs xml:id="star-55-prop-55-251">
+        <title>*55·251</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \supset \mathpunct{.} \convdom\text{“} \downarrow x\text{“}\alpha = \iota\text{‘}\iota\text{‘}x \qquad \text{[Proof as in *55·25]}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is used in the theory of cardinal multiplication (*113·142<!-- XREF: *113·142, in Volume II, not in this book -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *55·26 -->
+    <paragraphs xml:id="star-55-prop-55-26">
+        <title>*55·26</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom\text{“}x \downarrow\text{“}\alpha = \iota\text{“}\alpha \qquad \text{[*55·15 . *37·35]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·261 -->
+    <paragraphs xml:id="star-55-prop-55-261">
+        <title>*55·261</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D}\text{“} \downarrow x\text{“}\alpha = \iota\text{“}\alpha \qquad \text{[*55·15 . *37·35]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·262 -->
+    <paragraphs xml:id="star-55-prop-55-262">
+        <title>*55·262</title>
+        <p>
+            <md>
+                <mrow>\vdash : \downarrow x\text{“}\alpha = \downarrow y\text{“}\beta \mathpunct{.} \supset \mathpunct{.} \alpha = \beta \qquad \text{[*55·261 . *53·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 371 (PDF 423) -->
+    <!-- Original: *55·27 -->
+    <paragraphs xml:id="star-55-prop-55-27">
+        <title>*55·27</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C\text{“} \downarrow x\text{“}\alpha = C\text{“}x \downarrow\text{“}\alpha = \hat{\beta} \{(\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} \beta = \iota\text{‘}x \cup \iota\text{‘}y\} \qquad \text{[*55·15]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·28 -->
+    <paragraphs xml:id="star-55-prop-55-28">
+        <title>*55·28</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}x \downarrow y = \convdom\text{‘}x \downarrow z \mathpunct{.} \equiv \mathpunct{.} y = z \mathpunct{.} \equiv \mathpunct{.} x \downarrow y = x \downarrow z</mrow>
+                <mrow>\text{[*55·15 . *51·23 . *55·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·281 -->
+    <paragraphs xml:id="star-55-prop-55-281">
+        <title>*55·281</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}y \downarrow x = \mathrm{D}\text{‘}z \downarrow x \mathpunct{.} \equiv \mathpunct{.} y = z \mathpunct{.} \equiv \mathpunct{.} y \downarrow x = z \downarrow x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·282 -->
+    <paragraphs xml:id="star-55-prop-55-282">
+        <title>*55·282</title>
+        <p>
+            <md>
+                <mrow>\vdash : C\text{‘}x \downarrow y = C\text{‘}x \downarrow z \mathpunct{.} \equiv \mathpunct{.} y = z \mathpunct{.} \equiv \mathpunct{.} x \downarrow y = x \downarrow z</mrow>
+                <mrow>\text{[*55·15·2 . *54·21]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·283 -->
+    <paragraphs xml:id="star-55-prop-55-283">
+        <title>*55·283</title>
+        <p>
+            <md>
+                <mrow>\vdash : C\text{‘}y \downarrow x = C\text{‘}z \downarrow x \mathpunct{.} \equiv \mathpunct{.} y = z \mathpunct{.} \equiv \mathpunct{.} y \downarrow x = z \downarrow x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·29 -->
+    <paragraphs xml:id="star-55-prop-55-29">
+        <title>*55·29</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \convdom | (x \downarrow) = \iota \qquad \text{[*55·15 . *34·42]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·291 -->
+    <paragraphs xml:id="star-55-prop-55-291">
+        <title>*55·291</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{D} | (\downarrow x) = \iota \qquad \text{[*55·15 . *34·42]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·292 -->
+    <paragraphs xml:id="star-55-prop-55-292">
+        <title>*55·292</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} C | (x \downarrow) = C | (\downarrow x) = \hat{\alpha} \hat{y} (\alpha = \iota\text{‘}x \cup \iota\text{‘}y) \qquad \text{[*55·15 . *34·41]}</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions, down to <xref ref="star-55-prop-55-51" text="custom">*55·51</xref> inclusive, give properties of
+            ordinal couples which are analogous to the properties of unit classes.
+        </p>
+    </paragraphs>
+    <!-- Original: *55·3 -->
+    <paragraphs xml:id="star-55-prop-55-3">
+        <title>*55·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : xRy \mathpunct{.} \equiv \mathpunct{.} x \downarrow y \mathrel{\dot\subset} R \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! (x \downarrow y) \mathbin{\dot\cap} R \qquad \text{[*13·21·22 . *55·13]}</mrow>
+            </md>
+        </p>
+        <p>
+            The first half of this proposition is the analogue of <xref ref="star-51-prop-51-2" text="custom">*51·2</xref>; like that
+            proposition, it gives a means of reducing propositions to the form of inclusions.
+            For the second half, compare <xref ref="star-51-prop-51-31" text="custom">*51·31</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *55·31 -->
+    <paragraphs xml:id="star-55-prop-55-31">
+        <title>*55·31</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \downarrow y = z \downarrow w \mathpunct{.} \equiv \mathpunct{.} z (x \downarrow y) w \mathpunct{.} \equiv \mathpunct{.} x (z \downarrow w) y \mathpunct{.} \equiv \mathpunct{.} x = z \mathpunct{.} y = w</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is the analogue of <xref ref="star-51-prop-51-23" text="custom">*51·23</xref>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·16} \mathpunct{.} \supset \vdash : x \downarrow y = z \downarrow w \mathpunct{.} \amp \equiv \mathpunct{.} \mathrm{D}\text{‘}x \downarrow y = \iota\text{‘}z \mathpunct{.} \convdom\text{‘}x \downarrow y = \iota\text{‘}w \mathpunct{.}</mrow>
+                <mrow>\text{[*55·15]} \amp \equiv \mathpunct{.} \iota\text{‘}x = \iota\text{‘}z \mathpunct{.} \iota\text{‘}y = \iota\text{‘}w \mathpunct{.}</mrow>
+                <mrow>\text{[*51·23]} \amp \equiv \mathpunct{.} x = z \mathpunct{.} y = w \mathpunct{.} \tag{1}</mrow>
+                <mrow>\text{[*55·13]} \amp \equiv \mathpunct{.} x (z \downarrow w) y \mathpunct{.} \tag{2}</mrow>
+                <mrow>\text{[(1).*13·16]} \amp \equiv \mathpunct{.} z = x \mathpunct{.} w = y \mathpunct{.}</mrow>
+                <mrow>\text{[*55·13]} \amp \equiv \mathpunct{.} z (x \downarrow y) w \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·32 -->
+    <paragraphs xml:id="star-55-prop-55-32">
+        <title>*55·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x \downarrow y \mathbin{\dot\cap} z \downarrow w = \dot\Lambda \mathpunct{.} \equiv : x \neq z \mathpunct{.} \vee \mathpunct{.} y \neq w</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·3} \mathpunct{.} \supset \vdash : \dot\exists ! x \downarrow y \mathbin{\dot\cap} z \downarrow w \mathpunct{.} \amp \equiv \mathpunct{.} x (z \downarrow w) y \mathpunct{.}</mrow>
+                <mrow>\text{[*55·13]} \amp \equiv \mathpunct{.} x = z \mathpunct{.} y = w \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·33 -->
+    <paragraphs xml:id="star-55-prop-55-33">
+        <title>*55·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : xRy \mathpunct{.} \equiv \mathpunct{.} x \downarrow y \mathbin{\dot\cap} R = x \downarrow y \qquad \text{[*55·3 . *23·621]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·34 -->
+    <paragraphs xml:id="star-55-prop-55-34">
+        <title>*55·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! R \mathpunct{.} R \mathrel{\dot\subset} x \downarrow y \mathpunct{.} \equiv \mathpunct{.} R = x \downarrow y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·13} \mathpunct{.} \supset \vdash :. \dot\exists ! R \mathpunct{.} R \mathrel{\dot\subset} x \downarrow y \mathpunct{.} \amp \equiv : (\exists z, w) \mathpunct{.} zRw : zRw \mathpunct{.} \supset_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
+                <mrow>\text{[*14·123]} \amp \equiv : zRw \mathpunct{.} \equiv_{z,w} \mathpunct{.} z = x \mathpunct{.} w = y :</mrow>
+                <mrow>\text{[*55·13]} \amp \equiv : zRw \mathpunct{.} \equiv_{z,w} \mathpunct{.} z (x \downarrow y) w :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 372 (PDF 424) -->
+    <!-- Original: *55·341 -->
+    <paragraphs xml:id="star-55-prop-55-341">
+        <title>*55·341</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \mathrel{\dot\subset} x \downarrow y \mathpunct{.} \equiv : R = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*4·42} \mathpunct{.} \supset \vdash :. R \mathrel{\dot\subset} x \downarrow y \mathpunct{.} \amp \equiv : R \mathrel{\dot\subset} x \downarrow y \mathpunct{.} R = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} R \mathrel{\dot\subset} x \downarrow y \mathpunct{.} R \neq \dot\Lambda :</mrow>
+                <mrow>\text{[*25·54]} \amp \equiv : R \mathrel{\dot\subset} x \downarrow y \mathpunct{.} R = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} R \mathrel{\dot\subset} x \downarrow y \mathpunct{.} \dot\exists ! R :</mrow>
+                <mrow>\text{[*55·34]} \amp \equiv : R \mathrel{\dot\subset} x \downarrow y \mathpunct{.} R = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y :</mrow>
+                <mrow>\text{[*25·12]} \amp \equiv : R = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·35 -->
+    <paragraphs xml:id="star-55-prop-55-35">
+        <title>*55·35</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \mathbin{\dot\cap} x \downarrow y = \dot\Lambda \mathpunct{.} R \mathbin{\dot\cup} x \downarrow y = S \mathpunct{.} \equiv \mathpunct{.} xSy \mathpunct{.} R = S \mathbin{\dot{-}} x \downarrow y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*25·47} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash : R \mathbin{\dot\cap} x \downarrow y = \dot\Lambda \mathpunct{.} R \mathbin{\dot\cup} x \downarrow y = S \mathpunct{.} \amp \equiv \mathpunct{.} x \downarrow y \mathrel{\dot\subset} S \mathpunct{.} R = S \mathbin{\dot{-}} x \downarrow y \mathpunct{.}</mrow>
+                <mrow>\text{[*55·3]} \amp \equiv \mathpunct{.} xSy \mathpunct{.} R = S \mathbin{\dot{-}} x \downarrow y : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·36 -->
+    <paragraphs xml:id="star-55-prop-55-36">
+        <title>*55·36</title>
+        <p>
+            <md>
+                <mrow>\vdash : xRy \mathpunct{.} \equiv \mathpunct{.} (R \mathbin{\dot{-}} x \downarrow y) \mathbin{\dot\cup} x \downarrow y = R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·3} \mathpunct{.} \supset \vdash : xRy \mathpunct{.} \amp \equiv \mathpunct{.} x \downarrow y \mathrel{\dot\subset} R \mathpunct{.}</mrow>
+                <mrow>\text{[*23·62]} \amp \equiv \mathpunct{.} x \downarrow y \mathbin{\dot\cup} R = R \mathpunct{.}</mrow>
+                <mrow>\text{[*23·91]} \amp \equiv \mathpunct{.} (R \mathbin{\dot{-}} x \downarrow y) \mathbin{\dot\cup} x \downarrow y = R : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·37 -->
+    <paragraphs xml:id="star-55-prop-55-37">
+        <title>*55·37</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} \equiv \mathpunct{.} x \downarrow y \mathrel{\dot\subset} \alpha \uparrow \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·103} \mathpunct{.} \supset \vdash : x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} \amp \equiv \mathpunct{.} x (\alpha \uparrow \beta) y \mathpunct{.}</mrow>
+                <mrow>\text{[*55·3]} \amp \equiv \mathpunct{.} x \downarrow y \mathrel{\dot\subset} \alpha \uparrow \beta : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The following proposition is the analogue of <xref ref="star-51-prop-51-232" text="custom">*51·232</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *55·4 -->
+    <paragraphs xml:id="star-55-prop-55-4">
+        <title>*55·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :. a \{x \downarrow y \mathbin{\dot\cup} z \downarrow w\} b \mathpunct{.} \equiv : a = x \mathpunct{.} b = y \mathpunct{.} \vee \mathpunct{.} a = z \mathpunct{.} b = w</mrow>
+                <mrow>\text{[*55·13 . *23·34]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·41 -->
+    <paragraphs xml:id="star-55-prop-55-41">
+        <title>*55·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R = x \downarrow y \mathbin{\dot\cup} z \downarrow w \mathpunct{.} \supset :. aRb \mathpunct{.} \supset_{a,b} \mathpunct{.} \phi (a, b) : \equiv \mathpunct{.} \phi (x, y) \mathpunct{.} \phi (z, w)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·4} \mathpunct{.} \supset \vdash ::. \mathrm{Hp} \mathpunct{.} \supset :: aRb \mathpunct{.} \supset_{a,b} \mathpunct{.} \phi (a, b) : \equiv :. \amp</mrow>
+                <mrow>\amp \qquad a = x \mathpunct{.} b = y \mathpunct{.} \vee \mathpunct{.} a = z \mathpunct{.} b = w : \supset_{a,b} \mathpunct{.} \phi (a, b) :.</mrow>
+                <mrow>\text{[*4·77]} \amp \equiv :. (a, b) :. a = x \mathpunct{.} b = y \mathpunct{.} \supset \mathpunct{.} \phi (a, b) : a = z \mathpunct{.} b = w \mathpunct{.} \supset \mathpunct{.} \phi (a, b) :.</mrow>
+                <mrow>\text{[*11·31]} \amp \equiv :. (a, b) : a = x \mathpunct{.} b = y \mathpunct{.} \supset \mathpunct{.} \phi (a, b) :. (a, b) : a = z \mathpunct{.} b = w \mathpunct{.} \supset \mathpunct{.} \phi (a, b) :.</mrow>
+                <mrow>\text{[*13·21]} \amp \equiv :. \phi (x, y) \mathpunct{.} \phi (z, w) ::. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is the analogue of <xref ref="star-51-prop-51-234" text="custom">*51·234</xref>. The following proposition
+            (<xref ref="star-55-prop-55-42" text="custom">*55·42</xref>) is the analogue of <xref ref="star-51-prop-51-235" text="custom">*51·235</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *55·42 -->
+    <paragraphs xml:id="star-55-prop-55-42">
+        <title>*55·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :: R = x \downarrow y \mathbin{\dot\cup} z \downarrow w \mathpunct{.} \supset :. (\exists a, b) \mathpunct{.} aRb \mathpunct{.} \phi (a, b) \mathpunct{.} \equiv : \phi (x, y) \mathpunct{.} \vee \mathpunct{.} \phi (z, w)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·4} \mathpunct{.} \supset \vdash ::. \mathrm{Hp} \mathpunct{.} \supset :: (\exists a, b) \mathpunct{.} aRb \mathpunct{.} \phi (a, b) \mathpunct{.} \equiv :. \amp</mrow>
+                <mrow>\amp \qquad (\exists a, b) :. a = x \mathpunct{.} b = y \mathpunct{.} \vee \mathpunct{.} a = z \mathpunct{.} b = w : \phi (a, b) :.</mrow>
+                <mrow>\text{[*4·4]} \amp \equiv :. (\exists a, b) : a = x \mathpunct{.} b = y \mathpunct{.} \phi (a, b) : \vee : a = z \mathpunct{.} b = w \mathpunct{.} \phi (a, b) :.</mrow>
+                <mrow>\text{[*11·41]} \amp \equiv :. (\exists a, b) \mathpunct{.} a = x \mathpunct{.} b = y \mathpunct{.} \phi (a, b) \mathpunct{.} \vee \mathpunct{.} (\exists a, b) \mathpunct{.} a = z \mathpunct{.} b = w \mathpunct{.} \phi (a, b) :.</mrow>
+                <mrow>\text{[*13·22]} \amp \equiv :. \phi (x, y) \mathpunct{.} \vee \mathpunct{.} \phi (z, w) ::. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 373 (PDF 425) -->
+    <!-- Original: *55·43 -->
+    <paragraphs xml:id="star-55-prop-55-43">
+        <title>*55·43</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \downarrow y \mathbin{\dot\cup} z \downarrow w = x \downarrow y \mathbin{\dot\cup} c \downarrow d \mathpunct{.} \equiv \mathpunct{.} z = c \mathpunct{.} w = d \mathpunct{.} \equiv \mathpunct{.} z \downarrow w = c \downarrow d</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is the analogue of <xref ref="star-51-prop-51-41" text="custom">*51·41</xref>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·202} \mathpunct{.} \supset \vdash : z = c \mathpunct{.} w = d \mathpunct{.} \amp \supset \mathpunct{.} z \downarrow w = c \downarrow d \mathpunct{.}</mrow>
+                <mrow>\text{[*23·551]} \amp \supset \mathpunct{.} x \downarrow y \mathbin{\dot\cup} z \downarrow w = x \downarrow y \mathbin{\dot\cup} c \downarrow d \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*23·58} \mathpunct{.} \supset \vdash :. x \downarrow y \mathbin{\dot\cup} z \downarrow w = x \downarrow y \mathbin{\dot\cup} c \downarrow d \mathpunct{.} \amp \supset :</mrow>
+                <mrow>\amp \qquad z \downarrow w \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} c \downarrow d \mathpunct{.} c \downarrow d \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} z \downarrow w :</mrow>
+                <mrow>\text{[*55·3·13.*23·34]} \amp \supset : z = x \mathpunct{.} w = y \mathpunct{.} \vee \mathpunct{.} z = c \mathpunct{.} w = d : c = x \mathpunct{.} d = y \mathpunct{.} \vee \mathpunct{.} c = z \mathpunct{.} d = w :</mrow>
+                <mrow>\text{[*13·16]} \amp \supset : z = x \mathpunct{.} w = y \mathpunct{.} \vee \mathpunct{.} z = c \mathpunct{.} w = d : c = x \mathpunct{.} d = y \mathpunct{.} \vee \mathpunct{.} z = c \mathpunct{.} w = d :</mrow>
+                <mrow>\text{[*4·41]} \amp \supset : z = x \mathpunct{.} w = y \mathpunct{.} c = x \mathpunct{.} d = y \mathpunct{.} \vee \mathpunct{.} z = c \mathpunct{.} w = d :</mrow>
+                <mrow>\text{[*13·172]} \amp \supset : z = c \mathpunct{.} w = d \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash : x \downarrow y \mathbin{\dot\cup} z \downarrow w = x \downarrow y \mathbin{\dot\cup} c \downarrow d \mathpunct{.} \equiv \mathpunct{.} z = c \mathpunct{.} w = d \amp \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*55·202} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·431 -->
+    <paragraphs xml:id="star-55-prop-55-431">
+        <title>*55·431</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x \downarrow y \mathbin{\dot\cup} z \downarrow w = a \downarrow b \mathbin{\dot\cup} c \downarrow d \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad x = a \mathpunct{.} y = b \mathpunct{.} z = c \mathpunct{.} w = d \mathpunct{.} \vee \mathpunct{.} x = c \mathpunct{.} y = d \mathpunct{.} z = a \mathpunct{.} w = b</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·4} \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \amp \equiv :. u = x \mathpunct{.} v = y \mathpunct{.} \vee \mathpunct{.} u = z \mathpunct{.} v = w :</mrow>
+                <mrow>\amp \qquad\qquad \equiv_{u,v} : u = a \mathpunct{.} v = b \mathpunct{.} \vee \mathpunct{.} u = c \mathpunct{.} v = d :.</mrow>
+                <mrow>\text{[*11·1]} \amp \supset :. x = x \mathpunct{.} y = y \mathpunct{.} \vee \mathpunct{.} x = z \mathpunct{.} y = w :</mrow>
+                <mrow>\amp \qquad\qquad \equiv : x = a \mathpunct{.} y = b \mathpunct{.} \vee \mathpunct{.} x = c \mathpunct{.} y = d :.</mrow>
+                <mrow>\text{[*13·15]} \amp \supset :. x = a \mathpunct{.} y = b \mathpunct{.} \vee \mathpunct{.} x = c \mathpunct{.} y = d \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*55·43} \mathpunct{.} \supset \vdash :. x = a \mathpunct{.} y = b \mathpunct{.} \supset : \amp x \downarrow y \mathbin{\dot\cup} z \downarrow w = a \downarrow b \mathbin{\dot\cup} z \downarrow w :</mrow>
+                <mrow>\text{[*13·171]} \amp \supset : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} a \downarrow b \mathbin{\dot\cup} z \downarrow w = a \downarrow b \mathbin{\dot\cup} c \downarrow d \mathpunct{.}</mrow>
+                <mrow>\text{[*55·43]} \amp \supset \mathpunct{.} z = c \mathpunct{.} w = d \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{Comm} \mathpunct{.} \text{*4·7} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : x = a \mathpunct{.} y = b \mathpunct{.} \supset \mathpunct{.} x = a \mathpunct{.} y = b \mathpunct{.} z = c \mathpunct{.} w = d \amp \tag{3}</mrow>
+                <mrow>\text{Similarly} \qquad \vdash :. \mathrm{Hp} \mathpunct{.} \supset : x = c \mathpunct{.} y = d \mathpunct{.} \supset \mathpunct{.} x = c \mathpunct{.} y = d \mathpunct{.} z = a \mathpunct{.} w = b \amp \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·44 -->
+    <paragraphs xml:id="star-55-prop-55-44">
+        <title>*55·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x \downarrow y \mathbin{\dot\cup} z \downarrow w = a \downarrow b \mathbin{\dot\cup} c \downarrow d \mathpunct{.}</mrow>
+                <mrow>\qquad \equiv : x = a \mathpunct{.} y = b \mathpunct{.} z = c \mathpunct{.} w = d \mathpunct{.} \vee \mathpunct{.} x = c \mathpunct{.} y = d \mathpunct{.} z = a \mathpunct{.} w = b :</mrow>
+                <mrow>\qquad \equiv : x \downarrow y = a \downarrow b \mathpunct{.} z \downarrow w = c \downarrow d \mathpunct{.} \vee \mathpunct{.} x \downarrow y = c \downarrow d \mathpunct{.} z \downarrow w = a \downarrow b</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·43} \mathpunct{.} \amp \supset \vdash : x = a \mathpunct{.} y = b \mathpunct{.} \supset \mathpunct{.} x \downarrow y \mathbin{\dot\cup} z \downarrow w = a \downarrow b \mathbin{\dot\cup} z \downarrow w :</mrow>
+                <mrow>\amp \qquad z = c \mathpunct{.} w = d \mathpunct{.} \supset \mathpunct{.} a \downarrow b \mathbin{\dot\cup} z \downarrow w = a \downarrow b \mathbin{\dot\cup} c \downarrow d :</mrow>
+                <mrow>\text{[*3·47.*13·17]} \amp \supset \vdash : x = a \mathpunct{.} y = b \mathpunct{.} z = c \mathpunct{.} w = d \mathpunct{.}</mrow>
+                <mrow>\amp \qquad\qquad \supset \mathpunct{.} x \downarrow y \mathbin{\dot\cup} z \downarrow w = a \downarrow b \mathbin{\dot\cup} c \downarrow d \tag{1}</mrow>
+                <mrow>\text{Similarly} \amp \qquad \vdash : x = c \mathpunct{.} y = d \mathpunct{.} z = a \mathpunct{.} w = b \mathpunct{.}</mrow>
+                <mrow>\amp \qquad\qquad \supset \mathpunct{.} x \downarrow y \mathbin{\dot\cup} z \downarrow w = a \downarrow b \mathbin{\dot\cup} c \downarrow d \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*55·431·202} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is the analogue of <xref ref="star-51-prop-51-43" text="custom">*51·43</xref><!-- No full stop is printed after "*51·43". -->
+        </p>
+    </paragraphs>
+
+    <!-- page 374 (PDF 426) -->
+    <!-- Original: *55·5 -->
+    <paragraphs xml:id="star-55-prop-55-5">
+        <title>*55·5</title>
+        <p>
+            <md>
+                <!-- The x of "R = x ↓ y" in the second line is a damaged letter on the page; read as x. -->
+                <mrow>\vdash :. R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} z \downarrow w \mathpunct{.}</mrow>
+                <mrow>\qquad \equiv : R = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y \mathpunct{.} \vee \mathpunct{.} R = z \downarrow w \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y \mathbin{\dot\cup} z \downarrow w</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*25·12} \mathpunct{.} \text{*23·58·42} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. R = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y \mathpunct{.} \vee \mathpunct{.} R = z \downarrow w \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y \mathbin{\dot\cup} z \downarrow w : \amp</mrow>
+                <mrow>\amp \supset \mathpunct{.} R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} z \downarrow w \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*25·49} \mathpunct{.} \supset \vdash :. R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} z \downarrow w \mathpunct{.} R \mathbin{\dot\cap} x \downarrow y = \dot\Lambda \mathpunct{.} \supset : R \mathrel{\dot\subset} z \downarrow w : \amp</mrow>
+                <mrow>\text{[*55·341]} \amp \supset : R = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} R = z \downarrow w \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*25·43} \mathpunct{.} \supset \vdash :. R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} z \downarrow w \mathpunct{.} \amp \supset : R \mathbin{\dot{-}} x \downarrow y \mathrel{\dot\subset} z \downarrow w :</mrow>
+                <mrow>\text{[*55·341]} \amp \supset : R \mathbin{\dot{-}} x \downarrow y = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} R \mathbin{\dot{-}} x \downarrow y = z \downarrow w :</mrow>
+                <mrow>\text{[*25·24.*23·551]} \amp \supset : (R \mathbin{\dot{-}} x \downarrow y) \mathbin{\dot\cup} x \downarrow y = x \downarrow y \mathpunct{.} \vee \mathpunct{.}</mrow>
+                <mrow>\amp \qquad (R \mathbin{\dot{-}} x \downarrow y) \mathbin{\dot\cup} x \downarrow y = x \downarrow y \mathbin{\dot\cup} z \downarrow w \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*55·3·36} \mathpunct{.} \supset \vdash : \dot\exists ! (R \mathbin{\dot\cap} x \downarrow y) \mathpunct{.} \supset \mathpunct{.} (R \mathbin{\dot{-}} x \downarrow y) \mathbin{\dot\cup} x \downarrow y = R \amp \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \supset \vdash :. R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} z \downarrow w \mathpunct{.} \dot\exists ! (R \mathbin{\dot\cap} x \downarrow y) \mathpunct{.} \supset : \amp</mrow>
+                <mrow>\amp R = x \downarrow y \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y \mathbin{\dot\cup} z \downarrow w \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (5) \mathpunct{.} \supset \vdash :. R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} z \downarrow w \mathpunct{.} \supset : \amp</mrow>
+                <mrow>\qquad R = \dot\Lambda \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y \mathpunct{.} \vee \mathpunct{.} R = z \downarrow w \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y \mathbin{\dot\cup} z \downarrow w \amp \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (6) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is the analogue of <xref ref="star-54-prop-54-4" text="custom">*54·4</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *55·51 -->
+    <paragraphs xml:id="star-55-prop-55-51">
+        <title>*55·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :. R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} S \mathpunct{.} \supset : xRy \mathpunct{.} \vee \mathpunct{.} R \mathrel{\dot\subset} S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·3} \mathpunct{.} \supset \vdash : \dot\exists ! (R \mathbin{\dot\cap} x \downarrow y) \mathpunct{.} \supset \mathpunct{.} xRy \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*25·49} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \sim\dot\exists ! (R \mathbin{\dot\cap} x \downarrow y) \mathpunct{.} \supset \mathpunct{.} R \mathrel{\dot\subset} S \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In the remainder of the present number, we are concerned with properties
+            of ordinal couples which have no analogues for unit classes.
+        </p>
+    </paragraphs>
+    <!-- Original: *55·52 -->
+    <paragraphs xml:id="star-55-prop-55-52">
+        <title>*55·52</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (\iota\text{‘}x \cup \iota\text{‘}y) \uparrow (\iota\text{‘}z \cup \iota\text{‘}w) = x \downarrow z \mathbin{\dot\cup} x \downarrow w \mathbin{\dot\cup} y \downarrow z \mathbin{\dot\cup} y \downarrow w \qquad \text{[*35·82·413]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·521 -->
+    <paragraphs xml:id="star-55-prop-55-521">
+        <title>*55·521</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \neq y \mathpunct{.} \equiv \mathpunct{.} x \downarrow y \mathrel{\dot\subset} J \qquad \text{[*55·3 . *50·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·53 -->
+    <paragraphs xml:id="star-55-prop-55-53">
+        <title>*55·53</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x \neq y \mathpunct{.} \supset : C\text{‘}R = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} R \mathrel{\dot\subset} J \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! R \mathpunct{.} R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} y \downarrow x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·5} \mathpunct{.} \supset \vdash :. \dot\exists ! R \mathpunct{.} R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} y \downarrow x \mathpunct{.} \equiv : \amp</mrow>
+                <mrow>\amp R = x \downarrow y \mathpunct{.} \vee \mathpunct{.} R = y \downarrow x \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y \mathbin{\dot\cup} y \downarrow x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*55·15} \mathpunct{.} \supset \vdash \mathpunct{.} C\text{‘}x \downarrow y = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} C\text{‘}y \downarrow x = \iota\text{‘}x \cup \iota\text{‘}y \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*33·262} \mathpunct{.} \supset \vdash \mathpunct{.} C\text{‘}(x \downarrow y \mathbin{\dot\cup} y \downarrow x) = \iota\text{‘}x \cup \iota\text{‘}y \amp \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*55·521} \mathpunct{.} \supset \vdash : x \neq y \mathpunct{.} \amp \supset \mathpunct{.} x \downarrow y \mathrel{\dot\subset} J \mathpunct{.} y \downarrow x \mathrel{\dot\subset} J \mathpunct{.} \tag{4}</mrow>
+                <mrow>\text{[*23·59]} \amp \supset \mathpunct{.} x \downarrow y \mathbin{\dot\cup} y \downarrow x \mathrel{\dot\subset} J \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} (5) \mathpunct{.} \supset \vdash :. \amp</mrow>
+                <mrow>\qquad x \neq y \mathpunct{.} \supset : \dot\exists ! R \mathpunct{.} R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} y \downarrow x \mathpunct{.} \supset \mathpunct{.} C\text{‘}R = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} R \mathrel{\dot\subset} J \amp \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·91} \mathpunct{.} \supset \vdash : C\text{‘}R = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \amp \supset \mathpunct{.} R \mathrel{\dot\subset} (\iota\text{‘}x \cup \iota\text{‘}y) \uparrow (\iota\text{‘}x \cup \iota\text{‘}y) \mathpunct{.}</mrow>
+                <mrow>\text{[*55·52]} \amp \supset \mathpunct{.} R \mathrel{\dot\subset} x \downarrow x \mathbin{\dot\cup} x \downarrow y \mathbin{\dot\cup} y \downarrow x \mathbin{\dot\cup} y \downarrow y \tag{7}</mrow>
+                <!-- page 375 (PDF 427) -->
+                <mrow>\vdash \mathpunct{.} \text{*50·24} \mathpunct{.} \supset \vdash : R \mathrel{\dot\subset} J \mathpunct{.} \amp \supset \mathpunct{.} \sim (xRx) \mathpunct{.} \sim (yRy) \mathpunct{.}</mrow>
+                <mrow>\text{[*55·3.Transp]} \amp \supset \mathpunct{.} R \mathbin{\dot\cap} x \downarrow x = \dot\Lambda \mathpunct{.} R \mathbin{\dot\cap} y \downarrow y = \dot\Lambda \tag{8}</mrow>
+                <mrow>\vdash \mathpunct{.} (7) \mathpunct{.} (8) \mathpunct{.} \text{*25·49} \mathpunct{.} \supset \vdash : C\text{‘}R = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} R \mathrel{\dot\subset} J \mathpunct{.} \supset \mathpunct{.} R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} y \downarrow x \amp \tag{9}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*33·24.*51·161} \mathpunct{.} \supset \vdash : C\text{‘}R = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} \supset \mathpunct{.} \dot\exists ! R \amp \tag{10}</mrow>
+                <mrow>\vdash \mathpunct{.} (9) \mathpunct{.} (10) \mathpunct{.} \supset \vdash : C\text{‘}R = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} R \mathrel{\dot\subset} J \mathpunct{.} \supset \mathpunct{.} \dot\exists ! R \mathpunct{.} R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} y \downarrow x \amp \tag{11}</mrow>
+                <mrow>\vdash \mathpunct{.} (6) \mathpunct{.} (11) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·54 -->
+    <paragraphs xml:id="star-55-prop-55-54">
+        <title>*55·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :: x \neq y \mathpunct{.} \supset :. C\text{‘}R = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \mathpunct{.} \equiv : R = x \downarrow y \mathpunct{.} \vee \mathpunct{.} R = y \downarrow x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*50·46} \mathpunct{.} \text{*4·71} \mathpunct{.} \supset \vdash : R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \mathpunct{.} \equiv \mathpunct{.} R \mathrel{\dot\subset} J \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*55·53} \mathpunct{.} \supset \vdash :: x \neq y \mathpunct{.} \supset :. C\text{‘}R = \iota\text{‘}x \cup \iota\text{‘}y \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \mathpunct{.} \amp</mrow>
+                <mrow>\amp \equiv : \dot\exists ! R \mathpunct{.} R \mathrel{\dot\subset} x \downarrow y \mathbin{\dot\cup} y \downarrow x \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda :</mrow>
+                <mrow>\text{[*55·5·134]} \amp \equiv : R = x \downarrow y \mathpunct{.} \vee \mathpunct{.} R = y \downarrow x \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y \mathbin{\dot\cup} y \downarrow x : R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*55·32} \mathpunct{.} \supset \vdash :. x \neq y \mathpunct{.} \supset : x \downarrow y \mathbin{\dot\cap} y \downarrow x = \dot\Lambda : \amp</mrow>
+                <mrow>\text{[*55·14]} \amp \supset : R = x \downarrow y \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda :</mrow>
+                <mrow>\amp \qquad R = y \downarrow x \mathpunct{.} \supset \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = \dot\Lambda \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*55·14} \mathpunct{.} \text{*31·15·33} \mathpunct{.} \supset \vdash : R = x \downarrow y \mathbin{\dot\cup} y \downarrow x \mathpunct{.} \amp \supset \mathpunct{.} R = \breve{R} \mathpunct{.}</mrow>
+                <mrow>\text{[*23·5]} \amp \supset \mathpunct{.} R \mathbin{\dot\cap} \breve{R} = R \mathpunct{.}</mrow>
+                <mrow>\text{[*55·134]} \amp \supset \mathpunct{.} \dot\exists ! R \mathbin{\dot\cap} \breve{R} \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \text{*4·71} \mathpunct{.} \text{*5·71} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: x \neq y \mathpunct{.} \supset :. R = x \downarrow y \mathpunct{.} \vee \mathpunct{.} R = y \downarrow x \mathpunct{.} \vee \mathpunct{.} R = x \downarrow y \mathbin{\dot\cup} y \downarrow x : R \mathbin{\dot\cap} \breve{R} = \dot\Lambda : \amp</mrow>
+                <mrow>\amp \equiv : R = x \downarrow y \mathpunct{.} \vee \mathpunct{.} R = y \downarrow x \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (5) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·57 -->
+    <paragraphs xml:id="star-55-prop-55-57">
+        <title>*55·57</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R | (x \downarrow y) = \overrightarrow{R}\text{‘}x \uparrow \iota\text{‘}y \qquad \text{[*37·81 . *55·1 . *53·301]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·571 -->
+    <paragraphs xml:id="star-55-prop-55-571">
+        <title>*55·571</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (x \downarrow y) | S = \iota\text{‘}x \uparrow \overleftarrow{S}\text{‘}y</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·572 -->
+    <paragraphs xml:id="star-55-prop-55-572">
+        <title>*55·572</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R | (x \downarrow y) | S = \overrightarrow{R}\text{‘}x \uparrow \overleftarrow{S}\text{‘}y \qquad \text{[*55·571 . *37·81]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·573 -->
+    <paragraphs xml:id="star-55-prop-55-573">
+        <title>*55·573</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R | (x \downarrow y) | \breve{S} = \overrightarrow{R}\text{‘}x \uparrow \overrightarrow{S}\text{‘}y \qquad \left[\text{*55·572} \dfrac{\breve{S}}{S}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·58 -->
+    <paragraphs xml:id="star-55-prop-55-58">
+        <title>*55·58</title>
+        <p>
+            <md>
+                <mrow>\vdash : E ! R\text{‘}x \mathpunct{.} \supset \mathpunct{.} R | (x \downarrow y) = (R\text{‘}x) \downarrow y \qquad \text{[*55·57 . *53·31 . *55·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·581 -->
+    <paragraphs xml:id="star-55-prop-55-581">
+        <title>*55·581</title>
+        <p>
+            <md>
+                <mrow>\vdash : E ! \breve{S}\text{‘}y \mathpunct{.} \supset \mathpunct{.} (x \downarrow y) | S = x \downarrow (\breve{S}\text{‘}y)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·582 -->
+    <paragraphs xml:id="star-55-prop-55-582">
+        <title>*55·582</title>
+        <p>
+            <md>
+                <mrow>\vdash : E ! R\text{‘}x \mathpunct{.} E ! \breve{S}\text{‘}y \mathpunct{.} \supset \mathpunct{.} R | (x \downarrow y) | S = (R\text{‘}x) \downarrow (\breve{S}\text{‘}y) \qquad \text{[*55·58·581]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·583 -->
+    <paragraphs xml:id="star-55-prop-55-583">
+        <title>*55·583</title>
+        <p>
+            <md>
+                <mrow>\vdash : E ! R\text{‘}x \mathpunct{.} E ! S\text{‘}y \mathpunct{.} \supset \mathpunct{.} R | (x \downarrow y) | \breve{S} = (R\text{‘}x) \downarrow (S\text{‘}y) \qquad \left[\text{*55·582} \dfrac{\breve{S}}{S}\right]</mrow>
+            </md>
+        </p>
+        <p>
+            The above propositions are frequently useful in arithmetic. Their use
+            arises as follows. Let <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> be classes of which <m>\alpha</m> is correlated with <m>\gamma</m> by
+            the relation <m>R</m>, and <m>\beta</m> with <m>\delta</m> by the relation <m>S</m>. Then if <m>x \in \gamma \mathpunct{.} y \in \delta</m>, the
+            <!-- page 376 (PDF 428) -->
+            couple consisting of the correlate of <m>x</m> and the correlate of <m>y</m> is <m>(R\text{‘}x) \downarrow (S\text{‘}y)</m>,
+            <em>i.e.</em>, by the above, <m>R | (x \downarrow y) | \breve{S}</m>, <em>i.e.</em> <m>(R \Vert \breve{S})\text{‘}(x \downarrow y)</m>. Thus the relation <m>R \Vert \breve{S}</m>
+            correlates the couples, in <m>\alpha</m> and <m>\beta</m>, composed of the correlates of terms in
+            <m>\gamma</m> and <m>\delta</m>. The most useful form, in practice, of <xref ref="star-55-prop-55-583" text="custom">*55·583</xref>, is that given below
+            in <xref ref="star-55-prop-55-61" text="custom">*55·61</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *55·6 -->
+    <paragraphs xml:id="star-55-prop-55-6">
+        <title>*55·6</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} (R \Vert \breve{S})\text{‘}(z \downarrow w) = \overrightarrow{R}\text{‘}z \uparrow \overrightarrow{S}\text{‘}w \qquad \text{[*55·573 . *43·112]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·61 -->
+    <paragraphs xml:id="star-55-prop-55-61">
+        <title>*55·61</title>
+        <p>
+            <md>
+                <mrow>\vdash : E ! R\text{‘}z \mathpunct{.} E ! S\text{‘}w \mathpunct{.} \supset \mathpunct{.} (R \Vert \breve{S})\text{‘}(z \downarrow w) = (R\text{‘}z) \downarrow (S\text{‘}w)</mrow>
+                <mrow>\text{[*55·583 . *43·112]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·62 -->
+    <paragraphs xml:id="star-55-prop-55-62">
+        <title>*55·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : z \neq w \mathpunct{.} S = x \downarrow z \mathbin{\dot\cup} y \downarrow w \mathpunct{.} \supset \mathpunct{.} S\text{‘}z = x \mathpunct{.} S\text{‘}w = y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·13} \mathpunct{.} \amp \supset \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. uSz \mathpunct{.} \equiv : u = x \mathpunct{.} z = z \mathpunct{.} \vee \mathpunct{.} u = y \mathpunct{.} z = w \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*13·15} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : uSz \mathpunct{.} \equiv \mathpunct{.} u = x \tag{2}</mrow>
+                <mrow>\text{Similarly} \amp \qquad \vdash :. \mathrm{Hp} \mathpunct{.} \supset : uSw \mathpunct{.} \equiv \mathpunct{.} u = y \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*30·3} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·621 -->
+    <paragraphs xml:id="star-55-prop-55-621">
+        <title>*55·621</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \neq y \mathpunct{.} S = x \downarrow z \mathbin{\dot\cup} y \downarrow w \mathpunct{.} \supset \mathpunct{.} \breve{S}\text{‘}x = z \mathpunct{.} \breve{S}\text{‘}y = w</mrow>
+                <mrow>\text{[Proof as in *55·62]}</mrow>
+            </md>
+        </p>
+        <p>
+            The four following propositions belong to <xref ref="star-43" text="custom">*43</xref>, but are inserted here because
+            the proof uses <xref ref="star-55-prop-55-13" text="custom">*55·13</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *55·63 -->
+    <paragraphs xml:id="star-55-prop-55-63">
+        <title>*55·63</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! Q \mathbin{\dot\cap} S \mathpunct{.} P \Vert Q = R \Vert S \mathpunct{.} \supset \mathpunct{.} P = R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*43·112} \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \amp \supset :. P | (y \downarrow z) | Q = R | (y \downarrow z) | S :.</mrow>
+                <mrow>\text{[*34·1]} \amp \supset :. (\exists u, v) \mathpunct{.} xPu \mathpunct{.} u (y \downarrow z) v \mathpunct{.} vQw \mathpunct{.} \equiv_{x,w} \mathpunct{.}</mrow>
+                <mrow>\amp \qquad (\exists u, v) \mathpunct{.} xRu \mathpunct{.} u (y \downarrow z) v \mathpunct{.} vSw :.</mrow>
+                <mrow>\text{[*55·13.*13·22]} \amp \supset :. xPy \mathpunct{.} zQw \mathpunct{.} \equiv_{x,w} \mathpunct{.} xRy \mathpunct{.} zSw :.</mrow>
+                <mrow>\text{[*4·73]} \amp \supset :. zQw \mathpunct{.} zSw \mathpunct{.} \supset_w : xPy \mathpunct{.} \equiv_x \mathpunct{.} xRy \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11} \mathpunct{.} \text{*11·35} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : xPy \mathpunct{.} \equiv_x \mathpunct{.} xRy \amp \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·631 -->
+    <paragraphs xml:id="star-55-prop-55-631">
+        <title>*55·631</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! P \mathbin{\dot\cap} R \mathpunct{.} P \Vert Q = R \Vert S \mathpunct{.} \supset \mathpunct{.} Q = S \qquad \text{[Proof as in *55·63]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·632 -->
+    <paragraphs xml:id="star-55-prop-55-632">
+        <title>*55·632</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \Vert Q = R \Vert S \mathpunct{.} \dot\exists ! P \mathpunct{.} \dot\exists ! Q \mathpunct{.} \supset \mathpunct{.} \dot\exists ! P \mathbin{\dot\cap} R \mathpunct{.} \dot\exists ! Q \mathbin{\dot\cap} S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*55·13} \mathpunct{.} \supset \vdash : xPy \mathpunct{.} zQw \mathpunct{.} \amp \supset \mathpunct{.} x \{P | (y \downarrow z) | Q\} w \mathpunct{.}</mrow>
+                <mrow>\text{[*43·112]} \amp \supset \mathpunct{.} x \{(P \Vert Q)\text{‘}(y \downarrow z)\} w \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : xPy \mathpunct{.} zQw \mathpunct{.} \amp \supset \mathpunct{.} x \{(R \Vert S)\text{‘}(y \downarrow z)\} w \mathpunct{.}</mrow>
+                <mrow>\text{[*43·112]} \amp \supset \mathpunct{.} x \{R | (y \downarrow z) | S\} w \mathpunct{.}</mrow>
+                <mrow>\text{[*34·1]} \amp \supset \mathpunct{.} (\exists u, v) \mathpunct{.} xRu \mathpunct{.} u (y \downarrow z) v \mathpunct{.} vSw \mathpunct{.}</mrow>
+                <mrow>\text{[*55·13.*13·22]} \amp \supset \mathpunct{.} xRy \mathpunct{.} zSw \mathpunct{.}</mrow>
+                <mrow>\text{[*4·7]} \amp \supset \mathpunct{.} x (P \mathbin{\dot\cap} R) y \mathpunct{.} z (Q \mathbin{\dot\cap} S) w :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *55·64 -->
+    <paragraphs xml:id="star-55-prop-55-64">
+        <title>*55·64</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \dot\exists ! P \mathpunct{.} \dot\exists ! Q \mathpunct{.} \vee \mathpunct{.} \dot\exists ! R \mathpunct{.} \dot\exists ! S : \supset : P \Vert Q = R \Vert S \mathpunct{.} \equiv \mathpunct{.} P = R \mathpunct{.} Q = S</mrow>
+                <mrow>\text{[*55·63·631·632]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
