@@ -1,0 +1,10 @@
+entry: star-52
+decisions:
+  - pdf_page: 399
+    where: "Summary of *52, second paragraph, \"(cf. *65)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The page prints \"(cf. *65)\"; star-65 is still a placeholder, so the live xref was replaced by the printed words with an XREF comment, per the standing rule."
+summary: "One finding, fixed: the live xref to the placeholder entry *65 is now the printed words with an XREF comment. The reviewer found the rest of PDF 399-403 to match the page."
