@@ -1,8 +1,913 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *53. Miscellaneous Propositions Involving Unit Classes -->
 <chapter xml:id="star-53" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*53. MISCELLANEOUS PROPOSITIONS INVOLVING UNIT CLASSES"; the star -->
+    <!-- number is the chapter's label. -->
     <title>Miscellaneous Propositions Involving Unit Classes</title>
-    <p>
-        Not yet transcribed (printed pages 352-358).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *40, *41, *51 and *52: the  -->
+    <!-- unit class \iota\text{‘}x, its converse \breve{\iota}\text{‘}\alpha, the plural \iota\text{“}\alpha;   -->
+    <!-- dotted p and s of relations \dot{p}, \dot{s}; the relation signs \mathbin{\dot\cap},            -->
+    <!-- \mathbin{\dot\cup}, \dot\Lambda, \dot\exists; \alpha \uparrow \beta; the arrows over R,         -->
+    <!-- \overrightarrow{R} and \overleftarrow{R}; domain \mathrm{D}, converse domain \convdom; the      -->
+    <!-- universal class \mathrm{V}; \mathrm{Cls}, \mathrm{Rel}; x \sim\in \alpha for "x is not a member -->
+    <!-- of α"; \neq for the old not-equal sign.  Each numbered proposition after the rule on page 352 is -->
+    <!-- a titled paragraphs element with the printed star number as its title and an xml:id             -->
+    <!-- star-53-prop-53-NNN; PreTeXt numbers none.  The propositions restated in the Summary are plain   -->
+    <!-- paragraphs.  The labels (1), (2), ... of the demonstrations are hand tags.                      -->
+
+    <!-- page 352 (PDF 404) -->
+    <!-- Original: unnumbered italic heading "Summary of *53.", running to the rule on page 352 -->
+    <paragraphs xml:id="star-53-summary">
+        <title>Summary of *53</title>
+        <p>
+            The propositions to be given in this number are mostly such as would
+            have come more naturally at an earlier stage, but could not be given sooner
+            because they involved unit classes. It is to be observed that <m>\iota\text{‘}x \cup \iota\text{‘}y</m> is the
+            class consisting of the members <m>x</m> and <m>y</m>, while <m>\iota\text{‘}x \uparrow \iota\text{‘}y</m> is the relation which
+            holds only between <m>x</m> and <m>y</m>. If <m>\alpha</m> and <m>\beta</m> are classes, <m>\iota\text{‘}\alpha \cup \iota\text{‘}\beta</m> is a class of
+            classes, its members being <m>\alpha</m> and <m>\beta</m>. If <m>R</m> and <m>S</m> are relations, <m>\iota\text{‘}R \uparrow \iota\text{‘}S</m> is a
+            relation of relations; and so on.
+        </p>
+        <p>
+            The present number begins by connecting products and sums <m>p\text{‘}\kappa</m>, <m>s\text{‘}\kappa</m>,
+            <m>\dot{p}\text{‘}\lambda</m>, <m>\dot{s}\text{‘}\lambda</m>, in cases where the members of <m>\kappa</m> or <m>\lambda</m> are specified, with the products
+            or sums <m>\alpha \cap \beta</m>, <m>\alpha \cup \beta</m>, <m>R \mathbin{\dot\cap} S</m>, <m>R \mathbin{\dot\cup} S</m>. We have
+        </p>
+        <!-- Original: *53·01, stated in the summary -->
+        <p>
+            *53·01.
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\iota\text{‘}\alpha = \alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *53·1, stated in the summary -->
+        <p>
+            *53·1.
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}(\iota\text{‘}\alpha \cup \iota\text{‘}\beta) = \alpha \cap \beta</mrow>
+            </md>
+        </p>
+        <!-- Original: *53·14, stated in the summary -->
+        <p>
+            *53·14.
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}(\kappa \cup \iota\text{‘}\alpha) = p\text{‘}\kappa \cap \alpha</mrow>
+            </md>
+            with similar propositions for <m>s</m>, <m>\dot{p}</m> and <m>\dot{s}</m>.
+        </p>
+        <p>
+            We have next a set of propositions on sums and products of classes of unit
+            classes. The most important of these is
+        </p>
+        <!-- Original: *53·22, stated in the summary -->
+        <p>
+            *53·22.
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\iota\text{“}\alpha = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            We have next a proposition showing that the sum of <m>\kappa</m> is null when, and
+            only when, <m>\kappa</m> is either null or has the null-class for its only member, <em>i.e.</em>
+        </p>
+        <!-- Original: *53·24, stated in the summary -->
+        <p>
+            *53·24.
+            <md>
+                <mrow>\vdash :. s\text{‘}\kappa = \Lambda \mathpunct{.} \equiv : \kappa = \Lambda \cap \mathrm{Cls} \mathpunct{.} \vee \mathpunct{.} \kappa = \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            (Here we write <q><m>\Lambda \cap \mathrm{Cls}</m>,</q> to show that the <q><m>\Lambda</m></q> in question is of the next
+            type above that of the other two <m>\Lambda</m>'s.)
+        </p>
+        <p>
+            We have next various propositions on the relations of <m>\overrightarrow{R}\text{‘}x</m> and <m>R\text{‘}x</m> and
+            <m>R\text{“}\alpha</m> in various cases, first for a general relation <m>R</m>, and then for the particular
+            relation <m>s</m> defined in <xref ref="star-40"/>. Three of these propositions are very frequently
+            used, namely:
+        </p>
+        <!-- Original: *53·3, stated in the summary -->
+        <p>
+            *53·3.
+            <md>
+                <mrow>\vdash : E!\, R\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{R}\text{‘}x \in 1</mrow>
+            </md>
+        </p>
+        <!-- Original: *53·301, stated in the summary -->
+        <p>
+            *53·301.
+            <md>
+                <mrow>\vdash \mathpunct{.} R\text{“}\iota\text{‘}x = \overrightarrow{R}\text{‘}x</mrow>
+            </md>
+        </p>
+        <!-- Original: *53·31, stated in the summary -->
+        <p>
+            *53·31.
+            <md>
+                <mrow>\vdash : E!\, R\text{‘}x \mathpunct{.} \supset \mathpunct{.} R\text{“}\iota\text{‘}x = \iota\text{‘}R\text{‘}x = \overrightarrow{R}\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            The remaining propositions of this number are of less importance, and are
+            seldom referred to.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered propositions -->
+
+    <!-- page 353 (PDF 405) -->
+    <!-- Original: *53·01 -->
+    <paragraphs xml:id="star-53-prop-53-01">
+        <title>*53·01</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\iota\text{‘}\alpha = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·1} \mathpunct{.} \supset \vdash :. x \in p\text{‘}\iota\text{‘}\alpha \mathpunct{.} \amp \equiv : \beta \in \iota\text{‘}\alpha \mathpunct{.} \supset_{\beta} \mathpunct{.} x \in \beta :</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv : \beta = \alpha \mathpunct{.} \supset_{\beta} \mathpunct{.} x \in \beta :</mrow>
+                <mrow>\text{[*13·191]} \amp \equiv : x \in \alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·02 -->
+    <paragraphs xml:id="star-53-prop-53-02">
+        <title>*53·02</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\iota\text{‘}\alpha = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·11} \mathpunct{.} \supset \vdash : x \in s\text{‘}\iota\text{‘}\alpha \mathpunct{.} \amp \equiv \mathpunct{.} (\exists \beta) \mathpunct{.} \beta \in \iota\text{‘}\alpha \mathpunct{.} x \in \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv \mathpunct{.} (\exists \beta) \mathpunct{.} \beta = \alpha \mathpunct{.} x \in \beta \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv \mathpunct{.} x \in \alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·03 -->
+    <paragraphs xml:id="star-53-prop-53-03">
+        <title>*53·03</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{p}\text{‘}\iota\text{‘}R = R \qquad \text{[Proof as in *53·01]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·04 -->
+    <paragraphs xml:id="star-53-prop-53-04">
+        <title>*53·04</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}\iota\text{‘}R = R \qquad \text{[Proof as in *53·02]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·1 -->
+    <paragraphs xml:id="star-53-prop-53-1">
+        <title>*53·1</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}(\iota\text{‘}\alpha \cup \iota\text{‘}\beta) = \alpha \cap \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·18} \mathpunct{.} \supset \vdash \mathpunct{.} p\text{‘}(\iota\text{‘}\alpha \cup \iota\text{‘}\beta) \amp = p\text{‘}\iota\text{‘}\alpha \cap p\text{‘}\iota\text{‘}\beta</mrow>
+                <mrow>\text{[*53·01]} \amp = \alpha \cap \beta \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition can be extended to <m>\iota\text{‘}\alpha \cup \iota\text{‘}\beta \cup \iota\text{‘}\gamma</m>, etc. It shows the
+            connection (for finite classes of classes) between the product <m>p\text{‘}\kappa</m> and the
+            product of the members <m>\alpha \cap \beta \cap \gamma \cap \dots</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *53·11 -->
+    <paragraphs xml:id="star-53-prop-53-11">
+        <title>*53·11</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}(\iota\text{‘}\alpha \cup \iota\text{‘}\beta) = \alpha \cup \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·171} \mathpunct{.} \supset \vdash \mathpunct{.} s\text{‘}(\iota\text{‘}\alpha \cup \iota\text{‘}\beta) \amp = s\text{‘}\iota\text{‘}\alpha \cup s\text{‘}\iota\text{‘}\beta</mrow>
+                <mrow>\text{[*53·02]} \amp = \alpha \cup \beta \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            Similar remarks apply to this proposition as to <xref ref="star-53-prop-53-1" text="custom">*53·1</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *53·12 -->
+    <paragraphs xml:id="star-53-prop-53-12">
+        <title>*53·12</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{p}\text{‘}(\iota\text{‘}R \cup \iota\text{‘}S) = R \mathbin{\dot\cap} S \qquad \text{[*41·18 . *53·03]}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition shows the connection between the product <m>\dot{p}\text{‘}\kappa</m> for a class
+            <m>\kappa</m> consisting of two relations <m>R</m> and <m>S</m>, and the product <m>R \mathbin{\dot\cap} S</m>. The proposition
+            can be extended to the product of any given finite class of relations.
+        </p>
+    </paragraphs>
+    <!-- Original: *53·13 -->
+    <paragraphs xml:id="star-53-prop-53-13">
+        <title>*53·13</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}(\iota\text{‘}R \cup \iota\text{‘}S) = R \mathbin{\dot\cup} S \qquad \text{[*41·171 . *53·04]}</mrow>
+            </md>
+        </p>
+        <p>
+            Similar remarks apply to this proposition as to <xref ref="star-53-prop-53-12" text="custom">*53·12</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *53·14 -->
+    <paragraphs xml:id="star-53-prop-53-14">
+        <title>*53·14</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}(\kappa \cup \iota\text{‘}\alpha) = p\text{‘}\kappa \cap \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The second line ends without ". ⊃ ⊢ . Prop" on the page; kept as printed.  A small slanting -->
+            <!-- stroke above and to the right of its ∩ (not a centred dot) is read as a speck: \cap.      -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·18} \mathpunct{.} \supset \vdash \mathpunct{.} p\text{‘}(\kappa \cup \iota\text{‘}\alpha) \amp = p\text{‘}\kappa \cap p\text{‘}\iota\text{‘}\alpha</mrow>
+                <mrow>\text{[*53·01]} \amp = p\text{‘}\kappa \cap \alpha</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·15 -->
+    <paragraphs xml:id="star-53-prop-53-15">
+        <title>*53·15</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}(\kappa \cup \iota\text{‘}\alpha) = s\text{‘}\kappa \cup \alpha \qquad \text{[Proof as in *53·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·16 -->
+    <paragraphs xml:id="star-53-prop-53-16">
+        <title>*53·16</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{p}\text{‘}(\lambda \cup \iota\text{‘}R) = \dot{p}\text{‘}\lambda \mathbin{\dot\cap} R \qquad \text{[Proof as in *53·14]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·17 -->
+    <paragraphs xml:id="star-53-prop-53-17">
+        <title>*53·17</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}(\lambda \cup \iota\text{‘}R) = \dot{s}\text{‘}\lambda \mathbin{\dot\cup} R \qquad \text{[Proof as in *53·14]}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition and the next are both used in connection with
+            mathematical induction (*91·55 and *97·46 respectively).
+        </p>
+    </paragraphs>
+
+    <!-- page 354 (PDF 406) -->
+    <!-- Original: *53·18 -->
+    <paragraphs xml:id="star-53-prop-53-18">
+        <title>*53·18</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}(\alpha - \iota\text{‘}\Lambda) = s\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·221} \mathpunct{.} \supset \vdash : \Lambda \in \alpha \mathpunct{.} \amp \supset \mathpunct{.} (\alpha - \iota\text{‘}\Lambda) \cup \iota\text{‘}\Lambda = \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*53·15]} \amp \supset \mathpunct{.} s\text{‘}(\alpha - \iota\text{‘}\Lambda) \cup \Lambda = s\text{‘}\alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*24·24]} \amp \supset \mathpunct{.} s\text{‘}(\alpha - \iota\text{‘}\Lambda) = s\text{‘}\alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*51·222} \mathpunct{.} \supset \vdash : \Lambda \sim\in \alpha \mathpunct{.} \amp \supset \mathpunct{.} \quad \alpha - \iota\text{‘}\Lambda = \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*30·37]} \amp \supset \mathpunct{.} s\text{‘}(\alpha - \iota\text{‘}\Lambda) = s\text{‘}\alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·181 -->
+    <paragraphs xml:id="star-53-prop-53-181">
+        <title>*53·181</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \dot{s}\text{‘}(\lambda - \iota\text{‘}\dot\Lambda) = \dot{s}\text{‘}\lambda \qquad \text{[Proof as in *53·18]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·2 -->
+    <paragraphs xml:id="star-53-prop-53-2">
+        <title>*53·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in 1 \mathpunct{.} \supset \mathpunct{.} \breve{\iota}\text{‘}\kappa = p\text{‘}\kappa = s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition requires, for significance, that <m>\kappa</m> should be a class of
+            classes. It is used in *88·47<!-- XREF: *88·47, in star-88 (placeholder, printed pages 536-542) -->, in the number on the existence of selections
+            and the multiplicative axiom.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*52·601} \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. x \in \breve{\iota}\text{‘}\kappa : \equiv : \alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} x \in \alpha : \equiv : (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} x \in \alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*40·1·11} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·21 -->
+    <paragraphs xml:id="star-53-prop-53-21">
+        <title>*53·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : \lambda \in 1 \mathpunct{.} \supset \mathpunct{.} \breve{\iota}\text{‘}\lambda = \dot{p}\text{‘}\lambda = \dot{s}\text{‘}\lambda \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition requires, for significance, that <m>\lambda</m> should be a class of
+            relations.
+        </p>
+    </paragraphs>
+    <!-- Original: *53·22 -->
+    <paragraphs xml:id="star-53-prop-53-22">
+        <title>*53·22</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\iota\text{“}\alpha = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·11} \mathpunct{.} \supset \vdash : x \in s\text{‘}\iota\text{“}\alpha \mathpunct{.} \amp \equiv \mathpunct{.} (\exists \gamma) \mathpunct{.} \gamma \in \iota\text{“}\alpha \mathpunct{.} x \in \gamma \mathpunct{.}</mrow>
+                <mrow>\text{[*37·64.*51·12]} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} x \in \iota\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*51·15]} \amp \equiv \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} x = y \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv \mathpunct{.} x \in \alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·221 -->
+    <paragraphs xml:id="star-53-prop-53-221">
+        <title>*53·221</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \iota\text{“}(\iota\text{‘}x \cup \iota\text{‘}y) = \iota\text{‘}\iota\text{‘}x \cup \iota\text{‘}\iota\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·1} \mathpunct{.} \supset \vdash :. \alpha \in \iota\text{“}(\iota\text{‘}x \cup \iota\text{‘}y) \mathpunct{.} \amp \equiv : (\exists z) \mathpunct{.} z \in (\iota\text{‘}x \cup \iota\text{‘}y) \mathpunct{.} \alpha \iota z :</mrow>
+                <mrow>\text{[*51·131]} \amp \equiv : (\exists z) \mathpunct{.} z \in (\iota\text{‘}x \cup \iota\text{‘}y) \mathpunct{.} \alpha = \iota\text{‘}z :</mrow>
+                <mrow>\text{[*51·235]} \amp \equiv : \alpha = \iota\text{‘}x \mathpunct{.} \vee \mathpunct{.} \alpha = \iota\text{‘}y :</mrow>
+                <mrow>\text{[*51·232]} \amp \equiv : \alpha \in (\iota\text{‘}\iota\text{‘}x \cup \iota\text{‘}\iota\text{‘}y) :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·222 -->
+    <paragraphs xml:id="star-53-prop-53-222">
+        <title>*53·222</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa = \iota\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \alpha = \breve{\iota}\text{“}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*13·12} \mathpunct{.} \text{*20·2} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \breve{\iota}\text{“}\kappa \amp = \breve{\iota}\text{“}\iota\text{“}\alpha</mrow>
+                <mrow>\text{[*51·511.*14·21.*37·67]} \amp = \hat{x} \{(\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} x = \breve{\iota}\text{‘}\iota\text{‘}y\}</mrow>
+                <mrow>\text{[*51·511]} \amp = \hat{x} \{(\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} x = y\}</mrow>
+                <mrow>\text{[*13·195]} \amp = \alpha : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 355 (PDF 407) -->
+    <!-- Original: *53·23 -->
+    <paragraphs xml:id="star-53-prop-53-23">
+        <title>*53·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \subset 1 \mathpunct{.} \supset \mathpunct{.} s\text{‘}\kappa = \breve{\iota}\text{“}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*52·31} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \equiv \mathpunct{.} (\exists \alpha) \mathpunct{.} \kappa = \iota\text{“}\alpha \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*53·22} \mathpunct{.} \supset \vdash : \kappa = \iota\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} s\text{‘}\kappa \amp = \alpha</mrow>
+                <mrow>\text{[*53·222]} \amp = \breve{\iota}\text{“}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·231 -->
+    <paragraphs xml:id="star-53-prop-53-231">
+        <title>*53·231</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x \in \alpha \mathpunct{.} \supset_{x} \mathpunct{.} x = y : \equiv : \alpha = \Lambda \mathpunct{.} \vee \mathpunct{.} \alpha = \iota\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·141} \mathpunct{.} \supset \vdash :. \exists ! \alpha : x \in \alpha \mathpunct{.} \supset_{x} \mathpunct{.} x = y : \equiv : \alpha = \iota\text{‘}y \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·53} \mathpunct{.} \quad \supset \vdash :. \sim \exists ! \alpha \mathpunct{.} \supset : x \in \alpha \mathpunct{.} \supset_{x} \mathpunct{.} x = y :. \amp</mrow>
+                <mrow>\text{[*4·71]} \quad \supset \vdash :. \sim \exists ! \alpha : x \in \alpha \mathpunct{.} \supset_{x} \mathpunct{.} x = y : \amp \equiv \mathpunct{.} \sim \exists ! \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*24·51]} \amp \equiv \mathpunct{.} \alpha = \Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*4·42·39} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·24 -->
+    <paragraphs xml:id="star-53-prop-53-24">
+        <title>*53·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :. s\text{‘}\kappa = \Lambda \mathpunct{.} \equiv : \kappa = \Lambda \cap \mathrm{Cls} \mathpunct{.} \vee \mathpunct{.} \kappa = \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·15} \mathpunct{.} \text{*40·11} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :. s\text{‘}\kappa = \Lambda \mathpunct{.} \amp \equiv : (x) : \sim \{(\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} x \in \alpha\} :</mrow>
+                <mrow>\text{[*10·51]} \amp \equiv : (x, \alpha) : x \in \alpha \mathpunct{.} \supset \mathpunct{.} \alpha \sim\in \kappa :</mrow>
+                <mrow>\text{[*11·2.*10·23]} \amp \equiv : (\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} \supset_{\alpha} \mathpunct{.} \alpha \sim\in \kappa :</mrow>
+                <mrow>\text{[*24·54]} \amp \equiv : \alpha \neq \Lambda \mathpunct{.} \supset_{\alpha} \mathpunct{.} \alpha \sim\in \kappa :</mrow>
+                <mrow>\text{[Transp]} \amp \equiv : \alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} \alpha = \Lambda :</mrow>
+                <mrow>\text{[*53·231]} \amp \equiv : \kappa = \Lambda \cap \mathrm{Cls} \mathpunct{.} \vee \mathpunct{.} \kappa = \iota\text{‘}\Lambda :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In the enunciation and the last line of the proof of the above proposition,
+            we write <q><m>\kappa = \Lambda \cap \mathrm{Cls}</m></q> rather than <q><m>\kappa = \Lambda</m>,</q> because this <m>\Lambda</m> must be of the type
+            next above that of the <m>\Lambda</m> in <q><m>\kappa = \iota\text{‘}\Lambda</m>.</q>
+        </p>
+        <p>
+            The following proposition is used in the theory of selections (*83·731<!-- XREF: *83·731, in star-83 (placeholder, printed pages 508-516) -->).
+        </p>
+    </paragraphs>
+    <!-- Original: *53·25 -->
+    <paragraphs xml:id="star-53-prop-53-25">
+        <title>*53·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :. s\text{‘}\kappa \cap s\text{‘}\lambda = \Lambda \mathpunct{.} \supset : \kappa \cap \lambda = \Lambda \cap \mathrm{Cls} \mathpunct{.} \vee \mathpunct{.} \kappa \cap \lambda = \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·181} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : s\text{‘}(\kappa \cap \lambda) = \Lambda :</mrow>
+                <mrow>\text{[*53·24]} \amp \supset : \kappa \cap \lambda = \Lambda \cap \mathrm{Cls} \mathpunct{.} \vee \mathpunct{.} \kappa \cap \lambda = \iota\text{‘}\Lambda :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·3 -->
+    <paragraphs xml:id="star-53-prop-53-3">
+        <title>*53·3</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!\, R\text{‘}x \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{R}\text{‘}x \in 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*30·2} \mathpunct{.} \supset \vdash :. E!\, R\text{‘}x \mathpunct{.} \amp \equiv : (\exists b) : yRx \mathpunct{.} \equiv_{y} \mathpunct{.} y = b :</mrow>
+                <mrow>\text{[*32·18.*51·15]} \amp \equiv : (\exists b) : y \in \overrightarrow{R}\text{‘}x \mathpunct{.} \equiv_{y} \mathpunct{.} y \in \iota\text{‘}b :</mrow>
+                <mrow>\text{[*20·31]} \amp \equiv : (\exists b) \mathpunct{.} \overrightarrow{R}\text{‘}x = \iota\text{‘}b :</mrow>
+                <mrow>\text{[*52·1]} \amp \equiv : \overrightarrow{R}\text{‘}x \in 1 :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is very frequently used.
+        </p>
+    </paragraphs>
+
+    <!-- page 356 (PDF 408) -->
+    <!-- Original: *53·301 -->
+    <paragraphs xml:id="star-53-prop-53-301">
+        <title>*53·301</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R\text{“}\iota\text{‘}x = \overrightarrow{R}\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·1} \mathpunct{.} \text{*51·15} \mathpunct{.} \supset \vdash : y \in R\text{“}\iota\text{‘}x \mathpunct{.} \amp \equiv \mathpunct{.} (\exists z) \mathpunct{.} z = x \mathpunct{.} yRz \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \amp \equiv \mathpunct{.} yRx \mathpunct{.}</mrow>
+                <mrow>\text{[*32·18]} \amp \equiv \mathpunct{.} y \in \overrightarrow{R}\text{‘}x : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·302 -->
+    <paragraphs xml:id="star-53-prop-53-302">
+        <title>*53·302</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R\text{“}(\iota\text{‘}x \cup \iota\text{‘}y) = \overrightarrow{R}\text{‘}x \cup \overrightarrow{R}\text{‘}y \qquad \text{[*37·22 . *53·301]}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is used in the cardinal theory of exponentiation
+            (*116·71).
+        </p>
+    </paragraphs>
+    <!-- Original: *53·31 -->
+    <paragraphs xml:id="star-53-prop-53-31">
+        <title>*53·31</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!\, R\text{‘}x \mathpunct{.} \supset \mathpunct{.} R\text{“}\iota\text{‘}x = \iota\text{‘}R\text{‘}x = \overrightarrow{R}\text{‘}x</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is one of which the subsequent use is frequent.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*51·11} \mathpunct{.} \text{*14·18} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}R\text{‘}x \amp = \hat{y}\, (y = R\text{‘}x)</mrow>
+                <mrow>\text{[*30·4]} \amp = \hat{y}\, (yRx)</mrow>
+                <mrow>\text{[*32·13]} \amp = \overrightarrow{R}\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*53·301} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·32 -->
+    <paragraphs xml:id="star-53-prop-53-32">
+        <title>*53·32</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!\, R\text{‘}x \mathpunct{.} E!\, R\text{‘}y \mathpunct{.} \supset \mathpunct{.} R\text{“}(\iota\text{‘}x \cup \iota\text{‘}y) = \iota\text{‘}R\text{‘}x \cup \iota\text{‘}R\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·22} \mathpunct{.} \supset \vdash \mathpunct{.} R\text{“}(\iota\text{‘}x \cup \iota\text{‘}y) = R\text{“}\iota\text{‘}x \cup R\text{“}\iota\text{‘}y \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*53·31} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·33 -->
+    <paragraphs xml:id="star-53-prop-53-33">
+        <title>*53·33</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{“}\iota\text{‘}\kappa = \iota\text{‘}s\text{‘}\kappa \qquad \left[\text{*53·31}\, \dfrac{s}{R}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·34 -->
+    <paragraphs xml:id="star-53-prop-53-34">
+        <title>*53·34</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{“}(\iota\text{‘}\kappa \cup \iota\text{‘}\lambda) = \iota\text{‘}s\text{‘}\kappa \cup \iota\text{‘}s\text{‘}\lambda \qquad \left[\text{*53·32}\, \dfrac{s}{R}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·35 -->
+    <paragraphs xml:id="star-53-prop-53-35">
+        <title>*53·35</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}s\text{“}(\iota\text{‘}\kappa \cup \iota\text{‘}\lambda) = s\text{‘}\kappa \cup s\text{‘}\lambda = s\text{‘}(\kappa \cup \lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*53·34} \mathpunct{.} \supset \vdash \mathpunct{.} s\text{‘}s\text{“}(\iota\text{‘}\kappa \cup \iota\text{‘}\lambda) \amp = s\text{‘}(\iota\text{‘}s\text{‘}\kappa \cup \iota\text{‘}s\text{‘}\lambda)</mrow>
+                <mrow>\text{[*53·11]} \amp = s\text{‘}\kappa \cup s\text{‘}\lambda</mrow>
+                <mrow>\text{[*40·171]} \amp = s\text{‘}(\kappa \cup \lambda) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition may also be proved as follows:
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*42·1} \mathpunct{.} \supset \vdash \mathpunct{.} s\text{‘}s\text{“}(\iota\text{‘}\kappa \cup \iota\text{‘}\lambda) \amp = s\text{‘}s\text{‘}(\iota\text{‘}\kappa \cup \iota\text{‘}\lambda)</mrow>
+                <mrow>\text{[*53·11]} \amp = s\text{‘}(\kappa \cup \lambda)</mrow>
+                <mrow>\text{[*40·171]} \amp = s\text{‘}\kappa \cup s\text{‘}\lambda \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·4 -->
+    <paragraphs xml:id="star-53-prop-53-4">
+        <title>*53·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : x = R\text{‘}y \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{R}\text{‘}y \in 1 \mathpunct{.} x \in \overrightarrow{R}\text{‘}y \mathpunct{.} \equiv \mathpunct{.} \iota\text{‘}x = \overrightarrow{R}\text{‘}y \mathpunct{.} \equiv \mathpunct{.} x = \breve{\iota}\text{‘}\overrightarrow{R}\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \text{*4·71} \mathpunct{.} \supset \vdash : x = R\text{‘}y \mathpunct{.} \amp \equiv \mathpunct{.} E!\, R\text{‘}y \mathpunct{.} x = R\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*30·4.*5·32]} \amp \equiv \mathpunct{.} E!\, R\text{‘}y \mathpunct{.} xRy \mathpunct{.}</mrow>
+                <mrow>\text{[*53·3.*32·18]} \amp \equiv \mathpunct{.} \overrightarrow{R}\text{‘}y \in 1 \mathpunct{.} x \in \overrightarrow{R}\text{‘}y \mathpunct{.} \tag{1}</mrow>
+                <mrow>\text{[*52·6.*5·32]} \amp \equiv \mathpunct{.} \overrightarrow{R}\text{‘}y \in 1 \mathpunct{.} \iota\text{‘}x = \overrightarrow{R}\text{‘}y \mathpunct{.}</mrow>
+                <!-- page 357 (PDF 409) -->
+                <mrow>\text{[*52·22]} \amp \equiv \mathpunct{.} \iota\text{‘}x = \overrightarrow{R}\text{‘}y \mathpunct{.} \tag{2}</mrow>
+                <mrow>\text{[*51·51]} \amp \equiv \mathpunct{.} x = \breve{\iota}\text{‘}\overrightarrow{R}\text{‘}y \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \quad \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·5 -->
+    <paragraphs xml:id="star-53-prop-53-5">
+        <title>*53·5</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \equiv \mathpunct{.} \alpha \in \mathrm{Cls} - \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*20·41} \mathpunct{.} \supset \vdash : \exists ! \hat{z}\,(\phi z) \mathpunct{.} \amp \equiv \mathpunct{.} \hat{z}\,(\phi z) \in \mathrm{Cls} \mathpunct{.} \exists ! \hat{z}\,(\phi z) \mathpunct{.}</mrow>
+                <mrow>\text{[*24·54]} \amp \equiv \mathpunct{.} \hat{z}\,(\phi z) \in \mathrm{Cls} \mathpunct{.} \hat{z}\,(\phi z) \neq \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*51·3]} \amp \equiv \mathpunct{.} \hat{z}\,(\phi z) \in \mathrm{Cls} - \iota\text{‘}\Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In the above proof, as usually where <q>Cls</q> or other type-symbols occur,
+            it is necessary to abandon the notation by Greek letters and revert to the
+            explicit notation.
+        </p>
+    </paragraphs>
+    <!-- Original: *53·51 -->
+    <paragraphs xml:id="star-53-prop-53-51">
+        <title>*53·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : \dot\exists ! R \mathpunct{.} \equiv \mathpunct{.} R \in \mathrm{Rel} - \iota\text{‘}\dot\Lambda \qquad \text{[Proof as in *53·5]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·52 -->
+    <paragraphs xml:id="star-53-prop-53-52">
+        <title>*53·52</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in \kappa \mathpunct{.} \exists ! \alpha \mathpunct{.} \equiv \mathpunct{.} \alpha \in \kappa - \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·54} \mathpunct{.} \supset \vdash : \alpha \in \kappa \mathpunct{.} \exists ! \alpha \mathpunct{.} \amp \equiv \mathpunct{.} \alpha \in \kappa \mathpunct{.} \alpha \neq \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*51·3]} \amp \equiv \mathpunct{.} \alpha \in \kappa - \iota\text{‘}\Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·53 -->
+    <paragraphs xml:id="star-53-prop-53-53">
+        <title>*53·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : R \in \lambda \mathpunct{.} \dot\exists ! R \mathpunct{.} \equiv \mathpunct{.} R \in \lambda - \iota\text{‘}\dot\Lambda \qquad \text{[Proof as in *53·52]}</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions are inserted because of their connection with
+            the definition of <m>\alpha \rightarrow \beta</m> in *70<!-- XREF: star-70 (placeholder, printed pages 420-425) -->. <m>\overrightarrow{R}\text{“}\convdom\text{‘}R</m> and <m>\overrightarrow{R}\text{“}\mathrm{V}</m> are both important classes.
+        </p>
+    </paragraphs>
+    <!-- Original: *53·6 -->
+    <paragraphs xml:id="star-53-prop-53-6">
+        <title>*53·6</title>
+        <p>
+            <md>
+                <mrow>\vdash : R = \dot\Lambda \mathpunct{.} \exists ! \alpha \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}\alpha = \iota\text{‘}\Lambda \mathpunct{.} \overleftarrow{R}\text{“}\alpha = \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·15·241} \mathpunct{.} \text{*24·13} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{‘}x = \Lambda \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*37·7} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}\alpha \amp = \hat{\beta} \{(\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} \beta = \Lambda\}</mrow>
+                <mrow>\text{[*10·35]} \amp = \hat{\beta} \{\exists ! \alpha \mathpunct{.} \beta = \Lambda\}</mrow>
+                <mrow>\text{[*4·73]} \amp = \hat{\beta}\, (\beta = \Lambda)</mrow>
+                <mrow>\text{[*51·11]} \amp = \iota\text{‘}\Lambda \tag{2}</mrow>
+                <mrow>\text{Similarly} \qquad \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}\text{“}\alpha = \iota\text{‘}\Lambda \amp \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·601 -->
+    <paragraphs xml:id="star-53-prop-53-601">
+        <title>*53·601</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \alpha \cap \convdom\text{‘}R = \Lambda \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}\alpha = \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·41} \mathpunct{.} \quad \supset \vdash : \mathrm{Hp} \mathpunct{.} x \in \alpha \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{‘}x = \Lambda \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*37·7} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}\alpha \amp = \hat{\beta} \{(\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} \beta = \Lambda\}</mrow>
+                <mrow>\text{[*10·35]} \amp = \hat{\beta} \{\exists ! \alpha \mathpunct{.} \beta = \Lambda\}</mrow>
+                <mrow>\text{[*4·73.*51·11]} \amp = \iota\text{‘}\Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·602 -->
+    <paragraphs xml:id="star-53-prop-53-602">
+        <title>*53·602</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \alpha \cap \mathrm{D}\text{‘}R = \Lambda \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}\text{“}\alpha = \iota\text{‘}\Lambda \qquad \text{[Proof as in *53·601]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·603 -->
+    <paragraphs xml:id="star-53-prop-53-603">
+        <title>*53·603</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! -\convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}(-\convdom\text{‘}R) = \iota\text{‘}\Lambda \qquad \text{[*24·21 . *53·601]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 358 (PDF 410) -->
+    <!-- Original: *53·604 -->
+    <paragraphs xml:id="star-53-prop-53-604">
+        <title>*53·604</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! -\mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}\text{“}(-\mathrm{D}\text{‘}R) = \iota\text{‘}\Lambda \qquad \text{[*24·21 . *53·602]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·61 -->
+    <paragraphs xml:id="star-53-prop-53-61">
+        <title>*53·61</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \subset \alpha \mathpunct{.} \convdom\text{‘}R \neq \alpha \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}\alpha = \overrightarrow{R}\text{“}\convdom\text{‘}R \cup \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·92} \mathpunct{.} \quad \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \alpha = \convdom\text{‘}R \cup (\alpha - \convdom\text{‘}R) \amp \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*24·6} \mathpunct{.} \quad \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} \exists ! \alpha - \convdom\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*24·21.*53·601]} \amp \supset \mathpunct{.} \overrightarrow{R}\text{“}(\alpha - \convdom\text{‘}R) = \iota\text{‘}\Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*37·22} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}\alpha \amp = \overrightarrow{R}\text{“}\convdom\text{‘}R \cup \overrightarrow{R}\text{“}(\alpha - \convdom\text{‘}R)</mrow>
+                <mrow>\text{[(2)]} \amp = \overrightarrow{R}\text{“}\convdom\text{‘}R \cup \iota\text{‘}\Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·611 -->
+    <paragraphs xml:id="star-53-prop-53-611">
+        <title>*53·611</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \subset \alpha \mathpunct{.} \mathrm{D}\text{‘}R \neq \alpha \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}\text{“}\alpha = \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \cup \iota\text{‘}\Lambda \qquad \text{[Proof as in *53·61]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·612 -->
+    <paragraphs xml:id="star-53-prop-53-612">
+        <title>*53·612</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \neq \mathrm{V} \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} = \overrightarrow{R}\text{“}\convdom\text{‘}R \cup \iota\text{‘}\Lambda \qquad \text{[*53·61 . *24·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·613 -->
+    <paragraphs xml:id="star-53-prop-53-613">
+        <title>*53·613</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \neq \mathrm{V} \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{V} = \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \cup \iota\text{‘}\Lambda \qquad \text{[*53·611 . *24·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·614 -->
+    <paragraphs xml:id="star-53-prop-53-614">
+        <title>*53·614</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R = \overrightarrow{R}\text{“}\mathrm{V} - \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*53·612} \mathpunct{.} \text{*22·68} \mathpunct{.} \text{*24·21} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : \convdom\text{‘}R \neq \mathrm{V} \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} - \iota\text{‘}\Lambda = \overrightarrow{R}\text{“}\convdom\text{‘}R - \iota\text{‘}\Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*22·481} \mathpunct{.} \supset \vdash : \convdom\text{‘}R = \mathrm{V} \mathpunct{.} \supset \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} - \iota\text{‘}\Lambda = \overrightarrow{R}\text{“}\convdom\text{‘}R - \iota\text{‘}\Lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·772} \mathpunct{.} \text{*51·36} \mathpunct{.} \text{*22·621} \mathpunct{.} \supset \vdash \mathpunct{.} \overrightarrow{R}\text{“}\convdom\text{‘}R - \iota\text{‘}\Lambda = \overrightarrow{R}\text{“}\convdom\text{‘}R \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·615 -->
+    <paragraphs xml:id="star-53-prop-53-615">
+        <title>*53·615</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R = \overleftarrow{R}\text{“}\mathrm{V} - \iota\text{‘}\Lambda \qquad \text{[Proof as in *53·614]}</mrow>
+            </md>
+        </p>
+        <p>
+            The two following propositions are used in *70·12<!-- XREF: *70·12, in star-70 (placeholder, printed pages 420-425) -->.
+        </p>
+    </paragraphs>
+    <!-- Original: *53·62 -->
+    <paragraphs xml:id="star-53-prop-53-62">
+        <title>*53·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \gamma \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} \subset \gamma \cup \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*53·614} \mathpunct{.} \supset \vdash : \overrightarrow{R}\text{“}\convdom\text{‘}R \subset \gamma \mathpunct{.} \amp \equiv \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} - \iota\text{‘}\Lambda \subset \gamma \mathpunct{.}</mrow>
+                <mrow>\text{[*24·43]} \amp \equiv \mathpunct{.} \overrightarrow{R}\text{“}\mathrm{V} \subset \gamma \cup \iota\text{‘}\Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·621 -->
+    <paragraphs xml:id="star-53-prop-53-621">
+        <title>*53·621</title>
+        <p>
+            <md>
+                <mrow>\vdash : \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \gamma \mathpunct{.} \equiv \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{V} \subset \gamma \cup \iota\text{‘}\Lambda \qquad \text{[Proof as in *53·62]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·63 -->
+    <paragraphs xml:id="star-53-prop-53-63">
+        <title>*53·63</title>
+        <p>
+            <!-- The page shows a speck before the assertion sign (".⊢") and a small mark over the second -->
+            <!-- reversed D; neither is read as part of the formula. -->
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R \neq \mathrm{V} \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}\overrightarrow{R} = \overrightarrow{R}\text{“}\convdom\text{‘}R \cup \iota\text{‘}\Lambda \qquad \text{[*37·78 . *53·612]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·631 -->
+    <paragraphs xml:id="star-53-prop-53-631">
+        <title>*53·631</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \neq \mathrm{V} \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}\overleftarrow{R} = \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \cup \iota\text{‘}\Lambda \qquad \text{[*37·781 . *53·613]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·64 -->
+    <paragraphs xml:id="star-53-prop-53-64">
+        <title>*53·64</title>
+        <p>
+            <md>
+                <mrow>\vdash : \convdom\text{‘}R = \mathrm{V} \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}\overrightarrow{R} = \overrightarrow{R}\text{“}\convdom\text{‘}R \qquad \text{[*37·78]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *53·641 -->
+    <paragraphs xml:id="star-53-prop-53-641">
+        <title>*53·641</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R = \mathrm{V} \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}\overleftarrow{R} = \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \qquad \text{[*37·781]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
