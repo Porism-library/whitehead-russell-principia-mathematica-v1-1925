@@ -1,8 +1,817 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *88. Conditions for the Existence of Selections -->
 <chapter xml:id="star-88" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*88. CONDITIONS FOR THE EXISTENCE OF SELECTIONS"; the star   -->
+    <!-- number is the chapter's label. -->
     <title>Conditions for the Existence of Selections</title>
+    <!-- Notation, after transcription/conventions.md and the house style of *80 to *85: membership  -->
+    <!-- \in; negated membership \mathrel{{\sim}{\in}}; the selections \in_\Delta, P_\Delta, R_\Delta;   -->
+    <!-- "Rel Mult", "Cls² Mult", "Mult ax" as in the List of Definitions; "Cls ex² excl" and          -->
+    <!-- "Cls² excl" as in *84 and *85; "Cl ex" \mathrm{Cl\ ex} as in *60; the sign of *85·5 (a downward -->
+    <!-- arrow with a bar across its top) \downfrombar; the inverted commas \text{‘}, \text{“};        -->
+    <!-- \overrightarrow{P}; domain \mathrm{D}, converse domain \convdom; R \upharpoonright \lambda.     -->
+    <!-- Each numbered definition or proposition after the rule on page 537 is a titled paragraphs     -->
+    <!-- element with the printed star number as its title and an xml:id star-88-prop-88-NNN; PreTeXt   -->
+    <!-- numbers none.  The propositions restated in the Summary are plain paragraphs, their printed    -->
+    <!-- number an xref to the proposition.  The labels (1), (2), ... of the demonstrations are hand     -->
+    <!-- tags; references in square brackets inside demonstrations are text.                          -->
+
+    <!-- page 536 (PDF 588) -->
+    <!-- Original: unnumbered italic heading "Summary of *88.", running to the rule on page 537 -->
+    <paragraphs xml:id="star-88-summary">
+        <title>Summary of *88</title>
+        <p>
+            The existence of selections cannot, so far as is known at present, be proved
+            in general. That is, we cannot prove any of the following:
+            <md>
+                <mrow>(P, \kappa) : \kappa \subset \convdom\text{‘}P \mathpunct{.} \supset \mathpunct{.} \exists ! P_\Delta\text{‘}\kappa</mrow>
+                <mrow>(P, \kappa) : P \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \kappa \subset \convdom\text{‘}P \mathpunct{.} \supset \mathpunct{.} \exists ! P_\Delta\text{‘}\kappa</mrow>
+                <mrow>(P) \mathpunct{.} \exists ! P_\Delta\text{‘}\convdom\text{‘}P</mrow>
+                <mrow>(\kappa) : \Lambda \mathrel{{\sim}{\in}} \kappa \mathpunct{.} \supset \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa</mrow>
+                <mrow>(\kappa) : \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa</mrow>
+                <mrow>(\alpha) \mathpunct{.} \exists ! \in_\Delta\text{‘}\mathrm{Cl\ ex}\text{‘}\alpha</mrow>
+                <mrow>(\kappa) :. \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \supset : (\exists \mu) : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1</mrow>
+            </md>
+        </p>
+        <p>
+            These various propositions can be shown to be all equivalent <foreign xml:lang="la">inter se</foreign>; and
+            in virtue of Zermelo's theorem (cf. *258<!-- XREF: *258, in a later volume -->), they are equivalent to the proposition
+            <q>every class can be well-ordered.</q> In the present number we have to prove
+            the above equivalences, as well as certain propositions giving the existence of
+            selections in various particular cases.
+        </p>
+        <p>
+            The most apparently obvious of the above propositions is the last, namely:
+            <q>If <m>\kappa</m> is a class of mutually exclusive classes, no one of which is null, there is
+            at least one class <m>\mu</m> which takes one and only one member from each member
+            of <m>\kappa</m>.</q> This we shall define as the <q>multiplicative axiom.</q>
+        </p>
+        <p>
+            We will call <m>P</m> a <em>multipliable</em> relation (denoted by <q>Rel Mult</q>) if
+            <m>P_\Delta\text{‘}\convdom\text{‘}P</m> exists, or, what is equivalent, if <m>\kappa \subset \convdom\text{‘}P \mathpunct{.} \supset_\kappa \mathpunct{.} \exists ! P_\Delta\text{‘}\kappa</m>. Thus we put
+            <md>
+                <mrow>\mathrm{Rel\ Mult} = \hat{P}\{\exists ! P_\Delta\text{‘}\convdom\text{‘}P\} \qquad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            We will call <m>\kappa</m> a <em>multipliable</em> class of classes if <m>\in_\Delta\text{‘}\kappa</m> exists, <em>i.e.</em> we put
+            <md>
+                <mrow>\mathrm{Cls}^2\,\mathrm{Mult} = \hat{\kappa}\{\exists ! \in_\Delta\text{‘}\kappa\} \qquad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            The multiplicative axiom will be denoted by <q>Mult ax.</q> Thus we put
+            <md>
+                <mrow>\mathrm{Mult\ ax} \mathpunct{.} = :. \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \supset_\kappa : (\exists \mu) : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1 \qquad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            In the present number, we shall first give various equivalent forms of the
+            assumption that <m>P</m> is a multipliable relation (<xref ref="star-88-prop-88-1" text="custom">*88·1</xref><mdash/><xref ref="star-88-prop-88-15" text="custom">·15</xref>); we shall then do
+            the same for multipliable classes of classes (<xref ref="star-88-prop-88-2" text="custom">*88·2</xref><mdash/><xref ref="star-88-prop-88-26" text="custom">·26</xref>); next we shall give
+            various equivalent forms of the multiplicative axiom (<xref ref="star-88-prop-88-3" text="custom">*88·3</xref><mdash/><xref ref="star-88-prop-88-39" text="custom">·39</xref>). (Some
+            important equivalent forms cannot be given at this stage, as they depend
+            upon definitions not yet given, such as the definitions of cardinal multiplication
+            and of well-ordered series. Cf. *114·26<!-- XREF: *114·26, in Volume II --> and *258·37<!-- XREF: *258·37, in a later volume -->.) Finally we shall
+            give propositions showing that various special classes of classes are multipliable.
+            Most of these propositions will not be used in the sequel, but they illustrate
+            <!-- page 537 (PDF 589) -->
+            the nature of the difficulties involved in proving that a class of classes is
+            multipliable, and some of them show that mere size does not prevent a class
+            from being multipliable. For example, <xref ref="star-88-prop-88-48" text="custom">*88·48</xref> shows that, given any class of
+            classes <m>\kappa</m>, if each member <m>\alpha</m> is replaced by <m>\iota\text{“}\alpha \cup \iota\text{‘}\alpha</m>, the result is a multipliable
+            class of classes; but the only effect of this change is to increase the number
+            of members of each member of our class of classes by one.
+        </p>
+        <p>
+            The chief propositions in this number which are afterwards referred to
+            are the following:
+        </p>
+        <!-- Original: *88·22, stated in the summary -->
+        <p>
+            <xref ref="star-88-prop-88-22" text="custom">*88·22</xref>.
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \mathpunct{.} \lambda \subset \kappa \mathpunct{.} \supset \mathpunct{.} \lambda \in \mathrm{Cls}^2\,\mathrm{Mult}</mrow>
+            </md>
+        </p>
+        <!-- Original: *88·32, stated in the summary -->
+        <p>
+            <xref ref="star-88-prop-88-32" text="custom">*88·32</xref>.
+            <!-- The page shows a speck above "excl"; not a sign (the same formula at *88·32, page 539, has none). -->
+            <md>
+                <mrow>\vdash :. \mathrm{Mult\ ax} \mathpunct{.} \equiv : \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \supset_\kappa \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <!-- Original: *88·33, stated in the summary -->
+        <p>
+            <xref ref="star-88-prop-88-33" text="custom">*88·33</xref>.
+            <md>
+                <mrow>\vdash : \mathrm{Mult\ ax} \mathpunct{.} \equiv \mathpunct{.} (\alpha) \mathpunct{.} \exists ! \in_\Delta\text{‘}\mathrm{Cl\ ex}\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <!-- Original: *88·361, stated in the summary -->
+        <p>
+            <xref ref="star-88-prop-88-361" text="custom">*88·361</xref>.
+            <md>
+                <mrow>\vdash :. \mathrm{Mult\ ax} \mathpunct{.} \equiv : \kappa \subset \convdom\text{‘}R \mathpunct{.} \equiv_{R, \kappa} \mathpunct{.} \exists ! R_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <!-- Original: *88·37, stated in the summary -->
+        <p>
+            <xref ref="star-88-prop-88-37" text="custom">*88·37</xref>.
+            <md>
+                <mrow>\vdash :. \mathrm{Mult\ ax} \mathpunct{.} \equiv : \Lambda \mathrel{{\sim}{\in}} \kappa \mathpunct{.} \supset_\kappa \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            The above is usually the most convenient form of the multiplicative axiom.
+        </p>
+        <!-- Original: *88·372, stated in the summary -->
+        <p>
+            <xref ref="star-88-prop-88-372" text="custom">*88·372</xref>.
+            <md>
+                <mrow>\vdash :. \mathrm{Mult\ ax} \mathpunct{.} \equiv : \Lambda \in \kappa \mathpunct{.} \equiv_\kappa \mathpunct{.} \in_\Delta\text{‘}\kappa = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is used in *114<!-- XREF: *114, in Volume II -->, to prove that the multiplicative axiom
+            is equivalent to the proposition that a cardinal product vanishes when, and
+            only when, one of its factors vanishes.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule ending the summary -->
+    <!-- Original: *88·01 -->
+    <paragraphs xml:id="star-88-prop-88-01">
+        <title>*88·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Rel\ Mult} = \hat{P}\{\exists ! P_\Delta\text{‘}\convdom\text{‘}P\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·02 -->
+    <paragraphs xml:id="star-88-prop-88-02">
+        <title>*88·02</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Cls}^2\,\mathrm{Mult} = \hat{\kappa}\{\exists ! \in_\Delta\text{‘}\kappa\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·03 -->
+    <paragraphs xml:id="star-88-prop-88-03">
+        <title>*88·03</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Mult\ ax} \mathpunct{.} = :. \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \supset_\kappa : (\exists \mu) : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1 \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·1 -->
+    <paragraphs xml:id="star-88-prop-88-1">
+        <title>*88·1</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Rel\ Mult} \mathpunct{.} \equiv \mathpunct{.} \exists ! P_\Delta\text{‘}\convdom\text{‘}P \qquad \text{[*20·3 . (*88·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·11 -->
+    <paragraphs xml:id="star-88-prop-88-11">
+        <title>*88·11</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Rel\ Mult} \mathpunct{.} \lambda \subset \convdom\text{‘}P \mathpunct{.} \supset \mathpunct{.} \exists ! P_\Delta\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·6} \mathpunct{.} \qquad \supset \vdash : R \in P_\Delta\text{‘}\convdom\text{‘}P \mathpunct{.} \lambda \subset \convdom\text{‘}P \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \lambda \in P_\Delta\text{‘}\lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \qquad \supset \mathpunct{.} \exists ! P_\Delta\text{‘}\lambda :</mrow>
+                <mrow>\text{[*10·11·23·35]} \supset \vdash : \exists ! P_\Delta\text{‘}\convdom\text{‘}P \mathpunct{.} \lambda \subset \convdom\text{‘}P \mathpunct{.} \supset \mathpunct{.} \exists ! P_\Delta\text{‘}\lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*88·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·12 -->
+    <paragraphs xml:id="star-88-prop-88-12">
+        <title>*88·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \in \mathrm{Rel\ Mult} \mathpunct{.} \equiv : \lambda \subset \convdom\text{‘}P \mathpunct{.} \supset_\lambda \mathpunct{.} \exists ! P_\Delta\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*88·11} \mathpunct{.} \text{Exp} \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. P \in \mathrm{Rel\ Mult} \mathpunct{.} \supset : \lambda \subset \convdom\text{‘}P \mathpunct{.} \supset_\lambda \mathpunct{.} \exists ! P_\Delta\text{‘}\lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \text{*22·42} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \lambda \subset \convdom\text{‘}P \mathpunct{.} \supset_\lambda \mathpunct{.} \exists ! P_\Delta\text{‘}\lambda : \supset \mathpunct{.} \exists ! P_\Delta\text{‘}\convdom\text{‘}P \mathpunct{.}</mrow>
+                <mrow>\text{[*88·1]} \qquad \supset \mathpunct{.} P \in \mathrm{Rel\ Mult} \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·13 -->
+    <paragraphs xml:id="star-88-prop-88-13">
+        <title>*88·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : P \in \mathrm{Rel\ Mult} \mathpunct{.} \equiv \mathpunct{.} \exists ! \in_\Delta\text{‘}P \downfrombar\text{“}\convdom\text{‘}P \qquad \text{[*85·54 . *73·36 . *88·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 538 (PDF 590) -->
+    <!-- Original: *88·14 -->
+    <paragraphs xml:id="star-88-prop-88-14">
+        <title>*88·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \subset \convdom\text{‘}P \mathpunct{.} \supset : P \upharpoonright \kappa \in \mathrm{Rel\ Mult} \mathpunct{.} \equiv \mathpunct{.} \exists ! P_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·23} \mathpunct{.} \supset \vdash : \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} \exists ! (P \upharpoonright \kappa)_\Delta\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·65} \mathpunct{.} \supset \vdash : \kappa \subset \convdom\text{‘}P \mathpunct{.} \supset \mathpunct{.} \convdom\text{‘}(P \upharpoonright \kappa) = \kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} \exists ! (P \upharpoonright \kappa)_\Delta\text{‘}\convdom\text{‘}(P \upharpoonright \kappa) \mathpunct{.}</mrow>
+                <mrow>\text{[*88·1]} \qquad \equiv \mathpunct{.} P \upharpoonright \kappa \in \mathrm{Rel\ Mult} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·15 -->
+    <paragraphs xml:id="star-88-prop-88-15">
+        <title>*88·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \convdom\text{‘}P = V \mathpunct{.} \supset : P \upharpoonright \kappa \in \mathrm{Rel\ Mult} \mathpunct{.} \equiv \mathpunct{.} \exists ! P_\Delta\text{‘}\kappa \qquad \text{[*88·14 . *24·11]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·2 -->
+    <paragraphs xml:id="star-88-prop-88-2">
+        <title>*88·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \mathpunct{.} \equiv \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa \qquad \text{[*20·3 . (*88·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·21 -->
+    <paragraphs xml:id="star-88-prop-88-21">
+        <title>*88·21</title>
+        <p>
+            <!-- The page shows a dot touching the left of the \in after "\convdom‘P"; read as a speck, -->
+            <!-- since no sign stands there in the like formulas (*88·13, *88·24). -->
+            <md>
+                <mrow>\vdash : P \in \mathrm{Rel\ Mult} \mathpunct{.} \equiv \mathpunct{.} P \downfrombar\text{“}\convdom\text{‘}P \in \mathrm{Cls}^2\,\mathrm{Mult} \qquad \text{[*88·13·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·22 -->
+    <paragraphs xml:id="star-88-prop-88-22">
+        <title>*88·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \mathpunct{.} \lambda \subset \kappa \mathpunct{.} \supset \mathpunct{.} \lambda \in \mathrm{Cls}^2\,\mathrm{Mult}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*80·6} \mathpunct{.} \qquad \supset \vdash : R \in \in_\Delta\text{‘}\kappa \mathpunct{.} \lambda \subset \kappa \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \lambda \in \in_\Delta\text{‘}\lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \qquad \supset \mathpunct{.} \exists ! \in_\Delta\text{‘}\lambda :</mrow>
+                <mrow>\text{[*10·11·23·35]} \supset \vdash : \exists ! \in_\Delta\text{‘}\kappa \mathpunct{.} \lambda \subset \kappa \mathpunct{.} \supset \mathpunct{.} \exists ! \in_\Delta\text{‘}\lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*88·2} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·23 -->
+    <paragraphs xml:id="star-88-prop-88-23">
+        <title>*88·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \mathpunct{.} \supset \mathpunct{.} \mathrm{Cl}\text{‘}\kappa \subset \mathrm{Cls}^2\,\mathrm{Mult} \qquad \text{[*88·22 . *60·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·24 -->
+    <paragraphs xml:id="star-88-prop-88-24">
+        <title>*88·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset : P \in \mathrm{Rel\ Mult} \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{P}\text{“}\convdom\text{‘}P \in \mathrm{Cls}^2\,\mathrm{Mult}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*85·14} \mathpunct{.} \text{*73·36} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \exists ! P_\Delta\text{‘}\convdom\text{‘}P \mathpunct{.} \equiv \mathpunct{.} \exists ! \in_\Delta\text{‘}\overrightarrow{P}\text{“}\convdom\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*88·1·2} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·25 -->
+    <paragraphs xml:id="star-88-prop-88-25">
+        <title>*88·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :. P \upharpoonright \kappa \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \kappa \subset \convdom\text{‘}P \mathpunct{.} \supset : P \upharpoonright \kappa \in \mathrm{Rel\ Mult} \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{P}\text{“}\kappa \in \mathrm{Cls}^2\,\mathrm{Mult}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*85·14} \mathpunct{.} \text{*73·36} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \quad \supset : \exists ! P_\Delta\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} \exists ! \in_\Delta\text{‘}\overrightarrow{P}\text{“}\kappa :</mrow>
+                <mrow>\text{[*88·14·2]} \supset : P \upharpoonright \kappa \in \mathrm{Rel\ Mult} \mathpunct{.} \equiv \mathpunct{.} \overrightarrow{P}\text{“}\kappa \in \mathrm{Cls}^2\,\mathrm{Mult} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·26 -->
+    <paragraphs xml:id="star-88-prop-88-26">
+        <title>*88·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \supset :. \kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \mathpunct{.} \equiv : (\exists \mu) : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*88·2} \mathpunct{.} \text{*37·45} \mathpunct{.} \supset \vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \mathpunct{.} \equiv \mathpunct{.} \exists ! \mathrm{D}\text{“}\in_\Delta\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*84·412} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :: \mathrm{Hp} \mathpunct{.} \supset :. \kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \mathpunct{.} \equiv : (\exists \mu) : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1 : \mu \subset s\text{‘}\kappa : \tag{2}</mrow>
+                <mrow>\text{[*10·5]} \qquad \supset : (\exists \mu) : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1 \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*40·13} \mathpunct{.} \text{*22·621} \mathpunct{.} \supset \vdash : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} s\text{‘}\kappa \cap \alpha = \alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*22·481]} \qquad \supset_\alpha \mathpunct{.} \mu \cap s\text{‘}\kappa \cap \alpha = \mu \cap \alpha :</mrow>
+                <mrow>\text{[*2·77 . *10·27]} \qquad \supset \vdash :. \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1 : \supset : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap s\text{‘}\kappa \cap \alpha \in 1 \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} \text{*22·43} \mathpunct{.} \qquad \supset \vdash :. \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1 : \supset :</mrow>
+                <mrow>\qquad \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap s\text{‘}\kappa \cap \alpha \in 1 : \mu \cap s\text{‘}\kappa \subset s\text{‘}\kappa :</mrow>
+                <mrow>\text{[*10·24]} \qquad \supset : (\exists \nu) : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \nu \cap \alpha \in 1 : \nu \subset s\text{‘}\kappa \tag{5}</mrow>
+                <!-- page 539 (PDF 591) -->
+                <mrow>\vdash \mathpunct{.} (5) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. (\exists \mu) : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1 : \supset : (\exists \nu) : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \nu \cap \alpha \in 1 : \nu \subset s\text{‘}\kappa \tag{6}</mrow>
+                <mrow>\vdash \mathpunct{.} (6) \mathpunct{.} (2) \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. (\exists \mu) : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1 : \supset \mathpunct{.} \kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \tag{7}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (7) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·3 -->
+    <paragraphs xml:id="star-88-prop-88-3">
+        <title>*88·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :: \mathrm{Mult\ ax} \mathpunct{.} \equiv :. \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \supset_\kappa : (\exists \mu) : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1</mrow>
+                <mrow>\qquad \text{[*4·2 . (*88·03)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·31 -->
+    <paragraphs xml:id="star-88-prop-88-31">
+        <title>*88·31</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{Mult\ ax} \mathpunct{.} \equiv \mathpunct{.} \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \subset \mathrm{Cls}^2\,\mathrm{Mult}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*88·26} \mathpunct{.} \text{*5·74} \mathpunct{.} \supset \vdash :: \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \supset_\kappa \mathpunct{.} \kappa \in \mathrm{Cls}^2\,\mathrm{Mult} : \equiv :.</mrow>
+                <mrow>\qquad \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \supset_\kappa : (\exists \mu) : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1 :.</mrow>
+                <mrow>\text{[*88·3]} \qquad \equiv :. \mathrm{Mult\ ax} :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·32 -->
+    <paragraphs xml:id="star-88-prop-88-32">
+        <title>*88·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \mathrm{Mult\ ax} \mathpunct{.} \equiv : \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \supset_\kappa \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa \qquad \text{[*88·31·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·33 -->
+    <paragraphs xml:id="star-88-prop-88-33">
+        <title>*88·33</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{Mult\ ax} \mathpunct{.} \equiv \mathpunct{.} (\alpha) \mathpunct{.} \exists ! \in_\Delta\text{‘}\mathrm{Cl\ ex}\text{‘}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            Note that <m>(\alpha) \mathpunct{.} \exists ! \in_\Delta\text{‘}\mathrm{Cl\ ex}\text{‘}\alpha</m> is Zermelo's axiom.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*88·32} \mathpunct{.} \text{*85·63} \mathpunct{.} \supset \vdash : \mathrm{Mult\ ax} \mathpunct{.} \supset \mathpunct{.} \exists ! \in_\Delta\text{‘}\in \downfrombar\text{“}\mathrm{Cl\ ex}\text{‘}\alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*85·63]} \qquad \supset \mathpunct{.} \exists ! \in_\Delta\text{‘}\mathrm{Cl\ ex}\text{‘}\alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*60·57} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} \kappa \subset \mathrm{Cl}\text{‘}s\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*60·24]} \qquad \supset \vdash \mathpunct{.} \kappa - \iota\text{‘}\Lambda \subset \mathrm{Cl\ ex}\text{‘}s\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*84·13]} \qquad \supset \vdash : \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} \kappa \subset \mathrm{Cl\ ex}\text{‘}s\text{‘}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*80·6} \mathpunct{.} \supset \vdash : \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} R \in \in_\Delta\text{‘}\mathrm{Cl\ ex}\text{‘}s\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} R \upharpoonright \kappa \in \in_\Delta\text{‘}\kappa \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*10·11·28·35} \mathpunct{.} \supset \vdash : \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \exists ! \in_\Delta\text{‘}\mathrm{Cl\ ex}\text{‘}s\text{‘}\kappa \mathpunct{.} \supset_\kappa \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa :</mrow>
+                <mrow>\text{[*10·1]} \supset \vdash :. (\alpha) \mathpunct{.} \exists ! \in_\Delta\text{‘}\mathrm{Cl\ ex}\text{‘}\alpha \mathpunct{.} \supset : \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \supset_\kappa \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa :</mrow>
+                <mrow>\text{[*88·32]} \qquad \supset : \mathrm{Mult\ ax} \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·34 -->
+    <paragraphs xml:id="star-88-prop-88-34">
+        <title>*88·34</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{Mult\ ax} \mathpunct{.} \equiv \mathpunct{.} \mathrm{Cls} \rightarrow 1 \subset \mathrm{Rel\ Mult}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*84·5} \mathpunct{.} \text{*88·32} \mathpunct{.} \supset \vdash :. \mathrm{Mult\ ax} \mathpunct{.} \supset : R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} \supset \mathpunct{.} \exists ! \in_\Delta\text{‘}\overrightarrow{R}\text{“}\convdom\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*85·14 . *73·36]} \qquad \supset \mathpunct{.} \exists ! R_\Delta\text{‘}\convdom\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*88·1]} \qquad \supset \mathpunct{.} R \in \mathrm{Rel\ Mult} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*84·14} \mathpunct{.} \qquad \supset \vdash :. \mathrm{Cls} \rightarrow 1 \subset \mathrm{Rel\ Mult} \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad \kappa \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} \in \upharpoonright \kappa \in \mathrm{Rel\ Mult} \mathpunct{.}</mrow>
+                <mrow>\text{[*88·1]} \qquad \supset \mathpunct{.} \exists ! (\in \upharpoonright \kappa)_\Delta\text{‘}\convdom\text{‘}\in \upharpoonright \kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*84·13 . *62·42]} \qquad \supset \mathpunct{.} \exists ! (\in \upharpoonright \kappa)_\Delta\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*80·23]} \qquad \supset \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \text{*88·32} \mathpunct{.} \supset \vdash : \mathrm{Cls} \rightarrow 1 \subset \mathrm{Rel\ Mult} \mathpunct{.} \supset \mathpunct{.} \mathrm{Mult\ ax} \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 540 (PDF 592) -->
+    <!-- Original: *88·35 -->
+    <paragraphs xml:id="star-88-prop-88-35">
+        <title>*88·35</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{Mult\ ax} \mathpunct{.} \equiv \mathpunct{.} (R) \mathpunct{.} R \in \mathrm{Rel\ Mult}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·45} \mathpunct{.} \text{*55·121} \mathpunct{.} \text{(*85·5)} \mathpunct{.} \supset \vdash : \exists ! P \downfrombar x \mathpunct{.} \equiv \mathpunct{.} \exists ! \overrightarrow{P}\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*33·41]} \qquad \equiv \mathpunct{.} x \in \convdom\text{‘}P \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11} \mathpunct{.} \text{*37·63} \mathpunct{.} \supset \vdash : \alpha \in P \downfrombar\text{“}\convdom\text{‘}P \mathpunct{.} \supset_\alpha \mathpunct{.} \exists ! \alpha :</mrow>
+                <mrow>\text{[*24·63]} \qquad \supset \vdash \mathpunct{.} \Lambda \mathrel{{\sim}{\in}} P \downfrombar\text{“}\convdom\text{‘}P \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*84·13} \mathpunct{.} \text{*85·55} \mathpunct{.} \supset \vdash \mathpunct{.} P \downfrombar\text{“}\convdom\text{‘}P \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathpunct{.}</mrow>
+                <mrow>\text{[*88·32]} \qquad \supset \vdash : \mathrm{Mult\ ax} \mathpunct{.} \supset \mathpunct{.} \exists ! \in_\Delta\text{‘}P \downfrombar\text{“}\convdom\text{‘}P \mathpunct{.}</mrow>
+                <mrow>\text{[*85·54 . *73·36]} \qquad \supset \mathpunct{.} \exists ! P_\Delta\text{‘}\convdom\text{‘}P \mathpunct{.}</mrow>
+                <mrow>\text{[*88·1]} \qquad \supset \mathpunct{.} P \in \mathrm{Rel\ Mult} \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \text{*88·1} \mathpunct{.} \supset \vdash : (R) \mathpunct{.} R \in \mathrm{Rel\ Mult} \mathpunct{.} \supset \mathpunct{.} \exists ! (\in \upharpoonright \mathrm{Cl\ ex}\text{‘}\alpha)_\Delta\text{‘}\convdom\text{‘}(\in \upharpoonright \mathrm{Cl\ ex}\text{‘}\alpha) \mathpunct{.}</mrow>
+                <mrow>\text{[*62·42]} \qquad \supset \mathpunct{.} \exists ! (\in \upharpoonright \mathrm{Cl\ ex}\text{‘}\alpha)_\Delta\text{‘}\mathrm{Cl\ ex}\text{‘}\alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*80·23]} \qquad \supset \mathpunct{.} \exists ! \in_\Delta\text{‘}\mathrm{Cl\ ex}\text{‘}\alpha \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \text{*88·33} \mathpunct{.} \supset \vdash : (R) \mathpunct{.} R \in \mathrm{Rel\ Mult} \mathpunct{.} \supset \mathpunct{.} \mathrm{Mult\ ax} \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (5) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·36 -->
+    <paragraphs xml:id="star-88-prop-88-36">
+        <title>*88·36</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \mathrm{Mult\ ax} \mathpunct{.} \equiv : \kappa \subset \convdom\text{‘}R \mathpunct{.} \supset_{R, \kappa} \mathpunct{.} \exists ! R_\Delta\text{‘}\kappa \qquad \text{[*88·35·12]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·361 -->
+    <paragraphs xml:id="star-88-prop-88-361">
+        <title>*88·361</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \mathrm{Mult\ ax} \mathpunct{.} \equiv : \kappa \subset \convdom\text{‘}R \mathpunct{.} \equiv_{R, \kappa} \mathpunct{.} \exists ! R_\Delta\text{‘}\kappa \qquad \text{[*88·36 . *80·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·37 -->
+    <paragraphs xml:id="star-88-prop-88-37">
+        <title>*88·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \mathrm{Mult\ ax} \mathpunct{.} \equiv : \Lambda \mathrel{{\sim}{\in}} \kappa \mathpunct{.} \supset_\kappa \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*88·36} \mathpunct{.} \text{*62·231} \mathpunct{.} \supset \vdash :. \mathrm{Mult\ ax} \mathpunct{.} \supset : \Lambda \mathrel{{\sim}{\in}} \kappa \mathpunct{.} \supset_\kappa \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*84·13} \mathpunct{.} \text{*88·32} \mathpunct{.} \quad \supset \vdash :. \Lambda \mathrel{{\sim}{\in}} \kappa \mathpunct{.} \supset_\kappa \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa : \supset \mathpunct{.} \mathrm{Mult\ ax} \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·371 -->
+    <paragraphs xml:id="star-88-prop-88-371">
+        <title>*88·371</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \mathrm{Mult\ ax} \mathpunct{.} \equiv : \Lambda \mathrel{{\sim}{\in}} \kappa \mathpunct{.} \equiv_\kappa \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa \qquad \text{[*88·37 . *83·1]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·372 -->
+    <paragraphs xml:id="star-88-prop-88-372">
+        <title>*88·372</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \mathrm{Mult\ ax} \mathpunct{.} \equiv : \Lambda \in \kappa \mathpunct{.} \equiv_\kappa \mathpunct{.} \in_\Delta\text{‘}\kappa = \Lambda \qquad \text{[*88·371 . Transp]}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition shows that the multiplicative axiom is equivalent to
+            the assumption that a cardinal product is zero when, and only when, one
+            of its factors is zero.
+        </p>
+    </paragraphs>
+    <!-- Original: *88·373 -->
+    <paragraphs xml:id="star-88-prop-88-373">
+        <title>*88·373</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{Mult\ ax} \mathpunct{.} \equiv \mathpunct{.} \mathrm{Cl}\text{‘}(\mathrm{Cls} - \iota\text{‘}\Lambda) \subset \mathrm{Cls}^2\,\mathrm{Mult}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·63} \mathpunct{.} \text{*53·5} \mathpunct{.} \supset \vdash :. \Lambda \mathrel{{\sim}{\in}} \kappa \mathpunct{.} \equiv : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \alpha \in \mathrm{Cls} - \iota\text{‘}\Lambda :</mrow>
+                <mrow>\text{[*22·1]} \qquad \equiv : \kappa \subset \mathrm{Cls} - \iota\text{‘}\Lambda :</mrow>
+                <mrow>\text{[*60·2]} \qquad \equiv : \kappa \in \mathrm{Cl}\text{‘}(\mathrm{Cls} - \iota\text{‘}\Lambda) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*88·37} \mathpunct{.} \quad \supset \vdash :. \mathrm{Mult\ ax} \mathpunct{.} \equiv : \kappa \in \mathrm{Cl}\text{‘}(\mathrm{Cls} - \iota\text{‘}\Lambda) \mathpunct{.} \supset_\kappa \mathpunct{.} \exists ! \in_\Delta\text{‘}\kappa :</mrow>
+                <mrow>\text{[*88·2]} \qquad \equiv : \mathrm{Cl}\text{‘}(\mathrm{Cls} - \iota\text{‘}\Lambda) \subset \mathrm{Cls}^2\,\mathrm{Mult} :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·38 -->
+    <paragraphs xml:id="star-88-prop-88-38">
+        <title>*88·38</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{Mult\ ax} \mathpunct{.} \equiv \mathpunct{.} \mathrm{Cls} - \iota\text{‘}\Lambda \in \mathrm{Cls}^2\,\mathrm{Mult} \qquad \text{[*88·23·373]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·39 -->
+    <paragraphs xml:id="star-88-prop-88-39">
+        <title>*88·39</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{Mult\ ax} \mathpunct{.} \equiv \mathpunct{.} (\exists R) \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R \mathrel{\dot\subset} \in \mathpunct{.} \mathrm{D}\text{‘}R = V \mathpunct{.} \convdom\text{‘}R = \mathrm{Cls} - \iota\text{‘}\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*88·38·2} \mathpunct{.} \text{*80·14} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash : \mathrm{Mult\ ax} \mathpunct{.} \equiv \mathpunct{.} (\exists R) \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R \mathrel{\dot\subset} \in \mathpunct{.} \convdom\text{‘}R = \mathrm{Cls} - \iota\text{‘}\Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*51·161} \mathpunct{.} \text{*53·5} \mathpunct{.} \supset \vdash : \convdom\text{‘}R = \mathrm{Cls} - \iota\text{‘}\Lambda \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \in \convdom\text{‘}R \tag{2}</mrow>
+                <!-- page 541 (PDF 593) -->
+                <mrow>\vdash \mathpunct{.} \text{*23·621} \mathpunct{.} \supset \vdash : R \mathrel{\dot\subset} \in \mathpunct{.} \supset \mathpunct{.} R = R \mathbin{\dot\cap} \in \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \supset \vdash : R \mathrel{\dot\subset} \in \mathpunct{.} \convdom\text{‘}R = \mathrm{Cls} - \iota\text{‘}\Lambda \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}x \in \convdom\text{‘}(R \mathbin{\dot\cap} \in) \mathpunct{.}</mrow>
+                <mrow>\text{[*33·131]} \qquad \supset \mathpunct{.} (\exists y) \mathpunct{.} y R \iota\text{‘}x \mathpunct{.} y \in \iota\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*51·15]} \qquad \supset \mathpunct{.} (\exists y) \mathpunct{.} y R \iota\text{‘}x \mathpunct{.} y = x \mathpunct{.}</mrow>
+                <mrow>\text{[*13·195]} \qquad \supset \mathpunct{.} x R \iota\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*33·14]} \qquad \supset \mathpunct{.} x \in \mathrm{D}\text{‘}R \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (4) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \text{*24·14} \mathpunct{.} \supset \vdash : R \mathrel{\dot\subset} \in \mathpunct{.} \convdom\text{‘}R = \mathrm{Cls} - \iota\text{‘}\Lambda \mathpunct{.} \supset \mathpunct{.} \mathrm{D}\text{‘}R = V \tag{5}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (5) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
     <p>
-        Not yet transcribed (printed pages 536-542).
+        The following propositions are concerned with certain cases in which a
+        construction exists by which the existence of selections can be proved.
     </p>
+    <!-- Original: *88·4 -->
+    <paragraphs xml:id="star-88-prop-88-4">
+        <title>*88·4</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \kappa \upharpoonleft \breve{\mathrm{Cl}} \in \in_\Delta\text{‘}\mathrm{Cl}\text{“}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*72·19} \mathpunct{.} \text{*71·27} \mathpunct{.} \supset \vdash \mathpunct{.} \kappa \upharpoonleft \breve{\mathrm{Cl}} \in 1 \rightarrow \mathrm{Cls} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·52·101} \mathpunct{.} \qquad \supset \vdash : \alpha (\kappa \upharpoonleft \breve{\mathrm{Cl}}) \lambda \mathpunct{.} \equiv \mathpunct{.} \alpha \in \kappa \mathpunct{.} \lambda = \mathrm{Cl}\text{‘}\alpha \mathpunct{.}</mrow>
+                <mrow>\text{[*60·34]} \qquad \supset \mathpunct{.} \alpha \in \lambda \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*11·11} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} \kappa \upharpoonleft \breve{\mathrm{Cl}} \mathrel{\dot\subset} \in \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*35·52} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} \convdom\text{‘}(\kappa \upharpoonleft \breve{\mathrm{Cl}}) = \mathrm{D}\text{‘}(\mathrm{Cl} \upharpoonright \kappa)</mrow>
+                <mrow>\text{[*37·401]} \qquad = \mathrm{Cl}\text{“}\kappa \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·41 -->
+    <paragraphs xml:id="star-88-prop-88-41">
+        <title>*88·41</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \mathrm{Cl}\text{“}\kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \qquad \text{[*88·4·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·411 -->
+    <paragraphs xml:id="star-88-prop-88-411">
+        <title>*88·411</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \kappa \in \mathrm{D}\text{“}\in_\Delta\text{‘}\mathrm{Cl}\text{“}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*35·52} \mathpunct{.} \qquad \supset \vdash \mathpunct{.} \mathrm{D}\text{‘}(\kappa \upharpoonleft \breve{\mathrm{Cl}}) = \convdom\text{‘}(\mathrm{Cl} \upharpoonright \kappa)</mrow>
+                <mrow>\text{[*35·65 . *33·431]} \qquad = \kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*88·4} \mathpunct{.} \supset \vdash \mathpunct{.} (\exists R) \mathpunct{.} R \in \in_\Delta\text{‘}\mathrm{Cl}\text{“}\kappa \mathpunct{.} \mathrm{D}\text{‘}R = \kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*37·6]} \qquad \supset \vdash \mathpunct{.} \kappa \in \mathrm{D}\text{“}\in_\Delta\text{‘}\mathrm{Cl}\text{“}\kappa \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·42 -->
+    <paragraphs xml:id="star-88-prop-88-42">
+        <title>*88·42</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \mathpunct{.} \exists ! \alpha \mathpunct{.} \equiv \mathpunct{.} \kappa \cup \iota\text{‘}\alpha \in \mathrm{Cls}^2\,\mathrm{Mult} \qquad \text{[*83·904 . *88·2]}</mrow>
+            </md>
+        </p>
+        <p>
+            In virtue of this proposition, as will be proved later, every finite class
+            of existent classes is a <m>\mathrm{Cls}^2\,\mathrm{Mult}</m>. For we have <m>\dot\Lambda \in \in_\Delta\text{‘}\Lambda</m>; and, by the above,
+            a <m>\mathrm{Cls}^2\,\mathrm{Mult}</m> remains a <m>\mathrm{Cls}^2\,\mathrm{Mult}</m> when one existent class is added as an
+            additional member; hence the result follows by induction.
+        </p>
+    </paragraphs>
+    <!-- Original: *88·43 -->
+    <paragraphs xml:id="star-88-prop-88-43">
+        <title>*88·43</title>
+        <p>
+            <md>
+                <mrow>\vdash : s\text{‘}\kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \mathpunct{.} \supset \mathpunct{.} \in_\Delta\text{“}\kappa \in \mathrm{Cls}^2\,\mathrm{Mult}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*88·2} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \exists ! \in_\Delta\text{‘}s\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*85·24]} \qquad \supset \mathpunct{.} \exists ! \dot{s}\text{“}\mathrm{D}\text{“}\in_\Delta\text{‘}\in_\Delta\text{“}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*37·45]} \qquad \supset \mathpunct{.} \exists ! \in_\Delta\text{‘}\in_\Delta\text{“}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*88·2]} \qquad \supset \mathpunct{.} \in_\Delta\text{“}\kappa \in \mathrm{Cls}^2\,\mathrm{Mult} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·431 -->
+    <paragraphs xml:id="star-88-prop-88-431">
+        <title>*88·431</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \supset : \in_\Delta\text{“}\kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \mathpunct{.} \equiv \mathpunct{.} s\text{‘}\kappa \in \mathrm{Cls}^2\,\mathrm{Mult}</mrow>
+                <mrow>\qquad \text{[*88·2 . *85·28 . *37·45]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- page 542 (PDF 594) -->
+    <!-- Original: *88·44 -->
+    <paragraphs xml:id="star-88-prop-88-44">
+        <title>*88·44</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{Cl\ ex}\text{‘}s\text{‘}\kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \mathpunct{.} \supset \mathpunct{.} \kappa - \iota\text{‘}\Lambda \in \mathrm{Cls}^2\,\mathrm{Mult} \qquad \text{[*60·57 . *88·22]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·441 -->
+    <paragraphs xml:id="star-88-prop-88-441">
+        <title>*88·441</title>
+        <p>
+            <md>
+                <mrow>\vdash : \Lambda \mathrel{{\sim}{\in}} \kappa \mathpunct{.} \mathrm{Cl\ ex}\text{‘}s\text{‘}\kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \mathpunct{.} \supset \mathpunct{.} \kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \qquad \text{[*88·44]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·45 -->
+    <paragraphs xml:id="star-88-prop-88-45">
+        <title>*88·45</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \cap \convdom\text{‘}R = \Lambda \mathpunct{.} P = \hat{x}\hat{\alpha}\{x \in \convdom\text{‘}R \mathpunct{.} \alpha = \overrightarrow{R}\text{‘}x \cup \iota\text{‘}x\} \mathpunct{.} \supset \mathpunct{.} P \in \in_\Delta\text{‘}\convdom\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*21·3} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : x P \alpha \mathpunct{.} \equiv_{x, \alpha} \mathpunct{.} x \in \convdom\text{‘}R \mathpunct{.} \alpha = \overrightarrow{R}\text{‘}x \cup \iota\text{‘}x \mathpunct{.} \tag{1}</mrow>
+                <mrow>\text{[*51·16]} \qquad \supset_{x, \alpha} \mathpunct{.} x \in \alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*33·15} \mathpunct{.} \text{*51·2} \mathpunct{.} \supset</mrow>
+                <mrow>\vdash :. \mathrm{Hp} \mathpunct{.} \supset : x P \alpha \mathpunct{.} \supset_x \mathpunct{.} \alpha = \overrightarrow{R}\text{‘}x \cup \iota\text{‘}x \mathpunct{.} \overrightarrow{R}\text{‘}x \subset \mathrm{D}\text{‘}R \mathpunct{.} \iota\text{‘}x \subset \convdom\text{‘}R \mathpunct{.}</mrow>
+                <mrow>\text{[*24·494]} \qquad \supset_x \mathpunct{.} \alpha - \mathrm{D}\text{‘}R = \iota\text{‘}x \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*11·59} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : x P \alpha \mathpunct{.} y P \alpha \mathpunct{.} \supset_{x, y} \mathpunct{.} \alpha - \mathrm{D}\text{‘}R = \iota\text{‘}x \mathpunct{.} \alpha - \mathrm{D}\text{‘}R = \iota\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*20·23 . *51·23]} \qquad \supset_{x, y} \mathpunct{.} x = y :</mrow>
+                <mrow>\text{[*71·17]} \qquad \supset : P \in 1 \rightarrow \mathrm{Cls} \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (4) \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·46 -->
+    <paragraphs xml:id="star-88-prop-88-46">
+        <title>*88·46</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{D}\text{‘}R \cap \convdom\text{‘}R = \Lambda \mathpunct{.} \lambda = \hat{\alpha}\{(\exists x) \mathpunct{.} x \in \convdom\text{‘}R \mathpunct{.} \alpha = \overrightarrow{R}\text{‘}x \cup \iota\text{‘}x\} \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad \lambda \in \mathrm{Cls}^2\,\mathrm{Mult}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*21·3} \mathpunct{.} \text{*10·281} \mathpunct{.} \text{*33·131} \mathpunct{.} \supset \vdash :. P = \hat{x}\hat{\alpha}\{x \in \convdom\text{‘}R \mathpunct{.} \alpha = \overrightarrow{R}\text{‘}x \cup \iota\text{‘}x\} \mathpunct{.} \supset :</mrow>
+                <mrow>\qquad \alpha \in \convdom\text{‘}P \mathpunct{.} \equiv_\alpha \mathpunct{.} (\exists x) \mathpunct{.} x \in \convdom\text{‘}R \mathpunct{.} \alpha = \overrightarrow{R}\text{‘}x \cup \iota\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*88·45} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \hat{x}\hat{\alpha}\{x \in \convdom\text{‘}R \mathpunct{.} \alpha = \overrightarrow{R}\text{‘}x \cup \iota\text{‘}x\} \in \in_\Delta\text{‘}\lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*10·24]} \qquad \supset \mathpunct{.} \exists ! \in_\Delta\text{‘}\lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*88·2]} \qquad \supset \mathpunct{.} \lambda \in \mathrm{Cls}^2\,\mathrm{Mult} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·47 -->
+    <paragraphs xml:id="star-88-prop-88-47">
+        <title>*88·47</title>
+        <p>
+            <md>
+                <mrow>\vdash : P = \hat{\alpha}\hat{\beta}\{\alpha \in \kappa \mathpunct{.} \beta = \iota\text{“}\alpha \cup \iota\text{‘}\alpha\} \mathpunct{.} \supset \mathpunct{.} P \in \in_\Delta\text{‘}\convdom\text{‘}P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*21·3} \mathpunct{.} \qquad \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \alpha P \beta \mathpunct{.} \equiv_{\alpha, \beta} \mathpunct{.} \alpha \in \kappa \mathpunct{.} \beta = \iota\text{“}\alpha \cup \iota\text{‘}\alpha \mathpunct{.} \tag{1}</mrow>
+                <mrow>\text{[*51·16]} \qquad \supset_{\alpha, \beta} \mathpunct{.} \alpha \in \beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·59} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \alpha P \beta \mathpunct{.} \gamma P \beta \mathpunct{.} \supset_{\alpha, \beta, \gamma} \mathpunct{.} \beta = \iota\text{“}\alpha \cup \iota\text{‘}\alpha \mathpunct{.} \beta = \iota\text{“}\gamma \cup \iota\text{‘}\gamma \mathpunct{.}</mrow>
+                <mrow>\text{[*40·171 . *53·22·02]} \qquad \supset_{\alpha, \beta, \gamma} \mathpunct{.} s\text{‘}\beta = \alpha \mathpunct{.} s\text{‘}\beta = \gamma \mathpunct{.}</mrow>
+                <mrow>\text{[*20·23]} \qquad \supset_{\alpha, \beta, \gamma} \mathpunct{.} \alpha = \gamma</mrow>
+                <mrow>\text{[*71·17]} \qquad \supset : P \in 1 \rightarrow \mathrm{Cls} \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*80·14} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·48 -->
+    <paragraphs xml:id="star-88-prop-88-48">
+        <title>*88·48</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \hat{\beta}\{(\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} \beta = \iota\text{“}\alpha \cup \iota\text{‘}\alpha\} \in \mathrm{Cls}^2\,\mathrm{Mult} \qquad \text{[*88·47]}</mrow>
+            </md>
+        </p>
+        <p>
+            The proof proceeds as in <xref ref="star-88-prop-88-46" text="custom">*88·46</xref>.
+        </p>
+    </paragraphs>
+    <!-- Original: *88·5 -->
+    <paragraphs xml:id="star-88-prop-88-5">
+        <title>*88·5</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \Lambda \cap \mathrm{Cls} \in \mathrm{Cls}^2\,\mathrm{Mult} \qquad \text{[*83·9 . *88·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·51 -->
+    <paragraphs xml:id="star-88-prop-88-51">
+        <title>*88·51</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \alpha \mathpunct{.} \supset \mathpunct{.} \iota\text{‘}\alpha \in \mathrm{Cls}^2\,\mathrm{Mult} \qquad \text{[*83·901 . *88·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·52 -->
+    <paragraphs xml:id="star-88-prop-88-52">
+        <title>*88·52</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \iota\text{“}\alpha \in \mathrm{Cls}^2\,\mathrm{Mult} \qquad \text{[*83·42]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *88·53 -->
+    <paragraphs xml:id="star-88-prop-88-53">
+        <title>*88·53</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \subset 1 \mathpunct{.} \supset \mathpunct{.} \kappa \in \mathrm{Cls}^2\,\mathrm{Mult} \qquad \text{[*83·44]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
