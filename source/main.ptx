@@ -20,14 +20,17 @@
             \newcommand{\sm}{\mathrel{\mathrm{sm}}}
             \newcommand{\smbar}{\mathrel{\overline{\mathrm{sm}}}}
         </macros>
-        <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
-        <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->
-        <!-- these lines draw them in print.  The three volumes share these definitions.       -->
+        <!-- MathJax has no command for the reversed D (converse domain), the signs of *38, the -->
+        <!-- field-limiting sign of *36 or the inverted iota of descriptions, so the macros     -->
+        <!-- above and the entries use the characters themselves; these lines draw them in      -->
+        <!-- print.  The three volumes share the definitions of the signs they have in common.  -->
         <latex-image-preamble>
             \usepackage[nointegrals]{wasysym}
             \usepackage{newunicodechar}
             \newunicodechar{ꓷ}{\reflectbox{\textup{D}}}
             \newunicodechar{♀}{\female}
+            \newunicodechar{♂}{\male}
+            \newunicodechar{℩}{\rotatebox[origin=c]{180}{\ensuremath{\iota}}}
             \newunicodechar{⥏}{\ensuremath{{\ooalign{$\upharpoonright$\cr$\downharpoonright$\cr}}}}
         </latex-image-preamble>
     </docinfo>
