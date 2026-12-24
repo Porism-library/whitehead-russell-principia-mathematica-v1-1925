@@ -420,8 +420,7 @@
             <md>
                 <mrow>\vdash :: x \in s\text{‘}\kappa \mathpunct{.} \equiv :. \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} \gamma \subset \beta : \supset_{\beta} \mathpunct{.} x \in \beta</mrow>
             </md>
-            This proposition is the extension of *22·6.
-            <!-- XREF: *22·6, in entry star-22 -->
+            This proposition is the extension of <xref ref="star-22-prop-22-6" text="custom">*22·6</xref>.
         </p>
         <p>
             <em>Dem.</em>
@@ -1149,8 +1148,7 @@
             The above propositions concerning <m>p\text{‘}\overrightarrow{R}\text{“}\beta</m> and <m>p\text{‘}\overleftarrow{R}\text{“}\beta</m> of course have
             analogues for <m>s\text{‘}\overrightarrow{R}\text{“}\beta</m> and <m>s\text{‘}\overleftarrow{R}\text{“}\beta</m>. But owing to <xref ref="star-40-prop-40-5" text="custom">*40·5</xref>, these analogues are
             more simply stated as properties of <m>R\text{“}\beta</m> and <m>\breve{R}\text{“}\beta</m>. Thus, for example,
-            *37·264 is the analogue of <xref ref="star-40-prop-40-67" text="custom">*40·67</xref>. The above propositions concerning
-            <!-- XREF: *37·264, in entry star-37 -->
+            <xref ref="star-37-prop-37-264" text="custom">*37·264</xref> is the analogue of <xref ref="star-40-prop-40-67" text="custom">*40·67</xref>. The above propositions concerning
             <m>p\text{‘}\overrightarrow{R}\text{“}\beta</m> and <m>p\text{‘}\overleftarrow{R}\text{“}\beta</m> will be used in the theory of series, but until we reach
             that stage they will seldom be referred to.
         </p>

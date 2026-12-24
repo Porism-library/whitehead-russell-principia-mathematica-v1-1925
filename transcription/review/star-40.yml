@@ -1,0 +1,17 @@
+entry: star-40
+decisions:
+  - pdf_page: 359
+    where: "*40·19, sentence after the enunciation: \"This proposition is the extension of *22·6.\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-22 is transcribed and has xml:id star-22-prop-22-6 (star-22.ptx:820); the plain *22·6 with an XREF comment became <xref ref=\"star-22-prop-22-6\" text=\"custom\">*22·6</xref>; the printed text is unchanged."
+  - pdf_page: 365
+    where: "Paragraph after *40·69: \"Thus, for example, *37·264 is the analogue of *40·67.\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-37 is transcribed and has xml:id star-37-prop-37-264 (star-37.ptx:864); the plain *37·264 with an XREF comment became an xref with custom text *37·264; the printed text is unchanged."
+summary: "The single reviewer's two findings were both right: the cross-references to *22·6 and *37·264 pointed into entries that are already transcribed, so I made them xrefs to the existing ids and took out the XREF comments. The reviewer found no textual or mathematical errors. Bash was not allowed in this session, so I could not run ./scan zoom; the printed reference text was left exactly as it was."
