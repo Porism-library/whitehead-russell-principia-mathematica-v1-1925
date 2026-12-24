@@ -1,8 +1,1251 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *40. Products and Sums of Classes of Classes -->
 <chapter xml:id="star-40" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "*40. PRODUCTS AND SUMS OF CLASSES OF CLASSES"; -->
+    <!-- the star number is the chapter's label. -->
     <title>Products and Sums of Classes of Classes</title>
-    <p>
-        Not yet transcribed (printed pages 304-314).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *37 and *38: the inverted -->
+    <!-- commas R\text{‘}y, R\text{“}\beta, R\text{‘‘‘}\kappa; p\text{‘}\kappa, s\text{‘}\kappa; E! and E!!; -->
+    <!-- \overrightarrow{R}, \overleftarrow{R}, \breve{R}; domain \mathrm{D}, converse domain \convdom,  -->
+    <!-- field C; membership \in; dot groups \mathpunct{.}, :, :., ::.  Each numbered definition or      -->
+    <!-- proposition after the rule on page 305 is a titled paragraphs element with the printed star     -->
+    <!-- number as its title and an xml:id star-40-prop-40-NNN; PreTeXt numbers none.  The propositions  -->
+    <!-- restated in the Summary are plain paragraphs.  The labels (1), (2), ... of the demonstrations   -->
+    <!-- are hand tags.                                                                                  -->
+
+    <!-- page 304 (PDF 356) -->
+    <!-- Original: unnumbered italic heading "Summary of *40.", running to the rule on page 305 -->
+    <paragraphs xml:id="star-40-summary">
+        <title>Summary of *40</title>
+        <p>
+            In this number, we introduce the two notations (explained above)
+            <!-- XREF: "explained above" points to the introduction to Section E, entry part-1-section-e (PDF 354-355) -->
+            <md>
+                <mrow>p\text{‘}\kappa = \hat{x} (\alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} x \in \alpha) \amp \qquad \text{Df}</mrow>
+                <mrow>s\text{‘}\kappa = \hat{x} \{(\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} x \in \alpha\} \amp \qquad \text{Df}</mrow>
+            </md>
+            Both these notations will be found increasingly useful as we proceed, but <m>s\text{‘}\kappa</m>
+            remains more useful than <m>p\text{‘}\kappa</m> throughout. It is required for the significance
+            of <m>p\text{‘}\kappa</m> and <m>s\text{‘}\kappa</m> that <m>\kappa</m> should be a class of classes.
+        </p>
+        <p>
+            In the present number, the most useful propositions are the following:
+        </p>
+        <!-- Original: *40·12, stated in the summary -->
+        <p>
+            *40·12.
+            <md>
+                <mrow>\vdash : \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa \subset \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> the product of <m>\kappa</m> is contained in every member of <m>\kappa</m>.
+        </p>
+        <!-- Original: *40·13, stated in the summary -->
+        <p>
+            *40·13.
+            <md>
+                <mrow>\vdash : \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} \alpha \subset s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> every member of <m>\kappa</m> is contained in the sum of <m>\kappa</m>.
+        </p>
+        <!-- Original: *40·15, stated in the summary -->
+        <p>
+            *40·15.
+            <md>
+                <mrow>\vdash :. \beta \subset p\text{‘}\kappa \mathpunct{.} \equiv : \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} \beta \subset \gamma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> <m>\beta</m> is contained in the product of <m>\kappa</m> if <m>\beta</m> is contained in every member
+            of <m>\kappa</m>, and vice versa.
+        </p>
+        <!-- Original: *40·151, stated in the summary -->
+        <p>
+            *40·151.
+            <md>
+                <mrow>\vdash :. s\text{‘}\kappa \subset \beta \mathpunct{.} \equiv : \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} \gamma \subset \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> the sum of <m>\kappa</m> is contained in <m>\beta</m> if every member of <m>\kappa</m> is contained in <m>\beta</m>,
+            and vice versa.
+        </p>
+        <!-- Original: *40·2, stated in the summary -->
+        <p>
+            *40·2.
+            <md>
+                <mrow>\vdash : \kappa = \Lambda \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa = \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> the product of the null-class of classes is the universal class. This may
+            seem paradoxical at first sight, but it is really not so. The fewer members <m>\kappa</m>
+            has, the larger, speaking generally, <m>p\text{‘}\kappa</m> becomes. If <m>\kappa</m> has no members, then
+            <m>\kappa</m> has no members to which a given term <m>x</m> does not belong, and therefore <m>x</m>
+            belongs to <m>p\text{‘}\kappa</m>.
+        </p>
+        <!-- Original: *40·23, stated in the summary -->
+        <p>
+            *40·23.
+            <md>
+                <mrow>\vdash : \exists ! \kappa \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa \subset s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> unless <m>\kappa</m> is null, its product is contained in its sum.
+        </p>
+        <!-- Original: *40·38, stated in the summary -->
+        <p>
+            *40·38.
+            <md>
+                <mrow>\vdash \mathpunct{.} R\text{“}s\text{‘}\kappa = s\text{‘}R\text{‘‘‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is very often used in arithmetic. What it states is as
+            follows: Given a class of classes <m>\kappa</m>, take its sum, <m>s\text{‘}\kappa</m>, and then consider all the
+            terms that have the relation <m>R</m> to some member of <m>s\text{‘}\kappa</m>; this gives the class
+            <m>R\text{“}s\text{‘}\kappa</m>; next, take each separate member of <m>\kappa</m>, say <m>\alpha</m>, and form the class <m>R\text{“}\alpha</m>,
+            consisting of all terms having the relation <m>R</m> to some member of <m>\alpha</m>. The class
+            of all such classes as <m>R\text{“}\alpha</m>, for various <m>\alpha</m>'s which are members of <m>\kappa</m>, is <m>R\text{‘‘‘}\kappa</m>;
+            the sum of this class, by the above proposition, is the same as <m>R\text{“}s\text{‘}\kappa</m>.
+        </p>
+        <!-- Original: *40·4, stated in the summary -->
+        <p>
+            *40·4.
+            <md>
+                <mrow>\vdash :. E!! R\text{“}\beta \mathpunct{.} \supset \mathpunct{.} s\text{‘}R\text{“}\beta = \hat{x} \{(\exists y) \mathpunct{.} y \in \beta \mathpunct{.} x \in R\text{‘}y\}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition requires, for significance, that <m>R\text{‘}y</m> should always be a
+            <!-- page 305 (PDF 357) -->
+            class. The proposition states that, if <m>R\text{‘}y</m> always exists when <m>y \in \beta</m>, then the
+            sum of all classes which have the relation <m>R</m> to some member of <m>\beta</m> consists of
+            all members of such classes as <m>R\text{‘}y</m>, where <m>y \in \beta</m>.
+        </p>
+        <!-- Original: *40·5, stated in the summary -->
+        <p>
+            *40·5.
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\overrightarrow{R}\text{“}\beta = R\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition results from <xref ref="star-40-prop-40-4" text="custom">*40·4</xref> by substituting <m>\overrightarrow{R}</m> for <m>R</m> in that
+            proposition.
+        </p>
+        <!-- Original: *40·51, stated in the summary -->
+        <p>
+            *40·51.
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\overrightarrow{R}\text{“}\beta = \hat{x} \{y \in \beta \mathpunct{.} \supset_y \mathpunct{.} xRy\}</mrow>
+            </md>
+        </p>
+        <p>
+            In virtue of <xref ref="star-40-prop-40-5" text="custom">*40·5</xref>, <m>p\text{‘}\overrightarrow{R}\text{“}\beta</m> is correlative to <m>R\text{“}\beta</m>. Thus if <m>R</m> is a serial
+            relation, <m>p\text{‘}\overrightarrow{R}\text{“}\beta</m> consists of terms preceding the whole of <m>\beta</m>, and <m>R\text{“}\beta</m> consists
+            of terms preceding part of <m>\beta</m>. If <m>\beta</m> has a lower limit, it will be the upper limit or
+            maximum of <m>p\text{‘}\overrightarrow{R}\text{“}\beta</m>; if <m>\beta</m> has an upper limit, it will be the upper limit of <m>R\text{“}\beta</m>.
+        </p>
+        <!-- Original: *40·61, stated in the summary -->
+        <p>
+            *40·61.
+            <md>
+                <mrow>\vdash : \exists ! \beta \mathpunct{.} \supset \mathpunct{.} p\text{‘}\overrightarrow{R}\text{“}\beta \subset R\text{“}\beta \mathpunct{.} p\text{‘}\overleftarrow{R}\text{“}\beta \subset \breve{R}\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            In this proposition the hypothesis is essential, since, if <m>\beta = \Lambda</m>, <m>p\text{‘}\overrightarrow{R}\text{“}\beta = \mathrm{V}</m>
+            and <m>R\text{“}\beta = \Lambda</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: horizontal rule, then the numbered definitions and propositions -->
+    <!-- Original: *40·01 (definition) -->
+    <paragraphs xml:id="star-40-prop-40-01">
+        <title>*40·01</title>
+        <p>
+            <md>
+                <mrow>p\text{‘}\kappa = \hat{x} (\alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} x \in \alpha) \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·02 (definition) -->
+    <paragraphs xml:id="star-40-prop-40-02">
+        <title>*40·02</title>
+        <p>
+            <md>
+                <mrow>s\text{‘}\kappa = \hat{x} \{(\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} x \in \alpha\} \qquad \text{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·1 -->
+    <paragraphs xml:id="star-40-prop-40-1">
+        <title>*40·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :. x \in p\text{‘}\kappa \mathpunct{.} \equiv : \alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} x \in \alpha \qquad \text{[*20·3 . (*40·01)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·11 -->
+    <paragraphs xml:id="star-40-prop-40-11">
+        <title>*40·11</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in s\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} x \in \alpha \qquad \text{[*20·3 . (*40·02)]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·12 -->
+    <paragraphs xml:id="star-40-prop-40-12">
+        <title>*40·12</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa \subset \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·1} \mathpunct{.} \text{*10·1} \mathpunct{.} \amp \supset \vdash :. x \in p\text{‘}\kappa \mathpunct{.} \supset : \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} x \in \alpha :.</mrow>
+                <mrow>\text{[Comm]} \amp \supset \vdash :. \alpha \in \kappa \mathpunct{.} \supset : x \in p\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} x \in \alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \text{*22·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·13 -->
+    <paragraphs xml:id="star-40-prop-40-13">
+        <title>*40·13</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} \alpha \subset s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·11} \mathpunct{.} \text{*10·24} \mathpunct{.} \amp \supset \vdash : \alpha \in \kappa \mathpunct{.} x \in \alpha \mathpunct{.} \supset \mathpunct{.} x \in s\text{‘}\kappa :</mrow>
+                <mrow>\text{[Exp]} \amp \supset \vdash :. \alpha \in \kappa \mathpunct{.} \supset : x \in \alpha \mathpunct{.} \supset \mathpunct{.} x \in s\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \text{*22·1} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·14 -->
+    <paragraphs xml:id="star-40-prop-40-14">
+        <title>*40·14</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in \kappa \mathpunct{.} x \in p\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} x \in \alpha \qquad \text{[*40·12 . Imp]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·141 -->
+    <paragraphs xml:id="star-40-prop-40-141">
+        <title>*40·141</title>
+        <p>
+            <md>
+                <mrow>\vdash : \alpha \in \kappa \mathpunct{.} x \in \alpha \mathpunct{.} \supset \mathpunct{.} x \in s\text{‘}\kappa \qquad \text{[*40·11 . *10·24]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·15 -->
+    <paragraphs xml:id="star-40-prop-40-15">
+        <title>*40·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \beta \subset p\text{‘}\kappa \mathpunct{.} \equiv : \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} \beta \subset \gamma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·1} \mathpunct{.} \supset \vdash :: \beta \subset p\text{‘}\kappa : \amp \equiv :. x \in \beta \mathpunct{.} \supset_x : \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*11·62]} \amp \equiv :. (x, \gamma) : x \in \beta \mathpunct{.} \gamma \in \kappa \mathpunct{.} \supset \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*4·3·84 . *11·33]} \amp \equiv :. (x, \gamma) : \gamma \in \kappa \mathpunct{.} x \in \beta \mathpunct{.} \supset \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*11·2·62]} \amp \equiv :. \gamma \in \kappa \mathpunct{.} \supset_{\gamma} : x \in \beta \mathpunct{.} \supset_x \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*22·1]} \amp \equiv :. \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} \beta \subset \gamma :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 306 (PDF 358) -->
+    <!-- Original: *40·151 -->
+    <paragraphs xml:id="star-40-prop-40-151">
+        <title>*40·151</title>
+        <p>
+            <md>
+                <mrow>\vdash :. s\text{‘}\kappa \subset \beta \mathpunct{.} \equiv : \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} \gamma \subset \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·11} \mathpunct{.} \supset \vdash :: s\text{‘}\kappa \subset \beta \mathpunct{.} \amp \equiv :. (\exists \gamma) \mathpunct{.} \gamma \in \kappa \mathpunct{.} x \in \gamma \mathpunct{.} \supset_x \mathpunct{.} x \in \beta :.</mrow>
+                <mrow>\text{[*10·23]} \amp \equiv :. (\gamma, x) :. \gamma \in \kappa \mathpunct{.} x \in \gamma \mathpunct{.} \supset \mathpunct{.} x \in \beta :.</mrow>
+                <mrow>\text{[*11·62]} \amp \equiv :. (\gamma) :. \gamma \in \kappa \mathpunct{.} \supset : (x) : x \in \gamma \mathpunct{.} \supset \mathpunct{.} x \in \beta :.</mrow>
+                <mrow>\text{[*22·1]} \amp \equiv :. \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} \gamma \subset \beta :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+            This proposition is frequently used.
+        </p>
+    </paragraphs>
+    <!-- Original: *40·16 -->
+    <paragraphs xml:id="star-40-prop-40-16">
+        <title>*40·16</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \subset \lambda \mathpunct{.} \supset \mathpunct{.} p\text{‘}\lambda \subset p\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \amp \supset :. \gamma \in \kappa \mathpunct{.} \supset \mathpunct{.} \gamma \in \lambda :.</mrow>
+                <mrow>\text{[Syll]} \amp \supset :. \gamma \in \lambda \mathpunct{.} \supset \mathpunct{.} x \in \gamma : \supset : \gamma \in \kappa \mathpunct{.} \supset \mathpunct{.} x \in \gamma \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \mathrm{Hp} \mathpunct{.} \amp \supset :. (\gamma) :. \gamma \in \lambda \mathpunct{.} \supset \mathpunct{.} x \in \gamma : \supset : \gamma \in \kappa \mathpunct{.} \supset \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*10·27]} \amp \supset :. (\gamma) : \gamma \in \lambda \mathpunct{.} \supset \mathpunct{.} x \in \gamma : \supset : (\gamma) : \gamma \in \kappa \mathpunct{.} \supset \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*40·1]} \amp \supset :. x \in p\text{‘}\lambda \mathpunct{.} \supset \mathpunct{.} x \in p\text{‘}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·161 -->
+    <paragraphs xml:id="star-40-prop-40-161">
+        <title>*40·161</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa \subset \lambda \mathpunct{.} \supset \mathpunct{.} s\text{‘}\kappa \subset s\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : \gamma \in \kappa \mathpunct{.} \supset \mathpunct{.} \gamma \in \lambda :</mrow>
+                <mrow>\text{[Fact]} \amp \supset : \gamma \in \kappa \mathpunct{.} x \in \gamma \mathpunct{.} \supset \mathpunct{.} \gamma \in \lambda \mathpunct{.} x \in \gamma :</mrow>
+                <mrow>\text{[*10·11·28]} \amp \supset : (\exists \gamma) \mathpunct{.} \gamma \in \kappa \mathpunct{.} x \in \gamma \mathpunct{.} \supset \mathpunct{.} (\exists \gamma) \mathpunct{.} \gamma \in \lambda \mathpunct{.} x \in \gamma :</mrow>
+                <mrow>\text{[*40·11]} \amp \supset : x \in s\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} x \in s\text{‘}\lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·17 -->
+    <paragraphs xml:id="star-40-prop-40-17">
+        <title>*40·17</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\kappa \cup p\text{‘}\lambda \subset p\text{‘}(\kappa \cap \lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·34} \mathpunct{.} \supset \vdash :: x \in p\text{‘}\kappa \cup p\text{‘}\lambda \mathpunct{.} \amp \equiv :. x \in p\text{‘}\kappa \mathpunct{.} \vee \mathpunct{.} x \in p\text{‘}\lambda :.</mrow>
+                <mrow>\text{[*40·1]} \amp \equiv :. \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} x \in \gamma : \vee : \gamma \in \lambda \mathpunct{.} \supset_{\gamma} \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*10·41]} \amp \supset :. (\gamma) :. \gamma \in \kappa \mathpunct{.} \supset \mathpunct{.} x \in \gamma : \vee : \gamma \in \lambda \mathpunct{.} \supset \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*4·79]} \amp \supset :. (\gamma) : \gamma \in \kappa \mathpunct{.} \gamma \in \lambda \mathpunct{.} \supset \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*22·33]} \amp \supset :. (\gamma) : \gamma \in \kappa \cap \lambda \mathpunct{.} \supset \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*40·1]} \amp \supset :. x \in p\text{‘}(\kappa \cap \lambda) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·171 -->
+    <paragraphs xml:id="star-40-prop-40-171">
+        <title>*40·171</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\kappa \cup s\text{‘}\lambda = s\text{‘}(\kappa \cup \lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·34} \mathpunct{.} \supset \vdash :: x \in s\text{‘}\kappa \cup s\text{‘}\lambda \mathpunct{.} \amp \equiv :. x \in s\text{‘}\kappa \mathpunct{.} \vee \mathpunct{.} x \in s\text{‘}\lambda :.</mrow>
+                <mrow>\text{[*40·11]} \amp \equiv :. (\exists \gamma) \mathpunct{.} \gamma \in \kappa \mathpunct{.} x \in \gamma : \vee : (\exists \gamma) \mathpunct{.} \gamma \in \lambda \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*10·42]} \amp \equiv :. (\exists \gamma) : \gamma \in \kappa \mathpunct{.} x \in \gamma \mathpunct{.} \vee \mathpunct{.} \gamma \in \lambda \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*4·4]} \amp \equiv :. (\exists \gamma) :. \gamma \in \kappa \mathpunct{.} \vee \mathpunct{.} \gamma \in \lambda : x \in \gamma :.</mrow>
+                <!-- page 307 (PDF 359) -->
+                <mrow>\text{[*22·34]} \amp \equiv :. (\exists \gamma) \mathpunct{.} \gamma \in \kappa \cup \lambda \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*40·11]} \amp \equiv :. x \in s\text{‘}(\kappa \cup \lambda) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·18 -->
+    <paragraphs xml:id="star-40-prop-40-18">
+        <title>*40·18</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}(\kappa \cup \lambda) = p\text{‘}\kappa \cap p\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·1} \mathpunct{.} \supset \vdash :: x \in p\text{‘}(\kappa \cup \lambda) \mathpunct{.} \amp \equiv :. \gamma \in \kappa \cup \lambda \mathpunct{.} \supset_{\gamma} \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*22·34]} \amp \equiv :. (\gamma) :. \gamma \in \kappa \mathpunct{.} \vee \mathpunct{.} \gamma \in \lambda : \supset \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*4·77]} \amp \equiv :. (\gamma) :. \gamma \in \kappa \mathpunct{.} \supset \mathpunct{.} x \in \gamma : \gamma \in \lambda \mathpunct{.} \supset \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*10·22·221]} \amp \equiv :. (\gamma) : \gamma \in \kappa \mathpunct{.} \supset \mathpunct{.} x \in \gamma :. (\gamma) : \gamma \in \lambda \mathpunct{.} \supset \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*40·1]} \amp \equiv :. x \in p\text{‘}\kappa \mathpunct{.} x \in p\text{‘}\lambda :.</mrow>
+                <mrow>\text{[*22·33]} \amp \equiv :. x \in p\text{‘}\kappa \cap p\text{‘}\lambda :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·181 -->
+    <paragraphs xml:id="star-40-prop-40-181">
+        <title>*40·181</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}(\kappa \cap \lambda) \subset s\text{‘}\kappa \cap s\text{‘}\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·11} \mathpunct{.} \supset \vdash :: x \in s\text{‘}(\kappa \cap \lambda) \mathpunct{.} \amp \equiv :. (\exists \gamma) \mathpunct{.} \gamma \in \kappa \cap \lambda \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*22·33]} \amp \equiv :. (\exists \gamma) \mathpunct{.} \gamma \in \kappa \mathpunct{.} \gamma \in \lambda \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*10·5]} \amp \supset :. (\exists \gamma) \mathpunct{.} \gamma \in \kappa \mathpunct{.} x \in \gamma : (\exists \gamma) \mathpunct{.} \gamma \in \lambda \mathpunct{.} x \in \gamma :.</mrow>
+                <mrow>\text{[*40·11 . *22·33]} \amp \supset :. x \in s\text{‘}\kappa \cap s\text{‘}\lambda :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·19 -->
+    <paragraphs xml:id="star-40-prop-40-19">
+        <title>*40·19</title>
+        <p>
+            <md>
+                <mrow>\vdash :: x \in s\text{‘}\kappa \mathpunct{.} \equiv :. \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} \gamma \subset \beta : \supset_{\beta} \mathpunct{.} x \in \beta</mrow>
+            </md>
+            This proposition is the extension of <xref ref="star-22-prop-22-6" text="custom">*22·6</xref>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The line marked (2) begins on the page under the second sign of implication of the line -->
+            <!-- above it; the phantom space copies that placement.                                        -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·151} \mathpunct{.} \amp \supset</mrow>
+                <mrow>\vdash :: \gamma \in \kappa \mathpunct{.} \amp \supset_{\gamma} \mathpunct{.} \gamma \subset \beta : \supset_{\beta} \mathpunct{.} x \in \beta :. \equiv :. s\text{‘}\kappa \subset \beta \mathpunct{.} \supset_{\beta} \mathpunct{.} x \in \beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*10·1} \mathpunct{.} \amp \supset \vdash :. s\text{‘}\kappa \subset \beta \mathpunct{.} \supset_{\beta} \mathpunct{.} x \in \beta : \supset : s\text{‘}\kappa \subset s\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} x \in s\text{‘}\kappa :</mrow>
+                <mrow>\text{[*22·42]} \amp \hphantom{\supset \vdash :. s\text{‘}\kappa \subset \beta \mathpunct{.} \supset_{\beta} \mathpunct{.} x \in \beta : {}} \supset : x \in s\text{‘}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*22·46} \mathpunct{.} \amp \supset \vdash :. x \in s\text{‘}\kappa \mathpunct{.} s\text{‘}\kappa \subset \beta \mathpunct{.} \supset \mathpunct{.} x \in \beta :.</mrow>
+                <mrow>\text{[Exp]} \amp \supset \vdash :. x \in s\text{‘}\kappa \mathpunct{.} \supset : s\text{‘}\kappa \subset \beta \mathpunct{.} \supset \mathpunct{.} x \in \beta :.</mrow>
+                <mrow>\text{[*10·11·21]} \amp \supset \vdash :. x \in s\text{‘}\kappa \mathpunct{.} \supset : s\text{‘}\kappa \subset \beta \mathpunct{.} \supset_{\beta} \mathpunct{.} x \in \beta \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \amp \supset \vdash :. s\text{‘}\kappa \subset \beta \mathpunct{.} \supset_{\beta} \mathpunct{.} x \in \beta : \equiv \mathpunct{.} x \in s\text{‘}\kappa \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·2 -->
+    <paragraphs xml:id="star-40-prop-40-2">
+        <title>*40·2</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa = \Lambda \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa = \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·5·51} \mathpunct{.} \amp \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : \sim (\exists \alpha) \mathpunct{.} \alpha \in \kappa :</mrow>
+                <mrow>\text{[*10·53]} \amp \hphantom{\supset \vdash :. \mathrm{Hp} \mathpunct{.} {}} \supset : (\alpha) : \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} x \in \alpha :</mrow>
+                <mrow>\text{[*40·1]} \amp \hphantom{\supset \vdash :. \mathrm{Hp} \mathpunct{.} {}} \supset : x \in p\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} x \in p\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*24·14]} \amp \hphantom{\supset \vdash :. \mathrm{Hp} \mathpunct{.} {}} \supset \mathpunct{.} p\text{‘}\kappa = \mathrm{V} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·21 -->
+    <paragraphs xml:id="star-40-prop-40-21">
+        <title>*40·21</title>
+        <p>
+            <md>
+                <mrow>\vdash : \kappa = \Lambda \mathpunct{.} \supset \mathpunct{.} s\text{‘}\kappa = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·51} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \sim (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*10·5 . Transp]} \amp \hphantom{\supset \vdash : \mathrm{Hp} \mathpunct{.} {}} \supset \mathpunct{.} \sim (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} x \in \alpha \mathpunct{.}</mrow>
+                <!-- page 308 (PDF 360) -->
+                <mrow>\text{[*40·11 . Transp]} \amp \hphantom{\supset \vdash : \mathrm{Hp} \mathpunct{.} {}} \supset \mathpunct{.} x \sim\in s\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (x) \mathpunct{.} x \sim\in s\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*24·15]} \amp \hphantom{\supset \vdash : \mathrm{Hp} \mathpunct{.} {}} \supset \mathpunct{.} s\text{‘}\kappa = \Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In the above proposition, the two <m>\Lambda</m>'s are of different types, since <m>\kappa</m> is of
+            the type next above that of <m>s\text{‘}\kappa</m>. Thus it would be more correct to write
+            <md>
+                <mrow>\vdash : \kappa = \Lambda \cap \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} s\text{‘}\kappa = \Lambda \cap \mathrm{V}.</mrow>
+            </md>
+        </p>
+        <p>
+            But in the case of <m>\Lambda</m> it is not very important to keep the types distinct.
+        </p>
+    </paragraphs>
+    <!-- Original: *40·22 -->
+    <paragraphs xml:id="star-40-prop-40-22">
+        <title>*40·22</title>
+        <p>
+            <md>
+                <mrow>\vdash : \Lambda \in \kappa \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·12} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa \subset \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*24·13]} \amp \hphantom{\supset \vdash : \mathrm{Hp} \mathpunct{.} {}} \supset \mathpunct{.} p\text{‘}\kappa = \Lambda : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+            In this proposition, the two <m>\Lambda</m>'s are of the same type.
+        </p>
+    </paragraphs>
+    <!-- Original: *40·221 -->
+    <paragraphs xml:id="star-40-prop-40-221">
+        <title>*40·221</title>
+        <p>
+            <md>
+                <mrow>\vdash : \mathrm{V} \in \kappa \mathpunct{.} \supset \mathpunct{.} s\text{‘}\kappa = \mathrm{V}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·13} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \mathrm{V} \subset s\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*24·141]} \amp \hphantom{\supset \vdash : \mathrm{Hp} \mathpunct{.} {}} \supset \mathpunct{.} s\text{‘}\kappa = \mathrm{V} : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·23 -->
+    <paragraphs xml:id="star-40-prop-40-23">
+        <title>*40·23</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \kappa \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa \subset s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·12·13} \mathpunct{.} \amp \supset \vdash : \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa \subset \alpha \mathpunct{.} \alpha \subset s\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*22·44]} \amp \hphantom{\supset \vdash : \alpha \in \kappa \mathpunct{.} {}} \supset \mathpunct{.} p\text{‘}\kappa \subset s\text{‘}\kappa :</mrow>
+                <mrow>\text{[*10·11·23]} \amp \supset \vdash : (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa \subset s\text{‘}\kappa : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+            Observe that the hypothesis <m>\exists ! \kappa</m> is essential to this proposition, since
+            when <m>\kappa = \Lambda</m>, <m>p\text{‘}\kappa = \mathrm{V}</m> and <m>s\text{‘}\kappa = \Lambda</m>. Thus
+            <md>
+                <mrow>\vdash : \exists ! \kappa \mathpunct{.} \equiv \mathpunct{.} p\text{‘}\kappa \subset s\text{‘}\kappa.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·24 -->
+    <paragraphs xml:id="star-40-prop-40-24">
+        <title>*40·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \exists ! \kappa : \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} \beta \subset \gamma : \supset \mathpunct{.} \beta \subset s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·15} \mathpunct{.} \amp \supset \vdash :. \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} \beta \subset \gamma : \supset \mathpunct{.} \beta \subset p\text{‘}\kappa \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*40·23} \mathpunct{.} \amp \supset \vdash : \exists ! \kappa \mathpunct{.} \supset \mathpunct{.} p\text{‘}\kappa \subset s\text{‘}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \beta \subset p\text{‘}\kappa \mathpunct{.} p\text{‘}\kappa \subset s\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\text{[*22·44]} \amp \hphantom{\supset \vdash : \mathrm{Hp} \mathpunct{.} {}} \supset \mathpunct{.} \beta \subset s\text{‘}\kappa : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+            The above proposition is used in the proof of *215·25.
+            <!-- XREF: *215·25, in Volume II, not in this book -->
+        </p>
+    </paragraphs>
+    <!-- Original: *40·25 -->
+    <paragraphs xml:id="star-40-prop-40-25">
+        <title>*40·25</title>
+        <p>
+            <md>
+                <mrow>\vdash : x \in s\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} \exists ! \kappa \cap \hat{\alpha} (x \in \alpha)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*22·33} \mathpunct{.} \supset \vdash : \exists ! \kappa \cap \hat{\alpha} (x \in \alpha) \mathpunct{.} \amp \equiv \mathpunct{.} (\exists \gamma) \mathpunct{.} \gamma \in \kappa \mathpunct{.} \gamma \in \hat{\alpha} (x \in \alpha) \mathpunct{.}</mrow>
+                <mrow>\text{[*20·3]} \amp \equiv \mathpunct{.} (\exists \gamma) \mathpunct{.} \gamma \in \kappa \mathpunct{.} x \in \gamma \mathpunct{.}</mrow>
+                <mrow>\text{[*40·11]} \amp \equiv \mathpunct{.} x \in s\text{‘}\kappa : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·26 -->
+    <paragraphs xml:id="star-40-prop-40-26">
+        <title>*40·26</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! s\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} \exists ! \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·11} \mathpunct{.} \supset \vdash :. \exists ! s\text{‘}\kappa \mathpunct{.} \amp \equiv : (\exists x) : (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} x \in \alpha :</mrow>
+                <mrow>\text{[*11·23·55]} \amp \equiv : (\exists \alpha) : \alpha \in \kappa : (\exists x) \mathpunct{.} x \in \alpha :</mrow>
+                <mrow>\text{[*24·5]} \amp \equiv : (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} \exists ! \alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 309 (PDF 361) -->
+    <!-- Original: *40·27, with the sentence printed before it -->
+    <paragraphs xml:id="star-40-prop-40-27">
+        <title>*40·27</title>
+        <p>
+            The following proposition is used in the proof of *216·51.
+            <!-- XREF: *216·51, in Volume II, not in this book -->
+            <md>
+                <mrow>\vdash :. \alpha \cap s\text{‘}\kappa = \Lambda \mathpunct{.} \equiv : \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} \alpha \cap \gamma = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*24·311} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \alpha \cap s\text{‘}\kappa = \Lambda \mathpunct{.} \amp \equiv :. s\text{‘}\kappa \subset - \alpha :.</mrow>
+                <mrow>\text{[*22·1·35]} \amp \equiv :. x \in s\text{‘}\kappa \mathpunct{.} \supset_x \mathpunct{.} x \sim\in \alpha :.</mrow>
+                <mrow>\text{[*40·1]} \amp \equiv :. (\exists \gamma) \mathpunct{.} \gamma \in \kappa \mathpunct{.} x \in \gamma \mathpunct{.} \supset_x \mathpunct{.} x \sim\in \alpha :.</mrow>
+                <mrow>\text{[*10·23]} \amp \equiv :. \gamma \in \kappa \mathpunct{.} x \in \gamma \mathpunct{.} \supset_{x, \gamma} \mathpunct{.} x \sim\in \alpha :.</mrow>
+                <mrow>\text{[*11·2·62]} \amp \equiv :. \gamma \in \kappa \mathpunct{.} \supset_{\gamma} : x \in \gamma \mathpunct{.} \supset_x \mathpunct{.} x \sim\in \alpha :.</mrow>
+                <mrow>\text{[*24·39]} \amp \equiv :. \gamma \in \kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} \alpha \cap \gamma = \Lambda :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions are only significant when <m>R</m> is a relation whose
+            domain consists of classes, for they concern <m>p\text{‘}R\text{“}\alpha</m> or <m>s\text{‘}R\text{“}\alpha</m>, and therefore
+            require that <m>R\text{“}\alpha</m> should be a class of classes.
+        </p>
+    </paragraphs>
+    <!-- Original: *40·3 -->
+    <paragraphs xml:id="star-40-prop-40-3">
+        <title>*40·3</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}R\text{“}(\alpha \cup \beta) = p\text{‘}R\text{“}\alpha \cap p\text{‘}R\text{“}\beta \qquad \text{[*37·22 . *40·18]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·31 -->
+    <paragraphs xml:id="star-40-prop-40-31">
+        <title>*40·31</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}R\text{“}(\alpha \cup \beta) = s\text{‘}R\text{“}\alpha \cup s\text{‘}R\text{“}\beta \qquad \text{[*37·22 . *40·171]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·32 -->
+    <paragraphs xml:id="star-40-prop-40-32">
+        <title>*40·32</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}R\text{“}\alpha \cup p\text{‘}R\text{“}\beta \subset p\text{‘}R\text{“}(\alpha \cap \beta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·21} \mathpunct{.} \amp \supset \vdash \mathpunct{.} R\text{“}(\alpha \cap \beta) \subset R\text{“}\alpha \cap R\text{“}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*40·16]} \amp \supset \vdash \mathpunct{.} p\text{‘}(R\text{“}\alpha \cap R\text{“}\beta) \subset p\text{‘}R\text{“}(\alpha \cap \beta) \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*40·17} \mathpunct{.} \amp \supset \vdash \mathpunct{.} p\text{‘}R\text{“}\alpha \cup p\text{‘}R\text{“}\beta \subset p\text{‘}(R\text{“}\alpha \cap R\text{“}\beta) \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*22·44} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·33 -->
+    <paragraphs xml:id="star-40-prop-40-33">
+        <title>*40·33</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}R\text{“}(\alpha \cap \beta) \subset s\text{‘}R\text{“}\alpha \cap s\text{‘}R\text{“}\beta \qquad \text{[*37·21 . *40·161 . *40·181]}</mrow>
+            </md>
+            The following propositions no longer require that the domain of <m>R</m> should
+            be composed of classes.
+        </p>
+    </paragraphs>
+    <!-- Original: *40·35 -->
+    <paragraphs xml:id="star-40-prop-40-35">
+        <title>*40·35</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}R\text{‘‘‘}\kappa = \hat{x} \{\beta \in \kappa \mathpunct{.} \supset_{\beta} \mathpunct{.} x \in R\text{“}\beta\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·1} \mathpunct{.} \supset \vdash :. x \in p\text{‘}R\text{‘‘‘}\kappa \mathpunct{.} \amp \equiv : \gamma \in R\text{‘‘‘}\kappa \mathpunct{.} \supset_{\gamma} \mathpunct{.} x \in \gamma :</mrow>
+                <mrow>\text{[*37·103]} \amp \equiv : (\exists \beta) \mathpunct{.} \beta \in \kappa \mathpunct{.} \gamma = R\text{“}\beta \mathpunct{.} \supset_{\gamma} \mathpunct{.} x \in \gamma :</mrow>
+                <mrow>\text{[*10·23]} \amp \equiv : \beta \in \kappa \mathpunct{.} \gamma = R\text{“}\beta \mathpunct{.} \supset_{\beta, \gamma} \mathpunct{.} x \in \gamma :</mrow>
+                <mrow>\text{[*13·191]} \amp \equiv : \beta \in \kappa \mathpunct{.} \supset_{\beta} \mathpunct{.} x \in R\text{“}\beta \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11} \mathpunct{.} \text{*20·3} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·36 -->
+    <paragraphs xml:id="star-40-prop-40-36">
+        <title>*40·36</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}R\text{‘‘‘}\kappa = \hat{x} \{(\exists \beta) \mathpunct{.} \beta \in \kappa \mathpunct{.} x \in R\text{“}\beta\} \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·37 -->
+    <paragraphs xml:id="star-40-prop-40-37">
+        <title>*40·37</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R\text{“}p\text{‘}\kappa \subset p\text{‘}R\text{‘‘‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·1} \mathpunct{.} \supset \vdash :: x \in R\text{“}p\text{‘}\kappa \mathpunct{.} \amp \equiv :. (\exists y) \mathpunct{.} y \in p\text{‘}\kappa \mathpunct{.} xRy :.</mrow>
+                <mrow>\text{[*40·1]} \amp \equiv :. (\exists y) : \beta \in \kappa \mathpunct{.} \supset_{\beta} \mathpunct{.} y \in \beta : xRy :.</mrow>
+                <mrow>\text{[*10·33]} \amp \equiv :. (\exists y) :. (\beta) : \beta \in \kappa \mathpunct{.} \supset \mathpunct{.} y \in \beta : xRy :.</mrow>
+                <mrow>\text{[*11·26]} \amp \supset :. (\beta) :. (\exists y) : \beta \in \kappa \mathpunct{.} \supset \mathpunct{.} y \in \beta : xRy :.</mrow>
+                <mrow>\text{[*5·31]} \amp \supset :. (\beta) :. (\exists y) : \beta \in \kappa \mathpunct{.} \supset \mathpunct{.} y \in \beta \mathpunct{.} xRy :.</mrow>
+                <!-- page 310 (PDF 362) -->
+                <mrow>\text{[*10·37]} \amp \supset :. (\beta) :. \beta \in \kappa \mathpunct{.} \supset \mathpunct{.} (\exists y) \mathpunct{.} y \in \beta \mathpunct{.} xRy :.</mrow>
+                <mrow>\text{[*37·1]} \amp \supset :. (\beta) : \beta \in \kappa \mathpunct{.} \supset \mathpunct{.} x \in R\text{“}\beta :.</mrow>
+                <mrow>\text{[*40·35]} \amp \supset :. x \in p\text{‘}R\text{‘‘‘}\kappa :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·38 -->
+    <paragraphs xml:id="star-40-prop-40-38">
+        <title>*40·38</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} R\text{“}s\text{‘}\kappa = s\text{‘}R\text{‘‘‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·1} \mathpunct{.} \supset \vdash :: x \in R\text{“}s\text{‘}\kappa \mathpunct{.} \amp \equiv :. (\exists y) \mathpunct{.} y \in s\text{‘}\kappa \mathpunct{.} xRy :.</mrow>
+                <mrow>\text{[*40·11]} \amp \equiv :. (\exists y) :. (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} y \in \alpha : xRy :.</mrow>
+                <mrow>\text{[*11·6]} \amp \equiv :. (\exists \alpha) :. \alpha \in \kappa : (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} xRy :.</mrow>
+                <mrow>\text{[*37·1]} \amp \equiv :. (\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} x \in R\text{“}\alpha :.</mrow>
+                <mrow>\text{[*40·36]} \amp \equiv :. x \in s\text{‘}R\text{‘‘‘}\kappa :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+            This proposition is frequently used in the proofs of arithmetical propositions.
+        </p>
+    </paragraphs>
+    <!-- Original: *40·4 -->
+    <!-- The page prints "⊢ : E!!" here, with one colon; the Summary (page 304) prints "⊢ :. E!!". Each kept as printed. -->
+    <paragraphs xml:id="star-40-prop-40-4">
+        <title>*40·4</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!! R\text{“}\beta \mathpunct{.} \supset \mathpunct{.} s\text{‘}R\text{“}\beta = \hat{x} \{(\exists y) \mathpunct{.} y \in \beta \mathpunct{.} x \in R\text{‘}y\}</mrow>
+            </md>
+            This proposition is only significant when <m>\mathrm{D}\text{‘}R \subset \mathrm{Cls}</m>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·6} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} R\text{“}\beta = \hat{\alpha} \{(\exists y) \mathpunct{.} y \in \beta \mathpunct{.} \alpha = R\text{‘}y\} \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*40·11} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash :: \mathrm{Hp} \mathpunct{.} \supset :. x \in s\text{‘}R\text{“}\beta \mathpunct{.} \amp \equiv : (\exists \alpha) : (\exists y) \mathpunct{.} y \in \beta \mathpunct{.} \alpha = R\text{‘}y : x \in \alpha :</mrow>
+                <mrow>\text{[*11·6]} \amp \equiv : (\exists y) : y \in \beta : (\exists \alpha) \mathpunct{.} \alpha = R\text{‘}y \mathpunct{.} x \in \alpha :</mrow>
+                <mrow>\text{[*14·205]} \amp \equiv : (\exists y) \mathpunct{.} y \in \beta \mathpunct{.} x \in R\text{‘}y :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·41 -->
+    <paragraphs xml:id="star-40-prop-40-41">
+        <title>*40·41</title>
+        <p>
+            <md>
+                <mrow>\vdash : E!! R\text{“}\beta \mathpunct{.} \supset \mathpunct{.} p\text{‘}R\text{“}\beta = \hat{x} \{y \in \beta \mathpunct{.} \supset_y \mathpunct{.} x \in R\text{‘}y\} \qquad \text{[Similar proof]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·42 -->
+    <paragraphs xml:id="star-40-prop-40-42">
+        <title>*40·42</title>
+        <p>
+            <md>
+                <mrow>\vdash : (x) \mathpunct{.} R\text{‘}x = P\text{‘}x \cup Q\text{‘}x \mathpunct{.} \supset \mathpunct{.} s\text{‘}R\text{“}\alpha = s\text{‘}(P\text{“}\alpha \cup Q\text{“}\alpha) = s\text{‘}P\text{“}\alpha \cup s\text{‘}Q\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- On the page the = of the lines [Hp] and [*22·34] stand under the = of the line above them, -->
+            <!-- and the lines from [*4·4 . *10·42] on begin further left; here all are aligned at the =.   -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \amp \supset \mathpunct{.} (x) \mathpunct{.} E! R\text{‘}x \mathpunct{.} E! P\text{‘}x \mathpunct{.} E! Q\text{‘}x \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*40·4} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} s\text{‘}R\text{“}\alpha \amp = \hat{x} \{(\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} x \in R\text{‘}y\}</mrow>
+                <mrow>\text{[Hp]} \amp = \hat{x} \{(\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} x \in P\text{‘}y \cup Q\text{‘}y\}</mrow>
+                <mrow>\text{[*22·34]} \amp = \hat{x} \{(\exists y) : y \in \alpha : x \in P\text{‘}y \mathpunct{.} \vee \mathpunct{.} x \in Q\text{‘}y\}</mrow>
+                <mrow>\text{[*4·4 . *10·42]} \amp = \hat{x} \{(\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} x \in P\text{‘}y \mathpunct{.} \vee \mathpunct{.} (\exists y) \mathpunct{.} y \in \alpha \mathpunct{.} x \in Q\text{‘}y\}</mrow>
+                <mrow>\text{[(1) . *40·4]} \amp = \hat{x} \{x \in s\text{‘}P\text{“}\alpha \mathpunct{.} \vee \mathpunct{.} x \in s\text{‘}Q\text{“}\alpha\}</mrow>
+                <mrow>\text{[*20·42 . *22·34]} \amp = s\text{‘}P\text{“}\alpha \cup s\text{‘}Q\text{“}\alpha</mrow>
+                <mrow>\text{[*40·171]} \amp = s\text{‘}(P\text{“}\alpha \cup Q\text{“}\alpha) : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+            This proposition is used in <xref ref="star-40-prop-40-57" text="custom">*40·57</xref>, where we take <m>R = C</m>, <m>P = \mathrm{D}</m>, <m>Q = \convdom</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *40·43 -->
+    <paragraphs xml:id="star-40-prop-40-43">
+        <title>*40·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :: E!! R\text{“}\beta \mathpunct{.} \supset :. s\text{‘}R\text{“}\beta \subset \alpha \mathpunct{.} \equiv : y \in \beta \mathpunct{.} \supset_y \mathpunct{.} R\text{‘}y \subset \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·63} \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. y \in \beta \mathpunct{.} \supset_y \mathpunct{.} R\text{‘}y \subset \alpha : \amp \equiv : \gamma \in R\text{“}\beta \mathpunct{.} \supset_{\gamma} \mathpunct{.} \gamma \subset \alpha :</mrow>
+                <mrow>\text{[*40·151]} \amp \equiv : s\text{‘}R\text{“}\beta \subset \alpha :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·44 -->
+    <paragraphs xml:id="star-40-prop-40-44">
+        <title>*40·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :: E!! R\text{“}\beta \mathpunct{.} \supset :. \alpha \subset p\text{‘}R\text{“}\beta \mathpunct{.} \equiv : y \in \beta \mathpunct{.} \supset_y \mathpunct{.} \alpha \subset R\text{‘}y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·63} \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \supset :. y \in \beta \mathpunct{.} \supset_y \mathpunct{.} \alpha \subset R\text{‘}y : \amp \equiv : \gamma \in R\text{“}\beta \mathpunct{.} \supset_{\gamma} \mathpunct{.} \alpha \subset \gamma :</mrow>
+                <mrow>\text{[*40·15]} \amp \equiv : \alpha \subset p\text{‘}R\text{“}\beta :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 311 (PDF 363) -->
+    <!-- Original: *40·45, with the sentence printed before it -->
+    <paragraphs xml:id="star-40-prop-40-45">
+        <title>*40·45</title>
+        <p>
+            The following proposition is used in the proof of *84·44.
+            <!-- XREF: *84·44, in entry star-84 -->
+            <md>
+                <mrow>\vdash :. y \in \beta \mathpunct{.} \supset_y \mathpunct{.} R\text{‘}y \subset S\text{‘}y : \supset \mathpunct{.} s\text{‘}R\text{“}\beta \subset s\text{‘}S\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : E!! S\text{“}\beta \mathpunct{.} E!! R\text{“}\beta : \tag{1}</mrow>
+                <mrow>\text{[*37·62 . *40·13]} \amp \supset : y \in \beta \mathpunct{.} \supset_y \mathpunct{.} S\text{‘}y \subset s\text{‘}S\text{“}\beta :</mrow>
+                <mrow>\text{[Hp]} \amp \supset : y \in \beta \mathpunct{.} \supset_y \mathpunct{.} R\text{‘}y \subset s\text{‘}S\text{“}\beta :</mrow>
+                <mrow>\text{[*40·43 . (1)]} \amp \supset : s\text{‘}R\text{“}\beta \subset s\text{‘}S\text{“}\beta :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·451, with the sentence printed before it -->
+    <paragraphs xml:id="star-40-prop-40-451">
+        <title>*40·451</title>
+        <p>
+            The following proposition is used in the proof of *94·402.
+            <!-- XREF: *94·402, in entry star-94 -->
+            <md>
+                <mrow>\vdash :. y \in \beta \mathpunct{.} \supset_y \mathpunct{.} R\text{‘}y \subset S\text{‘}y : \supset \mathpunct{.} p\text{‘}R\text{“}\beta \subset p\text{‘}S\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \text{*37·62} \mathpunct{.} \text{*40·12} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \supset : y \in \beta \mathpunct{.} \amp \supset \mathpunct{.} p\text{‘}R\text{“}\beta \subset R\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[Hp]} \amp \supset \mathpunct{.} p\text{‘}R\text{“}\beta \subset S\text{‘}y \mathpunct{.}</mrow>
+                <mrow>\text{[*40·44]} \amp \supset : p\text{‘}R\text{“}\beta \subset p\text{‘}S\text{“}\beta :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·5 -->
+    <paragraphs xml:id="star-40-prop-40-5">
+        <title>*40·5</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\overrightarrow{R}\text{“}\beta = R\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*32·12} \mathpunct{.} \text{*40·4} \mathpunct{.} \supset \vdash \mathpunct{.} s\text{‘}\overrightarrow{R}\text{“}\beta \amp = \hat{x} \{(\exists y) \mathpunct{.} y \in \beta \mathpunct{.} x \in \overrightarrow{R}\text{‘}y\}</mrow>
+                <mrow>\text{[*32·18]} \amp = \hat{x} \{(\exists y) \mathpunct{.} y \in \beta \mathpunct{.} xRy\}</mrow>
+                <mrow>\text{[(*37·01)]} \amp = R\text{“}\beta \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·51 -->
+    <paragraphs xml:id="star-40-prop-40-51">
+        <title>*40·51</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\overrightarrow{R}\text{“}\beta = \hat{x} \{y \in \beta \mathpunct{.} \supset_y \mathpunct{.} xRy\} \qquad \text{[*32·12 . *40·41 . *32·18]}</mrow>
+            </md>
+        </p>
+        <p>
+            <m>p\text{‘}\overrightarrow{R}\text{“}\beta</m> is the class of terms each of which has the relation <m>R</m> to <em>every</em>
+            member of <m>\beta</m>, just as <m>R\text{“}\beta</m> is the class of terms each of which has the relation
+            <m>R</m> to <em>some</em> member of <m>\beta</m>. In the theory of series, <m>p\text{‘}\overrightarrow{R}\text{“}\beta</m> plays an important
+            part, correlative to that played by <m>R\text{“}\beta</m> (which is <m>s\text{‘}\overrightarrow{R}\text{“}\beta</m>, by <xref ref="star-40-prop-40-5" text="custom">*40·5</xref>). If <m>\beta</m> is
+            a class contained in a series whose generating relation is <m>R</m>, <m>p\text{‘}\overrightarrow{R}\text{“}\beta</m> will be
+            the predecessors of all members of <m>\beta</m>, while <m>R\text{“}\beta</m> will be the predecessors of
+            some <m>\beta</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *40·52 -->
+    <paragraphs xml:id="star-40-prop-40-52">
+        <title>*40·52</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\overleftarrow{R}\text{“}\beta = \breve{R}\text{“}\beta \qquad \text{[Proof as in *40·5]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·53 -->
+    <paragraphs xml:id="star-40-prop-40-53">
+        <title>*40·53</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\overleftarrow{R}\text{“}\beta = \hat{y} \{x \in \beta \mathpunct{.} \supset_x \mathpunct{.} xRy\} \qquad \text{[Proof as in *40·51]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·54 -->
+    <paragraphs xml:id="star-40-prop-40-54">
+        <title>*40·54</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\overrightarrow{R}\text{“}\beta = \hat{x} (\beta \subset \overleftarrow{R}\text{‘}x) \qquad \text{[*40·51 . *32·181]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·55 -->
+    <paragraphs xml:id="star-40-prop-40-55">
+        <title>*40·55</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\overleftarrow{R}\text{“}\alpha = \hat{y} (\alpha \subset \overrightarrow{R}\text{‘}y) \qquad \text{[*40·53 . *32·18]}</mrow>
+            </md>
+            From this point onwards to <xref ref="star-40-prop-40-69" text="custom">*40·69</xref>, the propositions are inserted on
+            account of their use in the theory of series.
+        </p>
+    </paragraphs>
+    <!-- Original: *40·56 -->
+    <paragraphs xml:id="star-40-prop-40-56">
+        <title>*40·56</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}C\text{“}\lambda = F\text{“}\lambda \qquad \text{[*33·5 . *40·5]}</mrow>
+            </md>
+            In the above proposition, the conditions of significance require that <m>\lambda</m>
+            should be a class of relations.
+        </p>
+    </paragraphs>
+    <!-- Original: *40·57 -->
+    <paragraphs xml:id="star-40-prop-40-57">
+        <title>*40·57</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}C\text{“}\lambda = s\text{‘}(\mathrm{D}\text{“}\lambda \cup \convdom\text{“}\lambda) = s\text{‘}\mathrm{D}\text{“}\lambda \cup s\text{‘}\convdom\text{“}\lambda \qquad \text{[*40·42 . *33·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 312 (PDF 364) -->
+    <!-- Original: *40·6 -->
+    <paragraphs xml:id="star-40-prop-40-6">
+        <title>*40·6</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} p\text{‘}\overrightarrow{R}\text{“}\Lambda = \mathrm{V} \mathpunct{.} p\text{‘}\overleftarrow{R}\text{“}\Lambda = \mathrm{V} \qquad \text{[*37·29 . *40·2]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·61 -->
+    <paragraphs xml:id="star-40-prop-40-61">
+        <title>*40·61</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \beta \mathpunct{.} \supset \mathpunct{.} p\text{‘}\overrightarrow{R}\text{“}\beta \subset R\text{“}\beta \mathpunct{.} p\text{‘}\overleftarrow{R}\text{“}\beta \subset \breve{R}\text{“}\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·73} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} \exists ! \overrightarrow{R}\text{“}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*40·23]} \amp \hphantom{\supset \vdash : \mathrm{Hp} \mathpunct{.} {}} \supset \mathpunct{.} p\text{‘}\overrightarrow{R}\text{“}\beta \subset s\text{‘}\overrightarrow{R}\text{“}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*40·5]} \amp \hphantom{\supset \vdash : \mathrm{Hp} \mathpunct{.} {}} \supset \mathpunct{.} p\text{‘}\overrightarrow{R}\text{“}\beta \subset R\text{“}\beta \tag{1}</mrow>
+                <mrow>\text{Similarly} \amp \hphantom{\supset {}} \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} p\text{‘}\overleftarrow{R}\text{“}\beta \subset \breve{R}\text{“}\beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·62 -->
+    <paragraphs xml:id="star-40-prop-40-62">
+        <title>*40·62</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \beta \mathpunct{.} \supset \mathpunct{.} p\text{‘}\overrightarrow{R}\text{“}\beta \subset C\text{‘}R \mathpunct{.} p\text{‘}\overleftarrow{R}\text{“}\beta \subset C\text{‘}R</mrow>
+                <mrow>\text{[*40·61 . *37·15·16 . *33·161]}</mrow>
+            </md>
+            The two following propositions (<xref ref="star-40-prop-40-63" text="custom">*40·63</xref><xref ref="star-40-prop-40-64" text="custom">·64</xref>) are used in proving <xref ref="star-40-prop-40-65" text="custom">*40·65</xref>,
+            which is used in *204·63.
+            <!-- XREF: *204·63, in Volume II, not in this book -->
+        </p>
+    </paragraphs>
+    <!-- Original: *40·63 -->
+    <paragraphs xml:id="star-40-prop-40-63">
+        <title>*40·63</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \beta - \convdom\text{‘}R \mathpunct{.} \supset \mathpunct{.} p\text{‘}\overrightarrow{R}\text{“}\beta = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·41} \mathpunct{.} \text{Transp} \mathpunct{.} \supset \vdash : x \sim\in \convdom\text{‘}R \mathpunct{.} \amp \supset \mathpunct{.} \overrightarrow{R}\text{‘}x = \Lambda \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*37·704} \mathpunct{.} \quad \supset \vdash : x \in \beta \mathpunct{.} \amp \supset \mathpunct{.} \overrightarrow{R}\text{‘}x \in \overrightarrow{R}\text{“}\beta \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*22·32} \mathpunct{.} \supset \vdash : x \in \beta - \convdom\text{‘}R \mathpunct{.} \amp \supset \mathpunct{.} \overrightarrow{R}\text{‘}x \in \overrightarrow{R}\text{“}\beta \mathpunct{.} \overrightarrow{R}\text{‘}x = \Lambda \mathpunct{.}</mrow>
+                <mrow>\text{[*20·57]} \amp \supset \mathpunct{.} \Lambda \in \overrightarrow{R}\text{“}\beta \mathpunct{.}</mrow>
+                <mrow>\text{[*40·22]} \amp \supset \mathpunct{.} p\text{‘}\overrightarrow{R}\text{“}\beta = \Lambda \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} \text{*10·11·23} \mathpunct{.} \quad \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·64 -->
+    <paragraphs xml:id="star-40-prop-40-64">
+        <title>*40·64</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \beta - \mathrm{D}\text{‘}R \mathpunct{.} \supset \mathpunct{.} p\text{‘}\overleftarrow{R}\text{“}\beta = \Lambda \qquad \text{[Proof as in *40·63]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·65 -->
+    <paragraphs xml:id="star-40-prop-40-65">
+        <title>*40·65</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! \beta - C\text{‘}R \mathpunct{.} \supset \mathpunct{.} p\text{‘}\overrightarrow{R}\text{“}\beta = \Lambda \mathpunct{.} p\text{‘}\overleftarrow{R}\text{“}\beta = \Lambda \qquad \text{[*40·63·64 . *33·16]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·66 -->
+    <paragraphs xml:id="star-40-prop-40-66">
+        <title>*40·66</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \subset p\text{‘}\overrightarrow{R}\text{“}\beta \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} \supset_{x, y} \mathpunct{.} xRy</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·51} \mathpunct{.} \supset \vdash :: \alpha \subset p\text{‘}\overrightarrow{R}\text{“}\beta \mathpunct{.} \amp \equiv :. \alpha \subset \hat{x} (y \in \beta \mathpunct{.} \supset_y \mathpunct{.} xRy) :.</mrow>
+                <mrow>\text{[*20·3]} \amp \equiv :. x \in \alpha \mathpunct{.} \supset_x : y \in \beta \mathpunct{.} \supset_y \mathpunct{.} xRy :.</mrow>
+                <mrow>\text{[*11·62]} \amp \equiv :. (x, y) :. x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} \supset \mathpunct{.} xRy :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·67 -->
+    <paragraphs xml:id="star-40-prop-40-67">
+        <title>*40·67</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \beta \subset p\text{‘}\overleftarrow{R}\text{“}\alpha \mathpunct{.} \equiv : x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} \supset_{x, y} \mathpunct{.} xRy : \equiv \mathpunct{.} \alpha \subset p\text{‘}\overrightarrow{R}\text{“}\beta</mrow>
+                <mrow>\text{[Proof as in *40·66]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·68 -->
+    <paragraphs xml:id="star-40-prop-40-68">
+        <title>*40·68</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \cap p\text{‘}\overleftarrow{P}\text{“}\alpha \subset \breve{P}\text{“}p\text{‘}\overleftarrow{P}\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·53} \mathpunct{.} \supset \vdash :. x \in \alpha \cap p\text{‘}\overleftarrow{P}\text{“}\alpha \mathpunct{.} \amp \supset : x \in \alpha : y \in \alpha \mathpunct{.} \supset_y \mathpunct{.} yPx :</mrow>
+                <mrow>\text{[*10·26]} \amp \supset : xPx : y \in \alpha \mathpunct{.} \supset_y \mathpunct{.} yPx :</mrow>
+                <!-- page 313 (PDF 365) -->
+                <mrow>\text{[*10·24]} \amp \supset : (\exists z) : zPx : y \in \alpha \mathpunct{.} \supset_y \mathpunct{.} yPz :</mrow>
+                <mrow>\text{[*40·53 . *37·105]} \amp \supset : x \in \breve{P}\text{“}p\text{‘}\overleftarrow{P}\text{“}\alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+            This proposition is used in the theory of series (*206·2).
+            <!-- XREF: *206·2, in Volume II, not in this book -->
+        </p>
+    </paragraphs>
+    <!-- Original: *40·681 -->
+    <paragraphs xml:id="star-40-prop-40-681">
+        <title>*40·681</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} \alpha \cap p\text{‘}\overrightarrow{P}\text{“}\alpha \subset P\text{“}p\text{‘}\overrightarrow{P}\text{“}\alpha \qquad \text{[Proof as in *40·68]}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·682, with the sentence printed before it -->
+    <paragraphs xml:id="star-40-prop-40-682">
+        <title>*40·682</title>
+        <p>
+            The following proposition is used in *211·56.
+            <!-- XREF: *211·56, in Volume II, not in this book -->
+            <md>
+                <mrow>\vdash : \exists ! \alpha \cap p\text{‘}\overleftarrow{P}\text{“}\beta \mathpunct{.} \supset \mathpunct{.} \beta \subset P\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·53} \mathpunct{.} \supset \vdash :. \mathrm{Hp} \mathpunct{.} \amp \supset : (\exists x) : x \in \alpha : y \in \beta \mathpunct{.} \supset_y \mathpunct{.} yPx :</mrow>
+                <mrow>\text{[*5·31]} \amp \supset : (\exists x) : y \in \beta \mathpunct{.} \supset_y \mathpunct{.} x \in \alpha \mathpunct{.} yPx :</mrow>
+                <mrow>\text{[*11·61]} \amp \supset : y \in \beta \mathpunct{.} \supset_y \mathpunct{.} (\exists x) \mathpunct{.} x \in \alpha \mathpunct{.} yPx \mathpunct{.}</mrow>
+                <mrow>\text{[*37·1]} \amp \phantom{\supset : y \in \beta \mathpunct{.} {}} \supset_y \mathpunct{.} y \in P\text{“}\alpha :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·69 -->
+    <paragraphs xml:id="star-40-prop-40-69">
+        <title>*40·69</title>
+        <p>
+            <md>
+                <mrow>\vdash : \exists ! C\text{‘}P \cap p\text{‘}\overleftarrow{P}\text{“}\alpha \mathpunct{.} \equiv \mathpunct{.} \dot\exists ! P \mathpunct{.} \exists ! p\text{‘}\overleftarrow{P}\text{“}\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The P after the dotted sign in line (4) prints heavier than the others; read as the same P. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*33·24} \mathpunct{.} \text{*24·561} \mathpunct{.} \amp \supset \vdash : \exists ! C\text{‘}P \cap p\text{‘}\overleftarrow{P}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \dot\exists ! P \mathpunct{.} \exists ! p\text{‘}\overleftarrow{P}\text{“}\alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*40·62} \mathpunct{.} \amp \supset \vdash : \exists ! \alpha \mathpunct{.} \exists ! p\text{‘}\overleftarrow{P}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \exists ! C\text{‘}P \cap p\text{‘}\overleftarrow{P}\text{“}\alpha \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*40·6} \mathpunct{.} \amp \supset \vdash :. \alpha = \Lambda \mathpunct{.} \supset : C\text{‘}P \cap p\text{‘}\overleftarrow{P}\text{“}\alpha = C\text{‘}P :</mrow>
+                <mrow>\text{[*33·24]} \amp \hphantom{\supset \vdash :. \alpha = \Lambda \mathpunct{.} {}} \supset : \dot\exists ! P \mathpunct{.} \supset \mathpunct{.} \exists ! C\text{‘}P \cap p\text{‘}\overleftarrow{P}\text{“}\alpha \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*4·83} \mathpunct{.} \amp \supset \vdash : \dot\exists ! P \mathpunct{.} \exists ! p\text{‘}\overleftarrow{P}\text{“}\alpha \mathpunct{.} \supset \mathpunct{.} \exists ! C\text{‘}P \cap p\text{‘}\overleftarrow{P}\text{“}\alpha \tag{4}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above propositions concerning <m>p\text{‘}\overrightarrow{R}\text{“}\beta</m> and <m>p\text{‘}\overleftarrow{R}\text{“}\beta</m> of course have
+            analogues for <m>s\text{‘}\overrightarrow{R}\text{“}\beta</m> and <m>s\text{‘}\overleftarrow{R}\text{“}\beta</m>. But owing to <xref ref="star-40-prop-40-5" text="custom">*40·5</xref>, these analogues are
+            more simply stated as properties of <m>R\text{“}\beta</m> and <m>\breve{R}\text{“}\beta</m>. Thus, for example,
+            <xref ref="star-37-prop-37-264" text="custom">*37·264</xref> is the analogue of <xref ref="star-40-prop-40-67" text="custom">*40·67</xref>. The above propositions concerning
+            <m>p\text{‘}\overrightarrow{R}\text{“}\beta</m> and <m>p\text{‘}\overleftarrow{R}\text{“}\beta</m> will be used in the theory of series, but until we reach
+            that stage they will seldom be referred to.
+        </p>
+    </paragraphs>
+    <!-- Original: *40·7 -->
+    <paragraphs xml:id="star-40-prop-40-7">
+        <title>*40·7</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\alpha \underset{\text{„}}{\fsign}\text{“}\beta = \hat{z} \{(\exists x, y) \mathpunct{.} x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} z = x \fsign y\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·11} \mathpunct{.} \text{*38·3} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\alpha \underset{\text{„}}{\fsign}\text{“}\beta \amp = \hat{z} \{(\exists \gamma, y) \mathpunct{.} y \in \beta \mathpunct{.} \gamma = \fsign y\text{“}\alpha \mathpunct{.} z \in \gamma\}</mrow>
+                <mrow>\text{[*38·131]} \amp = \hat{z} \{(\exists \gamma, x, y) \mathpunct{.} y \in \beta \mathpunct{.} \gamma = \fsign y\text{“}\alpha \mathpunct{.} x \in \alpha \mathpunct{.} z = x \fsign y\}</mrow>
+                <mrow>\text{[*13·19]} \amp = \hat{z} \{(\exists x, y) \mathpunct{.} x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} z = x \fsign y\} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is of considerable importance, since it gives a compact
+            form for the class of all values of the function <m>x \fsign y</m> obtained by taking <m>x</m> in
+            the class <m>\alpha</m> and <m>y</m> in the class <m>\beta</m>. Thus, for example, suppose <m>\alpha</m> is the class
+            of numbers which are multiples of 3, and <m>\beta</m> is the class of numbers which
+            are multiples of 5, and <m>x \times y</m> represents the arithmetical product of <m>x</m> and <m>y</m>,
+            <!-- page 314 (PDF 366) -->
+            then <m>s\text{‘}\alpha \underset{\text{„}}{\times}\text{“}\beta</m> will be the class of products of multiples of 3 and multiples
+            of 5, <em>i.e.</em> the class of multiples of 15. Again suppose <m>\alpha</m> and <m>\beta</m> are both classes
+            of relations; then <m>s\text{‘}\alpha \underset{\text{„}}{|}\text{“}\beta</m> will be all relative products <m>R|S</m> obtained by
+            choosing <m>R</m> in the class <m>\alpha</m> and <m>S</m> in the class <m>\beta</m>.
+        </p>
+    </paragraphs>
+    <!-- Original: *40·71 -->
+    <paragraphs xml:id="star-40-prop-40-71">
+        <title>*40·71</title>
+        <p>
+            <md>
+                <mrow>\vdash \mathpunct{.} s\text{‘}\underset{\text{„}}{\fsign} y\text{“}\kappa = (s\text{‘}\kappa) \underset{\text{„}}{\fsign} y = \fsign y\text{“}s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*40·38} \mathpunct{.} \text{*38·31} \mathpunct{.} \supset \vdash \mathpunct{.} s\text{‘}\underset{\text{„}}{\fsign} y\text{“}\kappa \amp = \fsign y\text{“}s\text{‘}\kappa</mrow>
+                <mrow>\text{[*38·2]} \amp = (s\text{‘}\kappa) \underset{\text{„}}{\fsign} y \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The hypothesis <m>\breve{R}\text{“}\alpha \subset \alpha</m>, which appears in <xref ref="star-40-prop-40-8" text="custom">*40·8</xref><xref ref="star-40-prop-40-81" text="custom">·81</xref>, is one which plays
+            an important part at a later stage. In the theory of induction (<xref ref="part-2-section-e" text="custom">Part II,
+            Section E</xref>) it characterizes a <em>hereditary</em> class, and in the theory of series it
+            <!-- A speck stands over the second e of "hereditary" (checked at 600 dpi); read as a speck, not an accent. -->
+            characterizes an <em>upper section</em> (when combined with <m>\alpha \subset C\text{‘}R</m>).
+        </p>
+    </paragraphs>
+    <!-- Original: *40·8 -->
+    <paragraphs xml:id="star-40-prop-40-8">
+        <title>*40·8</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} \breve{R}\text{“}\alpha \subset \alpha : \supset \mathpunct{.} \breve{R}\text{“}s\text{‘}\kappa \subset s\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In the first line the x of the suffix x, y prints broken (only its right stroke shows, checked at 600 dpi); read as x. -->
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·171} \mathpunct{.} \supset \vdash :: \mathrm{Hp} \mathpunct{.} \amp \supset :. \alpha \in \kappa \mathpunct{.} \supset_{\alpha} : x \in \alpha \mathpunct{.} xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} y \in \alpha :.</mrow>
+                <mrow>\text{[*11·62]} \amp \supset :. \alpha \in \kappa \mathpunct{.} x \in \alpha \mathpunct{.} xRy \mathpunct{.} \supset_{\alpha, x, y} \mathpunct{.} y \in \alpha :.</mrow>
+                <mrow>\text{[*40·13]} \amp \hphantom{\supset :. \alpha \in \kappa \mathpunct{.} x \in \alpha \mathpunct{.} xRy \mathpunct{.} {}} \supset_{\alpha, x, y} \mathpunct{.} y \in s\text{‘}\kappa :.</mrow>
+                <mrow>\text{[*40·11 . *10·23]} \amp \supset :. x \in s\text{‘}\kappa \mathpunct{.} xRy \mathpunct{.} \supset_{x, y} \mathpunct{.} y \in s\text{‘}\kappa :.</mrow>
+                <mrow>\text{[*37·171]} \amp \supset :. \breve{R}\text{“}s\text{‘}\kappa \subset s\text{‘}\kappa :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- Original: *40·81 -->
+    <paragraphs xml:id="star-40-prop-40-81">
+        <title>*40·81</title>
+        <p>
+            <md>
+                <mrow>\vdash :. \alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} \breve{R}\text{“}\alpha \subset \alpha : \supset \mathpunct{.} \breve{R}\text{“}p\text{‘}\kappa \subset p\text{‘}\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash \mathpunct{.} \text{*37·171} \mathpunct{.} \supset \vdash ::. \mathrm{Hp} \mathpunct{.} \amp \supset :: \alpha \in \kappa \mathpunct{.} \supset : x \in \alpha \mathpunct{.} xRy \mathpunct{.} \supset \mathpunct{.} y \in \alpha ::</mrow>
+                <mrow>\text{[Exp . Comm]} \amp \supset :: xRy \mathpunct{.} \supset :. \alpha \in \kappa \mathpunct{.} \supset : x \in \alpha \mathpunct{.} \supset \mathpunct{.} y \in \alpha :.</mrow>
+                <mrow>\text{[*2·77]} \amp \hphantom{\supset :: xRy \mathpunct{.} {}} \supset :. \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} x \in \alpha : \supset : \alpha \in \kappa \mathpunct{.} \supset \mathpunct{.} y \in \alpha \tag{1}</mrow>
+                <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·21·27} \mathpunct{.} \supset \amp</mrow>
+                <mrow>\vdash ::. \mathrm{Hp} \mathpunct{.} \amp \supset :: xRy \mathpunct{.} \supset :. \alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} x \in \alpha : \supset : \alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} y \in \alpha :.</mrow>
+                <mrow>\amp \supset :. x \in p\text{‘}\kappa \mathpunct{.} \supset \mathpunct{.} y \in p\text{‘}\kappa ::</mrow>
+                <mrow>\text{[Imp]} \amp \supset :: x \in p\text{‘}\kappa \mathpunct{.} xRy \mathpunct{.} \supset \mathpunct{.} y \in p\text{‘}\kappa \tag{2}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*37·171} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
