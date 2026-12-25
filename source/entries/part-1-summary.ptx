@@ -1,7 +1,133 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-1-summary" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "SUMMARY OF PART I", centred, with no number. -->
     <title>Summary of Part I</title>
+    <!-- References to the Sections of Part I: Section A, D and E are chapters of their own     -->
+    <!-- (part-1-section-a, part-1-section-d, part-1-section-e); Sections B and C have no pages  -->
+    <!-- of their own, and their headings open star-9 and star-20 (star-9-section-b-heading,     -->
+    <!-- star-20-section-c-heading), where the references lead.                                 -->
+
+    <!-- page 87 (PDF 139) -->
     <p>
-        Not yet transcribed (printed pages 87-89).
+        In this Part, we shall deal with such topics as belong traditionally to
+        symbolic logic, or deserve to belong to it in virtue of their generality. We
+        shall, that is to say, establish such properties of propositions, propositional
+        functions, classes and relations as are likely to be required in any mathematical
+        reasoning, and not merely in this or that branch of mathematics.
+    </p>
+    <p>
+        The subjects treated in Part I may be viewed in two aspects: (1) as a
+        deductive chain depending on the primitive propositions, (2) as a formal calculus.
+        Taking the first view first: We begin, in <xref ref="star-1" text="custom">*1</xref>, with certain axioms as to deduction
+        of one proposition or asserted propositional function from another. From these
+        primitive propositions, in <xref ref="part-1-section-a" text="custom">Section A</xref>, we deduce various propositions which are
+        all concerned with four ways of obtaining new propositions from given propositions,
+        namely negation, disjunction, joint assertion and implication, of which
+        the last two can be defined in terms of the first two. Throughout this first
+        section, although, as will be shown at the beginning of <xref ref="star-9-section-b-heading" text="custom">Section B</xref>, our propositions,
+        symbolically unchanged, will apply to any propositions as values of our
+        variables, yet it will be supposed that our variable propositions are all what
+        we shall call <em>elementary</em> propositions, <em>i.e.</em> such as contain no reference, explicit
+        or implicit, to any totality. This restriction is imposed on account of the
+        distinction between different <em>types</em> of propositions, explained in <xref ref="intro-ch2" text="custom">Chapter II of
+        the Introduction</xref>. Its importance and purpose, however, are purely philosophical,
+        and so long as only mathematical purposes are considered, it is unnecessary to
+        remember this preliminary restriction to elementary propositions, which is
+        symbolically removed at the beginning of the next section.
+    </p>
+    <p>
+        <xref ref="star-9-section-b-heading" text="custom">Section B</xref> deals, to begin with, with the relations of propositions containing
+        apparent variables (<em>i.e.</em> involving the notions of <q>all</q> or <q>some</q>) to each other
+        and to propositions not containing apparent variables. We show that, where
+        propositions containing apparent variables are concerned, we can define
+        negation, disjunction, joint assertion and implication in such a way that their
+        properties shall be exactly analogous to the properties of the corresponding
+        ideas as applied to elementary propositions. We show also that <em>formal implication</em>,
+        <em>i.e.</em> <q><m>(x) \mathpunct{.} \phi x \supset \psi x</m></q> considered as a relation of <m>\phi \hat{x}</m> to <m>\psi \hat{x}</m>, has many
+        properties analogous to those of <em>material implication</em>, <em>i.e.</em> <q><m>p \supset q</m></q> considered as
+        a relation of <m>p</m> and <m>q</m>. We then consider <em>predicative</em> functions and the <em>axiom
+        of reducibility</em>, which are vital in the employment of <em>functions</em> as apparent
+        variables. An example of such employment is afforded by <em>identity</em>, which
+        is the next topic considered in <xref ref="star-9-section-b-heading" text="custom">Section B</xref>. Finally, this section deals with
+        <em>descriptions</em>, <em>i.e.</em> phrases of the form <q>the so-and-so</q> (in the singular). It is
+        shown that the appearance of a grammatical subject <q>the so-and-so</q> is deceptive,
+        <!-- page 88 (PDF 140) -->
+        and that such propositions, fully stated, contain no such subject, but contain
+        instead an apparent variable.
+    </p>
+    <p>
+        <xref ref="star-20-section-c-heading" text="custom">Section C</xref> deals with classes, and with relations in so far as they are analogous
+        to classes. Classes and relations, like descriptions, are shown to be <q>incomplete
+        symbols</q> (cf. <xref ref="intro-ch3" text="custom">Introduction, Chapter III</xref>), and it is shown that a proposition
+        which is grammatically about a class is to be regarded as really concerned with
+        a propositional function and an apparent variable whose values are <em>predicative</em>
+        propositional functions (with a similar result for relations). The remainder of
+        <xref ref="star-20-section-c-heading" text="custom">Section C</xref> deals with the calculus of classes, and with the calculus of relations
+        in so far as it is analogous to that of classes.
+    </p>
+    <p>
+        <xref ref="part-1-section-d" text="custom">Section D</xref> deals with those properties of relations which have no analogues
+        for classes. In this section, a number of ideas and notations are introduced
+        which are constantly needed throughout the rest of the work. Most of the
+        properties of relations which have analogues in the theory of classes are comparatively
+        unimportant, while those that have no such analogues are of the very
+        greatest utility. It is partly for this reason that emphasis on the calculus-aspect
+        <!-- The page breaks "calculus-" / "aspect" at a line end; the entry has the word nowhere else, so the hyphen of the compound is kept. -->
+        of symbolic logic has proved a hindrance, hitherto, to the proper development
+        of the theory of relations.
+    </p>
+    <p>
+        <xref ref="part-1-section-e" text="custom">Section E</xref>, finally, extends the notions of the addition and multiplication of
+        classes or relations to cases where the summands or factors are not individually
+        given, but are given as the members of some class. The advantage obtained
+        by this extension is that it enables us to deal with an infinite number of
+        summands or factors.
+    </p>
+    <p>
+        Considered as a formal calculus, mathematical logic has three analogous
+        branches, namely (1) the calculus of propositions, (2) the calculus of classes,
+        (3) the calculus of relations. Of these, (1) is dealt with in <xref ref="part-1-section-a" text="custom">Section A</xref>, while
+        (2) and (3), in so far as they are analogous, are dealt with in <xref ref="star-20-section-c-heading" text="custom">Section C</xref>. We
+        have, for each of the three, the four analogous ideas of negation, addition,
+        multiplication, and implication or inclusion. Of these, negation is analogous
+        to the negative in ordinary algebra, and implication or inclusion is analogous
+        to the relation <q>less than or equal to</q> in ordinary algebra. But the analogy
+        must not be pressed, as it has important limitations. The sum of two propositions
+        is their disjunction, the sum of two classes is the class of terms
+        belonging to one or other, the sum of two relations is the relation consisting
+        in the fact that one or other of the two relations holds. The sum of a class
+        of classes is the class of all terms belonging to some one or other of the
+        classes, and the sum of a class of relations is the relation consisting in the
+        fact that some one relation of the class holds. The product of two propositions
+        is their joint assertion, the product of two classes is their common
+        part, the product of two relations is the relation consisting in the fact that
+        both the relations hold. The product of a class of classes is the part common
+        to all of them, and the product of a class of relations is the relation consisting
+        <!-- page 89 (PDF 141) -->
+        in the fact that all relations of the class in question hold. The inclusion of
+        one class in another consists in the fact that all members of the one are
+        members of the other, while the inclusion of one relation in another consists
+        in the fact that every pair of terms which has the one relation also has the
+        other relation. It is then shown that the properties of negation, addition,
+        multiplication and inclusion are exactly analogous for classes and relations,
+        and are, with certain exceptions, analogous to the properties of negation, addition,
+        multiplication and implication for propositions. (The exceptions arise
+        chiefly from the fact that <q><m>p</m> implies <m>q</m></q> is itself a proposition, and can therefore
+        imply and be implied, while <q><m>\alpha</m> is contained in <m>\beta</m>,</q> where <m>\alpha</m> and <m>\beta</m> are
+        classes, is not a class, and can therefore neither contain nor be contained in
+        another class <m>\gamma</m>.) But classes<!-- The page shows a small speck after "classes", not a printed mark. --> have certain properties not possessed by propositions:
+        these arise from the fact that classes have not a <em>two-fold</em> division
+        corresponding to the division of propositions into true and false, but a <em>three-fold</em>
+        division, namely into (1) the universal class, which contains the whole of
+        a certain type, (2) the null-class, which has no members, (3) all other classes,
+        which neither contain nothing nor contain everything of the appropriate type.
+        The resulting properties of classes, which are not analogous to properties of
+        propositions, are dealt with in <xref ref="star-24" text="custom">*24</xref>. And just as classes have properties not
+        analogous to any properties of propositions, so relations have properties not
+        analogous to any properties of classes, though all the properties of classes have
+        analogues among relations. The special properties of relations are much more
+        numerous and important than the properties belonging to classes but not to
+        propositions. These special properties of relations therefore occupy a whole
+        section, namely <xref ref="part-1-section-d" text="custom">Section D</xref>.
     </p>
 </chapter>
