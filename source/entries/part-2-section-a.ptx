@@ -1,7 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-2-section-a" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading on two lines: "SECTION A" and, below it in smaller capitals, "UNIT CLASSES AND COUPLES". -->
     <title>Section A: Unit Classes and Couples</title>
-    <p>
-        Not yet transcribed (printed pages 331-332).
-    </p>
+    <!-- Notation, after transcription/conventions.md and star-50/star-51: identity I and diversity J      -->
+    <!-- (italic capitals); unit class \iota, its converse \breve{\iota}, the description sign \text{℩};  -->
+    <!-- \alpha \upharpoonleft I for the limited domain of *35·01; \uparrow for the sign of *35·04;       -->
+    <!-- x \neq y for the old not-equal sign (= with a vertical stroke).                                   -->
+
+    <!-- page 331 (PDF 383); the folio is not printed on this opening page of the section -->
+    <!-- Original: unnumbered italic heading "Summary of Section A.", running to the end of page 332 -->
+    <paragraphs xml:id="part-2-section-a-summary">
+        <title>Summary of Section A</title>
+        <p>
+            In this section we begin (<xref ref="star-50" text="custom">*50</xref>) by introducing a notation for the <em>relation</em>
+            of identity, as opposed to the <em>function</em> <q><m>x = y</m></q>; that is, calling the relation of
+            identity <m>I</m>, we put
+            <md>
+                <mrow>I = \hat{x}\hat{y}\,(x = y) \qquad \text{Df.}</mrow>
+            </md>
+            The purpose of this definition is chiefly convenience of notation. The
+            definition enables us to speak of <m>\overrightarrow{I}</m>, <m>\mathrm{D}\text{‘}I</m>, <m>I | R</m>, <m>\alpha \upharpoonleft I</m>, <m>I\text{“}\alpha</m>, etc., which we could
+            not otherwise do.
+        </p>
+        <p>
+            At the same time we introduce <em>diversity</em>, which is defined as the negation
+            of identity, and denoted by the letter <m>J</m>. The properties of <m>I</m> and <m>J</m> result
+            immediately from <xref ref="star-13" text="custom">*13</xref>, since
+            <md>
+                <mrow>x I y \mathpunct{.} \equiv \mathpunct{.} x = y.</mrow>
+            </md>
+        </p>
+        <p>
+            We next introduce a very important notation, due to Peano, for the class
+            whose only member is <m>x</m>. If we took a strictly and purely extensional view of
+            classes, we should naturally suppose this class to be identical with <m>x</m>. But in
+            view of the theory of classes explained in <xref ref="star-20" text="custom">*20</xref>, it is plain that <m>x</m> can never be
+            identical with a class of which it is a member, even when it is the only member
+            of that class. Peano uses the notation <q><m>\iota x</m></q> for the class whose only member
+            is <m>x</m>; we shall alter this to <q><m>\iota\text{‘}x</m>,</q> following our general notation for descriptive
+            functions. Thus we are to have
+            <md>
+                <mrow>\iota\text{‘}x = \hat{y}\,(y = x) = \hat{y}\,(y I x) = \overrightarrow{I}\text{‘}x.</mrow>
+            </md>
+            Hence we take as our definition
+            <md>
+                <mrow>\iota = \overrightarrow{I} \qquad \text{Df,}</mrow>
+            </md>
+            since this definition gives the desired value of <m>\iota\text{‘}x</m>. The properties of <m>\iota</m> are
+            many and important.
+        </p>
+        <p>
+            It is important to observe that <q><m>\breve{\iota}\text{‘}\alpha</m></q> means <q>the only member of <m>\alpha</m>.</q> Thus
+            it exists when, and only when, <m>\alpha</m> has one member and no more, in which case
+            <m>\alpha</m> is of the form <m>\iota\text{‘}x</m>, if <m>x</m> is its only member. Thus <q><m>\breve{\iota}\text{‘}\alpha</m></q> means the same as
+            <q><m>(\text{℩}x)\,(x \in \alpha)</m>,</q> and <q><m>\breve{\iota}\text{‘}\hat{z}\,(\phi z)</m></q> means the same as <q><m>(\text{℩}x)\,(\phi x)</m>.</q> What we call
+            <q><m>\breve{\iota}\text{‘}\alpha</m></q> is denoted, in Peano's notation, by <q><m>\text{℩}\alpha</m>.</q>
+        </p>
+        <p>
+            Classes of the form <m>\iota\text{‘}x</m> are called <em>unit classes</em>, and the class of all such
+            classes is called 1. This is the cardinal number 1, according to the definition
+            of cardinal numbers which will be given in *100<!-- XREF: *100, Volume II, not in this book -->. The properties of 1, so far
+            as they do not depend upon other cardinals, or upon the fact that 1 is a
+            cardinal, will be studied in <xref ref="star-52" text="custom">*52</xref>.
+        </p>
+        <!-- page 332 (PDF 384) -->
+        <p>
+            After a number (<xref ref="star-53" text="custom">*53</xref>) containing various propositions involving 1 or <m>\iota</m>, we
+            pass to the consideration of cardinal couples (<xref ref="star-54" text="custom">*54</xref>) and ordinal couples (<xref ref="star-55" text="custom">*55</xref>).
+            A cardinal couple is a class <m>\iota\text{‘}x \cup \iota\text{‘}y</m>, where <m>x \neq y</m>. The class of such couples
+            is defined as 2, and will be shown at a later stage (*101<!-- XREF: *101, Volume II, not in this book -->) to be a cardinal
+            number. An ordinal couple, which, unlike a cardinal couple, involves an order
+            as between its members, is defined as a relation <m>\iota\text{‘}x \uparrow \iota\text{‘}y</m> (cf. <xref ref="star-35-prop-35-04" text="custom">*35·04</xref>), where
+            we may either add <m>x \neq y</m> or not. The properties of ordinal couples are in part
+            analogous to those of unit classes, in part to those of cardinal couples. In <xref ref="star-56" text="custom">*56</xref>,
+            we define the ordinal number 2 (which we denote by <m>2_r</m>, to distinguish it from
+            the cardinal 2) as the class of all ordinal couples <m>\iota\text{‘}x \uparrow \iota\text{‘}y</m>, where <m>x \neq y</m>. It will
+            be shown at a later stage that this is an ordinal number according to our
+            definition of ordinal numbers (*153<!-- XREF: *153, Volume II, not in this book --> and *251<!-- XREF: *251, Volume III, not in this book -->).
+        </p>
+    </paragraphs>
 </chapter>
