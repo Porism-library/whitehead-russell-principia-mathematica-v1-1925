@@ -1,7 +1,98 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-2-section-b" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- Original heading, in two lines of capitals: "SECTION B" / "SUB-CLASSES, SUB-RELATIONS, AND RELATIVE TYPES" -->
     <title>Section B: Sub-Classes, Sub-Relations, and Relative Types</title>
-    <p>
-        Not yet transcribed (printed pages 386-387).
-    </p>
+    <!-- page 386 (PDF 438); the folio is not printed on this opening page of the section -->
+    <!-- Original: unnumbered italic heading "Summary of Section B.", running to the end of the section on page 387 -->
+    <paragraphs xml:id="part-2-section-b-summary">
+        <title>Summary of Section B</title>
+        <p>
+            In this section, we consider first the classes contained in a given class and
+            the relations contained in a given relation. If <m>\alpha</m> is any class, the classes contained
+            in <m>\alpha</m> are the members of <m>\hat{\beta}\,(\beta \subset \alpha)</m>; these are also called the sub-classes
+            of <m>\alpha</m>, or (sometimes) the <q>parts</q> of <m>\alpha</m>. In this last usage, they are called
+            <q>proper parts</q> when they are not coextensive with <m>\alpha</m>, this phrase being formed
+            on the analogy of <q>proper fractions.</q> The sub-classes of <m>\alpha</m> are all the classes
+            that can be formed from members of <m>\alpha</m>; they are the same thing as the
+            <q>combinations</q> of members of <m>\alpha</m> taken any number at a time. If <m>n</m> is the
+            number of members of <m>\alpha</m>, <m>2^n</m> is the number of sub-classes of <m>\alpha</m>, whether <m>n</m> be
+            finite or infinite. The number of sub-classes of <m>\alpha</m> is always greater than the
+            number of members of <m>\alpha</m>. On account of these and other propositions, the
+            class of sub-classes of a given class is an important function of the class. If
+            the class is <m>\alpha</m>, we denote the class of its sub-classes by <q><m>\mathrm{Cl}\text{‘}\alpha</m>.</q> This is a
+            descriptive function, derived from the relation <q><m>\mathrm{Cl}</m>,</q> defined as follows:
+            <md>
+                <mrow>\mathrm{Cl} = \hat{\kappa}\hat{\alpha}\,\{\kappa = \hat{\beta}\,(\beta \subset \alpha)\} \qquad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            The sub-relations of a given relation are all the relations contained in the
+            given relation, <em>i.e.</em> all relations which imply the given relation for all possible
+            arguments. That is, if <m>P</m> is the given relation, <m>R</m> is a sub-relation of <m>P</m> if
+            <m>R \mathrel{\dot\subset} P</m>. Thus denoting the class of sub-relations of <m>P</m> by <q><m>\mathrm{Rl}\text{‘}P</m>,</q> we are to
+            have
+            <md>
+                <mrow>\mathrm{Rl}\text{‘}P = \hat{R}\,(R \mathrel{\dot\subset} P);</mrow>
+            </md>
+            hence we take as the definition of <q><m>\mathrm{Rl}</m></q> the following:
+            <md>
+                <mrow>\mathrm{Rl} = \hat{\lambda}\hat{P}\,\{\lambda = \hat{R}\,(R \mathrel{\dot\subset} P)\} \qquad \text{Df.}</mrow>
+            </md>
+            Sub-relations have properties analogous to those of sub-classes, but they are
+            of somewhat less importance. It should, however, be observed that when one
+            series is contained in another, <em>i.e.</em> is obtained by selecting some of the terms
+            of the other series without changing their order, then the generating relation
+            of the one series is a sub-relation of the generating relation of the other series.
+            (It is not the case that a sub-relation of the generating relation of a series
+            must generate a contained series, for its field may fall apart into detached
+            portions, or otherwise fail of being serial.)
+        </p>
+        <!-- page 387 (PDF 439) -->
+        <p>
+            We shall also consider in this section (<xref ref="star-62" text="custom">*62</xref>) the relation of membership of
+            a class, <em>i.e.</em> the relation which <m>x</m> has to <m>\alpha</m> when <m>x \in \alpha</m>. This relation bears the
+            same relation to <q><m>x \in \alpha</m></q> as <q><m>I</m></q> bears to <q><m>x = y</m>.</q> Strictly speaking, we ought
+            to introduce a new notation for it, putting (say)
+            <md>
+                <mrow>A = \hat{x}\hat{\alpha}\,(x \in \alpha) \qquad \text{Df.}</mrow>
+            </md>
+            But as <m>\in</m>, unlike <q><m>=</m>,</q> is a letter, and capable of being conveniently used
+            alone, it seems more desirable, from the point of view of avoiding unnecessary
+            duplication of symbols, to put
+            <md>
+                <mrow>\in\, = \hat{x}\hat{\alpha}\,(x \in \alpha) \qquad \text{Df.}</mrow>
+            </md>
+            Strictly speaking, this definition is faulty, since it gives two different meanings
+            to <q><m>\in</m>.</q> But practically this does not matter, since the above definition gives
+            <md>
+                <mrow>\vdash : x \in \alpha \mathpunct{.} \equiv \mathpunct{.} x \in \alpha,</mrow>
+            </md>
+            where the first <m>\in</m> has the meaning just defined, while the second has the old
+            meaning. Thus all that is really required of the above definition, namely to
+            give a meaning to formulae in which <m>\in</m> occurs without referent or relatum, is
+            effected without the danger of any confusion that could lead to errors.
+        </p>
+        <p>
+            The chief importance of <m>\in</m> as a relation arises from the fact that relations
+            contained in <m>\in</m> play a very important part in arithmetic. Take, for example,
+            the problem of selecting one term out of each member of a class of classes:
+            in this case we require a selecting relation <m>R</m> which is such that whenever
+            <m>xR\alpha</m>, <m>x</m> is a member of <m>\alpha</m>, <em>i.e.</em> such that <m>R \mathrel{\dot\subset} \in</m>. (This condition is only part of
+            the definition of a selecting relation; the complete definition is given in <xref ref="star-80" text="custom">*80</xref>.)
+        </p>
+        <p>
+            Three numbers in this section (<xref ref="star-63" text="custom">*63</xref>, <xref ref="star-64" text="custom">*64</xref>, <xref ref="star-65" text="custom">*65</xref>) are devoted to the discussion
+            of <em>relative types</em>. Given a variable <m>x</m>, we often want to define the relative
+            types of other variables, or of ambiguous symbols, occurring in the same context;
+            that is, we wish to express the types of these other symbols in terms of
+            that of <m>x</m>. We use <q><m>t\text{‘}x</m></q> for the type of <m>x</m>, <q><m>t_0\text{‘}\alpha</m></q> for the type in which <m>\alpha</m> is contained.
+            <!-- PDF 439: the letter after "for the type of" is faint and worn (its upper right stroke missing), so that it looks like an "a"; its ball at the lower left and its curled foot are those of the italic x of "t‘x" on the same line, and the sense ("t‘x" for the type of x) agrees. Read as x. -->
+            Then <m>t_0\text{‘}\alpha = \alpha \cup -\alpha</m>, <m>t\text{‘}x = \iota\text{‘}x \cup -\iota\text{‘}x = t_0\text{‘}\iota\text{‘}x</m>, and <m>t\text{‘}\alpha = t_0\text{‘}\mathrm{Cl}\text{‘}\alpha = \mathrm{Cl}\text{‘}t_0\text{‘}\alpha</m>.
+            Also we introduce a notation (<xref ref="star-65" text="custom">*65</xref>) for giving typical definiteness, relatively
+            to <m>x</m>, to typically ambiguous symbols. This notation is very useful in cardinal
+            and ordinal arithmetic, since numbers are typically ambiguous, and the failure
+            to take account of this fact has led to the contradictions concerning the greatest
+            cardinal and the greatest ordinal.
+        </p>
+    </paragraphs>
 </chapter>
