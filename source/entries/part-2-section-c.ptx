@@ -1,7 +1,122 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-2-section-c" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "SECTION C" over "ONE-MANY, MANY-ONE, AND ONE-ONE RELATIONS". -->
     <title>Section C: One-Many, Many-One, and One-One Relations</title>
-    <p>
-        Not yet transcribed (printed pages 418-419).
-    </p>
+    <!-- Notation after transcription/conventions.md and the house style of *70 to *72: membership  -->
+    <!-- \in; inverted commas \text{‘} and \text{“}; \overrightarrow{R}, \overleftarrow{R}; domain    -->
+    <!-- \mathrm{D}, converse domain \convdom; Cnv, sg, gs, Cl, Rl, Cls upright; R_{\in}; dotted p, s -->
+    <!-- as \dot{p}, \dot{s}; converse iota \breve{\iota}; the sign of *70·01 \alpha \rightarrow \beta; -->
+    <!-- similarity \sm.  The entry has eight displays, all unnumbered.                               -->
+
+    <!-- page 418 (PDF 470) -->
+    <!-- Original: unnumbered italic heading "Summary of Section C.", running to the end of the entry -->
+    <paragraphs xml:id="part-2-section-c-summary">
+        <title>Summary of Section C</title>
+        <p>
+            In the present section we have to consider three very important classes of
+            relations, of which the use in arithmetic is constant. A <em>one-many</em> relation is
+            a relation <m>R</m> such that, if <m>y</m> is any member of <m>\convdom\text{‘}R</m>, there is one, and only one,
+            term <m>x</m> which has the relation <m>R</m> to <m>y</m>, <em>i.e.</em> <m>\overrightarrow{R}\text{‘}y \in 1</m>. Thus the relation of father
+            to son is one-many, because every son has one father and no more. The
+            relation of husband to wife is one-many except in countries which practise
+            polyandry. (It is one-many in monogamous as well as in polygamous countries,
+            because, according to the definition, nothing is fixed as to the number of relata
+            for a given referent, and there <em>may</em> be only one relatum for each given referent
+            without the relation ceasing to be one-many according to the definition.) The
+            relation in algebra of <m>x^2</m> to <m>x</m> is one-many, but that of <m>x</m> to <m>x^2</m> is not, because
+            there are two different values of <m>x</m> that give the same value of <m>x^2</m>.
+        </p>
+        <p>
+            When a relation <m>R</m> is one-many, <m>R\text{‘}y</m> exists whenever <m>y \in \convdom\text{‘}R</m>, and vice
+            versa; <em>i.e.</em> we have
+            <md>
+                <mrow>R \in \text{one-many} \mathpunct{.} \equiv : y \in \convdom\text{‘}R \mathpunct{.} \supset_y \mathpunct{.} E! R\text{‘}y.</mrow>
+            </md>
+        </p>
+        <p>
+            Thus relations which give descriptive functions that are existent whenever
+            their arguments belong to the converse domains of the relations in question
+            are one-many relations. Hence <m>\mathrm{Cnv}</m>, <m>\mathrm{D}</m>, <m>\convdom</m>, <m>C</m>, <m>\overrightarrow{R}</m>, <m>\overleftarrow{R}</m>, <m>\mathrm{sg}</m>, <m>\mathrm{gs}</m>, <m>R_{\in}</m>, <m>p</m>, <m>s</m>, <m>\dot{p}</m>, <m>\dot{s}</m>, <m>I</m>, <m>\iota</m>, <m>\breve{\iota}</m>,
+            <m>\mathrm{Cl}</m>, <m>\mathrm{Rl}</m> are all of them one-many relations.
+        </p>
+        <p>
+            When <m>R</m> is a one-many relation, <m>R\text{‘}y</m> is a one-valued function; conversely,
+            every one-valued function is derivable from a one-many relation. A <em>many</em>-valued
+            function of <m>y</m> is a member of <m>\overrightarrow{R}\text{‘}y</m>, where <m>\overrightarrow{R}\text{‘}y</m> is not a unit class, and
+            any one of its members is regarded as a value of the function for the argument
+            <m>y</m>; but a <em>one</em>-valued function of <m>y</m> is the single term <m>R\text{‘}y</m> which is
+            obtained when <m>R</m> is one-many. Thus for example the sine would, in our
+            notation, appear as a relation, <em>i.e.</em> we should put
+            <md>
+                <mrow>\sin = \hat{x}\hat{y} \{x = y - y^3/3! + y^5/5! - \ldots\} \qquad \text{Df},</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>\sin\text{‘}y = y - y^3/3! + y^5/5! - \ldots,</mrow>
+            </md>
+            so that <q><m>\sin\text{‘}y</m></q> has the usual meaning of <m>\sin y</m>. Then instead of <m>\sin^{-1} x</m>, we
+            should have <m>\overleftarrow{\sin}\text{‘}x</m>, which would be the class of values of <m>\sin^{-1} x</m>; and instead
+            of <q><m>y = \sin^{-1} x</m>,</q> which is a misleading notation because <m>y = \sin^{-1} x</m> and
+            <m>z = \sin^{-1} x</m> do not imply <m>y = z</m>, we should have <m>y \in \overleftarrow{\sin}\text{‘}x</m>. Similar remarks
+            would apply to any of the other functions that occur in analysis.
+            <!-- PDF 470, last line: a speck over the second c of "occur" (read "octur" by the OCR); the word is "occur". -->
+        </p>
+        <!-- page 419 (PDF 471) -->
+        <p>
+            A relation <m>R</m> is called <em>many-one</em> when, if <m>x</m> is any member of <m>\mathrm{D}\text{‘}R</m>, there
+            is one, and only one, term <m>y</m> to which <m>x</m> has the relation <m>R</m>, <em>i.e.</em> <m>\overleftarrow{R}\text{‘}x \in 1</m>. Thus
+            many-one relations are the converses of one-many relations. When a relation
+            <m>R</m> is many-one, <m>\breve{R}\text{‘}x</m> exists whenever <m>x \in \mathrm{D}\text{‘}R</m>.
+        </p>
+        <p>
+            A relation is called <em>one-one</em> when it is both one-many and many-one, or,
+            what comes to the same, when both it and its converse are one-many. Of the
+            one-many relations above enumerated, <m>\mathrm{Cnv}</m>, <m>\mathrm{sg}</m>, <m>\mathrm{gs}</m>, <m>I</m>, <m>\iota</m>, <m>\breve{\iota}</m>, <m>\mathrm{Cl}</m>, <m>\mathrm{Rl}</m> are one-one.
+        </p>
+        <p>
+            Two classes <m>\alpha</m>, <m>\beta</m> are said to be <em>similar</em> when there is a one-one relation <m>R</m>
+            such that <m>\mathrm{D}\text{‘}R = \alpha \mathpunct{.} \convdom\text{‘}R = \beta</m>, <em>i.e.</em> when their terms can be connected one to
+            one, so that no term of either is omitted or repeated. We write <q><m>\alpha \sm \beta</m></q> for
+            <q><m>\alpha</m> is similar to <m>\beta</m>.</q> When two classes are similar, the cardinal numbers of
+            their terms are the same; it is this fact chiefly that makes one-one relations
+            of fundamental importance in cardinal arithmetic.
+        </p>
+        <p>
+            According to the above, a relation is one-many when
+            <md>
+                <mrow>y \in \convdom\text{‘}R \mathpunct{.} \supset_y \mathpunct{.} \overrightarrow{R}\text{‘}y \in 1,</mrow>
+            </md>
+            <em>i.e.</em> when
+            <md>
+                <mrow>\overrightarrow{R}\text{“}\convdom\text{‘}R \subset 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Similarly a relation is many-one when
+            <md>
+                <mrow>\overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset 1,</mrow>
+            </md>
+            and a relation is one-one when both conditions are fulfilled. The classes
+            <m>\overrightarrow{R}\text{“}\convdom\text{‘}R</m>, <m>\overleftarrow{R}\text{“}\mathrm{D}\text{‘}R</m>, which appear here, are often important; some of their
+            properties have already been given in <xref ref="star-37-prop-37-77" text="custom">*37·77</xref><xref ref="star-37-prop-37-771" text="custom">·771</xref><xref ref="star-37-prop-37-772" text="custom">·772</xref><xref ref="star-37-prop-37-773" text="custom">·773</xref> and in <xref ref="star-53-prop-53-61" text="custom">*53·61</xref> to
+            <xref ref="star-53-prop-53-641" text="custom">*53·641</xref>.
+        </p>
+        <p>
+            It is convenient to regard one-many, many-one and one-one relations as
+            particular cases of relations which, for some given <m>\alpha</m> and <m>\beta</m>, have
+            <md>
+                <mrow>\overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta.</mrow>
+            </md>
+            We put
+            <!-- The definition stated again, with its number, as *70·01. -->
+            <md>
+                <mrow>\alpha \rightarrow \beta = \hat{R} \{\overrightarrow{R}\text{“}\convdom\text{‘}R \subset \alpha \mathpunct{.} \overleftarrow{R}\text{“}\mathrm{D}\text{‘}R \subset \beta\} \qquad \text{Df}.</mrow>
+            </md>
+            Hence, without a new definition, <q><m>1 \rightarrow 1</m></q> becomes the class of one-one
+            relations; also, as will be shown, <q><m>1 \rightarrow \mathrm{Cls}</m></q> becomes the class of one-many
+            relations, and <q><m>\mathrm{Cls} \rightarrow 1</m></q> becomes the class of many-one relations. Although
+            it is chiefly these three special values of <m>\alpha \rightarrow \beta</m> that are important, we shall
+            begin by a general study of classes of relations of the form <m>\alpha \rightarrow \beta</m>.
+        </p>
+    </paragraphs>
 </chapter>
