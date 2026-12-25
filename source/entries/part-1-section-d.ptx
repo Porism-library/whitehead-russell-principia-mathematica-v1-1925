@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-1-section-d" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- Original heading, in two lines of capitals: "SECTION D" / "LOGIC OF RELATIONS" -->
     <title>Section D: Logic of Relations</title>
+    <!-- page 231 (PDF 283) -->
     <p>
-        Not yet transcribed (printed pages 231).
+        In the present section we shall be concerned with such of the general
+        properties of relations as have no analogues in the theory of classes. The
+        notations introduced in this section will be used constantly throughout the
+        rest of the work, and the ideas expressed in the definitions will be found to
+        be of fundamental importance.
     </p>
 </chapter>
