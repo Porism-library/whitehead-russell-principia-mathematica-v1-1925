@@ -1,7 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-1-section-a" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading on two lines: "SECTION A" and, below it in smaller capitals, "THE THEORY OF DEDUCTION". -->
     <title>Section A: The Theory of Deduction</title>
+    <!-- page 90 (PDF 142); the folio is not printed on this opening page of the section -->
     <p>
-        Not yet transcribed (printed pages 90).
+        The purpose of the present section is to set forth the first stage of the
+        deduction of pure mathematics from its logical foundations. This first stage
+        is necessarily concerned with deduction itself, <em>i.e.</em> with the principles by which
+        conclusions are inferred from premisses. If it is our purpose to make all our
+        assumptions explicit, and to effect the deduction of all our other propositions
+        from these assumptions, it is obvious that the first assumptions we need are
+        those that are required to make deduction possible. Symbolic logic is often
+        regarded as consisting of two coordinate parts, the theory of classes and the
+        theory of propositions. But from our point of view these two parts are not
+        coordinate; for in the theory of classes we deduce one proposition from another
+        by means of principles belonging to the theory of propositions, whereas in the
+        theory of propositions we nowhere require the theory of classes. Hence, in a
+        deductive system, the theory of propositions necessarily precedes the theory
+        of classes.
+    </p>
+    <p>
+        But the subject to be treated in what follows is not quite properly described
+        as the theory of <em>propositions</em>. It is in fact the theory of how one proposition
+        can be inferred from another. Now in order that one proposition may be
+        inferred from another, it is necessary that the two should have that relation
+        which makes the one a consequence of the other. When a proposition <m>q</m> is a
+        consequence of a proposition <m>p</m>, we say that <m>p</m> <em>implies</em> <m>q</m>. Thus deduction
+        depends upon the relation of <em>implication</em>, and every deductive system must
+        contain among its premisses as many of the properties of implication as are
+        necessary to legitimate the ordinary procedure of deduction. In the present
+        section, certain propositions will be stated as premisses, and it will be shown
+        that they are sufficient for all common forms of inference. It will not be shown
+        that they are all <em>necessary</em>, and it is possible that the number of them might
+        be diminished. All that is affirmed concerning the premisses is (1) that they
+        are true, (2) that they are sufficient for the theory of deduction, (3) that we
+        do not know how to diminish their number. But with regard to (2), there
+        must always be some element of doubt, since it is hard to be sure that one
+        never uses some principle unconsciously. The habit of being rigidly guided
+        by formal symbolic rules is a safeguard against unconscious assumptions; but
+        even this safeguard is not always adequate.
     </p>
 </chapter>
