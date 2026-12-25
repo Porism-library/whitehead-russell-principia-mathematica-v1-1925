@@ -1,7 +1,258 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-2-section-d" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading on two lines: "SECTION D" and, below it, "SELECTIONS". -->
     <title>Section D: Selections</title>
-    <p>
-        Not yet transcribed (printed pages 478-482).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *80 and *84: the class  -->
+    <!-- of selections P_\Delta, \in_\Delta (the subscript is a small triangle); membership \in; the  -->
+    <!-- inverted commas \text{‘}, \text{“}; \overrightarrow{P} and \overleftarrow{\convdom} for the   -->
+    <!-- arrows over letters; domain \mathrm{D}, converse domain \convdom, field C; the dotted signs   -->
+    <!-- for relations \mathrel{\dot\subset}, \mathbin{\dot\cup}; limited converse domain              -->
+    <!-- P \upharpoonright \kappa; the ordinal couple x \downarrow \alpha; 1 \rightarrow \mathrm{Cls};  -->
+    <!-- Cls, Rl, Cl, ex, excl upright; \sm for similarity; \neq for the old not-equal sign (= with a  -->
+    <!-- vertical stroke).                                                                             -->
+
+    <!-- page 478 (PDF 530); the folio is not printed on this opening page of the section -->
+    <!-- Original: unnumbered italic heading "Summary of Section D.", running to the end of page 482 -->
+    <paragraphs xml:id="part-2-section-d-summary">
+        <title>Summary of Section D</title>
+        <p>
+            The subject to be considered in this section is important chiefly in
+            connection with multiplication, both cardinal and ordinal. In order to get
+            a definition of multiplication which is not confined to the case where the
+            number of factors is finite, we have to seek a construction by which, from
+            a given class of classes, <m>\kappa</m> say, we construct another class which, when <m>\kappa</m> is
+            finite, has that number of terms which, in the usual elementary sense, is
+            the product of the numbers of terms in the various classes which are members
+            of <m>\kappa</m>, and which, whether <m>\kappa</m> is finite or not, obeys as many as possible of the
+            formal laws of multiplication. The usual elementary sense of multiplication
+            is derived from addition; that is to say, <m>\mu \times \nu</m> is to be the number of terms
+            in <m>s\text{‘}\kappa</m>, where <m>\kappa</m> is a class of <m>\mu</m> mutually exclusive classes each having <m>\nu</m> members,
+            or vice versa. This sense can be extended to any finite number of factors,
+            but not to an infinite number of factors; hence for a number of factors which
+            may be infinite we require a different definition, and this is derived from the
+            theory of <em>selections</em>.
+        </p>
+        <p>
+            Selections are of two kinds, selections from classes of classes, and selections
+            from relations. The latter is the more general notion, from which the former
+            is derived. But as the former is an easier notion, we will begin by explaining
+            selections from classes of classes.
+        </p>
+        <p>
+            Given a class of classes <m>\kappa</m>, a class <m>\mu</m> is called a <em>selected class</em> of <m>\kappa</m> when
+            <m>\mu</m> is formed by choosing one term out of each member of <m>\kappa</m>. For example, if
+            <m>\kappa</m> consists of two members, <m>\alpha</m> and <m>\beta</m>, and if <m>x \in \alpha</m> and <m>y \in \beta</m>, then <m>\iota\text{‘}x \cup \iota\text{‘}y</m> is
+            a selected class of <m>\kappa</m>. If every constituency elects a local man, Parliament
+            is a selected class of the constituencies. If <m>\kappa</m> is a class of mutually exclusive
+            classes, <em>i.e.</em> a class no two of whose members have any member in common,
+            then a selected class consists of only one term from each member of <m>\kappa</m>; <em>i.e.</em> <m>\mu</m>
+            is a selected class if
+            <md>
+                <mrow>\mu \subset s\text{‘}\kappa : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1.</mrow>
+            </md>
+            But if <m>\kappa</m> is not a class of mutually exclusive classes, this does not hold
+            necessarily; for a term <m>x</m> which is a member of both <m>\alpha</m> and <m>\beta</m> (where <m>\alpha, \beta \in \kappa</m>)
+            may be chosen as the representative of <m>\alpha</m>, while some other term may be
+            chosen as the representative of <m>\beta</m>, so that two members of <m>\beta</m> may belong
+            to the selected class. Again, if <m>\kappa</m> is a class of mutually exclusive classes, the
+            relation of the representative to its class must be one-one, because, since no
+            term belongs to two classes which are members of <m>\kappa</m>, no term can be the
+            <!-- page 479 (PDF 531) -->
+            representative of two classes. But when <m>\kappa</m> is not a class of mutually exclusive
+            classes, a term which belongs to two classes <m>\alpha</m> and <m>\beta</m> may be chosen as the
+            representative of both. Thus the relation of the representative to its class
+            may be only one-many, not one-one.
+        </p>
+        <p>
+            The relation of the representative to its class may be called a <em>selective
+            relation</em>. A selective relation of <m>\kappa</m> is one which selects, from every class
+            <m>\alpha</m> which is a member of <m>\kappa</m>, a certain member <m>x</m> as the <em>representative</em> of <m>\alpha</m>;
+            that is, we have, if <m>R</m> is the selective relation,
+            <md>
+                <mrow>\alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} R\text{‘}\alpha \in \alpha : \convdom\text{‘}R = \kappa.</mrow>
+            </md>
+            This condition is equivalent to
+            <md>
+                <mrow>R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R \mathrel{\dot\subset} \in \mathpunct{.} \convdom\text{‘}R = \kappa.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>R</m> is a selective relation, <m>\mathrm{D}\text{‘}R</m> is a selected class; and if <m>\mu</m> is a selected
+            class, there is a selective relation <m>R</m> such that <m>\mu = \mathrm{D}\text{‘}R</m>. Thus the study of
+            selections from classes of classes is wholly contained in the study of selective
+            relations.
+        </p>
+        <p>
+            The class of selective relations from a class <m>\kappa</m> is called <m>\in_\Delta\text{‘}\kappa</m>. Thus
+            <md>
+                <mrow>R \in {\in_\Delta}\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R \mathrel{\dot\subset} \in \mathpunct{.} \convdom\text{‘}R = \kappa,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\in_\Delta\text{‘}\kappa = (1 \rightarrow \mathrm{Cls}) \cap \mathrm{Rl}\text{‘}\in \cap \overleftarrow{\convdom}\text{‘}\kappa.</mrow>
+            </md>
+            Then <m>\mathrm{D}\text{“}{\in_\Delta}\text{‘}\kappa</m> is the class of selected classes.
+        </p>
+        <p>
+            It will be seen that, if <m>\alpha \in \kappa</m>, <m>R\text{‘}\alpha</m> may be any member of <m>\alpha</m>, and we get
+            a different <m>R</m> for each different member of <m>\alpha</m>. Thus if we keep the representatives
+            of all the other members of <m>\kappa</m> unchanged, the number of selective
+            relations to be obtained by varying the representative of <m>\alpha</m> is the number of
+            members of <m>\alpha</m>. Hence the number of selective relations altogether may
+            be fitly defined as the product of the numbers of terms possessed by the
+            various members of <m>\kappa</m>. In case <m>\kappa</m> is finite, this agrees with the usual definition
+            of multiplication; and whether <m>\kappa</m> is finite or infinite, the product so defined
+            obeys all the formal laws of multiplication.
+        </p>
+        <p>
+            To illustrate the notion of selective relations, let us take a very simple
+            case, the case where <m>\kappa</m> consists of two classes <m>\alpha</m> and <m>\beta</m>, each of which has two
+            members. Let <m>x</m> and <m>y</m> be the members of <m>\alpha</m>, <m>z</m> and <m>w</m> the members of <m>\beta</m>. We
+            assume <m>\alpha \neq \beta</m>, <m>x \neq y</m>, <m>z \neq w</m>. Then the selective relations of <m>\kappa</m> are the following:
+            <md>
+                <mrow>x \downarrow \alpha \mathbin{\dot\cup} z \downarrow \beta,</mrow>
+                <mrow>x \downarrow \alpha \mathbin{\dot\cup} w \downarrow \beta,</mrow>
+                <mrow>y \downarrow \alpha \mathbin{\dot\cup} z \downarrow \beta,</mrow>
+                <mrow>y \downarrow \alpha \mathbin{\dot\cup} w \downarrow \beta.</mrow>
+            </md>
+            Thus they are four in number, <em>i.e.</em> the number of members of <m>\in_\Delta\text{‘}\kappa</m> is the
+            product of the number of members of <m>\alpha</m> and the number of members of <m>\beta</m>.
+            A similar process would show that our definition of the product agrees with
+            the usual definition in any case in which all the numbers concerned are finite.
+        </p>
+        <!-- page 480 (PDF 532) -->
+        <p>
+            Selections from <em>relations</em> are an obvious generalization of selections from
+            classes of classes. We had above
+            <md>
+                <mrow>\in_\Delta\text{‘}\kappa = (1 \rightarrow \mathrm{Cls}) \cap \mathrm{Rl}\text{‘}\in \cap \overleftarrow{\convdom}\text{‘}\kappa.</mrow>
+            </md>
+            We put, generally,
+            <md>
+                <mrow>P_\Delta\text{‘}\kappa = (1 \rightarrow \mathrm{Cls}) \cap \mathrm{Rl}\text{‘}P \cap \overleftarrow{\convdom}\text{‘}\kappa,</mrow>
+            </md>
+            which we derive from the definition
+            <md>
+                <mrow>P_\Delta = \hat{\lambda} \hat{\kappa} \{\lambda = (1 \rightarrow \mathrm{Cls}) \cap \mathrm{Rl}\text{‘}P \cap \overleftarrow{\convdom}\text{‘}\kappa\} \qquad \text{Df.}</mrow>
+            </md>
+            This is the fundamental definition in the subject of selections. We have, in
+            virtue of this definition,
+            <md>
+                <mrow>\vdash : R \in P_\Delta\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R \mathrel{\dot\subset} P \mathpunct{.} \convdom\text{‘}R = \kappa.</mrow>
+            </md>
+            When <m>\kappa = \convdom\text{‘}P</m>, we may call <m>P_\Delta\text{‘}\kappa</m> the class of selections from <m>P</m>. Thus
+            generally, <m>P_\Delta\text{‘}\kappa</m> is the class of selections from <m>P \upharpoonright \kappa</m> provided <m>\kappa \subset \convdom\text{‘}P</m>; and if
+            this condition is not fulfilled, <m>P_\Delta\text{‘}\kappa = \Lambda</m>. We may call the class <m>P_\Delta\text{‘}\kappa</m> the
+            class of <q><m>P</m>-selections from <m>\kappa</m>.</q> The class of <q><m>\in</m>-selections from <m>\kappa</m></q> will be
+            what we previously called the class of <q>selective relations of <m>\kappa</m>.</q>
+        </p>
+        <p>
+            It will be observed that we have
+            <md>
+                <mrow>R \in P_\Delta\text{‘}\kappa \mathpunct{.} y \in \kappa \mathpunct{.} \supset \mathpunct{.} R\text{‘}y \in \overrightarrow{P}\text{‘}y.</mrow>
+            </md>
+            Thus if <m>\overrightarrow{P}\text{“}\kappa</m> is a class of mutually exclusive classes, <m>\mathrm{D}\text{‘}R</m> selects one from
+            each of these classes, and is therefore a selective class of <m>\overrightarrow{P}\text{“}\kappa</m>; hence in this
+            case
+            <md>
+                <mrow>\mathrm{D}\text{“}P_\Delta\text{‘}\kappa = \mathrm{D}\text{“}{\in_\Delta}\text{‘}\overrightarrow{P}\text{“}\kappa.</mrow>
+            </md>
+        </p>
+        <p>
+            In Cardinal Arithmetic, <m>\in_\Delta\text{‘}\kappa</m> is the important notion, and the more general
+            notion <m>P_\Delta\text{‘}\kappa</m> is seldom required. In Ordinal Arithmetic, <m>F_\Delta\text{‘}\kappa</m> is the important
+            notion. It will be seen that
+            <md>
+                <mrow>R \in F_\Delta\text{‘}\kappa \mathpunct{.} \equiv \mathpunct{.} R \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} R \mathrel{\dot\subset} F \mathpunct{.} \convdom\text{‘}R = \kappa.</mrow>
+            </md>
+            Thus <m>F_\Delta\text{‘}\kappa</m> is only significant when <m>\kappa</m> is a class of relations; in this case we
+            have
+            <md>
+                <mrow>R \in F_\Delta\text{‘}\kappa \mathpunct{.} Q \in \kappa \mathpunct{.} \supset \mathpunct{.} R\text{‘}Q \in C\text{‘}Q.</mrow>
+            </md>
+            Thus <m>R</m> chooses a representative member of the field of every member of <m>\kappa</m>.
+            The most important case is when <m>\kappa</m> is of the form <m>C\text{‘}P</m>, where <m>P</m> is a serial
+            relation whose field consists of serial relations. Then <m>F_\Delta\text{‘}C\text{‘}P</m> becomes the
+            field of a relation which may be defined as the ordinal product of the relations
+            composing <m>C\text{‘}P</m>; in this way we get an infinite ordinal product analogous to
+            the infinite cardinal product. This will be explained at a later stage (*172<!-- XREF: *172, Volume II, not in this book -->).
+        </p>
+        <p>
+            Although it is chiefly <m>\in_\Delta\text{‘}\kappa</m> and <m>F_\Delta\text{‘}\kappa</m> that will be required in the sequel,
+            we shall treat <m>P_\Delta\text{‘}\kappa</m> generally, because this introduces little extra complication,
+            and most of the theorems which hold for <m>\in_\Delta\text{‘}\kappa</m> or <m>F_\Delta\text{‘}\kappa</m> have exact analogues
+            for <m>P_\Delta\text{‘}\kappa</m>.
+        </p>
+        <!-- page 481 (PDF 533) -->
+        <p>
+            <m>P_\Delta\text{‘}\kappa</m>, as above defined, is the class of one-many relations contained in <m>P</m>
+            and having <m>\kappa</m> for their converse domain. We know of no proof that there
+            always are such relations when <m>\kappa \subset \convdom\text{‘}P</m>. In fact, the proposition
+            <md>
+                <mrow>\kappa \subset \convdom\text{‘}P \mathpunct{.} \supset_{P, \kappa} \mathpunct{.} \exists ! P_\Delta\text{‘}\kappa</mrow>
+            </md>
+            is equivalent to the <q>multiplicative axiom,</q> <em>i.e.</em> to the axiom that, given any
+            class of mutually exclusive classes, none of which is null, there is at least one
+            class formed of one member from each of these classes. (This equivalence is
+            proved in <xref ref="star-88-prop-88-36" text="custom">*88·36</xref>, below.) It is also equivalent to Zermelo's axiom<fn>See his <q>Beweis, dass jede Menge wohlgeordnet werden kann,</q> <pubtitle>Math. Annalen</pubtitle>, Vol. LIX. pp. 514<ndash/>516.</fn>, which is
+            <md>
+                <mrow>(\alpha) \mathpunct{.} \exists ! {\in_\Delta}\text{‘}\mathrm{Cl}\,\mathrm{ex}\text{‘}\alpha;</mrow>
+            </md>
+            hence also it is equivalent to the proposition that every class can be well-ordered.
+            In the absence of evidence as to the truth or falsehood of these
+            various propositions, we shall not assume their truth, but shall explicitly
+            introduce them as hypotheses wherever they are relevant.
+        </p>
+        <p>
+            In the present section, we shall begin (<xref ref="star-80" text="custom">*80</xref>) by considering such properties
+            of <m>P_\Delta\text{‘}\kappa</m> as do not depend upon any hypothesis as to <m>P</m>. We shall then
+            (<xref ref="star-81" text="custom">*81</xref>) proceed to consider such further properties of <m>P_\Delta\text{‘}\kappa</m> as result from the
+            hypothesis <m>P \upharpoonright \kappa \in \mathrm{Cls} \rightarrow 1</m>. This hypothesis is important, because it is verified
+            in many of the applications we wish to make, and because it leads to important
+            properties of <m>P_\Delta\text{‘}\kappa</m> which are not true in general when <m>P</m> is not subject to
+            any hypothesis. These special properties are mostly due to the fact that
+            when <m>P \upharpoonright \kappa</m> is a many-one relation, <m>P_\Delta\text{‘}\kappa</m> consists of one-one relations (not merely
+            of one-many relations, as it does in the general case). This is proved in <xref ref="star-81-prop-81-1" text="custom">*81·1</xref>.
+            We then (<xref ref="star-82" text="custom">*82</xref>) proceed to consider the case of relative products, <em>i.e.</em> <m>(P | Q)_\Delta\text{‘}\lambda</m>.
+            It will appear that, with a suitable hypothesis, <m>(P | Q)_\Delta\text{‘}\lambda = {|}\, Q\text{“}P_\Delta\text{‘}Q\text{“}\lambda</m> and
+            <m>\mathrm{D}\text{“}(P | Q)_\Delta\text{‘}\lambda = \mathrm{D}\text{“}P_\Delta\text{‘}Q\text{“}\lambda</m>. In the following number (<xref ref="star-83" text="custom">*83</xref>) we apply the
+            results of <xref ref="star-80" text="custom">*80</xref> to the particular case where <m>P</m> is replaced by <m>\in</m>, which is the
+            important case for cardinal arithmetic. In <xref ref="star-84" text="custom">*84</xref> we apply the propositions of
+            <xref ref="star-81" text="custom">*81</xref> to the case where <m>P</m> is replaced by <m>\in</m>, and where, therefore, we have the
+            hypothesis <m>\in \upharpoonright \kappa \in \mathrm{Cls} \rightarrow 1</m>. This hypothesis is equivalent to the hypothesis
+            that no two members of <m>\kappa</m> have any members in common, <em>i.e.</em> that
+            <md>
+                <mrow>\alpha, \beta \in \kappa \mathpunct{.} \alpha \neq \beta \mathpunct{.} \supset_{\alpha, \beta} \mathpunct{.} \alpha \cap \beta = \Lambda.</mrow>
+            </md>
+            When <m>\kappa</m> fulfils this hypothesis, it is a class of mutually exclusive classes.
+            For classes of mutually exclusive classes we adopt the notation <q><m>\mathrm{Cls}^2\,\mathrm{excl}</m>.</q>
+            It is shown in <xref ref="star-84-prop-84-14" text="custom">*84·14</xref> that a <m>\mathrm{Cls}^2\,\mathrm{excl}</m> is one for which we have <m>\in \upharpoonright \kappa \in \mathrm{Cls} \rightarrow 1</m>.
+            When <m>\kappa</m> is a <m>\mathrm{Cls}^2\,\mathrm{excl}</m>, <m>\mathrm{D} \upharpoonright P_\Delta\text{‘}\kappa</m> is a one-one relation, and <m>\mathrm{D}\text{“}{\in_\Delta}\text{‘}\kappa \sm {\in_\Delta}\text{‘}\kappa</m>.
+            Also in this case <m>\mathrm{D}\text{“}{\in_\Delta}\text{‘}\kappa</m> consists of all classes formed of one member from
+            each member of <m>\kappa</m>, <em>i.e.</em> all classes <m>\mu</m> such that
+            <md>
+                <mrow>\mu \subset s\text{‘}\kappa : \alpha \in \kappa \mathpunct{.} \supset_\alpha \mathpunct{.} \mu \cap \alpha \in 1.</mrow>
+            </md>
+        </p>
+        <!-- page 482 (PDF 534) -->
+        <p>
+            In <xref ref="star-85" text="custom">*85</xref>, we prove various important propositions, of which the chief is a form
+            of the associative law<fn>Cf. notes to *42·1·11<!-- XREF: star-42, *42·1 and *42·11, the notes to them (page printed "*42·1·11") -->.</fn>, namely
+            <md>
+                <mrow>\vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathpunct{.} \supset \mathpunct{.} {\in_\Delta}\text{‘}s\text{‘}\kappa \sm {\in_\Delta}\text{‘}{\in_\Delta}\text{“}\kappa.</mrow>
+            </md>
+            Finally, in <xref ref="star-88" text="custom">*88</xref>, we consider the question of the existence of selections. This
+            cannot in general be proved when <m>\kappa</m> is an infinite class. The assumption that
+            <m>\in_\Delta\text{‘}\kappa</m> is never null unless one member of <m>\kappa</m> is null is equivalent to various other
+            assumptions, for example to the assumption that every class can be well-ordered.
+            One of these equivalent assumptions is called the <q>multiplicative
+            axiom.</q> This axiom is equivalent to the assumption that an arithmetical
+            product cannot be zero unless one of its factors is zero, and is regarded by
+            some mathematicians as a self-evident truth. This can be proved when the
+            number of factors is finite, <em>i.e.</em> when <m>\kappa</m> is a finite class, but not when the
+            number of factors is infinite. We have not assumed its truth in the general
+            case where it cannot be proved, but have included it in the hypotheses of all
+            propositions which depend upon it.
+        </p>
+    </paragraphs>
 </chapter>
