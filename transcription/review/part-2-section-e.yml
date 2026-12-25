@@ -1,0 +1,10 @@
+entry: part-2-section-e
+decisions:
+  - pdf_page: 595
+    where: "Second paragraph, the display after \"because the dots in\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page prints the display between double quotation marks, and the file has them. A quotation mark inside a display has to be text in the math; PreTeXt's <q> cannot stand inside <mrow>. \\text{“}...\\text{”} prints the right marks, and the closing ” shows they are quotation marks, not the R“β operator."
+summary: "The single finding (how the quotation marks around one display are marked up) is rejected: the marks are on the page and in the file, and PreTeXt cannot set them with <q> inside a display. The entry is unchanged."
