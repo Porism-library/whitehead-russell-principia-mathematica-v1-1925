@@ -1,7 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-1-section-e" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "SECTION E" over "PRODUCTS AND SUMS OF CLASSES". -->
     <title>Section E: Products and Sums of Classes</title>
-    <p>
-        Not yet transcribed (printed pages 302-303).
-    </p>
+    <!-- Notation after transcription/conventions.md: membership \in, inverted commas \text{‘} and -->
+    <!-- \text{“}, dotted relation signs \dot\cap, \dot\cup, \dot{p}, \dot{s}, dot groups           -->
+    <!-- \mathpunct{.} and :.  The entry has eight displays, all unnumbered.                        -->
+
+    <!-- page 302 (PDF 354) -->
+    <!-- Original: unnumbered italic run-in heading "Summary of Section E.", running to the end of the entry -->
+    <paragraphs xml:id="part-1-section-e-summary">
+        <title>Summary of Section E</title>
+        <p>
+            In the present section, we make an extension of <m>\alpha \cap \beta</m>, <m>\alpha \cup \beta</m>, <m>R \dot\cap S</m>, <m>R \dot\cup S</m>.
+            Given a class of classes, say <m>\kappa</m>, the <em>product</em> of <m>\kappa</m> (which is denoted by <m>p\text{‘}\kappa</m>) is
+            the common part of all the members of <m>\kappa</m>, <em>i.e.</em> the class consisting of those
+            terms which belong to every member of <m>\kappa</m>.  The definition is
+            <md>
+                <mrow>p\text{‘}\kappa = \hat{x} (\alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} x \in \alpha) \qquad \text{Df.}</mrow>
+            </md>
+            If <m>\kappa</m> has only two members, <m>\alpha</m> and <m>\beta</m> say, <m>p\text{‘}\kappa = \alpha \cap \beta</m>.  If <m>\kappa</m> has three members,
+            <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, then <m>p\text{‘}\kappa = \alpha \cap \beta \cap \gamma</m>; and so on.  But this process can only be continued
+            to a finite number of terms, whereas the definition of <m>p\text{‘}\kappa</m> does not require
+            that <m>\kappa</m> should be finite.  This notion is chiefly important in connection with
+            the lower limits of series.  For example, let <m>\lambda</m> be the class of rational numbers
+            whose square is greater than 2, and let <q><m>xMy</m></q> mean <q><m>x \lt y</m>, where <m>x</m> and <m>y</m>
+            are rationals.</q>  Then if <m>x \in \lambda</m>, <m>\overrightarrow{M}\text{‘}x</m> will be the class of rationals less than <m>x</m>.
+            Thus <m>\overrightarrow{M}\text{“}\lambda</m> will be the class of such classes as <m>\overrightarrow{M}\text{‘}x</m>, where <m>x \in \lambda</m>.  Thus the
+            product of <m>\overrightarrow{M}\text{“}\lambda</m>, which we call <m>p\text{‘}\overrightarrow{M}\text{“}\lambda</m>, will be the class of rationals which
+            are less than every member of <m>\lambda</m>, <em>i.e.</em> the class of rationals whose squares are
+            less than 2.  Each member of <m>\overrightarrow{M}\text{“}\lambda</m> is a segment of the series of rationals, and
+            <m>p\text{‘}\overrightarrow{M}\text{“}\lambda</m> is the lower limit of these segments.  It is thus that we prove the
+            existence of lower limits of series of segments.
+        </p>
+        <p>
+            Similarly the <em>sum</em> of a class of classes <m>\kappa</m> is defined as the class consisting
+            of all terms belonging to <em>some</em> member of <m>\kappa</m>; <em>i.e.</em>
+            <md>
+                <mrow>s\text{‘}\kappa = \hat{x} \{(\exists \alpha) \mathpunct{.} \alpha \in \kappa \mathpunct{.} x \in \alpha\} \qquad \text{Df,}</mrow>
+            </md>
+            <em>i.e.</em> <m>x</m> belongs to the sum of <m>\kappa</m> if <m>x</m> belongs to some <m>\kappa</m>.  This notion plays the
+            same part for upper limits of series of segments as <m>p\text{‘}\kappa</m> plays for lower limits.
+            It has, however, many more other uses than <m>p\text{‘}\kappa</m>, and is altogether a more important
+            conception.  Thus in cardinal arithmetic, if no two members of <m>\kappa</m> have
+            any term in common, the arithmetical sum of the numbers of members possessed
+            by the various members of <m>\kappa</m> is the number of members possessed by <m>s\text{‘}\kappa</m>.
+        </p>
+        <p>
+            The product of a class of relations (<m>\lambda</m> say) is the relation which holds
+            between <m>x</m> and <m>y</m> when <m>x</m> and <m>y</m> have every relation of the class <m>\lambda</m>.  The
+            definition is
+            <md>
+                <mrow>\dot{p}\text{‘}\lambda = \hat{x}\hat{y} (R \in \lambda \mathpunct{.} \supset_{R} \mathpunct{.} xRy) \qquad \text{Df.}</mrow>
+            </md>
+            The properties of <m>\dot{p}\text{‘}\lambda</m> are analogous to those of <m>p\text{‘}\kappa</m>, but its uses are fewer.
+        </p>
+        <!-- page 303 (PDF 355) -->
+        <p>
+            The sum of a class of relations (<m>\lambda</m> say) is the relation which holds between
+            <m>x</m> and <m>y</m> whenever there is a relation of the class <m>\lambda</m> which holds between <m>x</m>
+            and <m>y</m>.  The definition is
+            <md>
+                <mrow>\dot{s}\text{‘}\lambda = \hat{x}\hat{y} \{(\exists R) \mathpunct{.} R \in \lambda \mathpunct{.} xRy\} \qquad \text{Df.}</mrow>
+            </md>
+            This conception, though less important than <m>s\text{‘}\kappa</m>, is more important than <m>\dot{p}\text{‘}\lambda</m>.
+            The summation of series and ordinal numbers depends upon it, though the
+            connection is less immediate than that of the summation of cardinal numbers
+            with <m>s\text{‘}\kappa</m>.
+        </p>
+        <p>
+            Instead of defining <m>p\text{‘}\kappa</m>, <m>s\text{‘}\kappa</m>, <m>\dot{p}\text{‘}\lambda</m>, <m>\dot{s}\text{‘}\lambda</m>, it would be formally more correct to
+            define <m>p</m>, <m>s</m>, <m>\dot{p}</m> and <m>\dot{s}</m>, which are the relations giving rise to the above descriptive
+            functions.  Thus we should have
+            <md>
+                <mrow>p = \hat{\beta}\hat{\kappa} \{\beta = \hat{x} (\alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} x \in \alpha)\} \qquad \text{Df,}</mrow>
+            </md>
+            whence we should proceed to
+            <!-- The page sets "and" in the left margin before the third line. -->
+            <md>
+                <mrow>\amp \vdash : \beta p \kappa \mathpunct{.} \equiv \mathpunct{.} \beta = \hat{x} (\alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} x \in \alpha),</mrow>
+                <mrow>\amp \vdash \mathpunct{.} p\text{‘}\kappa = \hat{x} (\alpha \in \kappa \mathpunct{.} \supset_{\alpha} \mathpunct{.} x \in \alpha),</mrow>
+                <mrow>\text{and} \qquad \amp \vdash \mathpunct{.} E!\, p\text{‘}\kappa.</mrow>
+            </md>
+        </p>
+        <p>
+            But in cases where the relation, as opposed to the descriptive function, is
+            very seldom required, it is simpler and easier to give the definition of the
+            descriptive function in the first instance.  In such cases, the relation is always
+            tacitly assumed to be also defined; <em>i.e.</em> when we give a definition of the form
+            <md>
+                <mrow>R\text{‘}x = S\text{‘}x \qquad \text{Df,}</mrow>
+            </md>
+            where <m>S</m> is some previously defined relation, we always assume that this
+            definition is to be regarded as derived from
+            <md>
+                <mrow>R = \hat{u}\hat{x} (u = S\text{‘}x) \qquad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            In addition to products and sums, we deal, in the present section, with
+            certain properties of the relations <m>R\,|</m> and <m>|\,S</m>, the meanings of which result
+            from the notation introduced in <xref ref="star-38" text="custom">*38</xref>.  Such relations are very useful in
+            arithmetic.  The reason for dealing with them in the present section is that
+            a large proportion of the propositions to be proved involve sums of classes of
+            classes or relations.
+        </p>
+    </paragraphs>
 </chapter>
