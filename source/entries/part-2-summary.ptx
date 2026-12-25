@@ -1,7 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-2-summary" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading "SUMMARY OF PART II", centred, with no number. -->
     <title>Summary of Part II</title>
+    <!-- References to Sections A to E of this Part lead to the Section entries             -->
+    <!-- (part-2-section-a ... part-2-section-e). Parts III and IV are in Volume II, Part V  -->
+    <!-- in Volume III; neither is in this book.                                              -->
+
+    <!-- page 329 (PDF 381) -->
     <p>
-        Not yet transcribed (printed pages 329-330).
+        The objects to be studied in this Part are not sharply distinguished from
+        those studied in <xref ref="part-1" text="custom">Part I</xref>. The difference is one of degree, the objects in this
+        Part being of somewhat less general importance than those of <xref ref="part-1" text="custom">Part I</xref>, and
+        being studied more on account of their bearing on cardinal arithmetic than
+        on their own account. Although cardinal arithmetic is the goal which
+        determines our course in <xref ref="part-2" text="custom">Part II</xref>, all the objects studied will be found to be
+        also required in ordinal arithmetic and the theory of series. As this Part
+        advances, the approach to cardinal arithmetic becomes gradually more marked,
+        until at last nothing is lacking except the definition of cardinal numbers, with
+        which Part III<!-- XREF: Volume II, Part III, not in this book --> opens.
+    </p>
+    <p>
+        <xref ref="part-2-section-a" text="custom">Section A</xref> of this Part deals with unit classes and couples. A <em>unit</em> class
+        is the class of terms identical with a given term, <em>i.e.</em> the class whose only
+        member is the given term. (As explained in the <xref ref="intro-ch3" text="custom">Introduction, Chapter III</xref>,
+        <xref ref="intro-ch3-classes" text="custom">pp. 76 to 79</xref>, the class whose only member is <m>x</m> is not identical with <m>x</m>.) We
+        define 1 as the class of all unit classes, leaving it to Part III<!-- XREF: Volume II, Part III, not in this book --> to show that 1,
+        so defined, is a cardinal number. In like manner, we define a (cardinal or
+        ordinal) couple, and then define 2 as the class of all couples. The propositions
+        on couples will not be much referred to in the remainder of the present Part,
+        since their use belongs chiefly to arithmetic (Parts III and IV<!-- XREF: Volume II, Parts III and IV, not in this book -->). On the other
+        hand, the properties of unit classes are constantly required in Sections <xref ref="part-2-section-c" text="custom">C</xref>, <xref ref="part-2-section-d" text="custom">D</xref>, <xref ref="part-2-section-e" text="custom">E</xref>
+        of this Part.
+    </p>
+    <p>
+        <xref ref="part-2-section-b" text="custom">Section B</xref> deals, first, with the class of sub-classes of a given class, <em>i.e.</em> of
+        classes contained in a given class. The sub-classes of a given class are often
+        important in arithmetic. Next we consider the class of sub-relations of a
+        given relation, <em>i.e.</em> relations contained in a given relation. The propositions
+        on this subject are analogous to those on sub-classes, but less important.
+        Next we consider the question of <q>relative types,</q> <em>i.e.</em> taking any object <m>x</m>, and
+        calling its type <m>t\text{‘}x</m>, we give a notation for expressing in terms of <m>t\text{‘}x</m> the type
+        of classes of which <m>x</m> is a member, or of relations in which <m>x</m> may be either
+        referent or relatum, and so on. The notations introduced in this connection
+        are very useful in arithmetic, especially in connection with existence-theorems.
+        But the propositions of <xref ref="part-2-section-b" text="custom">Section B</xref> are very seldom required in the later sections
+        of the present Part.
+    </p>
+    <p>
+        <xref ref="part-2-section-c" text="custom">Section C</xref>, which deals with one-many, many-one and one-one relations,
+        is very important, and is constantly relevant in the sequel. A relation is
+        one-many when no term has more than one referent, many-one if no term has
+        more than one relatum, and one-one if it is both one-many and many-one.
+        <!-- page 330 (PDF 382) -->
+        In this section, we define the notion of <em>similarity</em>, upon which all cardinal
+        arithmetic is based: two classes are said to be <em>similar</em> when there is a one-one
+        relation whose domain is the one and whose converse domain is the other.
+        We prove the elementary properties of similarity, including the Schröder-Bernstein
+        theorem, namely: If <m>\alpha</m> is similar to part of <m>\beta</m>, and <m>\beta</m> is similar to
+        part of <m>\alpha</m>, then <m>\alpha</m> is similar to <m>\beta</m>.
+    </p>
+    <p>
+        <xref ref="part-2-section-d" text="custom">Section D</xref> deals with the notion of <em>selections</em>, upon which both cardinal
+        and ordinal multiplication are based. A selection from a set of classes is
+        a class consisting of one member from each class of the set. Thus a selective
+        relation <m>R</m> may be defined as one which, for a given class of classes <m>\kappa</m>, makes
+        <m>R\text{‘}\alpha</m> a member of <m>\alpha</m> whenever <m>\alpha</m> is a member of <m>\kappa</m>. More exactly, a selective
+        relation for a class of classes <m>\kappa</m> is one which is one-many, which has <m>\kappa</m> for its
+        converse domain, and is such that, if <m>xR\alpha</m>, then <m>x \in \alpha</m>. Such a relation may
+        be called an <m>\in</m>-selector from <m>\kappa</m>. More generally, we may define a <m>P</m>-selector
+        from <m>\kappa</m> as a relation which is one-many, which has <m>\kappa</m> for its converse domain,
+        and which is contained in <m>P</m>. The theory of selectors is very important in
+        arithmetic. But until we come to cardinal multiplication in Part III, Section B<!-- XREF: Volume II, Part III, Section B, not in this book -->,
+        the propositions of this fourth section will seldom be relevant.
+    </p>
+    <p>
+        <xref ref="part-2-section-e" text="custom">Section E</xref> deals with mathematical induction, not in the special form in
+        which it applies to finite integers (this is considered in Part III, Section C<!-- XREF: Volume II, Part III, Section C, not in this book -->),
+        but in a general form in which it applies to all relations. The propositions
+        of this section are of very great importance, primarily in the theory of finite
+        and infinite (Part III, Section C<!-- XREF: Volume II, Part III, Section C, not in this book -->, and Part V, Section E<!-- XREF: Volume III, Part V, Section E, not in this book (probably Volume III) -->), but also in many
+        other subjects, and especially in the derivation of series from one-many,
+        many-one or one-one relations<mdash/>for example, in ordering the <q>rational</q> points
+        of a projective space by means of successive constructions of harmonic points.
+        The ideas involved in this section are somewhat complicated, and we must
+        refer the reader to the section itself for an account of them.
     </p>
 </chapter>
