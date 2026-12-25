@@ -586,8 +586,8 @@
         </p>
     </paragraphs>
     <p>
-        The following proposition is used in *96·111.
-        <!-- XREF: *96·111, in entry star-96 -->
+        The following proposition is used in <xref ref="star-96-prop-96-111" text="custom">*96·111</xref>.
+        
     </p>
     <!-- Original: *41·52 -->
     <paragraphs xml:id="star-41-prop-41-52">
