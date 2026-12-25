@@ -1,7 +1,365 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-2-section-e" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints the heading on two lines: "SECTION E" and, below it, "INDUCTIVE RELATIONS". -->
     <title>Section E: Inductive Relations</title>
-    <p>
-        Not yet transcribed (printed pages 543-548).
-    </p>
+    <!-- Notation, after transcription/conventions.md and the house style of *90 to *97: the         -->
+    <!-- ancestral R_*, with the arrows of *32 over the letter only (\overleftarrow{R}_*,              -->
+    <!-- \overrightarrow{R}_*) and the double arrow of *97 (\overleftrightarrow{R}_*); converse        -->
+    <!-- \breve{R}; R_{\mathrm{po}}, R_{\mathrm{ts}}; \mathrm{Pot}, \mathrm{Potid}, \mathrm{gen},       -->
+    <!-- \mathrm{sg}, \mathrm{min}_P upright; B (italic) the relation of a beginner; the selection     -->
+    <!-- relation \in_\Delta; converse domain \convdom; dotted \dot{s}, \dot\cup, \mathrel{\dot\subset}; -->
+    <!-- similarity \sm; dot groups \mathpunct{.}, :, :.  The entry has 33 displays, none numbered.   -->
+
+    <!-- page 543 (PDF 595); the folio is not printed on this opening page of the section -->
+    <!-- Original: unnumbered italic heading "Summary of Section E.", running to the end of the entry -->
+    <paragraphs xml:id="part-2-section-e-summary">
+        <title>Summary of Section E</title>
+        <p>
+            The subjects to be treated in this section are certain general ideas of which
+            a particular instance is afforded by mathematical induction. Mathematical
+            induction is, in fact, the application to the number-series of a conception which
+            is applicable to all relations, and is often very important. The conception in
+            question is that which we shall call the <em>ancestral relation</em> with respect to a given
+            relation. If <m>R</m> is the given relation, we denote the corresponding ancestral
+            relation by <q><m>R_*</m></q>; the name is chosen because, if <m>R</m> is the relation of parent
+            and child, <m>R_*</m> will be the relation of ancestor and descendant<mdash/>where, for
+            convenience of language, we include <m>x</m> among his own ancestors if <m>x</m> is a parent
+            or a child of anything.
+            <!-- A speck stands after the first x ("x·among"); not a sign. -->
+        </p>
+        <p>
+            It would commonly be said that <m>a</m> has to <m>z</m> the relation of ancestor to
+            descendant if there are a certain number of intermediate people <m>b, c, d, \ldots</m>
+            such that in the series <m>a, b, c, d, \ldots z</m> each term has to the next the relation
+            of parent and child. But this is not an adequate definition, because the
+            dots in
+            <!-- The display is printed between double quotation marks. -->
+            <md>
+                <mrow>\text{“}a, b, c, d, \ldots z\text{”}</mrow>
+            </md>
+            represent an unanalysed idea. We may then try to amend this definition by
+            saying that there is a finite class <m>\alpha</m> of intermediate terms such that one member
+            (<m>b</m>) of <m>\alpha</m> is a child of <m>a</m>, one (<m>y</m>) is a parent of <m>z</m>, every member of <m>\alpha</m> except <m>b</m> is
+            a child of one (and only one) member of <m>\alpha</m>, and every member of <m>\alpha</m> except <m>y</m>
+            is a parent of one (and only one) member of <m>\alpha</m>. This definition is open to
+            several objections. In the first place, it is very complicated; in the second
+            place, there will, in regard to a general relation, be difficulty in securing the
+            uniqueness of the member of <m>\alpha</m> which is to be a parent (or a child) of a given
+            member of <m>\alpha</m>; in the third place (and this is the really fatal objection) the
+            proposed definition states that <m>\alpha</m> is to be a <em>finite</em> class, and we shall find that
+            finitude, in the relevant sense, is only defined by means of the very conception
+            of the ancestral relation which we are here engaged in defining. In fact, if <m>N</m>
+            denotes the relation of <m>\nu</m> to <m>\nu + 1</m>, where <m>\nu</m> is a cardinal number, then a finite
+            cardinal (in the sense we require) is one to which 0 has the relation <m>N_*</m>, <em>i.e.</em>
+            one of which 0 is an ancestor with respect to the relation
+            <md>
+                <mrow>\hat{\nu}\hat{\mu}\, (\mu = \nu + 1).</mrow>
+            </md>
+            <!-- page 544 (PDF 596) -->
+            Hence we must not use the notion of finitude in defining the ancestral
+            relation. In fact, the ancestral relation is defined as follows.
+        </p>
+        <p>
+            Let us call <m>\mu</m> a <em>hereditary class with respect to <m>R</m></em> if <m>\breve{R}\text{“}\mu \subset \mu</m>, <em>i.e.</em> if successors
+            of <m>\mu</m>'s (with respect to <m>R</m>) are <m>\mu</m>'s. Thus, for example, if <m>\mu</m> is the class of persons
+            named Smith, <m>\mu</m> is hereditary with respect to the relation of father to son. If
+            <m>\mu</m> is the Peerage, <m>\mu</m> is hereditary with respect to the relation of father to surviving
+            eldest son. If <m>\mu</m> is numbers greater than 100, <m>\mu</m> is hereditary with
+            respect to the relation of <m>\nu</m> to <m>\nu + 1</m>; and so on. If now <m>a</m> is an ancestor of <m>z</m>
+            and <m>\mu</m> is a hereditary class to which <m>a</m> belongs, then <m>z</m> also belongs to this class.
+            Conversely, if <m>z</m> belongs to every hereditary class to which <m>a</m> belongs, then (in
+            the sense in which <m>a</m> is one of his own ancestors if <m>a</m> is anybody's parent or
+            child) <m>a</m> must be an ancestor of <m>z</m>. For to have <m>a</m> for one's ancestor is a
+            hereditary property which belongs to <m>a</m>, and therefore, by hypothesis, to <m>z</m>.
+            Hence <m>a</m> is an ancestor of <m>z</m> when, and only when, <m>a</m> belongs to the field of the
+            relation in question and <m>z</m> belongs to every hereditary class to which <m>a</m> belongs.
+            This property may be used to define the ancestral relation; <em>i.e.</em> since we have
+            <!-- No stop is printed at the end of this display (only a faint speck after the last mu). -->
+            <md>
+                <mrow>aR_*z \mathpunct{.} \equiv : a \in C\text{‘}R : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} a \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} z \in \mu</mrow>
+            </md>
+            we put
+            <md>
+                <mrow>R_* = \hat{a}\hat{z}\, \{a \in C\text{‘}R : \breve{R}\text{“}\mu \subset \mu \mathpunct{.} a \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} z \in \mu\} \qquad \text{Df.}</mrow>
+            </md>
+            We then have
+            <md>
+                <mrow>\vdash : a \in C\text{‘}R \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}_*\text{‘}a = \hat{z}\, \{\breve{R}\text{“}\mu \subset \mu \mathpunct{.} a \in \mu \mathpunct{.} \supset_\mu \mathpunct{.} z \in \mu\}.</mrow>
+            </md>
+            Here <m>\overleftarrow{R}_*\text{‘}a</m> may be called <q>the descendants of <m>a</m>.</q> It is the class of terms of
+            which <m>a</m> is an ancestor.
+        </p>
+        <p>
+            To make plain the relation of the above to mathematical induction, put
+            0 for <m>a</m>, and <m>\hat{\alpha}\hat{\beta}\, (\beta = \alpha + 1)</m> for <m>R</m>. Then, since <m>1 = 0 + 1</m>, we have <m>0 \in C\text{‘}R</m>.
+            Again
+            <md>
+                <mrow>\breve{R}\text{“}\mu \subset \mu \mathpunct{.} \equiv : \alpha \in \mu \mathpunct{.} \supset_\alpha \mathpunct{.} \alpha + 1 \in \mu.</mrow>
+            </md>
+            Thus we find
+            <md>
+                <mrow>\overleftarrow{R}_*\text{‘}0 = \hat{\beta}\, \{\alpha \in \mu \mathpunct{.} \supset_\alpha \mathpunct{.} \alpha + 1 \in \mu : 0 \in \mu : \supset_\mu \mathpunct{.} \beta \in \mu\}.</mrow>
+            </md>
+            Thus if <m>\beta</m> is a descendant of 0, <m>\beta</m> belongs to every class to which 0 belongs
+            and to which <m>\alpha + 1</m> belongs whenever <m>\alpha</m> belongs. Hence mathematical
+            induction, starting from 0, will prove properties of <m>\beta</m>. In elementary mathematics
+            it is customary to speak as if this held of <em>all</em> integers, <em>i.e.</em> as if <m>\overleftarrow{R}_*\text{‘}0</m>
+            (as above defined) included all integers; but in fact only <em>finite</em> integers (in
+            one of the two senses which the word <em>finite</em> may have) belong to the class
+            <m>\overleftarrow{R}_*\text{‘}0</m>, and they belong to it <em>by definition</em>, being defined as the class
+            <md>
+                <mrow>\hat{\beta}\, \{\alpha \in \mu \mathpunct{.} \supset_\alpha \mathpunct{.} \alpha + 1 \in \mu : 0 \in \mu : \supset_\mu \mathpunct{.} \beta \in \mu\},</mrow>
+            </md>
+            <em>i.e.</em> as <m>\overleftarrow{R}_*\text{‘}0</m> in the above sense. To infinite numbers, inductive proofs of this
+            kind starting from 0 cannot be applied.
+        </p>
+        <!-- page 545 (PDF 597) -->
+        <p>
+            The study of <m>R_*</m> will occupy <xref ref="star-90" text="custom">*90</xref>. The relation <m>R_*</m> holds between <m>x</m> and <m>y</m>
+            if <m>x\, (I \upharpoonright C\text{‘}R)\, y</m> or <m>xRy</m> or <m>xR^2y</m> or etc. The study of this <q>etc.</q> occupies <xref ref="star-91" text="custom">*91</xref>,
+            <q>on the powers of a relation.</q> We may, for many technical purposes, regard
+            <m>I \upharpoonright C\text{‘}R</m> as the 0th power of <m>R</m>; the other powers are <m>R</m>, <m>R^2</m>, etc. If <m>S</m> is a power
+            of <m>R</m>, so is <m>S \,|\, R</m>. Now <m>S \,|\, R</m> is <m>|\, R\text{‘}S</m>, according to the definition in <xref ref="star-38" text="custom">*38</xref>. Thus
+            if we have
+            <md>
+                <mrow>R \in \mu : S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S \,|\, R \in \mu : \supset_\mu \mathpunct{.} P \in \mu,</mrow>
+            </md>
+            <m>P</m> must be a power of <m>R</m>, because the class of powers of <m>R</m> is a value of <m>\mu</m> which
+            satisfies the hypothesis
+            <md>
+                <mrow>R \in \mu : S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S \,|\, R \in \mu.</mrow>
+            </md>
+            Conversely, if <m>P</m> is a power of <m>R</m>, then <m>P</m> is reached by repetitions of the process
+            of turning <m>S</m> into <m>S \,|\, R</m>, starting this process with <m>R</m>. Hence if <m>P</m> is a power
+            of <m>R</m>, we shall have
+            <md>
+                <mrow>R \in \mu : S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S \,|\, R \in \mu : \supset_\mu \mathpunct{.} P \in \mu.</mrow>
+            </md>
+        </p>
+        <p>
+            Consequently, if we denote the class of powers of <m>R</m> by <m>\mathrm{Pot}\text{‘}R</m>, we have
+            <md>
+                <mrow>P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \equiv :. R \in \mu : S \in \mu \mathpunct{.} \supset_S \mathpunct{.} S \,|\, R \in \mu : \supset_\mu \mathpunct{.} P \in \mu.</mrow>
+            </md>
+            We might use this as the definition of <m>\mathrm{Pot}\text{‘}R</m>; but we can get a somewhat
+            simpler form. For the above is shown, without much difficulty, to be equivalent
+            to
+            <md>
+                <mrow>P \in \mathrm{Pot}\text{‘}R \mathpunct{.} \equiv \mathpunct{.} P\, (|\, R)_*\, R,</mrow>
+            </md>
+            that is, <m>P</m> belongs to the ancestry of <m>R</m> with respect to <m>|\, R</m>, in other words, <m>P</m>
+            is reached from <m>R</m> by proceeding along the series
+            <md>
+                <mrow>R, \; |\, R\text{‘}R, \; |\, R\text{‘}|\, R\text{‘}R, \; \text{etc.}</mrow>
+            </md>
+            which is the same as the series
+            <md>
+                <mrow>R, R^2, R^3, \text{etc.}</mrow>
+            </md>
+            The relation <m>(|\, R)_*</m> is important on its own account. We put
+            <md>
+                <mrow>R_{\mathrm{ts}} = (|\, R)_* \qquad \text{Df,}</mrow>
+            </md>
+            and then we put
+            <md>
+                <mrow>\mathrm{Pot}\text{‘}R = \overrightarrow{R}_{\mathrm{ts}}\text{‘}R \qquad \text{Df.}</mrow>
+            </md>
+        </p>
+        <p>
+            We often want to include <m>I \upharpoonright C\text{‘}R</m> among the powers of <m>R</m>; the class consisting
+            of <m>\mathrm{Pot}\text{‘}R</m> together with <m>I \upharpoonright C\text{‘}R</m> we call <m>\mathrm{Potid}\text{‘}R</m>. The definition is
+            <md>
+                <mrow>\mathrm{Potid}\text{‘}R = \overrightarrow{R}_{\mathrm{ts}}\text{‘}(I \upharpoonright C\text{‘}R),</mrow>
+            </md>
+            whence we easily prove
+            <md>
+                <mrow>\mathrm{Potid}\text{‘}R = \mathrm{Pot}\text{‘}R \cup \iota\text{‘}(I \upharpoonright C\text{‘}R).</mrow>
+            </md>
+            The relation of being related by some power of <m>R</m> (other than <m>I \upharpoonright C\text{‘}R</m>) is a
+            very important one. We denote it by <m>R_{\mathrm{po}}</m>, and put
+            <md>
+                <mrow>R_{\mathrm{po}} = \dot{s}\text{‘}\mathrm{Pot}\text{‘}R \qquad \text{Df.}</mrow>
+            </md>
+            Thus when <m>xR_{\mathrm{po}}y</m>, we have one of <m>xRy</m>, <m>xR^2y</m>, <m>xR^3y</m>, etc. It is easy to prove
+            that
+            <md>
+                <mrow>R_* = R_{\mathrm{po}} \dot\cup I \upharpoonright C\text{‘}R.</mrow>
+            </md>
+            <!-- page 546 (PDF 598) -->
+            In a series in which every term (except the first, if there is a first) has an
+            immediate predecessor, and every term (except the last, if there is a last) has
+            an immediate successor, if <m>R</m> is the relation of a term to its immediate
+            successor, <m>R_{\mathrm{po}}</m> is the relation of any earlier term to any later one.
+        </p>
+        <p>
+            The next number (<xref ref="star-92" text="custom">*92</xref>) concerns itself with some special properties of the
+            powers of one-many, many-one and one-one relations.
+        </p>
+        <p>
+            The next number (<xref ref="star-93" text="custom">*93</xref>) analyses the field of a relation into successive
+            <em>generations</em>; <em>e.g.</em> if the relation is that of parent and child, the first generation
+            will consist of Adam and Eve, the second of their children, the third of their
+            grandchildren, and so on, taking always the longest route from Adam and Eve
+            when there have been intermarriages between generations. That is, taking
+            any relation <m>P</m>, the first generation is <m>\mathrm{D}\text{‘}P - \convdom\text{‘}P</m>, the second is <m>\convdom\text{‘}P - \convdom\text{‘}(P^2)</m>
+            the third is <m>\convdom\text{‘}(P^2) - \convdom\text{‘}(P^3)</m>, and so on. Generally, if <m>T</m> is a power of <m>P</m> (including
+            <m>I \upharpoonright C\text{‘}P</m>), the corresponding generation is
+            <!-- The page sets "i.e." in the left margin before the second line. -->
+            <md>
+                <mrow>\amp \convdom\text{‘}T - \convdom\text{‘}(T \,|\, P),</mrow>
+                <mrow>\textit{i.e.} \qquad \amp \convdom\text{‘}T - \breve{P}\text{“}\convdom\text{‘}T.</mrow>
+            </md>
+        </p>
+        <p>
+            In order to express this more conveniently, we introduce a new symbol
+            <m>\mathrm{min}_P</m>, which is required also on other grounds, especially in series. <q><m>\mathrm{min}_P</m></q>
+            may be read <q>minimum with respect to <m>P</m>.</q> We regard <q><m>xPy</m></q> as <q><m>x</m>
+            precedes <m>y</m></q>; then in a class <m>\alpha</m>, the <q>minima of <m>\alpha</m></q> will be those members of
+            <m>\alpha</m> which belong to <m>C\text{‘}P</m> and are not preceded by any other members of <m>\alpha</m>,
+            <em>i.e.</em> <m>\alpha \cap C\text{‘}P - \breve{P}\text{“}\alpha</m>. We put therefore
+            <!-- The page sets "i.e." in the left margin before the second line. -->
+            <md>
+                <mrow>\amp x \, \mathrm{min}_P \, \alpha \mathpunct{.} \equiv \mathpunct{.} x \in \alpha \cap C\text{‘}P - \breve{P}\text{“}\alpha,</mrow>
+                <mrow>\textit{i.e.} \qquad \amp \mathrm{min}_P = \hat{x}\hat{\alpha}\, (x \in \alpha \cap C\text{‘}P - \breve{P}\text{“}\alpha) \qquad \text{Df.}</mrow>
+            </md>
+            Hence we have
+            <!-- The page sets "Hence we have" in the left margin, on the line of the display. -->
+            <md>
+                <mrow>\overrightarrow{\mathrm{min}}_P\text{‘}\alpha = \alpha \cap C\text{‘}P - \breve{P}\text{“}\alpha,</mrow>
+            </md>
+            <em>i.e.</em> <m>\overrightarrow{\mathrm{min}}_P\text{‘}\alpha</m> consists of those members of <m>\alpha \cap C\text{‘}P</m> which are not preceded by any
+            other members of <m>\alpha</m>. (If <m>\alpha</m> has a single first term, this term is <m>\mathrm{min}_P\text{‘}\alpha</m>.) Thus
+            <!-- The page prints no arrow over this min_P ("this term is min_P'α"), as transcribed. -->
+            we have, when <m>T</m> is a power of <m>P</m>,
+            <md>
+                <mrow>\overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T = \convdom\text{‘}T - \breve{P}\text{“}\convdom\text{‘}T.</mrow>
+            </md>
+            Thus <m>\overrightarrow{\mathrm{min}}_P\text{‘}\convdom\text{‘}T</m>, where <m>T</m> is any power of <m>P</m> (including <m>I \upharpoonright C\text{‘}P</m>), is the
+            generation of <m>P</m> corresponding to <m>T</m>; thus the whole class of generations is
+            <m>\overrightarrow{\mathrm{min}}_P\text{“}\convdom\text{“}\mathrm{Potid}\text{‘}P</m>. Hence we put
+            <md>
+                <mrow>\mathrm{gen}\text{‘}P = \overrightarrow{\mathrm{min}}_P\text{“}\convdom\text{“}\mathrm{Potid}\text{‘}P \qquad \text{Df,}</mrow>
+            </md>
+            where <q>gen</q> stands for <q>generation.</q>
+        </p>
+        <p>
+            The notation <q><m>\mathrm{min}_P</m></q> will not be much used until we come to series, but
+            then it will be constantly used. At present, we shall only give such properties
+            of <m>\mathrm{min}_P</m> as are necessary for our immediate purposes, but in Part V (on series)<!-- XREF: Volume II, Part V, not in this book -->
+            we shall devote a number (*205<!-- XREF: *205, Volume II, not in this book -->) to its properties.
+        </p>
+        <!-- page 547 (PDF 599) -->
+        <p>
+            In this number we also introduce the notation <q><m>xBP</m></q> for <q><m>x \in \mathrm{D}\text{‘}P - \convdom\text{‘}P</m>.</q>
+            <q><m>xBP</m></q> may be read <q><m>x</m> begins <m>P</m>.</q> If there is a single beginning of <m>P</m>, this
+            is <m>B\text{‘}P</m>; otherwise the class of beginnings is <m>\overrightarrow{B}\text{‘}P</m>, which <m>= \mathrm{D}\text{‘}P - \convdom\text{‘}P</m>.
+            Thus if <m>P</m> is the relation of father and son, <m>B\text{‘}P = \text{Adam}</m>; if <m>P</m> is the relation
+            of parent and child, <m>\overrightarrow{B}\text{‘}P = \text{Adam and Eve}</m>. <m>B\text{‘}\breve{P}</m> will be the end of <m>P</m>, if
+            there is one; generally, <m>\overrightarrow{B}\text{‘}\breve{P}</m> will be the class of ends, <em>i.e.</em> <m>\convdom\text{‘}P - \mathrm{D}\text{‘}P</m>. The
+            <!-- A speck stands after "will" ("will·be"); not a sign. -->
+            first generation of <m>P</m> is <m>\overrightarrow{B}\text{‘}P</m>. If <m>P \in 1 \rightarrow \mathrm{Cls}</m>, any generation of <m>P</m> is <m>\breve{T}\text{“}\overrightarrow{B}\text{‘}P</m>,
+            where <m>T</m> is the corresponding power of <m>P</m>.
+        </p>
+        <p>
+            The field of a relation consists, in general, not only of the generations of
+            <m>P</m>, but also of another part, the part in which, however far we go backwards,
+            we never reach a beginning. This part is <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P</m>. The two parts
+            <m>s\text{‘}\mathrm{gen}\text{‘}P</m> and <m>p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}P</m> are mutually exclusive, and together exhaust <m>C\text{‘}P</m>.
+        </p>
+        <p>
+            The two next numbers, <xref ref="star-94" text="custom">*94</xref> and <xref ref="star-95" text="custom">*95</xref>, are hardly ever relevant in subsequent
+            propositions, and may therefore be omitted by any reader who is not interested
+            in their subject-matter. <xref ref="star-94" text="custom">*94</xref> deals with powers of relative products. It is
+            only used in the following number (<xref ref="star-95" text="custom">*95</xref>), on <q>equi-factor relations.</q> The
+            matter to be dealt with in this number (<xref ref="star-95" text="custom">*95</xref>) may be explained as follows.
+            In dealing with correlations and similar topics, we often wish to consider
+            the series of relations
+            <md>
+                <mrow>R, P \,|\, R \,|\, Q, P^2 \,|\, R \,|\, Q^2, P^3 \,|\, R \,|\, Q^3, \text{etc.}</mrow>
+            </md>
+            Now we have not yet at our command a definition of <m>P^\nu</m>, where <m>\nu</m> is any finite
+            number; thus we cannot define a general term of this series as <m>P^\nu \,|\, R \,|\, Q^\nu</m>.
+            We need therefore a different method of definition. We have
+            <md>
+                <mrow>P \,|\, R \,|\, Q = (P \Vert Q)\text{‘}R, \quad P^2 \,|\, R \,|\, Q^2 = (P \Vert Q)^2\text{‘}R,</mrow>
+            </md>
+            and so on. Thus if <m>T</m> is any power of <m>(P \,|) \,|\, (|\, Q)</m>, a general term of our series
+            is <m>T\text{‘}R</m>. For convenience of notation, we put
+            <md>
+                <mrow>P \ast Q = \mathrm{sg}\text{‘}(P \Vert Q)_* \qquad \text{Dft.}</mrow>
+            </md>
+            Then our series consists of <m>(P \ast Q)\text{‘}R</m>. The sum of all relations of this class
+            is considered in this number.
+        </p>
+        <p>
+            The principal propositions proved in <xref ref="star-94" text="custom">*94</xref> and <xref ref="star-95" text="custom">*95</xref> are two which have the
+            same hypothesis as the Schröder-Bernstein theorem, namely
+            <md>
+                <mrow>R, S \in 1 \rightarrow 1 \mathpunct{.} \convdom\text{‘}S \subset \mathrm{D}\text{‘}R \mathpunct{.} \convdom\text{‘}R \subset \mathrm{D}\text{‘}S.</mrow>
+            </md>
+            These two propositions state that, with the above hypothesis,
+            <!-- The page sets "and" in the left margin before the second line. -->
+            <md>
+                <mrow>\amp s\text{‘}\mathrm{gen}\text{‘}(R \,|\, S) \sm s\text{‘}\mathrm{gen}\text{‘}(S \,|\, R)</mrow>
+                <mrow>\text{and} \qquad \amp p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R \,|\, S) \sm p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S \,|\, R).</mrow>
+            </md>
+            The two combined reconstitute the Schröder-Bernstein theorem, since
+            <!-- The page sets "and" in the left margin before the second line. -->
+            <md>
+                <mrow>\amp s\text{‘}\mathrm{gen}\text{‘}(R \,|\, S) \cup p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(R \,|\, S) = \mathrm{D}\text{‘}R</mrow>
+                <mrow>\text{and} \qquad \amp s\text{‘}\mathrm{gen}\text{‘}(S \,|\, R) \cup p\text{‘}\convdom\text{“}\mathrm{Pot}\text{‘}(S \,|\, R) = \mathrm{D}\text{‘}S.</mrow>
+            </md>
+            Thus they present, so to speak, an itemized account of the equality proved by
+            the Schröder-Bernstein theorem.
+        </p>
+        <!-- page 548 (PDF 600) -->
+        <p>
+            <xref ref="star-96" text="custom">*96</xref>, on the posterity of a term, is concerned with the properties of <m>\overleftarrow{R}_*\text{‘}x</m>,
+            chiefly when <m>R \in \mathrm{Cls} \rightarrow 1</m>. In this case, in general, <m>\overleftarrow{R}_*\text{‘}x</m> consists of two parts,
+            first an open series and then a cyclic series. Either of these may vanish, or
+            may reduce to a single term. If we call the two parts <m>\beta</m> and <m>\gamma</m>, the whole of
+            <m>\beta</m> precedes the whole of <m>\gamma</m>, and <m>\beta \upharpoonleft R</m>, <m>\gamma \upharpoonleft R \in 1 \rightarrow 1</m>. Thus if either <m>\beta</m> or <m>\gamma</m>
+            vanishes, <m>\overleftarrow{R}_*\text{‘}x \upharpoonleft R \in 1 \rightarrow 1</m>. If <m>\gamma</m> vanishes, the series never returns into itself,
+            that is, <m>\overleftarrow{R}_*\text{‘}x \upharpoonleft R_{\mathrm{po}} \mathrel{\dot\subset} J</m>. If <m>\gamma</m> exists, there is a definite power of <m>R</m>, say <m>T</m>,
+            such that <m>y \in \gamma \mathpunct{.} \supset_y \mathpunct{.} yTy</m>. If <m>\beta</m> and <m>\gamma</m> both exist, there is one term, namely
+            the successor of the last term of <m>\beta</m>, which has just two immediate predecessors,
+            one in <m>\beta</m> and one in <m>\gamma</m>; every other term of <m>\overleftarrow{R}_{\mathrm{po}}\text{‘}x</m> has only one immediate
+            predecessor in <m>\overleftarrow{R}_*\text{‘}x</m>. Thus <m>\overleftarrow{R}_*\text{‘}x</m> is shaped like a <m>Q</m>, with <m>x</m> at the tip of the tail.
+        </p>
+        <p>
+            <xref ref="star-97" text="custom">*97</xref> deals with the analysis of the field of a relation into families. Taking
+            any member <m>x</m> of <m>C\text{‘}R</m>, the family of <m>x</m> with respect to <m>R</m> is <m>\overrightarrow{R}_*\text{‘}x \cup \overleftarrow{R}_*\text{‘}x</m>, which
+            we write <m>\overleftrightarrow{R}_*\text{‘}x</m>. Thus the class of families is <m>\overleftrightarrow{R}_*\text{“}C\text{‘}R</m>. Those families which
+            contain a member of <m>\overrightarrow{B}\text{‘}R</m> are <m>\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R</m>. If we regard <m>\breve{R}_*\text{“}\overrightarrow{B}\text{‘}R</m> as arranged
+            <!-- The page prints a breve over this R (checked at 600 dpi), not the left arrow of the formulas around it. -->
+            in a rectangle, in which the generations are the successive rows, then <m>\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R</m>
+            will be the columns. Thus the relation of <m>\mathrm{gen}\text{‘}R</m> to <m>\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R</m> may be regarded
+            as a generalized form of the relation of rows and columns. Under a suitable
+            hypothesis, each row is a selection from the columns, and each column a
+            selection from the rows. This is expressed in the following proposition:
+            <!-- The page sets the second line indented under the first, ending at the right margin. -->
+            <md>
+                <mrow>\vdash : R \in 1 \rightarrow 1 \mathpunct{.} \overrightarrow{B}\text{‘}\breve{R} \in \mathrm{gen}\text{‘}R \cup \iota\text{‘}\Lambda \mathpunct{.} \supset \mathpunct{.}</mrow>
+                <mrow>\qquad \overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R \subset \mathrm{D}\text{“}\in_\Delta\text{‘}(\mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda) \mathpunct{.} \mathrm{gen}\text{‘}R - \iota\text{‘}\Lambda \subset \mathrm{D}\text{“}\in_\Delta\text{‘}\overleftarrow{R}_*\text{“}\overrightarrow{B}\text{‘}R</mrow>
+            </md>
+            whence we derive existence-theorems for selections in the cases concerned.
+        </p>
+        <p>
+            The importance of the ideas dealt with in the present section is very great.
+            These ideas dominate the treatment of finite and infinite, the theory of progressions
+            and <m>\aleph_0</m>, and the transition from series generated by one-one or many-one
+            relations of consecutive terms to series generated by transitive relations
+            of <em>before</em> and <em>after</em>. Wherever, in short, mathematical induction is used the
+            ideas treated in this section are required. The portions of our subsequent
+            work in which this section is most referred to are the two sections on finite and
+            infinite cardinals and ordinals (Part III, Section C<!-- XREF: Volume II, Part III, Section C, not in this book --> and Part V, Section E<!-- XREF: Volume II, Part V, Section E, not in this book -->).
+            In the general theory of cardinals, <em>i.e.</em> in Part III, Sections A and B<!-- XREF: Volume II, Part III, Sections A and B, not in this book -->, before
+            the distinction of finite and infinite has been introduced, the present section
+            will be seldom if ever referred to<fn xml:id="part-2-section-e-fn-frege">The present section is based on the work of Frege, who first defined the ancestral relation.
+            See his <pubtitle>Begriffsschrift</pubtitle> (Halle, 1879) Part III., pp. 55<ndash/>87. Cf. also his <pubtitle>Grundgesetze der Arithmetik</pubtitle>,
+            Vol. I. (Jena, 1893), §§ 45, 46 (pp. 59, 60). In this work the ancestral relation is used to
+            prove the properties of finite cardinals and <m>\aleph_0</m>.</fn>.
+            <!-- In the footnote "III." and "I." are small capitals, and the page range is printed with a long dash. -->
+        </p>
+    </paragraphs>
 </chapter>
