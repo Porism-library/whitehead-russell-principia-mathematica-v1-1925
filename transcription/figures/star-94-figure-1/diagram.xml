@@ -1,0 +1,50 @@
+<diagram dimensions="(646,654)" margins="(0,0,0,0)">
+  <coordinates bbox="(0,0,646,654)">
+    <define-shapes>
+      <ellipse at="beta-shape" center="(324.5,307)" axes="(226.5,270)"/>
+    </define-shapes>
+
+    <!-- shading: oblique hatching inside the outer oval; the inner rectangle, filled white, covers it -->
+    <clip shape="beta-shape">
+      <group at="shading">
+        <repeat parameter="k=-14..52">
+          <line endpoints="((40,40+196.2-11.2*k),(620,620+196.2-11.2*k))" thickness="1.5"/>
+        </repeat>
+      </group>
+    </clip>
+
+    <!-- outer rectangle, D'R -->
+    <polygon at="outer-rect" points="((36.5,594.5),(615,597.5),(617.5,23),(39.5,20.5))" closed="yes" stroke="black" thickness="3"/>
+    <label at="lab-outer" anchor="(293,619)" alignment="c" scale="2"><m>\mathrm{D}\text{‘}\mathrm{R}</m></label>
+
+    <!-- outer oval, beta -->
+    <ellipse at="beta" center="(324.5,307)" axes="(226.5,270)" stroke="black" thickness="3"/>
+    <label at="lab-beta" anchor="(136,490)" alignment="c" scale="2"><m>\beta</m></label>
+
+    <!-- inner rectangle, converse domain of R -->
+    <polygon at="inner-rect" points="((192,485.5),(459,487),(459,133.5),(194,132.5))" closed="yes" stroke="black" fill="white" thickness="3"/>
+    <label at="lab-inner" anchor="(288,467)" alignment="c" scale="2"><m>\text{ᗡ}\text{‘}\mathrm{R}</m></label>
+
+    <!-- inner oval, a little wider above than below -->
+    <spline at="inner-oval" closed="yes" stroke="black" thickness="3"
+      points="((322,443),(373.2,425),(396.8,400),(418.2,350),(423.2,300),(412.2,250),(380.2,200),(325,177),(268.2,200),(235.8,250),(225.8,300),(229.2,350),(248.2,400),(270.2,425),(322,443))"/>
+    <label at="lab-inner-oval" anchor="(311,360)" alignment="c" scale="2"><m>\breve{\mathrm{R}}\text{“}p\text{‘}\kappa</m></label>
+  </coordinates>
+  <annotations>
+    <annotation ref="figure" text="Diagram for the proof of the Schröder-Bernstein theorem: a large rectangle, D of R; inside it an oval, beta; inside the oval a smaller rectangle, the converse domain of R; inside that a smaller oval. The part of beta outside the inner rectangle is shaded. Five parts.">
+      <annotation ref="outer-rect" text="The outer rectangle, labelled D of R: its points form the domain of R. Everything else lies inside it.">
+        <annotation ref="lab-outer"/>
+      </annotation>
+      <annotation ref="beta" text="The larger oval, labelled beta at its upper left, inside the outer rectangle.">
+        <annotation ref="lab-beta"/>
+      </annotation>
+      <annotation ref="inner-rect" text="The inner rectangle, labelled converse domain of R at its top, lying inside the oval beta.">
+        <annotation ref="lab-inner"/>
+      </annotation>
+      <annotation ref="shading" text="The shaded portion, drawn with oblique lines: the ring of beta outside the inner rectangle, which is beta minus converse domain of R."/>
+      <annotation ref="inner-oval" text="The smaller oval, inside the inner rectangle, labelled R breve, double inverted comma, p, inverted comma, kappa.">
+        <annotation ref="lab-inner-oval"/>
+      </annotation>
+    </annotation>
+  </annotations>
+</diagram>

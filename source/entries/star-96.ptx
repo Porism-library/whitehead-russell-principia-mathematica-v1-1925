@@ -133,7 +133,8 @@
         <!-- Original: unnumbered, uncaptioned figure set beside the paragraph above, on page 608 -->
         <figure xml:id="star-96-figure-1">
             <caption/>
-            <image source="star-96-figure-1" width="25%">
+            <image width="25%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/star-96-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Dots arranged in the shape of a letter Q. A short tail of dots runs upward from
@@ -144,6 +145,104 @@
                         the sense of travel round the circle.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="star-96-figure-1-diagram">
+                    <diagram dimensions="(433,583)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,433,583)">
+                        <definition>X=(322.5,106.5)</definition>
+                        <definition>D2=(290.5,144)</definition>
+                        <definition>D3=(267.5,181.5)</definition>
+                        <definition>Y=(244.5,231)</definition>
+                        <definition>W=(215,264)</definition>
+                        <definition>C1=(146,261)</definition>
+                        <definition>C2=(91.2,306)</definition>
+                        <definition>C3=(74.8,375)</definition>
+                        <definition>C4=(93.5,430)</definition>
+                        <definition>C5=(132,475.5)</definition>
+                        <definition>C6=(174.2,511.5)</definition>
+                        <definition>C7=(231,537)</definition>
+                        <definition>C8=(284,546)</definition>
+                        <definition>C9=(353,531)</definition>
+                        <definition>C10=(382.5,489)</definition>
+                        <definition>C11=(386,426)</definition>
+                        <definition>C12=(366.8,378)</definition>
+                        <definition>C13=(325.2,324)</definition>
+                        <definition>Z=(278.5,291)</definition>
+
+                        <group at="tail">
+                          <point at="dot-x" p="X" size="3.2" fill="black"/>
+                          <point at="dot-2" p="D2" size="3.6" fill="black"/>
+                          <point at="dot-3" p="D3" size="3.6" fill="black"/>
+                          <point at="dot-y" p="Y" size="4.6" fill="black"/>
+                        </group>
+                        <group at="circle">
+                          <point at="dot-w" p="W" size="4.6" fill="black"/>
+                          <point at="dot-c1" p="C1" size="4" fill="black"/>
+                          <point at="dot-c2" p="C2" size="3.6" fill="black"/>
+                          <point at="dot-c3" p="C3" size="3.6" fill="black"/>
+                          <point at="dot-c4" p="C4" size="4" fill="black"/>
+                          <point at="dot-c5" p="C5" size="4" fill="black"/>
+                          <point at="dot-c6" p="C6" size="4" fill="black"/>
+                          <point at="dot-c7" p="C7" size="4" fill="black"/>
+                          <point at="dot-c8" p="C8" size="5" fill="black"/>
+                          <point at="dot-c9" p="C9" size="3.6" fill="black"/>
+                          <point at="dot-c10" p="C10" size="3.6" fill="black"/>
+                          <point at="dot-c11" p="C11" size="3.6" fill="black"/>
+                          <point at="dot-c12" p="C12" size="3.6" fill="black"/>
+                          <point at="dot-c13" p="C13" size="3.2" fill="black"/>
+                          <point at="dot-z" p="Z" size="4.6" fill="black"/>
+                        </group>
+
+                        <line at="arrow-tail" endpoints="((270.5,131),(233.7,195))" thickness="3.5" arrows="1"/>
+                        <spline at="arrow-left" points="((132,225),(116.8,237),(100,249),(84,264),(70,282),(58.8,301),(50,321),(45,339),(43,360),(42.5,390.6))" stroke="black" thickness="4" arrows="1"/>
+                        <spline at="arrow-right" points="((391,342),(383,327),(371,312),(360,300),(346,288),(334.8,281.5))" stroke="black" thickness="3.5" arrows="1"/>
+
+                        <label at="lab-x" anchor="(319,86)" alignment="c" scale="2"><m>x</m></label>
+                        <label at="lab-y" anchor="(225,227)" alignment="c" scale="2"><m>y</m></label>
+                        <label at="lab-w" anchor="(213.5,287)" alignment="c" scale="2"><m>w</m></label>
+                        <label at="lab-z" anchor="(278.5,311)" alignment="c" scale="2"><m>z</m></label>
+                        <label at="lab-R-tail" anchor="(214,188)" alignment="c" scale="2"><m>\mathsf{R}</m></label>
+                        <label at="lab-R-left" anchor="(47,410)" alignment="c" scale="2"><m>\mathsf{R}</m></label>
+                        <label at="lab-R-right" anchor="(338,265.5)" alignment="c" scale="2"><m>\mathsf{R}</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="The posterity of x under a many-one relation R, drawn as dots in the shape of a letter Q: a short tail of dots from x up to y, then a circle of dots entered at w. Arrows labelled R give the sense of travel. Two parts.">
+                          <annotation ref="tail" text="The tail: the dots from x to y, which constitute J sub R of x. Four dots, rising from x at the bottom to y; R holds between each dot and the next.">
+                            <annotation ref="dot-x" text="x, the first dot, at the bottom."><annotation ref="lab-x"/></annotation>
+                            <annotation ref="dot-2" text="The second dot of the tail."/>
+                            <annotation ref="dot-3" text="The third dot of the tail."/>
+                            <annotation ref="arrow-tail" text="A straight arrow labelled R, beside the tail, pointing up the tail from x towards y."><annotation ref="lab-R-tail"/></annotation>
+                            <annotation ref="dot-y" text="y, the last dot of the tail, the last term of J sub R of x. Its successor is w, on the circle."><annotation ref="lab-y"/></annotation>
+                          </annotation>
+                          <annotation ref="circle" text="The circle: fifteen dots, which constitute I sub R of x. Travel round it is clockwise as drawn: from w up the left side, over the top, down the right side, and back by z to w.">
+                            <annotation ref="dot-w" text="w, where the tail meets the circle, the successor of y. It is the only dot with two immediate predecessors, y and z."><annotation ref="lab-w"/></annotation>
+                            <annotation ref="left-side" text="The left side of the circle: four dots after w, rising, with the left arrow beside them.">
+                              <annotation ref="dot-c1" text="First dot after w, to its left."/>
+                              <annotation ref="dot-c2" text="Second dot after w."/>
+                              <annotation ref="arrow-left" text="A curved arrow labelled R outside the circle on the left, pointing up: travel goes up the left side."><annotation ref="lab-R-left"/></annotation>
+                              <annotation ref="dot-c3" text="Third dot after w, the leftmost of the circle."/>
+                              <annotation ref="dot-c4" text="Fourth dot after w."/>
+                            </annotation>
+                            <annotation ref="top-side" text="The top of the circle: five dots, from upper left to upper right.">
+                              <annotation ref="dot-c5" text="Fifth dot after w."/>
+                              <annotation ref="dot-c6" text="Sixth dot after w."/>
+                              <annotation ref="dot-c7" text="Seventh dot after w."/>
+                              <annotation ref="dot-c8" text="Eighth dot after w, the topmost."/>
+                              <annotation ref="dot-c9" text="Ninth dot after w."/>
+                            </annotation>
+                            <annotation ref="right-side" text="The right side of the circle: four dots, descending towards z, with the right arrow beside them.">
+                              <annotation ref="dot-c10" text="Tenth dot after w."/>
+                              <annotation ref="dot-c11" text="Eleventh dot after w, the rightmost."/>
+                              <annotation ref="dot-c12" text="Twelfth dot after w."/>
+                              <annotation ref="arrow-right" text="A curved arrow labelled R outside the circle on the right, pointing down: travel goes down the right side."><annotation ref="lab-R-right"/></annotation>
+                              <annotation ref="dot-c13" text="Thirteenth dot after w."/>
+                            </annotation>
+                            <annotation ref="dot-z" text="z, the dot of the circle just before w; R holds between z and w."><annotation ref="lab-z"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>

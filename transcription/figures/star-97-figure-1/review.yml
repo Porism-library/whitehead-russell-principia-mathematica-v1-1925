@@ -1,0 +1,21 @@
+figure: star-97-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "all six downward arrows, heads at x = 54 and x = 710"
+    scan_shows: "open, stick-like V arrowheads (two strokes, not filled)"
+    redraw_shows: "PreFigure's default filled triangular arrowheads (arrows=\"1\")"
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the oval, lower right side, near x = 370, y = 40-120"
+    scan_shows: "the oval leans very slightly: top near x = 328, bottom near x = 322; its lower right arc runs just inside the redraw's"
+    redraw_shows: "an upright ellipse centred at x = 325; the overlay shows a thin blue sliver outside the scan's arc at the lower right, within about a line's width"
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "annotation of the oval"
+    scan_shows: "the oval encloses the third column: x and the three dots below it, four dots in all"
+    redraw_shows: "annotation says 'the four dots below and including x', which could be heard as four dots below x plus x; 'x and the three dots below it' would be clearer"
+    confidence: medium
+summary: "The redraw is faithful: 24 dots in place, the oval around the third column, three R arrows on each side between successive rows, and the labels x, B-arrow ‘R and R-left-arrow-star ‘x all correct and in place. The differences are minor: filled rather than open arrowheads, a very slight difference in the oval's shape, and one awkward phrase in an annotation."

@@ -1,0 +1,21 @@
+figure: star-71-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "all six arrowheads, e.g. x's arrows near (531,908) and (536,817)"
+    scan_shows: "open chevron arrowheads (two strokes, no fill), about 20 units long, noticeably large next to the shafts"
+    redraw_shows: "small filled triangular arrowheads, about half that size"
+    confidence: high
+  - kind: place
+    severity: minor
+    where: "right end of the oval R-arrow-x, x = 680-702, y = 815-920; also the bottom of the z oval near (611,8)"
+    scan_shows: "a smooth, evenly rounded curve"
+    redraw_shows: "visible corners in the spline at about (690,904), (702,868), (690,829) and at the bottom point of the z oval, so the right end of the x oval looks slightly pointed and angular"
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotation refs x-part, y-part, z-part"
+    scan_shows: "n/a"
+    redraw_shows: "the three grouping annotations refer to ids (x-part, y-part, z-part) that no element or group in diagram.xml defines. The tree walks correctly and the build gives no warning, but nothing gets highlighted when those nodes are selected. Wrapping each third of the figure in a <group at=\"x-part\"> etc. would fix it"
+    confidence: low
+summary: "Every point, arrow, dot, oval and label of the scan is in the redraw, in place and with the same topology: arrows cross into their ovals, dots are inside, and the ovals do not overlap. The annotations match the text. Only minor differences remain: small filled arrowheads instead of the scan's large open chevrons, slight corners on two ovals, and annotation group refs with no matching element."
