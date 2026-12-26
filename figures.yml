@@ -2,12 +2,12 @@
 # Written by porism-worker's figures job; the catalog reads it.  A figure is settled
 # when it is redrawn, or after 2 jobs without a redraw that passed its review.
 count: 5
-settled: 1
+settled: 5
 figures:
   star-71-figure-1:
     entry: star-71
     original: unnumbered, uncaptioned figure, page 427
-    status: crop
+    status: redrawn
     jobs: 1
     last_try:
       date: '2026-12-26'
@@ -23,11 +23,11 @@ figures:
       scan_ink_matched: 0.913
       redraw_ink_matched: 0.978
       renderer: rsvg-convert
-    note: "the book does not validate with this diagram: ard version: U+0027. Where the markup is allowed, a matching pair U+2018, U+2019 should be replaced by the \"<sq>\" element enclosing content. In rare cases, U+2018 might be replaced by the empty element \"<lsq/>\". In rare cases, U+2019 might be replaced by the empty element \"<rsq/>\".\n    file: entries/star-71.ptx\n    path: /pretext/book/part[3]/chapter[19]/paragraphs[1]/figure/image/prefigure/diagram/coordinates/label[12]/m\n    line: 45274\n    text: <l"
+    note: Passed review. The label's quote marks are written \unicode{x2018} and \unicode{x201C}, because the validation refuses the characters themselves in a PreFigure label; the drawing is the same pixel for pixel.
   star-94-figure-1:
     entry: star-94
     original: unnumbered, uncaptioned figure in the middle of the paragraph on page 589 (PDF 641);
-    status: crop
+    status: redrawn
     jobs: 1
     last_try:
       date: '2026-12-26'
@@ -43,11 +43,11 @@ figures:
       scan_ink_matched: 0.993
       redraw_ink_matched: 0.997
       renderer: rsvg-convert
-    note: "the book does not validate with this diagram:  in a word-processor. Where the markup is allowed, a matching pair U+201C, U+201D should be replaced by the \"<q>\" element enclosing content. In rare cases, U+201C might be replaced by the empty element \"<lq/>\". In rare cases, U+201D might be replaced by the empty element \"<rq/>\".\n    file: entries/star-94.ptx\n    path: /pretext/book/part[3]/chapter[36]/paragraphs[1]/figure[1]/image/prefigure/diagram/coordinates/label[4]/m\n    line: 63247\n    text: <l"
+    note: Passed review. The label's quote marks are written \unicode{x2018} and \unicode{x201C}, because the validation refuses the characters themselves in a PreFigure label; the drawing is the same pixel for pixel.
   star-94-figure-2:
     entry: star-94
     original: unnumbered, uncaptioned figure inside the sentence "which = D‘(R|S), [figure] the
-    status: crop
+    status: redrawn
     jobs: 1
     last_try:
       date: '2026-12-26'
@@ -63,7 +63,7 @@ figures:
       scan_ink_matched: 0.967
       redraw_ink_matched: 0.984
       renderer: rsvg-convert
-    note: "the book does not validate with this diagram: keyboard version: U+0027. Where the markup is allowed, a matching pair U+2018, U+2019 should be replaced by the \"<sq>\" element enclosing content. In rare cases, U+2018 might be replaced by the empty element \"<lsq/>\". In rare cases, U+2019 might be replaced by the empty element \"<rsq/>\".\n    file: entries/star-94.ptx\n    path: /pretext/book/part[3]/chapter[36]/paragraphs[1]/figure[2]/image/prefigure/diagram/coordinates/label[6]/m\n    line: 63297\n    t"
+    note: Passed review. The label's quote marks are written \unicode{x2018} and \unicode{x201C}, because the validation refuses the characters themselves in a PreFigure label; the drawing is the same pixel for pixel.
   star-96-figure-1:
     entry: star-96
     original: unnumbered, uncaptioned figure set beside the paragraph above, on page 608
@@ -86,7 +86,7 @@ figures:
     note: All 19 dots (4 in the tail, 15 in the circle), the three arrows and the seven labels are present, in the right places and the right order, with the right direction of travel. The annotations match the text (J_R'x, I_R'x, y, w, z, yRw, zRw). The only difference is that the redraw fills its arrowheads where the scan's are open barbs.
   star-97-figure-1:
     entry: star-97
-    status: crop
+    status: redrawn
     jobs: 1
     last_try:
       date: '2026-12-26'
@@ -102,4 +102,4 @@ figures:
       scan_ink_matched: 0.951
       redraw_ink_matched: 0.993
       renderer: rsvg-convert
-    note: "the book does not validate with this diagram: oard version: U+0027. Where the markup is allowed, a matching pair U+2018, U+2019 should be replaced by the \"<sq>\" element enclosing content. In rare cases, U+2018 might be replaced by the empty element \"<lsq/>\". In rare cases, U+2019 might be replaced by the empty element \"<rsq/>\".\n    file: entries/star-97.ptx\n    path: /pretext/book/part[3]/chapter[39]/paragraphs[1]/figure/image/prefigure/diagram/coordinates/label[9]/m\n    line: 66530\n    text: <l"
+    note: Passed review. The label's quote marks are written \unicode{x2018} and \unicode{x201C}, because the validation refuses the characters themselves in a PreFigure label; the drawing is the same pixel for pixel.

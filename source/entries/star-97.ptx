@@ -61,7 +61,8 @@
         <figure xml:id="star-97-figure-rows-columns">
             <!-- Original: unnumbered, uncaptioned figure, page 623 -->
             <caption/>
-            <image source="star-97-figure-1" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/star-97-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A rectangle of dots in four rows of six. Arrows labelled R at the left and
@@ -70,6 +71,112 @@
                         and the oval labelled R-star-left-arrow of x.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="star-97-figure-1-diagram">
+                    <diagram dimensions="(758,450)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,758,450)">
+                        <definition>a1=(89,376)</definition>
+                        <definition>a2=(206,372)</definition>
+                        <definition>a3=(326,371)</definition>
+                        <definition>a4=(436,373)</definition>
+                        <definition>a5=(556,373)</definition>
+                        <definition>a6=(668,373)</definition>
+                        <definition>b1=(91,262)</definition>
+                        <definition>b2=(205,262)</definition>
+                        <definition>b3=(328,260)</definition>
+                        <definition>b4=(438,257)</definition>
+                        <definition>b5=(557,262)</definition>
+                        <definition>b6=(673,262)</definition>
+                        <definition>c1=(90,142)</definition>
+                        <definition>c2=(206,142)</definition>
+                        <definition>c3=(325,141)</definition>
+                        <definition>c4=(437,140)</definition>
+                        <definition>c5=(557,140)</definition>
+                        <definition>c6=(671,141)</definition>
+                        <definition>d1=(90,29)</definition>
+                        <definition>d2=(205,31)</definition>
+                        <definition>d3=(325,30)</definition>
+                        <definition>d4=(434,30)</definition>
+                        <definition>d5=(554,30)</definition>
+                        <definition>d6=(675,30)</definition>
+
+                        <group at="row-1">
+                          <point at="x" p="a3" size="6.5" fill="black"/>
+                          <point p="a1" size="6.5" fill="black"/>
+                          <point p="a2" size="6.5" fill="black"/>
+                          <point p="a4" size="6.5" fill="black"/>
+                          <point p="a5" size="6.5" fill="black"/>
+                          <point p="a6" size="6.5" fill="black"/>
+                        </group>
+                        <group at="row-2">
+                          <point p="b1" size="6.5" fill="black"/>
+                          <point p="b2" size="6.5" fill="black"/>
+                          <point p="b3" size="6.5" fill="black"/>
+                          <point p="b4" size="6.5" fill="black"/>
+                          <point p="b5" size="6.5" fill="black"/>
+                          <point p="b6" size="6.5" fill="black"/>
+                        </group>
+                        <group at="row-3">
+                          <point p="c1" size="6.5" fill="black"/>
+                          <point p="c2" size="6.5" fill="black"/>
+                          <point p="c3" size="6.5" fill="black"/>
+                          <point p="c4" size="6.5" fill="black"/>
+                          <point p="c5" size="6.5" fill="black"/>
+                          <point p="c6" size="6.5" fill="black"/>
+                        </group>
+                        <group at="row-4">
+                          <point p="d1" size="6.5" fill="black"/>
+                          <point p="d2" size="6.5" fill="black"/>
+                          <point p="d3" size="6.5" fill="black"/>
+                          <point p="d4" size="6.5" fill="black"/>
+                          <point p="d5" size="6.5" fill="black"/>
+                          <point p="d6" size="6.5" fill="black"/>
+                        </group>
+
+                        <ellipse at="oval" center="(325,203)" axes="(50,186)" stroke="black" thickness="4"/>
+
+                        <group at="arrows-left">
+                          <line endpoints="((54,350),(54,267))" thickness="4" arrows="1"/>
+                          <line endpoints="((54,246),(54,155))" thickness="4" arrows="1"/>
+                          <line endpoints="((54,128),(54,32))" thickness="4" arrows="1"/>
+                        </group>
+                        <group at="arrows-right">
+                          <line endpoints="((710,357),(710,269))" thickness="4" arrows="1"/>
+                          <line endpoints="((710,231),(710,148))" thickness="4" arrows="1"/>
+                          <line endpoints="((710,126),(710,39))" thickness="4" arrows="1"/>
+                        </group>
+
+                        <label at="lab-R-l1" anchor="(32,316)" alignment="c" scale="1.8"><m>\mathrm{R}</m></label>
+                        <label at="lab-R-l2" anchor="(33,204)" alignment="c" scale="1.8"><m>\mathrm{R}</m></label>
+                        <label at="lab-R-l3" anchor="(31,92)" alignment="c" scale="1.8"><m>\mathrm{R}</m></label>
+                        <label at="lab-R-r1" anchor="(728,326)" alignment="c" scale="1.8"><m>\mathrm{R}</m></label>
+                        <label at="lab-R-r2" anchor="(728,207)" alignment="c" scale="1.8"><m>\mathrm{R}</m></label>
+                        <label at="lab-R-r3" anchor="(727,96)" alignment="c" scale="1.8"><m>\mathrm{R}</m></label>
+                        <label at="lab-x" anchor="(326,407)" alignment="c" scale="1.8"><m>x</m></label>
+                        <label at="lab-BR" anchor="(498,399)" alignment="c" scale="1.8"><m>\overrightarrow{\mathrm{B}}\text{\unicode{x2018}}\mathrm{R}</m></label>
+                        <label at="lab-oval" anchor="(320,212)" alignment="c" scale="1.8"><m>\overleftarrow{\mathrm{R}}_*\text{\unicode{x2018}}x</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A rectangle of dots in four rows of six. Each dot has the relation R to the dot below it, shown by arrows marked R at both sides. The top row is marked B arrow of R; the third column is enclosed in an oval. Four parts follow.">
+                          <annotation ref="rows" text="The four rows of dots, top to bottom: the generations of R.">
+                            <annotation ref="row-1" text="The top row, six dots: B arrow of R, the beginnings. Its third dot is x."><annotation ref="lab-BR"/></annotation>
+                            <annotation ref="row-2" text="The second row, six dots: converse domain of R minus converse domain of R squared."/>
+                            <annotation ref="row-3" text="The third row, six dots: converse domain of R squared minus converse domain of R cubed."/>
+                            <annotation ref="row-4" text="The fourth and bottom row, six dots."/>
+                          </annotation>
+                          <annotation ref="arrows" text="Downward arrows marked R, three at each side, one between each row and the next: each dot has the relation R to the dot below it.">
+                            <annotation ref="arrows-left" text="Three arrows marked R at the left, from the first row to the second, the second to the third, and the third to the fourth.">
+                              <annotation ref="lab-R-l1"/><annotation ref="lab-R-l2"/><annotation ref="lab-R-l3"/>
+                            </annotation>
+                            <annotation ref="arrows-right" text="Three arrows marked R at the right, likewise from each row to the next.">
+                              <annotation ref="lab-R-r1"/><annotation ref="lab-R-r2"/><annotation ref="lab-R-r3"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="x" text="x, the third dot of the top row, marked above it."><annotation ref="lab-x"/></annotation>
+                          <annotation ref="oval" text="An oval around the third column, the four dots below and including x: R arrow-left star of x, the posterity of x, a family of R."><annotation ref="lab-oval"/></annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>

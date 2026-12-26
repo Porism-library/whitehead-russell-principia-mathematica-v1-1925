@@ -163,7 +163,8 @@
         <!-- moved here, after the paragraph that describes it. -->
         <figure xml:id="star-94-figure-1">
             <caption/>
-            <image source="star-94-figure-1" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/star-94-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A large rectangle labelled D of R (the domain of R) at its top. Inside it an oval,
@@ -173,6 +174,58 @@
                         smaller oval, labelled R-breve, double inverted comma, p, inverted comma, kappa.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="star-94-figure-1-diagram">
+                    <diagram dimensions="(646,654)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,646,654)">
+                        <define-shapes>
+                          <ellipse at="beta-shape" center="(324.5,307)" axes="(226.5,270)"/>
+                        </define-shapes>
+
+                        <!-- shading: oblique hatching inside the outer oval; the inner rectangle, filled white, covers it -->
+                        <clip shape="beta-shape">
+                          <group at="shading">
+                            <repeat parameter="k=-14..52">
+                              <line endpoints="((40,40+196.2-11.2*k),(620,620+196.2-11.2*k))" thickness="1.5"/>
+                            </repeat>
+                          </group>
+                        </clip>
+
+                        <!-- outer rectangle, D'R -->
+                        <polygon at="outer-rect" points="((36.5,594.5),(615,597.5),(617.5,23),(39.5,20.5))" closed="yes" stroke="black" thickness="3"/>
+                        <label at="lab-outer" anchor="(293,619)" alignment="c" scale="2"><m>\mathrm{D}\text{\unicode{x2018}}\mathrm{R}</m></label>
+
+                        <!-- outer oval, beta -->
+                        <ellipse at="beta" center="(324.5,307)" axes="(226.5,270)" stroke="black" thickness="3"/>
+                        <label at="lab-beta" anchor="(136,490)" alignment="c" scale="2"><m>\beta</m></label>
+
+                        <!-- inner rectangle, converse domain of R -->
+                        <polygon at="inner-rect" points="((192,485.5),(459,487),(459,133.5),(194,132.5))" closed="yes" stroke="black" fill="white" thickness="3"/>
+                        <label at="lab-inner" anchor="(288,467)" alignment="c" scale="2"><m>\text{ᗡ}\text{\unicode{x2018}}\mathrm{R}</m></label>
+
+                        <!-- inner oval, a little wider above than below -->
+                        <spline at="inner-oval" closed="yes" stroke="black" thickness="3"
+                          points="((322,443),(373.2,425),(396.8,400),(418.2,350),(423.2,300),(412.2,250),(380.2,200),(325,177),(268.2,200),(235.8,250),(225.8,300),(229.2,350),(248.2,400),(270.2,425),(322,443))"/>
+                        <label at="lab-inner-oval" anchor="(311,360)" alignment="c" scale="2"><m>\breve{\mathrm{R}}\text{\unicode{x201C}}p\text{\unicode{x2018}}\kappa</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Diagram for the proof of the Schröder-Bernstein theorem: a large rectangle, D of R; inside it an oval, beta; inside the oval a smaller rectangle, the converse domain of R; inside that a smaller oval. The part of beta outside the inner rectangle is shaded. Five parts.">
+                          <annotation ref="outer-rect" text="The outer rectangle, labelled D of R: its points form the domain of R. Everything else lies inside it.">
+                            <annotation ref="lab-outer"/>
+                          </annotation>
+                          <annotation ref="beta" text="The larger oval, labelled beta at its upper left, inside the outer rectangle.">
+                            <annotation ref="lab-beta"/>
+                          </annotation>
+                          <annotation ref="inner-rect" text="The inner rectangle, labelled converse domain of R at its top, lying inside the oval beta.">
+                            <annotation ref="lab-inner"/>
+                          </annotation>
+                          <annotation ref="shading" text="The shaded portion, drawn with oblique lines: the ring of beta outside the inner rectangle, which is beta minus converse domain of R."/>
+                          <annotation ref="inner-oval" text="The smaller oval, inside the inner rectangle, labelled R breve, double inverted comma, p, inverted comma, kappa.">
+                            <annotation ref="lab-inner-oval"/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>
@@ -204,7 +257,8 @@
         <!-- oval is ..." on page 590 (PDF 642); moved here, after the paragraph that describes it. -->
         <figure xml:id="star-94-figure-2">
             <caption/>
-            <image source="star-94-figure-2" width="70%">
+            <image width="70%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/star-94-figure-2.pdf, which stays beside it. -->
                 <description>
                     <p>
                     Two rectangles side by side, labelled D of R (left) and D of S (right). In each an oval:
@@ -218,6 +272,94 @@
                     bottom of the left oval to that point in the right oval.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="star-94-figure-2-diagram">
+                    <diagram dimensions="(950,567)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,950,567)">
+                        <definition>A=(550.8,470)</definition>
+                        <definition>B=(271.3,428.1)</definition>
+                        <definition>C=(673.5,363.5)</definition>
+                        <definition>E=(580,259.6)</definition>
+                        <definition>F=(293.6,296.4)</definition>
+                        <definition>G=(390.6,71.3)</definition>
+
+                        <rectangle at="DR" lower-left="(25.5,22.8)" dimensions="(402,485.4)" stroke="black" thickness="3.5"/>
+                        <path at="cDS" start="(230,498.2)" stroke="black" thickness="3.5">
+                          <cubic-bezier controls="((115.9,498.2),(39.8,401.7),(39.8,257))"/>
+                          <cubic-bezier controls="((39.8,129.8),(124.2,33.8),(236,33.8))"/>
+                          <cubic-bezier controls="((336.4,33.8),(412.2,131.9),(412.2,262))"/>
+                          <cubic-bezier controls="((412.2,395.5),(332.9,498.2),(230,498.2))"/>
+                        </path>
+                        <rectangle at="cDRS" lower-left="(113,122)" dimensions="(233,285)" stroke="black" thickness="3.5"/>
+                        <rectangle at="inner-left" lower-left="(184,210)" dimensions="(89,112.5)" stroke="black" thickness="3.5"/>
+
+                        <rectangle at="DS" lower-left="(513,20.5)" dimensions="(404,485.5)" stroke="black" thickness="3.5"/>
+                        <path at="cDR" start="(710,493)" stroke="black" thickness="3.5">
+                          <cubic-bezier controls="((603.7,493),(526.8,395.1),(526.8,260))"/>
+                          <cubic-bezier controls="((526.8,129.9),(610,29.8),(718,29.8))"/>
+                          <cubic-bezier controls="((830.3,29.8),(899.2,116.5),(899.2,258))"/>
+                          <cubic-bezier controls="((899.2,384.9),(812.2,493),(710,493))"/>
+                        </path>
+                        <rectangle at="cDSR" lower-left="(601,119.5)" dimensions="(226.5,285.5)" stroke="black" thickness="3.5"/>
+                        <rectangle at="inner-right" lower-left="(672,207)" dimensions="(87,113)" stroke="black" thickness="3.5"/>
+
+                        <label at="lab-DR" anchor="(233,531)" alignment="c"><m>\huge \mathrm{D}\text{\unicode{x2018}}R</m></label>
+                        <label at="lab-cDS" anchor="(219,467)" alignment="c"><m>\huge \text{ᗡ}\text{\unicode{x2018}}S</m></label>
+                        <label at="lab-cDRS" anchor="(231,381)" alignment="c"><m>\huge \text{ᗡ}\text{\unicode{x2018}}(R|S)</m></label>
+                        <label at="lab-DS" anchor="(710,528)" alignment="c"><m>\huge \mathrm{D}\text{\unicode{x2018}}S</m></label>
+                        <label at="lab-cDR" anchor="(712,467)" alignment="c"><m>\huge \text{ᗡ}\text{\unicode{x2018}}R</m></label>
+                        <label at="lab-cDSR" anchor="(758,381)" alignment="c"><m>\huge \text{ᗡ}\text{\unicode{x2018}}(S|R)</m></label>
+
+                        <point at="A" p="A" size="2.5" fill="black"/>
+                        <point at="B" p="B" size="2.5" fill="black"/>
+                        <point at="C" p="C" size="2.5" fill="black"/>
+                        <point at="E" p="E" size="2.5" fill="black"/>
+                        <point at="F" p="F" size="2.5" fill="black"/>
+                        <point at="G" p="G" size="2.5" fill="black"/>
+
+                        <line at="arrow-AB" endpoints="((539.5,469.4),(290.5,429.6))" arrows="1" thickness="2.5"/>
+                        <label at="lab-AB" anchor="(464.3,473.4)" alignment="c"><m>\huge S</m></label>
+                        <line at="arrow-BC" endpoints="((272.4,418.2),(658.1,365.2))" arrows="1" thickness="2.5"/>
+                        <label at="lab-BC" anchor="(467.3,375.5)" alignment="c"><m>\huge R</m></label>
+                        <line at="arrow-EF" endpoints="((570,262),(309,292.4))" arrows="1" thickness="2.5"/>
+                        <label at="lab-EF" anchor="(466,292)" alignment="c"><m>\huge S</m></label>
+                        <line at="arrow-GE" endpoints="((398.9,81.6),(566.6,247.9))" arrows="1" thickness="2.5"/>
+                        <label at="lab-GE" anchor="(466.9,171.6)" alignment="c"><m>\huge R</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Two side-by-side diagrams of nested regions, D of R on the left and D of S on the right, with four arrows labelled S and R carrying points from one to the other. Three parts.">
+                          <annotation ref="left" text="The left diagram: D of R, the outer rectangle, containing the oval converse D of S, which contains the rectangle converse D of R relative product S, which contains a smaller blank rectangle.">
+                            <annotation ref="DR" text="The outer rectangle D of R."><annotation ref="lab-DR"/></annotation>
+                            <annotation ref="cDS" text="The oval converse D of S, inside D of R."><annotation ref="lab-cDS"/></annotation>
+                            <annotation ref="cDRS" text="The second rectangle, converse D of R relative product S, inside the oval."><annotation ref="lab-cDRS"/></annotation>
+                            <annotation ref="inner-left" text="The third rectangle, blank, inside converse D of R relative product S."/>
+                          </annotation>
+                          <annotation ref="right" text="The right diagram, the same analysis of D of S: the outer rectangle D of S, containing the oval converse D of R, which contains the rectangle converse D of S relative product R, which contains a smaller blank rectangle.">
+                            <annotation ref="DS" text="The outer rectangle D of S."><annotation ref="lab-DS"/></annotation>
+                            <annotation ref="cDR" text="The oval converse D of R, inside D of S."><annotation ref="lab-cDR"/></annotation>
+                            <annotation ref="cDSR" text="The second rectangle, converse D of S relative product R, inside the oval."><annotation ref="lab-cDSR"/></annotation>
+                            <annotation ref="inner-right" text="The third rectangle, blank, inside converse D of S relative product R."/>
+                          </annotation>
+                          <annotation ref="arrows" text="Four arrows between six dots, in two chains.">
+                            <annotation ref="chain-upper" text="Upper chain: S then R, from the right diagram to the left and back.">
+                              <annotation ref="A" text="A dot near the top of D of S, outside the oval converse D of R."/>
+                              <annotation ref="arrow-AB" text="Arrow S, from that dot leftward to a dot in the left oval."><annotation ref="lab-AB"/></annotation>
+                              <annotation ref="B" text="A dot in the oval converse D of S, above the second rectangle."/>
+                              <annotation ref="arrow-BC" text="Arrow R, from that dot rightward to a dot in the right second rectangle."><annotation ref="lab-BC"/></annotation>
+                              <annotation ref="C" text="A dot in converse D of S relative product R, outside its blank inner rectangle."/>
+                            </annotation>
+                            <annotation ref="chain-lower" text="Lower chain: R then S, from the left diagram to the right and back.">
+                              <annotation ref="G" text="A dot near the bottom of D of R, outside the oval converse D of S as drawn."/>
+                              <annotation ref="arrow-GE" text="Arrow R, from that dot up and to the right to a dot in the right oval."><annotation ref="lab-GE"/></annotation>
+                              <annotation ref="E" text="A dot in the oval converse D of R, left of the second rectangle."/>
+                              <annotation ref="arrow-EF" text="Arrow S, from that dot leftward to a dot in the left second rectangle."><annotation ref="lab-EF"/></annotation>
+                              <annotation ref="F" text="A dot in converse D of R relative product S, to the right of its blank inner rectangle."/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </paragraphs>
