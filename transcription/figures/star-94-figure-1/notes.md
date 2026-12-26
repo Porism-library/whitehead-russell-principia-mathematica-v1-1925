@@ -1,0 +1,9 @@
+# star-94-figure-1: notes
+
+- Figure is 646 x 654 units. Five parts: the outer rectangle D‘R, the oval β, the inner rectangle (converse domain of R), the hatching in β outside the inner rectangle, and the inner oval R̆“p‘κ.
+- Rectangles: I measured them from row and column runs. Both are slightly skewed on the scan, so I drew them as closed polygons through the measured corners. Outer: (36.5,594.5), (615,597.5), (617.5,23), (39.5,20.5). Inner: (192,485.5), (459,487), (459,133.5), (194,132.5). Strokes are about 3 units thick.
+- Outer oval β: an ellipse, centre (324.5,307), semi-axes 226.5 by 270. The measured rows fit it to within about 2 to 3 units.
+- Inner oval: wider above than below (egg-shaped), so I drew it as a closed spline through edge points measured every 25 units of y. The top is at (322,443) and the bottom at (325,177).
+- Hatching: lines of slope 1 (rising to the right), 11.2 units apart along a row. They are clipped to the ellipse β and covered by the inner rectangle, which is filled white. The original's hatching is ruled by hand. Its spacing varies from about 10.7 units (top, left) to about 12 units (bottom, right), and its slope varies a little. So in parts of the ring a uniform family sits up to half a spacing out of phase with the printed lines. The density, direction and extent match. I did not trace each of the roughly 65 lines one by one.
+- Labels: the characters are sans-serif and upright on the scan. The text reads them as D‘R, ᗡ‘R (reversed D, the converse domain), β, and R̆“p‘κ. The last letter is printed looking like a capital K, but the text calls it κ, so it is set as \kappa. I set the reversed D as the Unicode character ᗡ inside \text, since a book macro can't be used. Check that it renders acceptably in the book's MathJax. Labels are set at scale 2 to match the printed size.
+- The text after the figure speaks of "the left-hand part of the figure". The crop shows only this one diagram, so nothing else was drawn.

@@ -1,0 +1,9 @@
+figure: star-94-figure-2
+findings:
+  - kind: missing
+    severity: minor
+    where: "just left of the upper R label, near (447, 383)"
+    scan_shows: "a tiny speck of ink, about a third the size of the six dots, directly before the R label (it reads as '·R'); it is not on any arrow"
+    redraw_shows: "nothing there"
+    confidence: low
+summary: "The redraw matches the scan closely: both nested rectangle–oval–rectangle–rectangle figures, all six dots, the four arrows with their directions, crossings and S/R labels are in place. G stays outside the left oval and the R arrow from B grazes the corner of ᗡ‘(R|S), both as in the scan. The labels and the annotation tree agree with the text. The only doubtful point is a speck before the upper R that is almost certainly printing noise."

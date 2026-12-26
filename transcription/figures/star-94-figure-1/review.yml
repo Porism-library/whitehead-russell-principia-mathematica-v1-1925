@@ -1,0 +1,9 @@
+figure: star-94-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "the smaller oval (inner-oval) and the inner rectangle annotations"
+    scan_shows: "The text splits beta into two regions: p'kappa (the shaded ring plus the smaller oval) and converse domain of R minus R-breve''p'kappa (the part of the inner rectangle outside the smaller oval)."
+    redraw_shows: "The annotations say the smaller oval is inside the inner rectangle and give its label, but they never name the gap between the inner rectangle and the smaller oval as converse domain of R minus R-breve''p'kappa, or the shaded ring plus the smaller oval as p'kappa. A listener can still work these out from the parts that are there. Adding one sentence to the inner-oval annotation would say it directly."
+    confidence: medium
+summary: "The geometry matches the scan within a line's width: the outer rectangle, the oval beta, the inner rectangle, the smaller oval, the direction and spacing of the hatching, and every label and where it sits. The only finding is a minor one: the annotations could name the two regions the text's argument uses."
