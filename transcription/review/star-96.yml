@@ -7,4 +7,14 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Zoomed at 300 dpi, the page clearly prints a breve over both R_* in the statement of *96·144. The transcription's \\breve{R}_* matches the page."
+  - pdf_page: 669
+    where: 'p. 617, *96·44'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'z \in I^R\text{‘}x'
+    corrected: 'z \in I_R\text{‘}x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding (breves supposedly missing from *96·144) is a misread: the zoomed scan shows both breves printed. Nothing in the transcription was changed."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -7,4 +7,32 @@ decisions:
     verdict: fixed
     cause: reference
     note: "The page prints Dft [*95], Dft [*96], Dft [*96]. star-95 and star-96 are still placeholders, so the three live xrefs were changed back to the printed words, each with an XREF comment."
+  - pdf_page: 724
+    where: 'p. 672, 259·01'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>A</m> Dft [*256]'
+    corrected: '<m>A</m> Dft [*259]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 724
+    where: 'p. 672, 259·02'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>A_W</m> Dft [*256]'
+    corrected: '<m>A_W</m> Dft [*259]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 725
+    where: 'p. 673, 264·01'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P_{\mathrm{pr}}</m> Dft [*263]'
+    corrected: 'P_{\mathrm{pr}}</m> Dft [*264]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one finding was right: three live xrefs pointed into *95 and *96, which are still placeholders. They are now the printed words, each with an XREF comment. Nothing else was changed."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

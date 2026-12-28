@@ -863,11 +863,9 @@
     <!-- Original: *37·264 -->
     <paragraphs xml:id="star-37-prop-37-264">
         <title>*37·264</title>
-        <p>
-            <!-- As printed: the last clause begins with an upright E! (zoomed at 600 dpi), where the -->
-            <!-- demonstration's line (3) has the existence sign: "\exists ! \beta \cap \breve{R}..." -->
+        <p><fn xml:id="star-37-corrected-1">The original prints <m>E!</m>, an apparent misprint. Line (3) of the demonstration has it.</fn>
             <md>
-                <mrow>\vdash : \exists ! \alpha \cap R\text{“}\beta \mathpunct{.} \equiv \mathpunct{.} (\exists x, y) \mathpunct{.} x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} xRy \mathpunct{.} \equiv \mathpunct{.} E! \beta \cap \breve{R}\text{“}\alpha</mrow>
+                <mrow>\vdash : \exists ! \alpha \cap R\text{“}\beta \mathpunct{.} \equiv \mathpunct{.} (\exists x, y) \mathpunct{.} x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} xRy \mathpunct{.} \equiv \mathpunct{.} \exists ! \beta \cap \breve{R}\text{“}\alpha</mrow>
             </md>
         </p>
         <p>
@@ -1744,14 +1742,12 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- As printed (zoomed at 600 dpi): the descriptions in the lines numbered (2) and (3)   -->
-            <!-- end in "\text{‘}\gamma", where the statement of the proposition has "\text{‘}z".        -->
+            <em>Dem.</em><fn xml:id="star-37-corrected-2">The original prints <m>R\text{‘}S\text{‘}\gamma</m>, an apparent misprint. The bound variable is <m>z</m>, as in the proposition.</fn><fn xml:id="star-37-corrected-3">The original prints <m>(R|S)\text{‘}\gamma</m>, an apparent misprint. The bound variable is <m>z</m>, as in the proposition.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*34·41} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} z \in \gamma \mathpunct{.} \supset_z \mathpunct{.} R\text{‘}S\text{‘}z = (R|S)\text{‘}z \tag{1}</mrow>
                 <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*14·21} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} z \in \gamma \mathpunct{.} \supset_z \mathpunct{.} E! (R|S)\text{‘}z \tag{2}</mrow>
-                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*37·6} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (R|S)\text{“}\gamma = \hat{x} \{(\exists z) \mathpunct{.} z \in \gamma \mathpunct{.} x = (R|S)\text{‘}\gamma\}</mrow>
-                <mrow>\text{[(1)]} \amp \phantom{\supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (R|S)\text{“}\gamma} = \hat{x} \{(\exists z) \mathpunct{.} z \in \gamma \mathpunct{.} x = R\text{‘}S\text{‘}\gamma\} \tag{3}</mrow>
+                <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{*37·6} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (R|S)\text{“}\gamma = \hat{x} \{(\exists z) \mathpunct{.} z \in \gamma \mathpunct{.} x = (R|S)\text{‘}z\}</mrow>
+                <mrow>\text{[(1)]} \amp \phantom{\supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (R|S)\text{“}\gamma} = \hat{x} \{(\exists z) \mathpunct{.} z \in \gamma \mathpunct{.} x = R\text{‘}S\text{‘}z\} \tag{3}</mrow>
                 <mrow>\vdash \mathpunct{.} \text{*37·33} \mathpunct{.} \amp \supset \vdash \mathpunct{.} R\text{“}S\text{“}\gamma = (R|S)\text{“}\gamma \tag{4}</mrow>
                 <mrow>\vdash \mathpunct{.} (3) \mathpunct{.} (4) \mathpunct{.} \amp \supset \vdash \mathpunct{.} \text{Prop}</mrow>
             </md>
@@ -1766,7 +1762,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-37-corrected-4">The original prints <m>R\text{“}z</m>, an apparent misprint. The proposition has it.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} z \in \gamma \mathpunct{.} \amp \supset \mathpunct{.} E! P\text{‘}Q\text{‘}z \mathpunct{.} E! R\text{‘}z \mathpunct{.}</mrow>
                 <mrow>\text{[*34·41]} \amp \supset \mathpunct{.} P\text{‘}Q\text{‘}z = (P|Q)\text{‘}z \mathpunct{.} E! R\text{‘}z \mathpunct{.} \tag{1}</mrow>
@@ -1776,8 +1772,7 @@
                 <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} (3) \mathpunct{.} \text{*37·6} \mathpunct{.} \supset \amp</mrow>
                 <mrow>\vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} P\text{“}Q\text{“}\gamma \amp = \hat{x} \{(\exists z) \mathpunct{.} z \in \gamma \mathpunct{.} x = (P|Q)\text{‘}z\}</mrow>
                 <mrow>\text{[(2)]} \amp = \hat{x} \{(\exists z) \mathpunct{.} z \in \gamma \mathpunct{.} x = R\text{‘}z\}</mrow>
-                <!-- As printed (zoomed at 600 dpi): "R\text{“}z", where the proposition has "R\text{“}\gamma". -->
-                <mrow>\text{[*37·6 . (1)]} \amp = R\text{“}z : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+                <mrow>\text{[*37·6 . (1)]} \amp = R\text{“}\gamma : \supset \vdash \mathpunct{.} \text{Prop}</mrow>
             </md>
         </p>
     </paragraphs>

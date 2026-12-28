@@ -653,13 +653,11 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
-        <!-- Line (2) prints a right arrow over S ("→S‘x"), where lines (1), (4) and (5) have -->
-        <!-- a left arrow; kept as printed (see the notes). -->
+        <em>Dem.</em><fn xml:id="appendix-b-corrected-1">The original prints an arrow to the right over <m>S</m>, an apparent misprint. The other lines have it.</fn>
         <md>
             <mrow>\amp \vdash : T \in \mathrm{Potid}_3\text{‘}R \mathpunct{.} xTy \mathpunct{.} yRz \mathpunct{.} \supset \mathpunct{.} T | R \in \mathrm{Potid}_3\text{‘}R \mathpunct{.} x (T | R) z</mrow>
             <mrow>\amp \text{Hence} \quad \vdash : \dot{s}\text{‘}\mathrm{Potid}_3\text{‘}R = S \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}\overleftarrow{S}\text{‘}x \subset \overleftarrow{S}\text{‘}x \tag{1}</mrow>
-            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} {*}89{\cdot}24 \mathpunct{.} \supset \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} \mathrm{Hp}\,(1) \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}_{*3}\text{‘}x \subset \overrightarrow{S}\text{‘}x \tag{2}</mrow>
+            <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} {*}89{\cdot}24 \mathpunct{.} \supset \vdash : R \in \mathrm{Cls}\rightarrow 1 \mathpunct{.} \mathrm{Hp}\,(1) \mathpunct{.} \supset \mathpunct{.} \overleftarrow{R}_{*3}\text{‘}x \subset \overleftarrow{S}\text{‘}x \tag{2}</mrow>
             <mrow>\amp \vdash :. \mathrm{Hp}\,(1) \mathpunct{.} \breve{R}\text{“}\mu \subset \mu \mathpunct{.} \supset : \overleftarrow{T}\text{‘}x \subset \mu \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}\overleftarrow{T}\text{‘}x \subset \mu :</mrow>
             <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset : x \in \mu \mathpunct{.} \supset \mathpunct{.} \overleftarrow{S}\text{‘}x \subset \mu \tag{3}</mrow>
             <mrow>\amp \vdash \mathpunct{.} (3) \mathpunct{.} \supset \vdash : \mathrm{Hp}\,(1) \mathpunct{.} \supset \mathpunct{.} \overleftarrow{S}\text{‘}x \subset \overleftarrow{R}_{*3}\text{‘}x \tag{4}</mrow>

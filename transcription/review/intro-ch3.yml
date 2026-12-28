@@ -7,4 +7,14 @@ decisions:
     verdict: fixed
     cause: paragraph
     note: "p. 80 ends with the short line 'definiens.' and 'Thus' on p. 81 has the paragraph indent, like 'Also a predicative function' below it; a new paragraph now begins at 'Thus'"
+  - pdf_page: 122
+    where: 'p. 70, (4)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : f(c, d)'
+    corrected: '\psi x \mathpunct{.} \equiv_x \mathpunct{.} x = d : f(c, d)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding, settled on the page images: the missing paragraph break at the top of printed p. 81 was real and is now in the file. Only one reviewer file (findings-claude.yml) was present, and there was no findings-checks.yml."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

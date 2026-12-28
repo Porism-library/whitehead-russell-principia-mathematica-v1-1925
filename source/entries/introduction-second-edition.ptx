@@ -847,7 +847,7 @@
             <md>
                 <mrow>p | \{(x) : (\exists y) \mathpunct{.} \psi(x, y)\} \mathpunct{.} = : (\exists x) : (y) \mathpunct{.} p | \psi(x, y).</mrow>
             </md>
-            That is to say, the definitions of <m>\{(x) \mathpunct{.} \phi x)\} | q</m><!-- As printed: the closing parenthesis after φx has no opening partner (PDF 32). --> etc. are to be applicable unchanged
+            That is to say, the definitions of <m>\{(x) \mathpunct{.} \phi x\} | q</m><fn xml:id="introduction-second-edition-corrected-1">The original prints a closing parenthesis after <m>\phi x</m>, an apparent misprint. There is none that opens.</fn> etc. are to be applicable unchanged
             when <m>\phi x</m> is not an elementary function.
         </p>
         <!-- page xxvii (PDF 33) -->
@@ -1270,7 +1270,7 @@
             the function.  For example, <m>x \in \mathrm{D}\text{‘}R</m>, which is <m>(\exists y) \mathpunct{.} xRy</m>, may be treated
             without danger as if it were of the form <m>\phi ! x</m>.  In virtue of <xref ref="appendix-a" text="custom">*8</xref>, <m>\phi_1 x</m> may be
             substituted for <m>\phi ! x</m> without interfering with the truth of any logical proposition
-            which<!-- As printed: "which φ!x is a part", without "of" (PDF 40). --> <m>\phi ! x</m> is a part.  Similarly whatever logical proposition holds
+            of which<fn xml:id="introduction-second-edition-corrected-2">The original prints <q>which</q>, an apparent typo.</fn> <m>\phi ! x</m> is a part.  Similarly whatever logical proposition holds
             concerning <m>f ! (\phi_1 \hat{z}, x)</m> will hold concerning <m>f_1(\phi_1 \hat{z}, x)</m>.
         </p>
         <p>

@@ -371,10 +371,9 @@
     <!-- Original: *33·125 -->
     <paragraphs xml:id="star-33-prop-33-125">
         <title>*33·125</title>
-        <p>
-            <!-- As printed: the citation reads "*32·123" (PDF 301, confirmed on a 270-dpi zoom); *33·122 is presumably meant. -->
+        <p><fn xml:id="star-33-corrected-1">The original prints <q>*32·123</q>, an apparent typo.</fn>
             <md>
-                <mrow>\vdash : \gamma C R \mathpunct{.} \equiv \mathpunct{.} \gamma = C\text{‘}R \qquad \text{[*30·4 . *32·123]}</mrow>
+                <mrow>\vdash : \gamma C R \mathpunct{.} \equiv \mathpunct{.} \gamma = C\text{‘}R \qquad \text{[*30·4 . *33·122]}</mrow>
             </md>
         </p>
     </paragraphs>
@@ -629,14 +628,13 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- As printed: the last line cites "[*21·33]" (PDF 303, confirmed at 500 dpi). -->
+            <em>Dem.</em><fn xml:id="star-33-corrected-2">The original prints <q>*21·33</q>, an apparent typo. The step is about classes, not relations.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*33·13} \mathpunct{.} \supset \vdash :. x \in \mathrm{D}\text{‘}(R \mathbin{\dot\cap} S) \mathpunct{.} \amp \equiv : (\exists y) \mathpunct{.} x (R \mathbin{\dot\cap} S) y :</mrow>
                 <mrow>\text{[*21·33 . *10·281]} \amp \equiv : (\exists y) \mathpunct{.} xRy \mathpunct{.} xSy :</mrow>
                 <mrow>\text{[*10·5]} \amp \supset : (\exists y) \mathpunct{.} xRy : (\exists y) \mathpunct{.} xSy :</mrow>
                 <mrow>\text{[*33·13]} \amp \supset : x \in \mathrm{D}\text{‘}R \mathpunct{.} x \in \mathrm{D}\text{‘}S :</mrow>
-                <mrow>\text{[*21·33]} \amp \supset : x \in \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S \tag{1}</mrow>
+                <mrow>\text{[*22·33]} \amp \supset : x \in \mathrm{D}\text{‘}R \cap \mathrm{D}\text{‘}S \tag{1}</mrow>
                 <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
             </md>
         </p>

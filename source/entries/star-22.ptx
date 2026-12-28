@@ -1112,20 +1112,18 @@
     <!-- Original: *22·84 -->
     <paragraphs xml:id="star-22-prop-22-84">
         <title>*22·84</title>
-        <p>
+        <p><fn xml:id="star-22-corrected-1">The original prints <m>\vee</m> between the classes, an apparent misprint.</fn>
             <md>
-                <!-- PDF 263: the sign between -α and -β is the pointed disjunction v, not the class sum ∪ (600 dpi, compared with ∪ in *22·86); kept as printed. -->
-                <mrow>\vdash \mathpunct{.} - (\alpha \cap \beta) = - \alpha \vee - \beta \qquad \text{[*4·51]}</mrow>
+                <mrow>\vdash \mathpunct{.} - (\alpha \cap \beta) = - \alpha \cup - \beta \qquad \text{[*4·51]}</mrow>
             </md>
         </p>
     </paragraphs>
     <!-- Original: *22·85 -->
     <paragraphs xml:id="star-22-prop-22-85">
         <title>*22·85</title>
-        <p>
+        <p><fn xml:id="star-22-corrected-2">The original prints <m>\vee</m> between the classes, an apparent misprint.</fn>
             <md>
-                <!-- PDF 263: as in *22·84, the page prints the disjunction v, not ∪ (600 dpi); kept as printed. -->
-                <mrow>\vdash \mathpunct{.} \alpha \cap \beta = - (- \alpha \vee - \beta) \qquad \text{[*22·84·831]}</mrow>
+                <mrow>\vdash \mathpunct{.} \alpha \cap \beta = - (- \alpha \cup - \beta) \qquad \text{[*22·84·831]}</mrow>
             </md>
         </p>
     </paragraphs>

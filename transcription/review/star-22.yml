@@ -1,3 +1,22 @@
 entry: star-22
-decisions: []
+decisions:
+  - pdf_page: 263
+    where: 'p. 211, *22·84'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= - \alpha \vee - \beta'
+    corrected: '= - \alpha \cup - \beta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 263
+    where: 'p. 211, *22·85'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(- \alpha \vee - \beta)'
+    corrected: '(- \alpha \cup - \beta)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 257-264 and reported no findings. The printed oddities it mentions are already kept with comments, so there was nothing to settle and the transcription is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

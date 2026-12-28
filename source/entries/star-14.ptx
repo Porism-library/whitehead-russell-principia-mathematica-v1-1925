@@ -294,15 +294,14 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-14-corrected-1">The original prints <m>b</m> and <m>c</m> interchanged in <m>x = c</m> and <m>x = b</m>, an apparent misprint. The lines before have them so.</fn>
             <md>
                 <mrow>\amp \vdash \mathpunct{.} \text{*4·2} \mathpunct{.} \text{(*14·04·03)} \mathpunct{.} \supset</mrow>
                 <mrow>\amp \vdash :: [(\text{℩}x) (\psi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \mathpunct{.} \equiv :.</mrow>
                 <mrow>\amp \qquad\qquad [(\text{℩}x) (\psi x)] : [(\text{℩}x) (\phi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} :.</mrow>
                 <mrow>\text{[*14·1]} \amp \equiv :. [(\text{℩}x) (\psi x)] :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : f \{b, (\text{℩}x) (\psi x)\} :.</mrow>
                 <mrow>\text{[*14·1]} \amp \equiv :. (\exists c) :. \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c :. (\exists b) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : f (b, c) :.</mrow>
-                <!-- PDF 228: the page prints "x = c" after φx and "x = b" after ψx in this line, the reverse of the lines above; kept as printed. -->
-                <mrow>\text{[*11·55]} \amp \equiv :. (\exists b, c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : f (b, c) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
+                <mrow>\text{[*11·55]} \amp \equiv :. (\exists b, c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = b : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : f (b, c) :: \supset \vdash \mathpunct{.} \text{Prop}</mrow>
             </md>
         </p>
     </paragraphs>

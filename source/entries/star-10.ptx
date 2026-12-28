@@ -656,10 +656,9 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
-        <!-- As printed: "ψx = χx" in the first line, with the two-bar sign of equality, not ≡ (checked at 600 dpi). -->
+        <em>Dem.</em><fn xml:id="star-10-corrected-1">The original prints <m>=</m> between <m>\psi x</m> and <m>\chi x</m>, an apparent misprint.</fn>
         <md>
-            <mrow>\amp \vdash \mathpunct{.} \text{*10·22·221} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \supset : (x) \mathpunct{.} \phi x \equiv \psi x \mathpunct{.} \psi x = \chi x :</mrow>
+            <mrow>\amp \vdash \mathpunct{.} \text{*10·22·221} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} \supset : (x) \mathpunct{.} \phi x \equiv \psi x \mathpunct{.} \psi x \equiv \chi x :</mrow>
             <mrow>\amp [\text{*4·22} \mathpunct{.} \text{*10·27}] \hphantom{\text{*10·221} \mathpunct{.} \supset \vdash :. \text{Hp} \mathpunct{.} {}} \supset : (x) \mathpunct{.} \phi x \equiv \chi x :. \supset \vdash \mathpunct{.} \text{Prop}</mrow>
         </md>
     </p>

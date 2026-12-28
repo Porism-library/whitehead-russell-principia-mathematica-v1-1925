@@ -305,10 +305,9 @@
     <!-- Original: *56·121 -->
     <paragraphs xml:id="star-56-prop-56-121">
         <title>*56·121</title>
-        <p>
-            <!-- As printed: the inclusion sign has the dot inside (the sign for relations), between two classes of relations; read at 900 dpi. -->
+        <p><fn xml:id="star-56-corrected-1">The original prints the sign with a dot, <m>\dot\subset</m>, an apparent misprint. They are classes.</fn>
             <md>
-                <mrow>\vdash \mathpunct{.} 2_r \mathrel{\dot\subset} \dot{2} \qquad \text{[*56·113]}</mrow>
+                <mrow>\vdash \mathpunct{.} 2_r \subset \dot{2} \qquad \text{[*56·113]}</mrow>
             </md>
         </p>
     </paragraphs>

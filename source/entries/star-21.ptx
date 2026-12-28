@@ -316,10 +316,9 @@
     <!-- Original: *21·111 -->
     <paragraphs xml:id="star-21-prop-21-111">
         <title>*21·111</title>
-        <p>
+        <p><fn xml:id="star-21-corrected-1">The original prints <m>g \{\phi ! (x, y)\}</m> without circumflexes, an apparent misprint. The function <m>f</m> before it has them.</fn>
             <md>
-                <!-- PDF 254: the page prints "g {φ!(x, y)}" without circumflexes, where the f before it has "φ!(x̂, ŷ)"; checked at 600 dpi and kept as printed. -->
-                <mrow>\amp \vdash :. f \{\phi ! (\hat{x}, \hat{y})\} \mathpunct{.} \equiv_{\phi} \mathpunct{.} g \{\phi ! (x, y)\} : \supset : f \{\hat{x} \hat{y} \phi ! (x, y)\} \mathpunct{.} \equiv_{\phi} \mathpunct{.} g \{\hat{x} \hat{y} \phi ! (x, y)\}</mrow>
+                <mrow>\amp \vdash :. f \{\phi ! (\hat{x}, \hat{y})\} \mathpunct{.} \equiv_{\phi} \mathpunct{.} g \{\phi ! (\hat{x}, \hat{y})\} : \supset : f \{\hat{x} \hat{y} \phi ! (x, y)\} \mathpunct{.} \equiv_{\phi} \mathpunct{.} g \{\hat{x} \hat{y} \phi ! (x, y)\}</mrow>
                 <mrow>\amp \text{[Fact . *11·11·3 . *10·281 . *21·1]}</mrow>
             </md>
         </p>

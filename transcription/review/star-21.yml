@@ -1,3 +1,13 @@
 entry: star-21
-decisions: []
+decisions:
+  - pdf_page: 254
+    where: 'p. 202, *21·111'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'g \{\phi ! (x, y)\} : \supset'
+    corrected: 'g \{\phi ! (\hat{x}, \hat{y})\} : \supset'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for PDF pages 252-256. A check of PDF 252 against the transcription found nothing to add, so the entry is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

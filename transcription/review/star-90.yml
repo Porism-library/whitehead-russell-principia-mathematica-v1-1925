@@ -7,4 +7,14 @@ decisions:
     verdict: fixed
     cause: mended
     note: "At 300 dpi the page prints no raised point in '*37 171' (dropped or uninked type). The transcription had quietly supplied it. *37·171 stays, since the number is unambiguous and is cited the same way elsewhere in this entry, and an XML comment now records what the page shows."
+  - pdf_page: 605
+    where: 'p. 553, *90·17'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\overleftarrow{R}\text{‘}x}{\mu}'
+    corrected: '\frac{\overleftarrow{R}_*\text{‘}x}{\mu}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "There was one finding: a missing citation point in *90·111 (PDF 602). It is confirmed on the scan. The reading *37·171 stays, now with a comment noting that the point is absent on the page. Nothing else was changed."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

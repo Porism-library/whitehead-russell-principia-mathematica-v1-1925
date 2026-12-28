@@ -7,4 +7,23 @@ decisions:
     verdict: fixed
     cause: mended
     note: "At 300 dpi the page shows the subscript as 'χ θ' with no comma. The transcription had added one to match line (1). It is now written χ\\,θ, as printed, with a comment."
+  - pdf_page: 243
+    where: 'p. 191, *20·111'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f \{\hat{z} (\phi ! x)\} \mathpunct{.} \equiv \mathpunct{.} g \{\hat{z} (\phi ! x)\}'
+    corrected: 'f \{\hat{z} (\phi ! z)\} \mathpunct{.} \equiv \mathpunct{.} g \{\hat{z} (\phi ! z)\}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 250
+    where: 'p. 198, *20·703'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'g ! \{\phi ! \hat{z}, \psi ! \hat{z}\} \tag{2}'
+    corrected: 'g ! \{\hat{z} (\phi ! z), \hat{z} (\psi ! z)\} \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only finding was right: a comma had been added to a subscript in the proof of *20·703 (PDF 250). It is now kept as printed, without the comma. Nothing else was reported or found."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

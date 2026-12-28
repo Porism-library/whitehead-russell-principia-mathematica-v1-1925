@@ -417,13 +417,12 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-20-corrected-1">The original prints <m>\hat{z} (\phi ! x)</m> on both sides, an apparent misprint. The proposition has it.</fn>
             <md>
                 <mrow>\amp \vdash \mathpunct{.} \text{Fact} \mathpunct{.} \quad \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : f (\psi ! \hat{z}) : \equiv : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : g (\psi ! \hat{z}) ::</mrow>
                 <mrow>\text{[*10·11·21]} \amp \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : f (\psi ! \hat{z}) : \equiv_{\psi} : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : g (\psi ! \hat{z}) :.</mrow>
                 <mrow>\text{[*10·281]} \amp \supset :. (\exists \psi) : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : f (\psi ! \hat{z}) : \equiv : (\exists \psi) : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : g (\psi ! \hat{z}) :.</mrow>
-                <!-- PDF 243: the page prints "ẑ (φ ! x)" twice in this line, where the proposition has "ẑ (φ ! z)"; checked at 464 dpi and kept as printed. -->
-                <mrow>\text{[*20·1]} \amp \supset :. f \{\hat{z} (\phi ! x)\} \mathpunct{.} \equiv \mathpunct{.} g \{\hat{z} (\phi ! x)\} \tag{1}</mrow>
+                <mrow>\text{[*20·1]} \amp \supset :. f \{\hat{z} (\phi ! z)\} \mathpunct{.} \equiv \mathpunct{.} g \{\hat{z} (\phi ! z)\} \tag{1}</mrow>
                 <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*10·11·21} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop}</mrow>
             </md>
         </p>
@@ -1267,7 +1266,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-20-corrected-2">The original prints <m>g ! \{\phi ! \hat{z}, \psi ! \hat{z}\}</m>, an apparent misprint. The left-hand side has the classes.</fn>
             <md>
                 <mrow>\amp \vdash \mathpunct{.} \text{*10·311} \mathpunct{.} \supset \vdash :. f \{\chi ! \hat{z}, \theta ! \hat{z}\} \mathpunct{.} \equiv_{\chi, \theta} \mathpunct{.} g ! \{\chi ! \hat{z}, \theta ! \hat{z}\} : \supset :</mrow>
                 <mrow>\amp \qquad\qquad\qquad \phi ! x \equiv_x \chi ! x \mathpunct{.} \psi ! x \equiv_x \theta ! x \mathpunct{.} f \{\chi ! \hat{z}, \theta ! \hat{z}\} \mathpunct{.} \equiv_{\chi, \theta} \mathpunct{.}</mrow>
@@ -1275,8 +1274,7 @@
                 <mrow>\amp \vdash \mathpunct{.} (1) \mathpunct{.} \text{*11·11·3·341} \mathpunct{.} \supset</mrow>
                 <mrow>\amp \vdash :. \text{Hp} (1) \mathpunct{.} \quad \supset : (\exists \chi, \theta) \mathpunct{.} \phi ! x \equiv_x \chi ! x \mathpunct{.} \psi ! x \equiv_x \theta ! x \mathpunct{.} f \{\chi ! \hat{z}, \theta ! \hat{z}\} \mathpunct{.} \equiv_{\phi, \psi} \mathpunct{.}</mrow>
                 <mrow>\amp \qquad\qquad\qquad\quad (\exists \chi, \theta) \mathpunct{.} \phi ! x \equiv_x \chi ! x \mathpunct{.} \psi ! x \equiv_x \theta ! x \mathpunct{.} g ! \{\chi ! \hat{z}, \theta ! \hat{z}\} :</mrow>
-                <!-- PDF 250: the page prints "g ! {φ ! ẑ, ψ ! ẑ}" at the end of this line, not "g ! {ẑ (φ ! z), ẑ (ψ ! z)}"; kept as printed. -->
-                <mrow>\text{[*20·1.*10·35]} \amp \supset : f \{\hat{z} (\phi ! z), \hat{z} (\psi ! z)\} \mathpunct{.} \equiv_{\phi, \psi} \mathpunct{.} g ! \{\phi ! \hat{z}, \psi ! \hat{z}\} \tag{2}</mrow>
+                <mrow>\text{[*20·1.*10·35]} \amp \supset : f \{\hat{z} (\phi ! z), \hat{z} (\psi ! z)\} \mathpunct{.} \equiv_{\phi, \psi} \mathpunct{.} g ! \{\hat{z} (\phi ! z), \hat{z} (\psi ! z)\} \tag{2}</mrow>
                 <mrow>\amp \vdash \mathpunct{.} (2) \mathpunct{.} \text{*10·11·281} \mathpunct{.} \supset</mrow>
                 <!-- PDF 250: the page prints the subscript of the first ≡ of this line as "χ θ" with no comma (line (1) has "χ, θ"); kept as printed. -->
                 <mrow>\amp \vdash :. (\exists g) : f \{\chi ! \hat{z}, \theta ! \hat{z}\} \mathpunct{.} \equiv_{\chi \, \theta} \mathpunct{.} g ! \{\chi ! \hat{z}, \theta ! \hat{z}\} : \supset :</mrow>

@@ -318,12 +318,10 @@
                 <!-- Original: (3) -->
                 <mrow xml:id="intro-ch3-eq-3">(\exists c) : \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : [(\text{℩}x)(\psi x)] \mathpunct{.} f\{c, (\text{℩}x)(\psi x)\}, \tag{3}</mrow>
             </md>
-            which, eliminating <m>(\text{℩}x)(\psi x)</m>, becomes
+            which, eliminating <m>(\text{℩}x)(\psi x)</m>, becomes<fn xml:id="intro-ch3-corrected-1">The original prints <m>x = c</m> in the second clause, an apparent misprint. The clause begins with <m>(\exists d)</m>.</fn>
             <md>
                 <!-- Original: (4) -->
-                <!-- As printed: "\psi x . \equiv_x . x = c" in the second clause, where the     -->
-                <!-- elimination gives x = d (compare (5)); confirmed at 600 dpi (PDF 122).       -->
-                <mrow xml:id="intro-ch3-eq-4">(\exists c) :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c :. (\exists d) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = c : f(c, d), \tag{4}</mrow>
+                <mrow xml:id="intro-ch3-eq-4">(\exists c) :. \phi x \mathpunct{.} \equiv_x \mathpunct{.} x = c :. (\exists d) : \psi x \mathpunct{.} \equiv_x \mathpunct{.} x = d : f(c, d), \tag{4}</mrow>
             </md>
             and the same proposition results if, in <xref ref="intro-ch3-eq-1" text="custom">(1)</xref>, we eliminate first <m>(\text{℩}x)(\psi x)</m> and
             then <m>(\text{℩}x)(\phi x)</m>. Similarly <xref ref="intro-ch3-eq-2" text="custom">(2)</xref> becomes, when <m>(\text{℩}x)(\phi x)</m> and <m>(\text{℩}x)(\psi x)</m> are

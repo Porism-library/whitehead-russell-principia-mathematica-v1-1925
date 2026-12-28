@@ -110,7 +110,7 @@
         to be able to change the order of <q><m>(\exists x)</m></q> and <q><m>(y)</m>,</q> it is sufficient (though
         not <em>always</em> necessary) that the matrix should contain some part of the form
         <m>\phi x | \psi y</m>, and that <m>x</m> and <m>y</m> should not occur in any other part of the matrix.
-        (This part may of course be the whole matrix.)  We assume the legitimacy ot<!-- As printed: "ot" for "of" (PDF 688); the second letter is a whole t, not a broken f. -->
+        (This part may of course be the whole matrix.)  We assume the legitimacy of<fn xml:id="appendix-a-corrected-1">The original prints <q>ot</q>, an apparent typo.</fn>
         this interchange by a primitive proposition, and in practice arrange to have
         all the <m>\exists</m>-prefixes as far to the right as possible, because this facilitates proofs.
     </p>
@@ -1044,7 +1044,7 @@
     </p>
     <p>
         If <m>\psi b</m> is true and <m>\theta z</m> false, matrix is satisfied by <m>x = x' = b \mathpunct{.} y = y' = z</m>,
-        because these values make <m>\psi x \supset \theta y</m> and <m>\psi x' \supset \theta y'</m> false.  Smilarly<!-- As printed (PDF 698, checked at 600 dpi). --> if <m>\psi b</m> is true
+        because these values make <m>\psi x \supset \theta y</m> and <m>\psi x' \supset \theta y'</m> false.  Similarly<fn xml:id="appendix-a-corrected-2">The original prints <q>Smilarly</q>, an apparent typo.</fn> if <m>\psi b</m> is true
         and <m>\theta w</m> or <m>\theta z'</m> or <m>\theta w'</m> is false, and if <m>\psi c</m> is true and <m>\theta z</m>, <m>\theta w</m>, <m>\theta z'</m> or <m>\theta w'</m> is false.
         It remains to consider <m>{\sim}\psi b \mathpunct{.} {\sim}\psi c : \vee : \theta z \mathpunct{.} \theta w \mathpunct{.} \theta z' \mathpunct{.} \theta w'</m>.
         The second alternative makes the matrix true, because it gives
