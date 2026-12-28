@@ -7,4 +7,23 @@ decisions:
     verdict: fixed
     cause: reference
     note: "star-11 and star-21 are transcribed and the targets star-11-prop-11-11, star-11-prop-11-3 and star-21-prop-21-43 exist; the XREF comments are replaced by custom-text xrefs, printed words unchanged"
+  - pdf_page: 309
+    where: 'p. 257, *34·12'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overrightarrow{S}\text{‘}x)\}'
+    corrected: '\overrightarrow{S}\text{‘}z)\}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 312
+    where: 'p. 260, *34·36'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\supset : z \in \convdom\text{‘}P \tag{2}'
+    corrected: '\supset : z \in \convdom\text{‘}Q \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was right: three references into entries that are already transcribed (*11, *21) are now xrefs. Nothing else needed changing."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

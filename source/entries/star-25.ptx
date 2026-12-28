@@ -154,20 +154,18 @@
     <!-- Original: *25·14 -->
     <paragraphs xml:id="star-25-prop-25-14">
         <title>*25·14</title>
-        <p>
+        <p><fn xml:id="star-25-corrected-1">The original prints <m>V</m> without a dot, an apparent misprint. It is the universal relation.</fn>
             <md>
-                <!-- As printed (PDF 280, 600-dpi zoom): the final V has no dot. -->
-                <mrow>\vdash : (x, y) \mathpunct{.} xRy \mathpunct{.} \equiv \mathpunct{.} R = V</mrow>
+                <mrow>\vdash : (x, y) \mathpunct{.} xRy \mathpunct{.} \equiv \mathpunct{.} R = \dot{V}</mrow>
             </md>
         </p>
     </paragraphs>
     <!-- Original: *25·141 -->
     <paragraphs xml:id="star-25-prop-25-141">
         <title>*25·141</title>
-        <p>
+        <p><fn xml:id="star-25-corrected-2">The original prints the second <m>V</m> without a dot, an apparent misprint. It is the universal relation.</fn>
             <md>
-                <!-- As printed (PDF 280, 600-dpi zoom): the first V is dotted, the second has no dot. -->
-                <mrow>\vdash : \dot{V} \mathrel{\dot\subset} R \mathpunct{.} \equiv \mathpunct{.} V = R</mrow>
+                <mrow>\vdash : \dot{V} \mathrel{\dot\subset} R \mathpunct{.} \equiv \mathpunct{.} \dot{V} = R</mrow>
             </md>
         </p>
     </paragraphs>
@@ -257,10 +255,9 @@
     <!-- Original: *25·31 -->
     <paragraphs xml:id="star-25-prop-25-31">
         <title>*25·31</title>
-        <p>
+        <p><fn xml:id="star-25-corrected-3">The original prints <m>V</m> without a dot, an apparent misprint. It is the universal relation.</fn>
             <md>
-                <!-- As printed (PDF 281, 600-dpi zoom): the final V has no dot. -->
-                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \equiv \mathpunct{.} \dot{-} R \mathbin{\dot\cup} S = V</mrow>
+                <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \equiv \mathpunct{.} \dot{-} R \mathbin{\dot\cup} S = \dot{V}</mrow>
             </md>
         </p>
     </paragraphs>

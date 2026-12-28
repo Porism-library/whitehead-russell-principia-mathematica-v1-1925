@@ -524,14 +524,12 @@
         <p>
             Note that <m>R_*^2</m> means <m>(R_*)^2</m>, not <m>(R^2)_*</m>.
         </p>
-        <!-- The substitution after *90·163·1 prints its numerator as R'x with the arrow and no star -->
-        <!-- (seen at 600 dpi), where R_*'x is meant; kept as printed. -->
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-90-corrected-1">The original prints <m>\overleftarrow{R}</m> without the star, an apparent misprint. The line has it twice.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*90·13} \mathpunct{.} \qquad \supset \vdash : xR_*y \mathpunct{.} \supset \mathpunct{.} xR_*y \mathpunct{.} yR_*y \mathpunct{.}</mrow>
                 <mrow>\text{[*34·5 . *10·24]} \qquad \supset \mathpunct{.} xR_*^2y \tag{1}</mrow>
-                <mrow>\vdash \mathpunct{.} \text{*90·163·1} \frac{\overleftarrow{R}\text{‘}x}{\mu} \mathpunct{.} \supset \vdash :. yR_*z \mathpunct{.} \supset : y \in \overleftarrow{R}_*\text{‘}x \mathpunct{.} \supset \mathpunct{.} z \in \overleftarrow{R}_*\text{‘}x :</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*90·163·1} \frac{\overleftarrow{R}_*\text{‘}x}{\mu} \mathpunct{.} \supset \vdash :. yR_*z \mathpunct{.} \supset : y \in \overleftarrow{R}_*\text{‘}x \mathpunct{.} \supset \mathpunct{.} z \in \overleftarrow{R}_*\text{‘}x :</mrow>
                 <mrow>\text{[*32·181]} \qquad \supset : xR_*y \mathpunct{.} \supset \mathpunct{.} xR_*z \tag{2}</mrow>
                 <mrow>\vdash \mathpunct{.} (2) \mathpunct{.} \text{Imp} \mathpunct{.} \qquad \supset \vdash : xR_*y \mathpunct{.} yR_*z \mathpunct{.} \supset \mathpunct{.} xR_*z :</mrow>
                 <mrow>\text{[*11·11 . *34·55]} \qquad \supset \vdash : R_*^2 \mathrel{\dot\subset} R_* \tag{3}</mrow>

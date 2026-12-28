@@ -1161,12 +1161,11 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- As printed: "t‘t_0‘α ≡ t‘t_1‘κ" in the third line, with ≡ (three bars, 600 dpi) where = is expected. -->
+            <em>Dem.</em><fn xml:id="star-63-corrected-1">The original prints <m>\equiv</m>, an apparent misprint.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \supset \vdash : t\text{‘}\alpha = t_0\text{‘}\kappa \mathpunct{.} \amp \supset \mathpunct{.} t_1\text{‘}t\text{‘}\alpha = t_1\text{‘}t_0\text{‘}\kappa \mathpunct{.}</mrow>
                 <mrow>\text{[*63·34·321]} \amp \supset \mathpunct{.} t_0\text{‘}\alpha = t_1\text{‘}\kappa \tag{1}</mrow>
-                <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \supset \vdash : t_0\text{‘}\alpha = t_1\text{‘}\kappa \mathpunct{.} \amp \supset \mathpunct{.} t\text{‘}t_0\text{‘}\alpha \equiv t\text{‘}t_1\text{‘}\kappa \mathpunct{.}</mrow>
+                <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \supset \vdash : t_0\text{‘}\alpha = t_1\text{‘}\kappa \mathpunct{.} \amp \supset \mathpunct{.} t\text{‘}t_0\text{‘}\alpha = t\text{‘}t_1\text{‘}\kappa \mathpunct{.}</mrow>
                 <mrow>\text{[*63·19·383]} \amp \supset \mathpunct{.} t\text{‘}\alpha = t_0\text{‘}\kappa \tag{2}</mrow>
                 <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} (2) \mathpunct{.} \text{*63·51·53} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
             </md>
@@ -1261,11 +1260,10 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- As printed: "t‘α ≡ t_0‘ι‘ι‘x" in the second line, with ≡ (three bars, 600 dpi) where = is expected. -->
+            <em>Dem.</em><fn xml:id="star-63-corrected-2">The original prints <m>\equiv</m>, an apparent misprint.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*63·101} \mathpunct{.} \amp \supset \vdash \mathpunct{.} t\text{‘}\iota\text{‘}x = t_0\text{‘}\iota\text{‘}\iota\text{‘}x \mathpunct{.}</mrow>
-                <mrow>\text{[*63·62]} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} t\text{‘}\alpha \equiv t_0\text{‘}\iota\text{‘}\iota\text{‘}x \mathpunct{.}</mrow>
+                <mrow>\text{[*63·62]} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} t\text{‘}\alpha = t_0\text{‘}\iota\text{‘}\iota\text{‘}x \mathpunct{.}</mrow>
                 <mrow>\text{[*63·19]} \amp \qquad\qquad\quad \supset \mathpunct{.} t^{2}\text{‘}\alpha = t\text{‘}\iota\text{‘}\iota\text{‘}x \tag{1}</mrow>
                 <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*63·103} \mathpunct{.} \supset \vdash \mathpunct{.} \text{Prop} \amp</mrow>
             </md>

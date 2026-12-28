@@ -26,3 +26,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **♀-shaped sign of *38**: *38 uses a sign shaped like the astronomical/female sign ♀ between or beside letters (x♀, ♀y, α♀y with a double inverted comma below in 38·03). It stands for any functional sign. Use the book macro, already defined in main.ptx; MathJax has no \female. Write: `x\fsign, \fsign y`. (see PDF 720, 348)
 - **D / reversed D / C / F**: Domain D is an upright roman capital D; converse domain is the same letter reversed (Ɑ, bowl on the left); C (field) and F are italic capitals. Each is followed by an inverted comma: D‘R. For the reversed D use the book macro, already defined in main.ptx; MathJax has no \reflectbox. Write: `\mathrm{D}, \convdom, C, F`. (see PDF 720)
 - **φ / ψ**: φ is an upright closed loop with a vertical stroke through it; ψ is a trident-like open fork with a long stem. Both function letters; x̂ (circumflex over a variable) forms abstracts. Write: `\phi, \psi, \hat{x}`. (see PDF 228, 719)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

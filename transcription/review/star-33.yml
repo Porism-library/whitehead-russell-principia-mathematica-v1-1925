@@ -14,4 +14,23 @@ decisions:
     verdict: fixed
     cause: reference
     note: "star-80, star-83 and star-85 are still placeholders; the live xrefs are now the printed words with XREF comments, as *117 and *201 in the next sentence already are"
+  - pdf_page: 301
+    where: 'p. 249, *33·125'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '*30·4 . *32·123'
+    corrected: '*30·4 . *33·122'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 303
+    where: 'p. 251, *33·25'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '[*21·33]'
+    corrected: '[*22·33]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were real but minor: live xrefs pointed into entries not yet transcribed (Part II Section E, *80, *83, *85). Each is now the printed words with an XREF comment. The page text matches the scan, and no other changes were made."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

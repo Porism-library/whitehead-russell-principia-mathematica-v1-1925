@@ -1,3 +1,40 @@
 entry: star-37
-decisions: []
+decisions:
+  - pdf_page: 344
+    where: 'p. 292, *37·67'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x = (R|S)\text{‘}\gamma\}</mrow>'
+    corrected: 'x = (R|S)\text{‘}z\}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 344
+    where: 'p. 292, *37·67'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x = R\text{‘}S\text{‘}\gamma\} \tag{3}'
+    corrected: 'x = R\text{‘}S\text{‘}z\} \tag{3}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 337
+    where: 'p. 285, *37·264'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathpunct{.} E! \beta \cap \breve{R}\text{“}\alpha'
+    corrected: '\mathpunct{.} \exists ! \beta \cap \breve{R}\text{“}\alpha'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 293, *37·68'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'R\text{“}z : \supset \vdash'
+    corrected: 'R\text{“}\gamma : \supset \vdash'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all seventeen pages (PDF 331-347) and reported no findings, and I have nothing to add; the transcription is left unchanged."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

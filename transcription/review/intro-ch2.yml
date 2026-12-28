@@ -1,3 +1,13 @@
 entry: intro-ch2
-decisions: []
+decisions:
+  - pdf_page: 107
+    where: 'p. 55'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'If follows'
+    corrected: 'It follows'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only reviewer (claude) reported no findings, and there was no checks file. The scan confirms that 'If follows' on PDF 107 is printed that way. No changes were made to the transcription."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

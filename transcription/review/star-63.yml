@@ -14,4 +14,23 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page does print \"*63:18\" with a colon (zoom confirms). It is a printer's slip for the decimal point. The reference stays *63·18, and a comment now records what the page prints."
+  - pdf_page: 460
+    where: 'p. 408, *63·54'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 't_0\text{‘}\alpha \equiv t\text{‘}t_1\text{‘}\kappa'
+    corrected: 't_0\text{‘}\alpha = t\text{‘}t_1\text{‘}\kappa'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 461
+    where: 'p. 409, *63·63'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 't\text{‘}\alpha \equiv t_0\text{‘}\iota\text{‘}\iota\text{‘}x'
+    corrected: 't\text{‘}\alpha = t_0\text{‘}\iota\text{‘}\iota\text{‘}x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two low-confidence findings settled. The σ-shaped α in *63·34 is rejected: the file's reading and comment already cover it. The colon printed in \"*63:18\" in *63·383 was real, so a comment now records it and the reference stays *63·18."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -22,4 +22,23 @@ decisions:
     verdict: fixed
     cause: convention
     note: "The printed (Q|R) is a misprint for (R|P) and is kept as printed, but lacked the XML comment saying so; added."
+  - pdf_page: 86
+    where: 'p. 34'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathbin{\dot\cap} (Q|R).</mrow>'
+    corrected: '\mathbin{\dot\cap} (R|P).</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 86
+    where: 'p. 34'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>R \;\; R = R</m>'
+    corrected: '<m>R|R = R</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Neither reviewer finding was an error: quoted displays cannot take q markup, and the PDF 86 formula already matches the printed (Q|R). Added the missing misprint comment for that formula."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

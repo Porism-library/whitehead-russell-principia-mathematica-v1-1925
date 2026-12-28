@@ -1,3 +1,13 @@
 entry: star-10
-decisions: []
+decisions:
+  - pdf_page: 197
+    where: 'p. 145, *10·301'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\psi x = \chi x :</mrow>'
+    corrected: '\psi x \equiv \chi x :</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) reported no findings for PDF 190-202, and there is no checks file. A spot-check of PDF 190 (the Summary's prose, the Socrates displays and the syllogism display) against the transcription found nothing wrong, so the transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

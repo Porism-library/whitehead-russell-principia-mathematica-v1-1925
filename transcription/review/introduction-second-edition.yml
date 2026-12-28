@@ -1,3 +1,22 @@
 entry: introduction-second-edition
-decisions: []
+decisions:
+  - pdf_page: 32
+    where: 'p. xxvi'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathpunct{.} \phi x)\}'
+    corrected: '\mathpunct{.} \phi x\}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 40
+    where: 'p. xxxiv'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'any logical proposition which'
+    corrected: 'any logical proposition of which'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only reviewer (claude) reported no findings, and there was no checks file, so there was nothing to settle; the transcription is left unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

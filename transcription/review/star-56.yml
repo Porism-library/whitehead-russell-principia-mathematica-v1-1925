@@ -1,3 +1,13 @@
 entry: star-56
-decisions: []
+decisions:
+  - pdf_page: 431
+    where: 'p. 379, *56·121'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2_r \mathrel{\dot\subset} \dot{2}'
+    corrected: '2_r \subset \dot{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 429-437 and reported no findings, and I have nothing to add; the transcription is left unchanged. The printed oddities (*56.21 with a full stop, the missing dot before the implication sign in *56·261) stay as printed with their comments."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

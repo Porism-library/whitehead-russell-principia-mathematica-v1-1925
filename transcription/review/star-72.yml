@@ -7,4 +7,32 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Zoomed at 300 dpi: both Λ in ∼(xΛ̇z . yΛ̇z) carry the dot on the page, as in the following line; the transcription's \\dot\\Lambda matches the scan."
+  - pdf_page: 497
+    where: 'p. 445, *72·23'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x = R\text{‘}S\text{‘}\gamma\}</mrow>'
+    corrected: 'x = R\text{‘}S\text{‘}z\}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 497
+    where: 'p. 445, *72·23'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x = (R \mathbin{|} S)\text{‘}\gamma\}'
+    corrected: 'x = (R \mathbin{|} S)\text{‘}z\}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 497
+    where: 'p. 445, *72·23'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x = R\text{‘}S\text{‘}\gamma\} \tag{2}'
+    corrected: 'x = R\text{‘}S\text{‘}z\} \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one finding (missing dots on Λ in the first line of the *72·1 demonstration) was a misread: the scan prints the dots, so the transcription stands unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

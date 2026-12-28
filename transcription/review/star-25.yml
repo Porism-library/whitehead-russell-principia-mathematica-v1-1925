@@ -1,3 +1,31 @@
 entry: star-25
-decisions: []
+decisions:
+  - pdf_page: 280
+    where: 'p. 228, *25·14'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\equiv \mathpunct{.} R = V'
+    corrected: '\equiv \mathpunct{.} R = \dot{V}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 280
+    where: 'p. 228, *25·141'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\equiv \mathpunct{.} V = R'
+    corrected: '\equiv \mathpunct{.} \dot{V} = R'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 281
+    where: 'p. 229, *25·31'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathbin{\dot\cup} S = V'
+    corrected: '\mathbin{\dot\cup} S = \dot{V}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings, and a check of PDF pages 280 and 282 against the transcription found nothing to add; the file is unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
