@@ -1270,7 +1270,7 @@
             the function.  For example, <m>x \in \mathrm{D}\text{‘}R</m>, which is <m>(\exists y) \mathpunct{.} xRy</m>, may be treated
             without danger as if it were of the form <m>\phi ! x</m>.  In virtue of <xref ref="appendix-a" text="custom">*8</xref>, <m>\phi_1 x</m> may be
             substituted for <m>\phi ! x</m> without interfering with the truth of any logical proposition
-            of which<fn xml:id="introduction-second-edition-corrected-2">The original prints <q>which</q>, an apparent typo.</fn> <m>\phi ! x</m> is a part.  Similarly whatever logical proposition holds
+            of which<fn xml:id="introduction-second-edition-corrected-2">The original prints <q>which</q>, an apparent typo for <q>of which</q>.</fn> <m>\phi ! x</m> is a part.  Similarly whatever logical proposition holds
             concerning <m>f ! (\phi_1 \hat{z}, x)</m> will hold concerning <m>f_1(\phi_1 \hat{z}, x)</m>.
         </p>
         <p>

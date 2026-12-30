@@ -1939,7 +1939,7 @@
             </md>
         </p>
         <p>
-            But with regard to the logical <em>product</em>, we have only<fn xml:id="intro-ch1-corrected-1">The original prints <m>(Q|R)</m>, an apparent misprint. The left-hand side requires it.</fn>
+            But with regard to the logical <em>product</em>, we have only<fn xml:id="intro-ch1-corrected-1">The original prints <m>(Q|R)</m>, an apparent misprint for <m>(R|P)</m>. The left-hand side requires it.</fn>
             <md>
                 <mrow>\amp \vdash \mathpunct{.} P|(Q \mathbin{\dot\cap} R) \mathrel{\dot\subset} (P|Q) \mathbin{\dot\cap} (P|R),</mrow>
                 <mrow>\amp \vdash \mathpunct{.} (Q \mathbin{\dot\cap} R)|P \mathrel{\dot\subset} (Q|P) \mathbin{\dot\cap} (R|P).</mrow>
@@ -1947,7 +1947,7 @@
         </p>
         <p>
             The relative product does not obey the law of tautology, <em>i.e.</em> we do not
-            have in general <m>R|R = R</m><fn xml:id="intro-ch1-corrected-2">The original prints <m>R \;\; R</m> without the stroke, an apparent misprint. The definition that follows has it.</fn>.  We put
+            have in general <m>R|R = R</m><fn xml:id="intro-ch1-corrected-2">The original prints <m>R \;\; R</m> without the stroke, an apparent misprint for <m>R|R</m>. The definition that follows has it.</fn>.  We put
             <md>
                 <mrow>R^2 = R|R \quad \text{Df.}</mrow>
             </md>

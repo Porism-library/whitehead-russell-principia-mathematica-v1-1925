@@ -1112,7 +1112,7 @@
     <!-- Original: *22·84 -->
     <paragraphs xml:id="star-22-prop-22-84">
         <title>*22·84</title>
-        <p><fn xml:id="star-22-corrected-1">The original prints <m>\vee</m> between the classes, an apparent misprint.</fn>
+        <p><fn xml:id="star-22-corrected-1">The original prints <m>\vee</m> between the classes, an apparent misprint for <m>\cup</m>.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} - (\alpha \cap \beta) = - \alpha \cup - \beta \qquad \text{[*4·51]}</mrow>
             </md>
@@ -1121,7 +1121,7 @@
     <!-- Original: *22·85 -->
     <paragraphs xml:id="star-22-prop-22-85">
         <title>*22·85</title>
-        <p><fn xml:id="star-22-corrected-2">The original prints <m>\vee</m> between the classes, an apparent misprint.</fn>
+        <p><fn xml:id="star-22-corrected-2">The original prints <m>\vee</m> between the classes, an apparent misprint for <m>\cup</m>.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \alpha \cap \beta = - (- \alpha \cup - \beta) \qquad \text{[*22·84·831]}</mrow>
             </md>

@@ -294,7 +294,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-14-corrected-1">The original prints <m>b</m> and <m>c</m> interchanged in <m>x = c</m> and <m>x = b</m>, an apparent misprint. The lines before have them so.</fn>
+            <em>Dem.</em><fn xml:id="star-14-corrected-1">The original prints <m>b</m> and <m>c</m> interchanged in <m>x = c</m> and <m>x = b</m>, an apparent misprint for <m>x = b</m> and <m>x = c</m>. The lines before have them so.</fn>
             <md>
                 <mrow>\amp \vdash \mathpunct{.} \text{*4·2} \mathpunct{.} \text{(*14·04·03)} \mathpunct{.} \supset</mrow>
                 <mrow>\amp \vdash :: [(\text{℩}x) (\psi x)] \mathpunct{.} f \{(\text{℩}x) (\phi x), (\text{℩}x) (\psi x)\} \mathpunct{.} \equiv :.</mrow>

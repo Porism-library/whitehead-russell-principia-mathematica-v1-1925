@@ -316,7 +316,7 @@
     <!-- Original: *21·111 -->
     <paragraphs xml:id="star-21-prop-21-111">
         <title>*21·111</title>
-        <p><fn xml:id="star-21-corrected-1">The original prints <m>g \{\phi ! (x, y)\}</m> without circumflexes, an apparent misprint. The function <m>f</m> before it has them.</fn>
+        <p><fn xml:id="star-21-corrected-1">The original prints <m>g \{\phi ! (x, y)\}</m> without circumflexes, an apparent misprint for <m>g \{\phi ! (\hat{x}, \hat{y})\}</m>. The function <m>f</m> before it has them.</fn>
             <md>
                 <mrow>\amp \vdash :. f \{\phi ! (\hat{x}, \hat{y})\} \mathpunct{.} \equiv_{\phi} \mathpunct{.} g \{\phi ! (\hat{x}, \hat{y})\} : \supset : f \{\hat{x} \hat{y} \phi ! (x, y)\} \mathpunct{.} \equiv_{\phi} \mathpunct{.} g \{\hat{x} \hat{y} \phi ! (x, y)\}</mrow>
                 <mrow>\amp \text{[Fact . *11·11·3 . *10·281 . *21·1]}</mrow>

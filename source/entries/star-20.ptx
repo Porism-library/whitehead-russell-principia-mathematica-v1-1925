@@ -417,7 +417,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-20-corrected-1">The original prints <m>\hat{z} (\phi ! x)</m> on both sides, an apparent misprint. The proposition has it.</fn>
+            <em>Dem.</em><fn xml:id="star-20-corrected-1">The original prints <m>\hat{z} (\phi ! x)</m> on both sides, an apparent misprint for <m>\hat{z} (\phi ! z)</m>. The proposition has it.</fn>
             <md>
                 <mrow>\amp \vdash \mathpunct{.} \text{Fact} \mathpunct{.} \quad \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : f (\psi ! \hat{z}) : \equiv : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : g (\psi ! \hat{z}) ::</mrow>
                 <mrow>\text{[*10·11·21]} \amp \supset \vdash :: \text{Hp} \mathpunct{.} \supset :. \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : f (\psi ! \hat{z}) : \equiv_{\psi} : \phi ! x \mathpunct{.} \equiv_x \mathpunct{.} \psi ! x : g (\psi ! \hat{z}) :.</mrow>
@@ -1266,7 +1266,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-20-corrected-2">The original prints <m>g ! \{\phi ! \hat{z}, \psi ! \hat{z}\}</m>, an apparent misprint. The left-hand side has the classes.</fn>
+            <em>Dem.</em><fn xml:id="star-20-corrected-2">The original prints <m>g ! \{\phi ! \hat{z}, \psi ! \hat{z}\}</m>, an apparent misprint for <m>g ! \{\hat{z} (\phi ! z), \hat{z} (\psi ! z)\}</m>. The left-hand side has the classes.</fn>
             <md>
                 <mrow>\amp \vdash \mathpunct{.} \text{*10·311} \mathpunct{.} \supset \vdash :. f \{\chi ! \hat{z}, \theta ! \hat{z}\} \mathpunct{.} \equiv_{\chi, \theta} \mathpunct{.} g ! \{\chi ! \hat{z}, \theta ! \hat{z}\} : \supset :</mrow>
                 <mrow>\amp \qquad\qquad\qquad \phi ! x \equiv_x \chi ! x \mathpunct{.} \psi ! x \equiv_x \theta ! x \mathpunct{.} f \{\chi ! \hat{z}, \theta ! \hat{z}\} \mathpunct{.} \equiv_{\chi, \theta} \mathpunct{.}</mrow>

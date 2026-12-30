@@ -266,7 +266,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-70-corrected-1">The original prints <m>\cup\ \beta</m>, an apparent misprint. The first half of the line has it.</fn>
+            <em>Dem.</em><fn xml:id="star-70-corrected-1">The original prints <m>\cup\ \beta</m>, an apparent misprint for <m>\cup \iota\text{‘}\Lambda</m>. The first half of the line has it.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*51·222} \mathpunct{.} \supset \vdash : \Lambda \sim\in \alpha \mathpunct{.} \supset \mathpunct{.} \alpha - \iota\text{‘}\Lambda = \alpha : \Lambda \sim\in \beta \mathpunct{.} \supset \mathpunct{.} \beta - \iota\text{‘}\Lambda = \beta \tag{1}</mrow>
                 <mrow>\vdash \mathpunct{.} \text{*51·221} \mathpunct{.} \supset \vdash : \Lambda \in \alpha \mathpunct{.} \supset \mathpunct{.} (\alpha - \iota\text{‘}\Lambda) \cup \iota\text{‘}\Lambda = \alpha : \Lambda \in \beta \mathpunct{.} \supset \mathpunct{.} (\beta - \iota\text{‘}\Lambda) \cup \iota\text{‘}\Lambda = \beta \tag{2}</mrow>

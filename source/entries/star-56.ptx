@@ -305,7 +305,7 @@
     <!-- Original: *56·121 -->
     <paragraphs xml:id="star-56-prop-56-121">
         <title>*56·121</title>
-        <p><fn xml:id="star-56-corrected-1">The original prints the sign with a dot, <m>\dot\subset</m>, an apparent misprint. They are classes.</fn>
+        <p><fn xml:id="star-56-corrected-1">The original prints the sign with a dot, <m>\dot\subset</m>, an apparent misprint for <m>\subset</m>. They are classes.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} 2_r \subset \dot{2} \qquad \text{[*56·113]}</mrow>
             </md>

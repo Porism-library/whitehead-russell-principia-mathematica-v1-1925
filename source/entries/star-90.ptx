@@ -525,7 +525,7 @@
             Note that <m>R_*^2</m> means <m>(R_*)^2</m>, not <m>(R^2)_*</m>.
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-90-corrected-1">The original prints <m>\overleftarrow{R}</m> without the star, an apparent misprint. The line has it twice.</fn>
+            <em>Dem.</em><fn xml:id="star-90-corrected-1">The original prints <m>\overleftarrow{R}</m> without the star, an apparent misprint for <m>\overleftarrow{R}_*</m>. The line has it twice.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*90·13} \mathpunct{.} \qquad \supset \vdash : xR_*y \mathpunct{.} \supset \mathpunct{.} xR_*y \mathpunct{.} yR_*y \mathpunct{.}</mrow>
                 <mrow>\text{[*34·5 . *10·24]} \qquad \supset \mathpunct{.} xR_*^2y \tag{1}</mrow>
