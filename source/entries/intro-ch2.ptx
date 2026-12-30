@@ -987,7 +987,7 @@
                 <mrow>\phi\,!\,x; \quad (x) \mathpunct{.} \phi\,!\,x; \quad (\exists x) \mathpunct{.} \phi\,!\,x,</mrow>
             </md>
             where <m>\phi\,!\,x</m> is a predicative function of an individual.
-            It follows<fn xml:id="intro-ch2-corrected-1">The original prints <q>If follows</q>, an apparent typo.</fn> that, if <m>p</m>
+            It follows<fn xml:id="intro-ch2-corrected-1">The original prints <q>If follows</q>, an apparent typo for <q>It follows</q>.</fn> that, if <m>p</m>
             represents a variable elementary proposition or a variable first-order proposition,
             a function <m>fp</m> is either <m>f(\phi\,!\,x)</m> or <m>f\{(x) \mathpunct{.} \phi\,!\,x\}</m> or <m>f\{(\exists x) \mathpunct{.} \phi\,!\,x\}</m>. Thus
             a function of an elementary or a first-order proposition may always be reduced

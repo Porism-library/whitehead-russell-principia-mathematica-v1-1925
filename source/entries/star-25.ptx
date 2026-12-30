@@ -154,7 +154,7 @@
     <!-- Original: *25·14 -->
     <paragraphs xml:id="star-25-prop-25-14">
         <title>*25·14</title>
-        <p><fn xml:id="star-25-corrected-1">The original prints <m>V</m> without a dot, an apparent misprint. It is the universal relation.</fn>
+        <p><fn xml:id="star-25-corrected-1">The original prints <m>V</m> without a dot, an apparent misprint for <m>\dot{V}</m>. It is the universal relation.</fn>
             <md>
                 <mrow>\vdash : (x, y) \mathpunct{.} xRy \mathpunct{.} \equiv \mathpunct{.} R = \dot{V}</mrow>
             </md>
@@ -163,7 +163,7 @@
     <!-- Original: *25·141 -->
     <paragraphs xml:id="star-25-prop-25-141">
         <title>*25·141</title>
-        <p><fn xml:id="star-25-corrected-2">The original prints the second <m>V</m> without a dot, an apparent misprint. It is the universal relation.</fn>
+        <p><fn xml:id="star-25-corrected-2">The original prints the second <m>V</m> without a dot, an apparent misprint for <m>\dot{V}</m>. It is the universal relation.</fn>
             <md>
                 <mrow>\vdash : \dot{V} \mathrel{\dot\subset} R \mathpunct{.} \equiv \mathpunct{.} \dot{V} = R</mrow>
             </md>
@@ -255,7 +255,7 @@
     <!-- Original: *25·31 -->
     <paragraphs xml:id="star-25-prop-25-31">
         <title>*25·31</title>
-        <p><fn xml:id="star-25-corrected-3">The original prints <m>V</m> without a dot, an apparent misprint. It is the universal relation.</fn>
+        <p><fn xml:id="star-25-corrected-3">The original prints <m>V</m> without a dot, an apparent misprint for <m>\dot{V}</m>. It is the universal relation.</fn>
             <md>
                 <mrow>\vdash : R \mathrel{\dot\subset} S \mathpunct{.} \equiv \mathpunct{.} \dot{-} R \mathbin{\dot\cup} S = \dot{V}</mrow>
             </md>

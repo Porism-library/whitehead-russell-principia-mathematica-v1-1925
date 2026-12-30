@@ -863,7 +863,7 @@
     <!-- Original: *37·264 -->
     <paragraphs xml:id="star-37-prop-37-264">
         <title>*37·264</title>
-        <p><fn xml:id="star-37-corrected-1">The original prints <m>E!</m>, an apparent misprint. Line (3) of the demonstration has it.</fn>
+        <p><fn xml:id="star-37-corrected-1">The original prints <m>E!</m>, an apparent misprint for <m>\exists !</m>. Line (3) of the demonstration has it.</fn>
             <md>
                 <mrow>\vdash : \exists ! \alpha \cap R\text{“}\beta \mathpunct{.} \equiv \mathpunct{.} (\exists x, y) \mathpunct{.} x \in \alpha \mathpunct{.} y \in \beta \mathpunct{.} xRy \mathpunct{.} \equiv \mathpunct{.} \exists ! \beta \cap \breve{R}\text{“}\alpha</mrow>
             </md>
@@ -1742,7 +1742,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-37-corrected-2">The original prints <m>R\text{‘}S\text{‘}\gamma</m>, an apparent misprint. The bound variable is <m>z</m>, as in the proposition.</fn><fn xml:id="star-37-corrected-3">The original prints <m>(R|S)\text{‘}\gamma</m>, an apparent misprint. The bound variable is <m>z</m>, as in the proposition.</fn>
+            <em>Dem.</em><fn xml:id="star-37-corrected-2">The original prints <m>R\text{‘}S\text{‘}\gamma</m>, an apparent misprint for <m>R\text{‘}S\text{‘}z</m>. The bound variable is <m>z</m>, as in the proposition.</fn><fn xml:id="star-37-corrected-3">The original prints <m>(R|S)\text{‘}\gamma</m>, an apparent misprint for <m>(R|S)\text{‘}z</m>. The bound variable is <m>z</m>, as in the proposition.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*34·41} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} z \in \gamma \mathpunct{.} \supset_z \mathpunct{.} R\text{‘}S\text{‘}z = (R|S)\text{‘}z \tag{1}</mrow>
                 <mrow>\vdash \mathpunct{.} (1) \mathpunct{.} \text{*14·21} \mathpunct{.} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} z \in \gamma \mathpunct{.} \supset_z \mathpunct{.} E! (R|S)\text{‘}z \tag{2}</mrow>
@@ -1762,7 +1762,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-37-corrected-4">The original prints <m>R\text{“}z</m>, an apparent misprint. The proposition has it.</fn>
+            <em>Dem.</em><fn xml:id="star-37-corrected-4">The original prints <m>R\text{“}z</m>, an apparent misprint for <m>R\text{“}\gamma</m>. The proposition has it.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*14·21} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} z \in \gamma \mathpunct{.} \amp \supset \mathpunct{.} E! P\text{‘}Q\text{‘}z \mathpunct{.} E! R\text{‘}z \mathpunct{.}</mrow>
                 <mrow>\text{[*34·41]} \amp \supset \mathpunct{.} P\text{‘}Q\text{‘}z = (P|Q)\text{‘}z \mathpunct{.} E! R\text{‘}z \mathpunct{.} \tag{1}</mrow>

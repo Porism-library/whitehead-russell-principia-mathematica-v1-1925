@@ -1202,7 +1202,7 @@
     <!-- Original: *96·44 -->
     <paragraphs xml:id="star-96-prop-96-44">
         <title>*96·44</title>
-        <p><fn xml:id="star-96-corrected-1">The original prints <m>I^R</m>, an apparent misprint.</fn>
+        <p><fn xml:id="star-96-corrected-1">The original prints <m>I^R</m>, an apparent misprint for <m>I_R</m>.</fn>
             <md>
                 <mrow>\vdash :. R \in \mathrm{Cls} \rightarrow 1 \mathpunct{.} y, z \in \overleftarrow{R}_*\text{‘}x \mathpunct{.} yRw \mathpunct{.} zRw \mathpunct{.} y \neq z \mathpunct{.} \supset : y \in I_R\text{‘}x \mathpunct{.} \vee \mathpunct{.} z \in I_R\text{‘}x</mrow>
                 <mrow>\text{[*96·421·1]}</mrow>

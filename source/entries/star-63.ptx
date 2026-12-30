@@ -1161,7 +1161,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-63-corrected-1">The original prints <m>\equiv</m>, an apparent misprint.</fn>
+            <em>Dem.</em><fn xml:id="star-63-corrected-1">The original prints <m>\equiv</m>, an apparent misprint for <m>=</m>.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*30·37} \mathpunct{.} \supset \vdash : t\text{‘}\alpha = t_0\text{‘}\kappa \mathpunct{.} \amp \supset \mathpunct{.} t_1\text{‘}t\text{‘}\alpha = t_1\text{‘}t_0\text{‘}\kappa \mathpunct{.}</mrow>
                 <mrow>\text{[*63·34·321]} \amp \supset \mathpunct{.} t_0\text{‘}\alpha = t_1\text{‘}\kappa \tag{1}</mrow>
@@ -1260,7 +1260,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-63-corrected-2">The original prints <m>\equiv</m>, an apparent misprint.</fn>
+            <em>Dem.</em><fn xml:id="star-63-corrected-2">The original prints <m>\equiv</m>, an apparent misprint for <m>=</m>.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*63·101} \mathpunct{.} \amp \supset \vdash \mathpunct{.} t\text{‘}\iota\text{‘}x = t_0\text{‘}\iota\text{‘}\iota\text{‘}x \mathpunct{.}</mrow>
                 <mrow>\text{[*63·62]} \amp \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} t\text{‘}\alpha = t_0\text{‘}\iota\text{‘}\iota\text{‘}x \mathpunct{.}</mrow>

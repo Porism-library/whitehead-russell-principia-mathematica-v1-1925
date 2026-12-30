@@ -577,13 +577,13 @@
     <!-- Original: *72·23 -->
     <paragraphs xml:id="star-72-prop-72-23">
         <title>*72·23</title>
-        <p><fn xml:id="star-72-corrected-1">The original prints <m>R\text{‘}S\text{‘}\gamma</m> at the end, an apparent misprint. The bound variable is <m>z</m>.</fn>
+        <p><fn xml:id="star-72-corrected-1">The original prints <m>R\text{‘}S\text{‘}\gamma</m> at the end, an apparent misprint for <m>R\text{‘}S\text{‘}z</m>. The bound variable is <m>z</m>.</fn>
             <md>
                 <mrow>\vdash : R, S \in 1 \rightarrow \mathrm{Cls} \mathpunct{.} \supset \mathpunct{.} R\text{“}S\text{“}\gamma = \hat{x} \{(\exists z) \mathpunct{.} z \in \gamma \mathpunct{.} x = R\text{‘}S\text{‘}z\}</mrow>
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-72-corrected-2">The original prints <m>R\text{‘}S\text{‘}\gamma</m> at the end, an apparent misprint. The bound variable is <m>z</m>.</fn><fn xml:id="star-72-corrected-3">The original prints <m>(R \mathbin{|} S)\text{‘}\gamma</m> at the end, an apparent misprint. The bound variable is <m>z</m>.</fn>
+            <em>Dem.</em><fn xml:id="star-72-corrected-2">The original prints <m>R\text{‘}S\text{‘}\gamma</m> at the end, an apparent misprint for <m>R\text{‘}S\text{‘}z</m>. The bound variable is <m>z</m>.</fn><fn xml:id="star-72-corrected-3">The original prints <m>(R \mathbin{|} S)\text{‘}\gamma</m> at the end, an apparent misprint for <m>(R \mathbin{|} S)\text{‘}z</m>. The bound variable is <m>z</m>.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*37·33} \mathpunct{.} \supset \vdash \mathpunct{.} R\text{“}S\text{“}\gamma = (R \mathbin{|} S)\text{“}\gamma \amp \tag{1}</mrow>
                 <mrow>\vdash \mathpunct{.} \text{*71·25·4} \mathpunct{.} \supset \vdash : \mathrm{Hp} \mathpunct{.} \supset \mathpunct{.} (R \mathbin{|} S)\text{“}\gamma \amp = \hat{x} \{(\exists z) \mathpunct{.} z \in \gamma \mathpunct{.} x = (R \mathbin{|} S)\text{‘}z\}</mrow>

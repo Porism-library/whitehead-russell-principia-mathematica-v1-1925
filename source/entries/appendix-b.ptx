@@ -653,7 +653,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="appendix-b-corrected-1">The original prints an arrow to the right over <m>S</m>, an apparent misprint. The other lines have it.</fn>
+        <em>Dem.</em><fn xml:id="appendix-b-corrected-1">The original prints an arrow to the right over <m>S</m>, an apparent misprint for an arrow to the left. The other lines have it.</fn>
         <md>
             <mrow>\amp \vdash : T \in \mathrm{Potid}_3\text{‘}R \mathpunct{.} xTy \mathpunct{.} yRz \mathpunct{.} \supset \mathpunct{.} T | R \in \mathrm{Potid}_3\text{‘}R \mathpunct{.} x (T | R) z</mrow>
             <mrow>\amp \text{Hence} \quad \vdash : \dot{s}\text{‘}\mathrm{Potid}_3\text{‘}R = S \mathpunct{.} \supset \mathpunct{.} \breve{R}\text{“}\overleftarrow{S}\text{‘}x \subset \overleftarrow{S}\text{‘}x \tag{1}</mrow>

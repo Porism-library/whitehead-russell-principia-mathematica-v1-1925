@@ -181,7 +181,7 @@
     <!-- Original: *34·12 -->
     <paragraphs xml:id="star-34-prop-34-12">
         <title>*34·12</title>
-        <p><fn xml:id="star-34-corrected-1">The original prints <m>\overrightarrow{S}\text{‘}x</m>, an apparent misprint. *34·11 has it.</fn>
+        <p><fn xml:id="star-34-corrected-1">The original prints <m>\overrightarrow{S}\text{‘}x</m>, an apparent misprint for <m>\overrightarrow{S}\text{‘}z</m>. *34·11 has it.</fn>
             <md>
                 <mrow>\vdash \mathpunct{.} R|S = \hat{x}\hat{z} \{\exists ! (\overleftarrow{R}\text{‘}x \cap \overrightarrow{S}\text{‘}z)\} \qquad \text{[*21·33 . *34·11]}</mrow>
             </md>
@@ -550,7 +550,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-34-corrected-2">The original prints <m>P</m> at the end of line (2), an apparent misprint. The proposition has it.</fn>
+            <em>Dem.</em><fn xml:id="star-34-corrected-2">The original prints <m>P</m> at the end of line (2), an apparent misprint for <m>Q</m>. The proposition has it.</fn>
             <!-- As printed: line (2) ends with the converse domain of P; the proposition has that of Q (confirmed at 540 dpi). -->
             <md>
                 <mrow>\vdash \mathpunct{.} \text{*33·13} \mathpunct{.} \supset \vdash :. x \in \mathrm{D}\text{‘}(P|Q) \mathpunct{.} \amp \supset : (\exists z) \mathpunct{.} x(P|Q)z :</mrow>
